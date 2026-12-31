@@ -1,0 +1,2458 @@
+{
+  "format": 1,
+  "title": "Die Schlacht bei Bibracte und die Nacht an den Wagen",
+  "script": "die-auswanderer-a",
+  "stage": "battlefield",
+  "status": "draft",
+  "timing": {
+    "words_per_minute": 130,
+    "pause": 0.6,
+    "tail": 1.5,
+    "voice": true,
+    "how": "Each beat lasts its speech (content/voice/die-auswanderer-a.json) plus a pause of 0.6 s."
+  },
+  "places": {
+    "schlachtfeld": {
+      "at": [
+        -350,
+        250
+      ],
+      "why": "The presumed field (mark battle-near-bibracte of the stage); the place is disputed."
+    }
+  },
+  "camera": [
+    {
+      "at": "wende-jaeger",
+      "look": [
+        0,
+        0
+      ],
+      "width_km": 5.6
+    },
+    {
+      "at": "wende-pferd +1.72",
+      "look": [
+        -450,
+        0
+      ],
+      "width_km": 4.5,
+      "seconds": 8,
+      "ease": "linear"
+    },
+    {
+      "at": "hang-schwerter +5.87",
+      "look": [
+        0,
+        0
+      ],
+      "width_km": 5.6,
+      "seconds": 12,
+      "ease": "linear"
+    },
+    {
+      "at": "wagen-wall",
+      "look": [
+        1150,
+        0
+      ],
+      "width_km": 4
+    }
+  ],
+  "time": [
+    {
+      "at": "wende-jaeger",
+      "light": "day",
+      "hour": "Tag",
+      "assume": "No source gives the hour; the light goes with the mood."
+    },
+    {
+      "at": "hang-abend",
+      "light": "golden",
+      "hour": "Tiefe Sonne",
+      "seconds": 8,
+      "facts": [
+        "battle-until-deep-night"
+      ]
+    },
+    {
+      "at": "hang-weichen",
+      "light": "evening",
+      "hour": "Abendlicht",
+      "seconds": 4,
+      "facts": [
+        "battle-until-deep-night"
+      ]
+    },
+    {
+      "at": "wagen-wall",
+      "light": "night",
+      "hour": "Nacht",
+      "facts": [
+        "battle-until-deep-night"
+      ]
+    },
+    {
+      "at": "wagen-schweigen",
+      "light": "day",
+      "hour": "Tag",
+      "seconds": 3,
+      "assume": "The next morning."
+    }
+  ],
+  "rivers": [
+    {
+      "id": "arroux",
+      "name": "Arroux",
+      "through": [
+        1688,
+        1613
+      ],
+      "either": "No source names a river on this field; all of them stand west of it."
+    }
+  ],
+  "groups": [
+    {
+      "id": "erste-linie",
+      "element": "counter.foot",
+      "side": "rome",
+      "count": 4,
+      "basis": "source",
+      "facts": [
+        "roman-line-on-the-slope"
+      ],
+      "keys": [],
+      "note": "Line 1 of the four veteran legions. How many squares stand for it says nothing about its strength.",
+      "for": "caesar's veterans, line 1",
+      "stands": [
+        {
+          "from": "wende-jaeger",
+          "to": "wagen-schweigen.end",
+          "in": "others",
+          "why": "They stand close together or fight."
+        }
+      ]
+    },
+    {
+      "id": "zweite-linie",
+      "element": "counter.foot",
+      "side": "rome",
+      "count": 4,
+      "basis": "source",
+      "facts": [
+        "roman-line-on-the-slope"
+      ],
+      "keys": [],
+      "note": "Line 2 of the four veteran legions. How many squares stand for it says nothing about its strength.",
+      "for": "caesar's veterans, line 2",
+      "stands": [
+        {
+          "from": "wende-jaeger",
+          "to": "wagen-schweigen.end",
+          "in": "others",
+          "why": "They stand close together or fight."
+        }
+      ]
+    },
+    {
+      "id": "dritte-linie",
+      "element": "counter.foot",
+      "side": "rome",
+      "count": 4,
+      "basis": "source",
+      "facts": [
+        "roman-line-on-the-slope"
+      ],
+      "keys": [],
+      "note": "Line 3 of the four veteran legions. How many squares stand for it says nothing about its strength.",
+      "for": "caesar's veterans, line 3",
+      "stands": [
+        {
+          "from": "wende-jaeger",
+          "to": "wagen-schweigen.end",
+          "in": "others",
+          "why": "They stand close together or fight."
+        }
+      ]
+    },
+    {
+      "id": "neue-legionen",
+      "element": "counter.foot",
+      "side": "rome",
+      "count": 2,
+      "basis": "source",
+      "facts": [
+        "roman-line-on-the-slope"
+      ],
+      "keys": [],
+      "note": "The two newly raised legions on the ridge, with the auxiliaries.",
+      "for": "caesar's new legions",
+      "stands": [
+        {
+          "from": "wende-jaeger",
+          "to": "wagen-schweigen.end",
+          "in": "others",
+          "why": "They stand close together or fight."
+        }
+      ]
+    },
+    {
+      "id": "gepaeck",
+      "element": "camp",
+      "side": "rome",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "roman-line-on-the-slope"
+      ],
+      "keys": [],
+      "note": "The baggage, gathered in one place on the ridge.",
+      "for": "caesar's baggage",
+      "size": 0.4,
+      "stands": [
+        {
+          "from": "wende-jaeger",
+          "to": "wagen-schweigen.end",
+          "in": "others",
+          "why": "They stand close together or fight."
+        }
+      ]
+    },
+    {
+      "id": "reiter",
+      "element": "counter.horse",
+      "side": "rome",
+      "count": 2,
+      "basis": "source",
+      "facts": [
+        "roman-line-on-the-slope"
+      ],
+      "keys": [],
+      "note": "Caesar's cavalry, sent ahead to slow the attack.",
+      "for": "caesar's cavalry",
+      "stands": [
+        {
+          "from": "wende-jaeger",
+          "to": "wagen-schweigen.end",
+          "in": "others",
+          "why": "They stand close together or fight."
+        }
+      ]
+    },
+    {
+      "id": "helvetier",
+      "element": "counter.foot",
+      "side": "helvetii",
+      "count": 4,
+      "basis": "source",
+      "facts": [
+        "helvetii-turn-and-follow",
+        "roman-line-on-the-slope"
+      ],
+      "keys": [],
+      "note": "The Helvetii in close order. How many squares stand for them says nothing about their number.",
+      "for": "helvetii",
+      "stands": [
+        {
+          "from": "wende-jaeger",
+          "to": "wagen-schweigen.end",
+          "in": "others",
+          "why": "They stand close together or fight."
+        }
+      ]
+    },
+    {
+      "id": "helvetische-reiter",
+      "element": "counter.horse",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "helvetii-turn-and-follow"
+      ],
+      "keys": [],
+      "note": "Horsemen of the Helvetii at the Roman rear.",
+      "for": "horsemen of the helvetii",
+      "size": 0.8,
+      "stands": [
+        {
+          "from": "wende-jaeger",
+          "to": "wagen-schweigen.end",
+          "in": "others",
+          "why": "They stand close together or fight."
+        }
+      ]
+    },
+    {
+      "id": "wagenzug",
+      "element": "trek",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "helvetii-turn-and-follow",
+        "roman-line-on-the-slope"
+      ],
+      "keys": [],
+      "note": "All their wagons follow the warriors.",
+      "for": "helvetii with their wagons",
+      "stands": [
+        {
+          "from": "wende-jaeger",
+          "to": "wagen-schweigen.end",
+          "in": "others",
+          "why": "They stand close together or fight."
+        }
+      ]
+    },
+    {
+      "id": "wagenburg",
+      "element": "wagon-ring",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "roman-line-on-the-slope",
+        "battle-until-deep-night"
+      ],
+      "keys": [
+        {
+          "at": "wende-jaeger",
+          "line": [
+            [
+              1500,
+              -350
+            ],
+            [
+              1500,
+              -350
+            ]
+          ],
+          "alpha": 0,
+          "facing": 270
+        },
+        {
+          "at": "wende-plan-helvetier +0.56",
+          "seconds": 0.8,
+          "line": [
+            [
+              1500,
+              -350
+            ],
+            [
+              1500,
+              -350
+            ]
+          ],
+          "alpha": 1,
+          "facing": 270
+        },
+        {
+          "at": "wagen-wall",
+          "line": [
+            [
+              1500,
+              -350
+            ],
+            [
+              1500,
+              -350
+            ]
+          ],
+          "alpha": 0,
+          "facing": 270
+        }
+      ],
+      "note": "The wagons, driven together in one place.",
+      "for": "wagons of the helvetii",
+      "size": 0.9,
+      "gathers": {
+        "from": "wende-plan-helvetier +0.84",
+        "to": "wende-plan-helvetier +11.18"
+      },
+      "stands": [
+        {
+          "from": "wende-jaeger",
+          "to": "wagen-schweigen.end",
+          "in": "others",
+          "why": "They stand close together or fight."
+        }
+      ],
+      "afloat": [
+        {
+          "from": "wende-plan-helvetier",
+          "to": "wagen-schweigen.end",
+          "why": "The outermost wagons lap over the bank: the ring is drawn larger than life."
+        }
+      ]
+    },
+    {
+      "id": "wagenburg-nacht",
+      "element": "wagon-ring",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "battle-until-deep-night"
+      ],
+      "keys": [
+        {
+          "at": "wende-jaeger",
+          "line": [
+            [
+              1500,
+              -350
+            ],
+            [
+              1500,
+              -350
+            ]
+          ],
+          "alpha": 0,
+          "facing": 270
+        },
+        {
+          "at": "wagen-wall",
+          "line": [
+            [
+              1500,
+              -350
+            ],
+            [
+              1500,
+              -350
+            ]
+          ],
+          "alpha": 1,
+          "facing": 270
+        }
+      ],
+      "note": "The wagons as a rampart in the night.",
+      "for": "wagons of the helvetii at night",
+      "size": 0.9,
+      "stands": [
+        {
+          "from": "wende-jaeger",
+          "to": "wagen-schweigen.end",
+          "in": "others",
+          "why": "They stand close together or fight."
+        }
+      ],
+      "afloat": [
+        {
+          "from": "wagen-wall",
+          "to": "wagen-schweigen.end",
+          "why": "The outermost wagons lap over the bank: the ring is drawn larger than life."
+        }
+      ]
+    },
+    {
+      "id": "caesars-pferd",
+      "element": "counter.horse",
+      "side": "rome",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "caesar-sends-the-horses-away"
+      ],
+      "keys": [],
+      "note": "Caesar's own horse, led away first: the smallest mark the studio draws.",
+      "for": "caesar's horse",
+      "size": 0.3,
+      "stands": [
+        {
+          "from": "wende-jaeger",
+          "to": "wagen-schweigen.end",
+          "in": "others",
+          "why": "They stand close together or fight."
+        }
+      ]
+    },
+    {
+      "id": "andere-pferde",
+      "element": "counter.horse",
+      "side": "rome",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "caesar-sends-the-horses-away"
+      ],
+      "keys": [],
+      "note": "The horses of all the others.",
+      "for": "horses of the officers",
+      "size": 0.6,
+      "stands": [
+        {
+          "from": "wende-jaeger",
+          "to": "wagen-schweigen.end",
+          "in": "others",
+          "why": "They stand close together or fight."
+        }
+      ]
+    },
+    {
+      "id": "boier",
+      "element": "counter.foot",
+      "side": "helvetii",
+      "count": 3,
+      "basis": "source",
+      "facts": [
+        "boii-and-tulingi-in-the-flank"
+      ],
+      "keys": [],
+      "note": "The Boii and Tulingi, who closed the column.",
+      "for": "boii and tulingi",
+      "stands": [
+        {
+          "from": "wende-jaeger",
+          "to": "wagen-schweigen.end",
+          "in": "others",
+          "why": "They stand close together or fight."
+        }
+      ]
+    },
+    {
+      "id": "sturm",
+      "element": "counter.foot",
+      "side": "rome",
+      "count": 3,
+      "basis": "source",
+      "facts": [
+        "battle-until-deep-night"
+      ],
+      "keys": [],
+      "note": "Caesar's men before the wagons.",
+      "for": "caesar's men at the wagons",
+      "stands": [
+        {
+          "from": "wende-jaeger",
+          "to": "wagen-schweigen.end",
+          "in": "others",
+          "why": "They stand close together or fight."
+        }
+      ]
+    },
+    {
+      "id": "verteidiger",
+      "element": "counter.foot",
+      "side": "helvetii",
+      "count": 2,
+      "basis": "source",
+      "facts": [
+        "battle-until-deep-night"
+      ],
+      "keys": [],
+      "note": "The defenders of the wagons.",
+      "for": "defenders of the wagons",
+      "size": 0.6,
+      "stands": [
+        {
+          "from": "wende-jaeger",
+          "to": "wagen-schweigen.end",
+          "in": "others",
+          "why": "They stand close together or fight."
+        }
+      ]
+    },
+    {
+      "id": "licht-1",
+      "element": "fire",
+      "side": "neutral",
+      "count": 1,
+      "basis": "invented",
+      "keys": [],
+      "note": "A light in the night: for the picture only."
+    },
+    {
+      "id": "licht-2",
+      "element": "fire",
+      "side": "neutral",
+      "count": 1,
+      "basis": "invented",
+      "keys": [],
+      "note": "A light in the night: for the picture only."
+    },
+    {
+      "id": "licht-3",
+      "element": "fire",
+      "side": "neutral",
+      "count": 1,
+      "basis": "invented",
+      "keys": [],
+      "note": "A light in the night: for the picture only."
+    },
+    {
+      "id": "licht-4",
+      "element": "fire",
+      "side": "neutral",
+      "count": 1,
+      "basis": "invented",
+      "keys": [],
+      "note": "A light in the night: for the picture only."
+    },
+    {
+      "id": "gefangene",
+      "element": "people",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "battle-until-deep-night"
+      ],
+      "keys": [],
+      "note": "A daughter and a son of Orgetorix among the prisoners.",
+      "for": "children of orgetorix",
+      "size": 0.3,
+      "stands": [
+        {
+          "from": "wende-jaeger",
+          "to": "wagen-schweigen.end",
+          "in": "others",
+          "why": "They stand close together or fight."
+        }
+      ]
+    },
+    {
+      "id": "familien",
+      "element": "people",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "plutarch-women-and-children-at-the-wagons"
+      ],
+      "keys": [],
+      "note": "Women and children at the wagons, as Plutarch tells it.",
+      "for": "families, after plutarch",
+      "size": 0.7,
+      "stands": [
+        {
+          "from": "wende-jaeger",
+          "to": "wagen-schweigen.end",
+          "in": "others",
+          "why": "They stand close together or fight."
+        }
+      ]
+    },
+    {
+      "id": "familien-wagen",
+      "element": "trek",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "plutarch-women-and-children-at-the-wagons"
+      ],
+      "keys": [],
+      "note": "Their wagons, as Plutarch tells it.",
+      "for": "wagons, after plutarch",
+      "size": 0.6,
+      "stands": [
+        {
+          "from": "wende-jaeger",
+          "to": "wagen-schweigen.end",
+          "in": "others",
+          "why": "They stand close together or fight."
+        }
+      ]
+    },
+    {
+      "id": "lager-der-roemer",
+      "element": "camp",
+      "side": "rome",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "caesar-on-the-night-of-the-wagons"
+      ],
+      "keys": [],
+      "note": "The Roman camp stays for three days. Its place is invented.",
+      "for": "caesar's camp",
+      "stands": [
+        {
+          "from": "wende-jaeger",
+          "to": "wagen-schweigen.end",
+          "in": "others",
+          "why": "They stand close together or fight."
+        }
+      ]
+    },
+    {
+      "id": "rauch-1",
+      "element": "blaze",
+      "side": "neutral",
+      "count": 1,
+      "basis": "invented",
+      "keys": [],
+      "note": "The wagons still smoke: for the picture only."
+    },
+    {
+      "id": "rauch-2",
+      "element": "blaze",
+      "side": "neutral",
+      "count": 1,
+      "basis": "invented",
+      "keys": [],
+      "note": "The wagons still smoke: for the picture only."
+    }
+  ],
+  "intents": [
+    {
+      "id": "wagenzug-zieht-8",
+      "do": "march",
+      "group": "wagenzug",
+      "from": "wende-jaeger -9.83",
+      "to": "wende-plan-caesar +29.56",
+      "start": [
+        1150,
+        -2150
+      ],
+      "via": [
+        [
+          1300,
+          -1350
+        ],
+        [
+          1600,
+          -450
+        ]
+      ],
+      "facts": [
+        "helvetii-turn-and-follow",
+        "roman-line-on-the-slope"
+      ],
+      "vanish": {
+        "at": "wende-plan-helvetier +4.19",
+        "seconds": 2
+      }
+    },
+    {
+      "id": "helvetische-reiter-zieht-7",
+      "do": "march",
+      "group": "helvetische-reiter",
+      "from": "wende-jaeger -1.64",
+      "to": "wende-jaeger +7.37",
+      "start": [
+        760,
+        -420
+      ],
+      "via": [
+        [
+          330,
+          -330
+        ]
+      ],
+      "facts": [
+        "helvetii-turn-and-follow"
+      ],
+      "vanish": {
+        "at": "wende-plan-caesar +3.89",
+        "seconds": 2
+      }
+    },
+    {
+      "id": "erste-linie-steht-0",
+      "do": "hold",
+      "group": "erste-linie",
+      "from": "wende-jaeger",
+      "at": {
+        "points": [
+          [
+            -700,
+            500
+          ],
+          [
+            -700,
+            170
+          ],
+          [
+            -700,
+            -160
+          ],
+          [
+            -700,
+            -490
+          ]
+        ]
+      },
+      "fade": 0,
+      "facts": [
+        "roman-line-on-the-slope"
+      ],
+      "assume": "Where they stood is invented.",
+      "vanish": {
+        "at": "wagen-wall",
+        "seconds": 0
+      }
+    },
+    {
+      "id": "zweite-linie-steht-1",
+      "do": "hold",
+      "group": "zweite-linie",
+      "from": "wende-jaeger",
+      "at": {
+        "points": [
+          [
+            -960,
+            500
+          ],
+          [
+            -960,
+            170
+          ],
+          [
+            -960,
+            -160
+          ],
+          [
+            -960,
+            -490
+          ]
+        ]
+      },
+      "fade": 0,
+      "facts": [
+        "roman-line-on-the-slope"
+      ],
+      "assume": "Where they stood is invented.",
+      "vanish": {
+        "at": "wagen-wall",
+        "seconds": 0
+      }
+    },
+    {
+      "id": "dritte-linie-steht-2",
+      "do": "hold",
+      "group": "dritte-linie",
+      "from": "wende-jaeger",
+      "at": {
+        "points": [
+          [
+            -1220,
+            500
+          ],
+          [
+            -1220,
+            170
+          ],
+          [
+            -1220,
+            -160
+          ],
+          [
+            -1220,
+            -490
+          ]
+        ]
+      },
+      "fade": 0,
+      "facts": [
+        "roman-line-on-the-slope"
+      ],
+      "assume": "Where they stood is invented.",
+      "vanish": {
+        "at": "wagen-wall",
+        "seconds": 0
+      }
+    },
+    {
+      "id": "neue-legionen-steht-3",
+      "do": "hold",
+      "group": "neue-legionen",
+      "from": "wende-jaeger",
+      "at": {
+        "points": [
+          [
+            -1660,
+            420
+          ],
+          [
+            -1660,
+            -330
+          ]
+        ]
+      },
+      "fade": 0,
+      "facts": [
+        "roman-line-on-the-slope"
+      ],
+      "assume": "Where they stood is invented.",
+      "vanish": {
+        "at": "wagen-wall",
+        "seconds": 0
+      }
+    },
+    {
+      "id": "reiter-steht-5",
+      "do": "hold",
+      "group": "reiter",
+      "from": "wende-jaeger",
+      "at": {
+        "points": [
+          [
+            150,
+            1050
+          ],
+          [
+            150,
+            -1050
+          ]
+        ]
+      },
+      "fade": 0,
+      "facts": [
+        "roman-line-on-the-slope"
+      ],
+      "assume": "Where they stood is invented.",
+      "vanish": {
+        "at": "wagen-wall",
+        "seconds": 0
+      }
+    },
+    {
+      "id": "helvetier-steht-6",
+      "do": "hold",
+      "group": "helvetier",
+      "from": "wende-jaeger",
+      "at": {
+        "points": [
+          [
+            -150,
+            500
+          ],
+          [
+            -150,
+            170
+          ],
+          [
+            -150,
+            -160
+          ],
+          [
+            -150,
+            -490
+          ]
+        ]
+      },
+      "fade": 0,
+      "facts": [
+        "helvetii-turn-and-follow",
+        "roman-line-on-the-slope"
+      ],
+      "assume": "Where they stood is invented.",
+      "vanish": {
+        "at": "wagen-wall",
+        "seconds": 0
+      }
+    },
+    {
+      "id": "gepaeck-steht-4",
+      "do": "hold",
+      "group": "gepaeck",
+      "from": "wende-plan-caesar +18.67",
+      "at": [
+        -2060,
+        50
+      ],
+      "fade": 1.5,
+      "facts": [
+        "roman-line-on-the-slope"
+      ]
+    },
+    {
+      "id": "caesars-pferd-zieht-9",
+      "do": "march",
+      "group": "caesars-pferd",
+      "from": "wende-pferd +0.69",
+      "to": "wende-pferd +12.91",
+      "start": [
+        -1050,
+        20
+      ],
+      "via": [
+        [
+          -1250,
+          30
+        ],
+        [
+          -1430,
+          40
+        ]
+      ],
+      "facts": [
+        "caesar-sends-the-horses-away"
+      ],
+      "assume": "Where they stood is invented.",
+      "fade": 0.4,
+      "vanish": 1
+    },
+    {
+      "id": "andere-pferde-zieht-10",
+      "do": "march",
+      "group": "andere-pferde",
+      "from": "wende-pferd +4.48",
+      "to": "hang-speere +2.2",
+      "start": [
+        -1000,
+        330
+      ],
+      "via": [
+        [
+          -1200,
+          330
+        ],
+        [
+          -1400,
+          335
+        ]
+      ],
+      "facts": [
+        "caesar-sends-the-horses-away"
+      ],
+      "assume": "Where they stood is invented.",
+      "fade": 0.5,
+      "vanish": 1
+    },
+    {
+      "id": "boier-steht-11",
+      "do": "hold",
+      "group": "boier",
+      "from": "hang-flanke",
+      "at": {
+        "points": [
+          [
+            -250,
+            -2190
+          ],
+          [
+            80,
+            -2190
+          ],
+          [
+            -600,
+            -2190
+          ]
+        ]
+      },
+      "fade": 0,
+      "facts": [
+        "boii-and-tulingi-in-the-flank"
+      ],
+      "assume": "Where they stood is invented.",
+      "vanish": {
+        "at": "wagen-wall",
+        "seconds": 0
+      }
+    },
+    {
+      "id": "sturm-steht-12",
+      "do": "hold",
+      "group": "sturm",
+      "from": "wagen-wall",
+      "at": {
+        "points": [
+          [
+            700,
+            250
+          ],
+          [
+            700,
+            -350
+          ],
+          [
+            700,
+            -950
+          ]
+        ]
+      },
+      "fade": 0,
+      "facts": [
+        "battle-until-deep-night"
+      ],
+      "assume": "Where they stood is invented."
+    },
+    {
+      "id": "verteidiger-steht-13",
+      "do": "hold",
+      "group": "verteidiger",
+      "from": "wagen-wall",
+      "at": {
+        "points": [
+          [
+            1500,
+            -230
+          ],
+          [
+            1500,
+            -470
+          ]
+        ]
+      },
+      "fade": 0,
+      "facts": [
+        "battle-until-deep-night"
+      ]
+    },
+    {
+      "id": "licht-1-steht-14",
+      "do": "hold",
+      "group": "licht-1",
+      "from": "wagen-wall",
+      "at": [
+        1700,
+        -250
+      ],
+      "fade": 0,
+      "vanish": {
+        "at": "wagen-familien +3.96",
+        "seconds": 1
+      }
+    },
+    {
+      "id": "licht-2-steht-15",
+      "do": "hold",
+      "group": "licht-2",
+      "from": "wagen-wall",
+      "at": [
+        1550,
+        -500
+      ],
+      "fade": 0,
+      "vanish": {
+        "at": "wagen-familien +6.1",
+        "seconds": 1
+      }
+    },
+    {
+      "id": "licht-3-steht-16",
+      "do": "hold",
+      "group": "licht-3",
+      "from": "wagen-wall",
+      "at": [
+        1250,
+        100
+      ],
+      "fade": 0,
+      "vanish": {
+        "at": "wagen-familien +8.24",
+        "seconds": 1
+      }
+    },
+    {
+      "id": "licht-4-steht-17",
+      "do": "hold",
+      "group": "licht-4",
+      "from": "wagen-wall",
+      "at": [
+        900,
+        -900
+      ],
+      "fade": 0,
+      "vanish": {
+        "at": "wagen-familien +10.39",
+        "seconds": 1
+      }
+    },
+    {
+      "id": "gefangene-zieht-18",
+      "do": "march",
+      "group": "gefangene",
+      "from": "wagen-wall +28.27",
+      "to": "wagen-wall.end",
+      "start": [
+        1230,
+        -30
+      ],
+      "via": [
+        [
+          1100,
+          60
+        ],
+        [
+          1000,
+          130
+        ]
+      ],
+      "facts": [
+        "battle-until-deep-night"
+      ],
+      "assume": "Where they stood is invented.",
+      "fade": 0.8,
+      "vanish": 1
+    },
+    {
+      "id": "familien-steht-19",
+      "do": "hold",
+      "group": "familien",
+      "from": "wagen-familien -0.66",
+      "at": [
+        1350,
+        850
+      ],
+      "fade": 0.2,
+      "facts": [
+        "plutarch-women-and-children-at-the-wagons"
+      ]
+    },
+    {
+      "id": "familien-wagen-steht-20",
+      "do": "hold",
+      "group": "familien-wagen",
+      "from": "wagen-familien -0.66",
+      "at": [
+        1500,
+        980
+      ],
+      "fade": 0.2,
+      "facts": [
+        "plutarch-women-and-children-at-the-wagons"
+      ]
+    },
+    {
+      "id": "rauch-1-steht-22",
+      "do": "hold",
+      "group": "rauch-1",
+      "from": "wagen-schweigen +1.63",
+      "at": [
+        1550,
+        -250
+      ],
+      "fade": 2
+    },
+    {
+      "id": "rauch-2-steht-23",
+      "do": "hold",
+      "group": "rauch-2",
+      "from": "wagen-schweigen +1.63",
+      "at": [
+        1750,
+        -450
+      ],
+      "fade": 2
+    },
+    {
+      "id": "lager-der-roemer-steht-21",
+      "do": "hold",
+      "group": "lager-der-roemer",
+      "from": "wagen-schweigen +3.26",
+      "at": [
+        250,
+        300
+      ],
+      "fade": 2,
+      "facts": [
+        "caesar-on-the-night-of-the-wagons"
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "text": "Schlachtfeld, vermutet",
+      "kind": "caption",
+      "from": "wende-jaeger +1.31",
+      "to": "wende-jaeger +9.83",
+      "facts": [
+        "roman-line-on-the-slope"
+      ]
+    },
+    {
+      "text": "Mittag bis Abend",
+      "kind": "counter",
+      "from": "hang-abend +3.29",
+      "to": "hang-abend +13.15",
+      "screen": [
+        0.07,
+        0.1
+      ],
+      "facts": [
+        "battle-until-deep-night"
+      ]
+    },
+    {
+      "text": "Bei Plutarch",
+      "kind": "counter",
+      "from": "wagen-familien +1.32",
+      "to": "wagen-familien.end",
+      "screen": [
+        0.07,
+        0.1
+      ],
+      "facts": [
+        "plutarch-women-and-children-at-the-wagons"
+      ]
+    },
+    {
+      "text": "Drei Tage",
+      "kind": "counter",
+      "from": "wagen-schweigen +11.42",
+      "to": "wagen-schweigen.end",
+      "screen": [
+        0.07,
+        0.1
+      ],
+      "facts": [
+        "caesar-on-the-night-of-the-wagons"
+      ]
+    }
+  ],
+  "signs": [
+    {
+      "id": "s-nachhut",
+      "sign": "word",
+      "from": "wende-jaeger +1.97",
+      "to": "wende-jaeger.end",
+      "words": "Nachhut",
+      "on": [
+        60,
+        -560
+      ],
+      "beside": "below",
+      "facts": [
+        "helvetii-turn-and-follow"
+      ]
+    },
+    {
+      "id": "s-alte",
+      "sign": "word",
+      "from": "wende-plan-caesar +9.65",
+      "to": "wende-plan-caesar +17.89",
+      "words": "Vier alte Legionen",
+      "on": [
+        -960,
+        480
+      ],
+      "beside": "above",
+      "note": "drei Linien",
+      "facts": [
+        "roman-line-on-the-slope"
+      ]
+    },
+    {
+      "id": "s-neue",
+      "sign": "word",
+      "from": "wende-plan-caesar +19.91",
+      "to": "wende-plan-caesar.end",
+      "words": "Zwei neue",
+      "on": {
+        "group": "neue-legionen"
+      },
+      "beside": "above",
+      "note": "mit dem Gepäck",
+      "facts": [
+        "roman-line-on-the-slope"
+      ]
+    },
+    {
+      "id": "s-wagen",
+      "sign": "word",
+      "from": "wende-plan-helvetier +2.8",
+      "to": "wende-plan-helvetier +9.79",
+      "words": "Wagen",
+      "on": [
+        1500,
+        -350
+      ],
+      "beside": "above",
+      "facts": [
+        "roman-line-on-the-slope"
+      ]
+    },
+    {
+      "id": "s-caesar",
+      "sign": "word",
+      "from": "wende-pferd +1.38",
+      "to": "wende-pferd.end",
+      "words": "Caesar bleibt",
+      "on": [
+        -640,
+        0
+      ],
+      "beside": "right",
+      "facts": [
+        "caesar-sends-the-horses-away"
+      ]
+    },
+    {
+      "id": "s-anhoehe",
+      "sign": "word",
+      "from": "hang-schwerter +13.2",
+      "to": "hang-schwerter.end",
+      "words": "Anhöhe",
+      "on": [
+        750,
+        150
+      ],
+      "beside": "above",
+      "note": "etwa eine Meile entfernt",
+      "facts": [
+        "boii-and-tulingi-in-the-flank"
+      ]
+    },
+    {
+      "id": "s-boier",
+      "sign": "word",
+      "from": "hang-flanke +7.33",
+      "to": "hang-flanke +14.66",
+      "words": "Boier und Tulinger",
+      "on": [
+        -250,
+        -1150
+      ],
+      "beside": "right",
+      "note": "15 000, nach Caesar",
+      "facts": [
+        "boii-and-tulingi-in-the-flank"
+      ]
+    },
+    {
+      "id": "s-vorn",
+      "sign": "word",
+      "from": "hang-zwei +20.37",
+      "to": "hang-zwei +28.21",
+      "words": "Erste und zweite Linie",
+      "on": [
+        -100,
+        400
+      ],
+      "beside": "above",
+      "facts": [
+        "boii-and-tulingi-in-the-flank"
+      ]
+    },
+    {
+      "id": "s-dritte",
+      "sign": "word",
+      "from": "hang-zwei +28.84",
+      "to": "hang-zwei +38.4",
+      "words": "Dritte Linie",
+      "on": [
+        -450,
+        -800
+      ],
+      "beside": "left",
+      "facts": [
+        "boii-and-tulingi-in-the-flank"
+      ]
+    },
+    {
+      "id": "s-neue-abend",
+      "sign": "word",
+      "from": "hang-abend +17.26",
+      "to": "hang-abend.end",
+      "words": "Zwei neue Legionen",
+      "on": {
+        "group": "neue-legionen"
+      },
+      "beside": "above",
+      "note": "Caesar schweigt",
+      "facts": [
+        "roman-line-on-the-slope"
+      ]
+    },
+    {
+      "id": "s-orgetorix",
+      "sign": "word",
+      "from": "wagen-wall +29.21",
+      "to": "wagen-wall.end",
+      "words": "Kinder des Orgetorix",
+      "on": {
+        "group": "gefangene"
+      },
+      "beside": "above",
+      "note": "Tochter und Sohn",
+      "facts": [
+        "battle-until-deep-night"
+      ]
+    }
+  ],
+  "falls": [],
+  "flashes": [],
+  "arrows": [],
+  "moods": [],
+  "on_screen": [
+    {
+      "from": "wende-jaeger",
+      "to": "wagen-ueberlebende",
+      "why": "Views 11 and 12 of the storyboard: the battle by day, the wagons by night."
+    }
+  ],
+  "battles": [
+    {
+      "id": "schlacht",
+      "from": "wende-jaeger",
+      "until": "hang-weichen.end",
+      "at": [
+        0,
+        0
+      ],
+      "ahead": 90,
+      "version": 1,
+      "facts": [
+        "roman-line-on-the-slope",
+        "javelins-pin-the-shields",
+        "boii-and-tulingi-in-the-flank",
+        "battle-until-deep-night"
+      ],
+      "assume": "How many units, where they stood, how far they went and who falls is invented; the course and the order follow Caesar.",
+      "walls": [
+        {
+          "group": "wagenburg"
+        }
+      ],
+      "units": [
+        {
+          "id": "r1",
+          "group": "erste-linie",
+          "blocks": 15,
+          "files": 5,
+          "at": [
+            -500,
+            50
+          ],
+          "facing": 0
+        },
+        {
+          "id": "r2",
+          "group": "erste-linie",
+          "blocks": 15,
+          "files": 5,
+          "at": [
+            -170,
+            50
+          ],
+          "facing": 0
+        },
+        {
+          "id": "r3",
+          "group": "erste-linie",
+          "blocks": 15,
+          "files": 5,
+          "at": [
+            160,
+            50
+          ],
+          "facing": 0
+        },
+        {
+          "id": "r4",
+          "group": "erste-linie",
+          "blocks": 15,
+          "files": 5,
+          "at": [
+            490,
+            50
+          ],
+          "facing": 0
+        },
+        {
+          "id": "s1",
+          "group": "zweite-linie",
+          "blocks": 15,
+          "files": 5,
+          "at": [
+            -500,
+            -180
+          ],
+          "facing": 0
+        },
+        {
+          "id": "s2",
+          "group": "zweite-linie",
+          "blocks": 15,
+          "files": 5,
+          "at": [
+            -170,
+            -180
+          ],
+          "facing": 0
+        },
+        {
+          "id": "s3",
+          "group": "zweite-linie",
+          "blocks": 15,
+          "files": 5,
+          "at": [
+            160,
+            -180
+          ],
+          "facing": 0
+        },
+        {
+          "id": "s4",
+          "group": "zweite-linie",
+          "blocks": 15,
+          "files": 5,
+          "at": [
+            490,
+            -180
+          ],
+          "facing": 0
+        },
+        {
+          "id": "d1",
+          "group": "dritte-linie",
+          "blocks": 15,
+          "files": 5,
+          "at": [
+            -500,
+            -410
+          ],
+          "facing": 0
+        },
+        {
+          "id": "d2",
+          "group": "dritte-linie",
+          "blocks": 15,
+          "files": 5,
+          "at": [
+            -170,
+            -410
+          ],
+          "facing": 0
+        },
+        {
+          "id": "d3",
+          "group": "dritte-linie",
+          "blocks": 15,
+          "files": 5,
+          "at": [
+            160,
+            -410
+          ],
+          "facing": 0
+        },
+        {
+          "id": "d4",
+          "group": "dritte-linie",
+          "blocks": 15,
+          "files": 5,
+          "at": [
+            490,
+            -410
+          ],
+          "facing": 0
+        },
+        {
+          "id": "n1",
+          "group": "neue-legionen",
+          "blocks": 36,
+          "files": 6,
+          "at": [
+            -420,
+            -700
+          ],
+          "facing": 0
+        },
+        {
+          "id": "n2",
+          "group": "neue-legionen",
+          "blocks": 36,
+          "files": 6,
+          "at": [
+            330,
+            -700
+          ],
+          "facing": 0
+        },
+        {
+          "id": "q1",
+          "group": "reiter",
+          "blocks": 12,
+          "files": 4,
+          "at": [
+            -900,
+            -200
+          ],
+          "facing": 0
+        },
+        {
+          "id": "q2",
+          "group": "reiter",
+          "blocks": 12,
+          "files": 4,
+          "at": [
+            900,
+            -200
+          ],
+          "facing": 0
+        },
+        {
+          "id": "h1",
+          "group": "helvetier",
+          "blocks": 30,
+          "files": 5,
+          "at": [
+            -500,
+            800
+          ],
+          "facing": 180
+        },
+        {
+          "id": "h2",
+          "group": "helvetier",
+          "blocks": 30,
+          "files": 5,
+          "at": [
+            -170,
+            800
+          ],
+          "facing": 180
+        },
+        {
+          "id": "h3",
+          "group": "helvetier",
+          "blocks": 30,
+          "files": 5,
+          "at": [
+            160,
+            800
+          ],
+          "facing": 180
+        },
+        {
+          "id": "h4",
+          "group": "helvetier",
+          "blocks": 30,
+          "files": 5,
+          "at": [
+            490,
+            800
+          ],
+          "facing": 180
+        },
+        {
+          "id": "b1",
+          "group": "boier",
+          "blocks": 25,
+          "files": 5,
+          "at": [
+            2060,
+            -250
+          ],
+          "facing": 270
+        },
+        {
+          "id": "b2",
+          "group": "boier",
+          "blocks": 25,
+          "files": 5,
+          "at": [
+            2060,
+            80
+          ],
+          "facing": 270
+        },
+        {
+          "id": "b3",
+          "group": "boier",
+          "blocks": 25,
+          "files": 5,
+          "at": [
+            2060,
+            -600
+          ],
+          "facing": 270
+        }
+      ],
+      "steps": [
+        {
+          "at": "wende-jaeger +0.33",
+          "units": [
+            "h1",
+            "h2",
+            "h3",
+            "h4"
+          ],
+          "do": "march",
+          "bends": "each",
+          "to": [
+            [
+              -5,
+              560
+            ]
+          ]
+        },
+        {
+          "at": "wende-jaeger +0.49",
+          "units": [
+            "n1",
+            "n2"
+          ],
+          "do": "march",
+          "bends": "front",
+          "to": [
+            [
+              -45,
+              -1530
+            ]
+          ],
+          "facing": 0
+        },
+        {
+          "at": "wende-jaeger +0.66",
+          "units": [
+            "d1",
+            "d2",
+            "d3",
+            "d4"
+          ],
+          "do": "march",
+          "bends": "front",
+          "to": [
+            [
+              -5,
+              -1220
+            ]
+          ],
+          "facing": 0
+        },
+        {
+          "at": "wende-jaeger +0.66",
+          "units": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ],
+          "do": "march",
+          "bends": "front",
+          "to": [
+            [
+              -5,
+              -960
+            ]
+          ],
+          "facing": 0
+        },
+        {
+          "at": "wende-jaeger +0.66",
+          "units": [
+            "r1",
+            "r2",
+            "r3",
+            "r4"
+          ],
+          "do": "march",
+          "bends": "front",
+          "to": [
+            [
+              -5,
+              -700
+            ]
+          ],
+          "facing": 0
+        },
+        {
+          "at": "wende-plan-caesar +1.24",
+          "units": [
+            "q1"
+          ],
+          "do": "march",
+          "bends": "front",
+          "to": [
+            [
+              -420,
+              330
+            ]
+          ],
+          "facing": 0
+        },
+        {
+          "at": "wende-plan-caesar +1.4",
+          "units": [
+            "q2"
+          ],
+          "do": "march",
+          "bends": "front",
+          "to": [
+            [
+              420,
+              330
+            ]
+          ],
+          "facing": 0
+        },
+        {
+          "at": "wende-plan-helvetier +3.36",
+          "units": [
+            "q1"
+          ],
+          "do": "march",
+          "bends": "each",
+          "to": [
+            [
+              -1250,
+              -1050
+            ]
+          ]
+        },
+        {
+          "at": "wende-plan-helvetier +3.64",
+          "units": [
+            "q2"
+          ],
+          "do": "march",
+          "bends": "each",
+          "to": [
+            [
+              1050,
+              -1700
+            ]
+          ]
+        },
+        {
+          "at": "wende-plan-helvetier +4.89",
+          "units": [
+            "h1",
+            "h2",
+            "h3",
+            "h4"
+          ],
+          "do": "march",
+          "bends": "each",
+          "to": [
+            [
+              -5,
+              -250
+            ]
+          ]
+        },
+        {
+          "at": "hang-schwerter +0.73",
+          "units": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ],
+          "do": "march",
+          "bends": "front",
+          "to": [
+            [
+              -5,
+              -620
+            ]
+          ]
+        },
+        {
+          "at": "hang-schwerter +13.94",
+          "units": [
+            "h1",
+            "h2",
+            "h3",
+            "h4"
+          ],
+          "do": "march",
+          "bends": "front",
+          "to": [
+            [
+              -5,
+              480
+            ]
+          ],
+          "facing": 180
+        },
+        {
+          "at": "hang-flanke -9.53",
+          "units": [
+            "b2"
+          ],
+          "do": "attack",
+          "on": [
+            "r4"
+          ],
+          "side": "right",
+          "pace": "charge"
+        },
+        {
+          "at": "hang-flanke -9.53",
+          "units": [
+            "b1"
+          ],
+          "do": "march",
+          "bends": "each",
+          "to": [
+            [
+              850,
+              -400
+            ]
+          ],
+          "pace": "charge",
+          "facing": -90
+        },
+        {
+          "at": "hang-flanke -9.53",
+          "units": [
+            "b3"
+          ],
+          "do": "march",
+          "bends": "each",
+          "to": [
+            [
+              850,
+              -760
+            ]
+          ],
+          "pace": "charge",
+          "facing": -90
+        },
+        {
+          "at": "hang-schwerter +18.34",
+          "units": [
+            "r1",
+            "r2",
+            "r3",
+            "r4"
+          ],
+          "do": "march",
+          "bends": "front",
+          "to": [
+            [
+              -5,
+              0
+            ]
+          ]
+        },
+        {
+          "at": "hang-schwerter +19.07",
+          "units": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ],
+          "do": "march",
+          "bends": "front",
+          "to": [
+            [
+              -5,
+              -230
+            ]
+          ]
+        },
+        {
+          "at": "hang-schwerter +19.81",
+          "units": [
+            "d1",
+            "d2",
+            "d3",
+            "d4"
+          ],
+          "do": "march",
+          "bends": "front",
+          "to": [
+            [
+              -5,
+              -460
+            ]
+          ]
+        },
+        {
+          "at": "hang-zwei +0.78",
+          "units": [
+            "h1",
+            "h2",
+            "h3",
+            "h4"
+          ],
+          "do": "attack",
+          "on": [
+            "r1",
+            "r2",
+            "r3",
+            "r4"
+          ]
+        },
+        {
+          "at": "hang-zwei +17.24",
+          "units": [
+            "d4"
+          ],
+          "do": "march",
+          "bends": "front",
+          "to": [
+            [
+              690,
+              -390
+            ]
+          ],
+          "facing": 90
+        },
+        {
+          "at": "hang-zwei +17.87",
+          "units": [
+            "d3"
+          ],
+          "do": "march",
+          "bends": "front",
+          "to": [
+            [
+              690,
+              -740
+            ]
+          ],
+          "facing": 90
+        },
+        {
+          "at": "hang-zwei +19.43",
+          "units": [
+            "d2"
+          ],
+          "do": "march",
+          "bends": "front",
+          "to": [
+            [
+              430,
+              -460
+            ]
+          ],
+          "facing": 90
+        },
+        {
+          "at": "hang-zwei +20.06",
+          "units": [
+            "d1"
+          ],
+          "do": "march",
+          "bends": "front",
+          "to": [
+            [
+              430,
+              -760
+            ]
+          ],
+          "facing": 90
+        },
+        {
+          "at": "hang-zwei +32.13",
+          "units": [
+            "d4",
+            "d3"
+          ],
+          "do": "attack",
+          "on": [
+            "b1",
+            "b3"
+          ]
+        }
+      ],
+      "meet": [
+        {
+          "units": [
+            "r1",
+            "r2",
+            "r3",
+            "r4"
+          ],
+          "on": [
+            "h1",
+            "h2",
+            "h3",
+            "h4"
+          ],
+          "pace": "charge",
+          "contact": "hang-schwerter +5.14"
+        }
+      ],
+      "ends": [
+        {
+          "units": [
+            "h1",
+            "h2",
+            "h3",
+            "h4"
+          ],
+          "at": "hang-weichen +1.28",
+          "how": "withdraw",
+          "ways": [
+            [
+              [
+                -300,
+                700
+              ]
+            ],
+            [
+              [
+                100,
+                750
+              ]
+            ]
+          ]
+        },
+        {
+          "units": [
+            "b1",
+            "b2",
+            "b3"
+          ],
+          "at": "hang-weichen +2.39",
+          "how": "withdraw",
+          "ways": [
+            [
+              [
+                900,
+                700
+              ],
+              [
+                500,
+                1300
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wagen",
+      "from": "wagen-wall",
+      "until": "wagen-schweigen.end",
+      "at": [
+        1500,
+        -350
+      ],
+      "ahead": 90,
+      "version": 1,
+      "facts": [
+        "battle-until-deep-night"
+      ],
+      "assume": "How many units, where they stood, who falls and how often they ran up is invented.",
+      "walls": [
+        {
+          "group": "wagenburg-nacht",
+          "until": "wagen-wall +23.56"
+        }
+      ],
+      "units": [
+        {
+          "id": "n1",
+          "group": "sturm",
+          "blocks": 20,
+          "files": 5,
+          "at": [
+            -600,
+            -800
+          ],
+          "facing": 0
+        },
+        {
+          "id": "n2",
+          "group": "sturm",
+          "blocks": 20,
+          "files": 5,
+          "at": [
+            0,
+            -800
+          ],
+          "facing": 0
+        },
+        {
+          "id": "n3",
+          "group": "sturm",
+          "blocks": 20,
+          "files": 5,
+          "at": [
+            600,
+            -800
+          ],
+          "facing": 0
+        },
+        {
+          "id": "v1",
+          "group": "verteidiger",
+          "blocks": 12,
+          "files": 4,
+          "at": [
+            -130,
+            -130
+          ],
+          "facing": 180
+        },
+        {
+          "id": "v2",
+          "group": "verteidiger",
+          "blocks": 12,
+          "files": 4,
+          "at": [
+            130,
+            -130
+          ],
+          "facing": 180
+        }
+      ],
+      "steps": [
+        {
+          "at": "wagen-wall +0.63",
+          "units": [
+            "n1",
+            "n2",
+            "n3"
+          ],
+          "do": "march",
+          "bends": "front",
+          "to": [
+            [
+              0,
+              -450
+            ]
+          ]
+        },
+        {
+          "at": "wagen-wall +10.36",
+          "units": [
+            "n1",
+            "n2",
+            "n3"
+          ],
+          "do": "march",
+          "bends": "front",
+          "to": [
+            [
+              0,
+              -620
+            ]
+          ],
+          "facing": 0
+        },
+        {
+          "at": "wagen-wall +18.22",
+          "units": [
+            "n1",
+            "n2"
+          ],
+          "do": "attack",
+          "on": [
+            "v1",
+            "v2"
+          ],
+          "pace": "charge"
+        },
+        {
+          "at": "wagen-wall.end -2.36",
+          "units": [
+            "v1",
+            "v2"
+          ],
+          "do": "flee",
+          "ways": [
+            [
+              [
+                600,
+                250
+              ],
+              [
+                2300,
+                330
+              ]
+            ]
+          ]
+        },
+        {
+          "at": "wagen-familien +0.99",
+          "units": [
+            "n1",
+            "n2",
+            "n3"
+          ],
+          "do": "march",
+          "bends": "front",
+          "to": [
+            [
+              0,
+              -720
+            ]
+          ],
+          "facing": 0
+        }
+      ]
+    }
+  ],
+  "cuts": [
+    {
+      "from": "hang-speere +0.44",
+      "to": "hang-schwerter +13.2",
+      "on": [
+        -450,
+        5
+      ],
+      "why": "The slope decides: javelins fall from above into the close line.",
+      "facts": [
+        "roman-line-on-the-slope",
+        "javelins-pin-the-shields"
+      ],
+      "names": [
+        {
+          "text": "Vier Legionen",
+          "on": [
+            -960,
+            5
+          ],
+          "to": "hang-speere +26.35"
+        }
+      ]
+    }
+  ],
+  "volleys": [
+    {
+      "at": "hang-speere +1.17",
+      "shooters": "erste-linie",
+      "target": "helvetier",
+      "weapon": "pilum",
+      "count": 110,
+      "over": 1.8,
+      "stuck": 8,
+      "pins": 0.7,
+      "holds": 5,
+      "facts": [
+        "javelins-pin-the-shields"
+      ]
+    },
+    {
+      "at": "hang-speere +7.32",
+      "shooters": "erste-linie",
+      "target": "helvetier",
+      "weapon": "pilum",
+      "count": 60,
+      "over": 1.8,
+      "stuck": 8,
+      "pins": 0.7,
+      "holds": 5,
+      "facts": [
+        "javelins-pin-the-shields"
+      ]
+    },
+    {
+      "at": "wagen-wall +3.14",
+      "shooters": "wagenburg-nacht",
+      "target": "sturm",
+      "weapon": "javelin",
+      "count": 90,
+      "over": 11,
+      "facts": [
+        "battle-until-deep-night"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "id": "bei-plutarch",
+      "from": "wagen-familien",
+      "to": "wagen-familien.end",
+      "on": [
+        [
+          1420,
+          850
+        ]
+      ],
+      "km": 0.5,
+      "groups": [
+        "familien",
+        "familien-wagen"
+      ],
+      "opens": 1.2,
+      "closes": 1.2,
+      "why": "Plutarch's story; Caesar does not tell it.",
+      "facts": [
+        "plutarch-women-and-children-at-the-wagons"
+      ]
+    }
+  ]
+}

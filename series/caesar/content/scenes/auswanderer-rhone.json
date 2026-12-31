@@ -679,6 +679,57 @@
           ]
         }
       ]
+    },
+    {
+      "banks": [
+        {
+          "at": "bruecke-schmal +7.6",
+          "river": "rhone",
+          "bank": "right",
+          "facts": [
+            "two-ways-out"
+          ]
+        }
+      ],
+      "id": "gedachter-zug",
+      "element": "people",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "invented",
+      "facts": [
+        "two-ways-out"
+      ],
+      "keys": [],
+      "size": 0.45,
+      "note": "The Helvetii on the narrow way: what they still have left, not an event.",
+      "for": "plan gedachter-zug",
+      "stands": [
+        {
+          "from": "bruecke-schmal",
+          "to": "bruecke-schmal.end",
+          "in": "river",
+          "why": "A thought on a page, not people on the ground."
+        },
+        {
+          "from": "bruecke-schmal",
+          "to": "bruecke-schmal.end",
+          "in": "mountains",
+          "why": "A thought on a page, not people on the ground."
+        },
+        {
+          "from": "bruecke-schmal",
+          "to": "bruecke-schmal.end",
+          "in": "others",
+          "why": "A thought on a page, not people on the ground."
+        }
+      ],
+      "afloat": [
+        {
+          "from": "bruecke-schmal",
+          "to": "bruecke-schmal.end",
+          "why": "A thought on a page, not people on the ground."
+        }
+      ]
     }
   ],
   "intents": [
@@ -2098,6 +2149,28 @@
       "facts": [
         "two-ways-out"
       ]
+    },
+    {
+      "id": "gedachter-zug-zieht",
+      "do": "march",
+      "group": "gedachter-zug",
+      "from": "bruecke-schmal +7.6",
+      "to": "bruecke-schmal.end",
+      "start": [
+        -8200,
+        -4150
+      ],
+      "via": [
+        [
+          -8800,
+          -4400
+        ]
+      ],
+      "fade": 0.3,
+      "facts": [
+        "two-ways-out"
+      ],
+      "assume": "The way is only a direction."
     }
   ],
   "texts": [
@@ -2518,6 +2591,41 @@
         "two-ways-out"
       ],
       "assume": "The line follows the foot of the Jura above today's river."
+    }
+  ],
+  "pages": [
+    {
+      "id": "der-schmale-weg",
+      "from": "bruecke-schmal +6.94",
+      "to": "bruecke-schmal.end",
+      "on": [
+        [
+          -7000,
+          -3700
+        ],
+        [
+          -8800,
+          -4300
+        ],
+        [
+          -10500,
+          -5150
+        ],
+        [
+          -11300,
+          -6000
+        ]
+      ],
+      "km": 1.2,
+      "groups": [
+        "gedachter-zug"
+      ],
+      "opens": 1.5,
+      "closes": 1,
+      "why": "The way that is left to the Helvetii, as they think of it.",
+      "facts": [
+        "two-ways-out"
+      ]
     }
   ]
 }

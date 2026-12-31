@@ -1,0 +1,2194 @@
+{
+  "format": 1,
+  "title": "Die Verfolgung: Divicos Angebot, der Abstand, das Getreide, die Wahl",
+  "script": "die-auswanderer-a",
+  "stage": "gaul-east",
+  "status": "draft",
+  "timing": {
+    "words_per_minute": 130,
+    "pause": 0.6,
+    "tail": 1.5,
+    "voice": true,
+    "how": "Each beat lasts its speech (content/voice/die-auswanderer-a.json) plus a pause of 0.6 s."
+  },
+  "camera": [
+    {
+      "at": "fluss-angebot",
+      "look": [
+        -150000,
+        -38000
+      ],
+      "width_km": 165
+    },
+    {
+      "at": "wende-wahl",
+      "look": [
+        -172000,
+        2000
+      ],
+      "width_km": 165
+    }
+  ],
+  "time": [
+    {
+      "at": "fluss-angebot",
+      "light": "day",
+      "hour": "Tag",
+      "assume": "No source gives the hour; the light goes with the mood."
+    }
+  ],
+  "rivers": [
+    {
+      "id": "fluss-1",
+      "name": "Fluss",
+      "through": [
+        -15615,
+        90945
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-2",
+      "name": "Fluss",
+      "through": [
+        19515,
+        94733
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-3",
+      "name": "Fluss",
+      "through": [
+        -256860,
+        57225
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-4",
+      "name": "Fluss",
+      "through": [
+        -210015,
+        156900
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-5",
+      "name": "Fluss",
+      "through": [
+        -58282,
+        -25365
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-6",
+      "name": "Fluss",
+      "through": [
+        -238012,
+        4275
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-7",
+      "name": "Fluss",
+      "through": [
+        -164205,
+        40013
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-8",
+      "name": "Fluss",
+      "through": [
+        -296745,
+        17580
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-9",
+      "name": "Fluss",
+      "through": [
+        -238365,
+        -24637
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-10",
+      "name": "Fluss",
+      "through": [
+        94545,
+        -31065
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-11",
+      "name": "Fluss",
+      "through": [
+        -5460,
+        -107535
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-12",
+      "name": "Fluss",
+      "through": [
+        277890,
+        165525
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-13",
+      "name": "Fluss",
+      "through": [
+        -33105,
+        142095
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-14",
+      "name": "Fluss",
+      "through": [
+        178725,
+        112763
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-15",
+      "name": "Fluss",
+      "through": [
+        86805,
+        116333
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-16",
+      "name": "Fluss",
+      "through": [
+        -12787,
+        -46635
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-17",
+      "name": "Fluss",
+      "through": [
+        -215235,
+        152093
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-18",
+      "name": "Fluss",
+      "through": [
+        -203557,
+        122445
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-19",
+      "name": "Fluss",
+      "through": [
+        242175,
+        85575
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-20",
+      "name": "Fluss",
+      "through": [
+        193845,
+        71708
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-21",
+      "name": "Fluss",
+      "through": [
+        294735,
+        -70905
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-22",
+      "name": "Fluss",
+      "through": [
+        -34837,
+        -92445
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-23",
+      "name": "Fluss",
+      "through": [
+        175358,
+        -97035
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-24",
+      "name": "Fluss",
+      "through": [
+        102278,
+        -105187
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-25",
+      "name": "Fluss",
+      "through": [
+        -40275,
+        54068
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-26",
+      "name": "Fluss",
+      "through": [
+        -214425,
+        32775
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-27",
+      "name": "Fluss",
+      "through": [
+        61575,
+        32415
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-28",
+      "name": "Fluss",
+      "through": [
+        144443,
+        -60045
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-29",
+      "name": "Fluss",
+      "through": [
+        -229380,
+        -70335
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-30",
+      "name": "Fluss",
+      "through": [
+        232665,
+        -80265
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-31",
+      "name": "Fluss",
+      "through": [
+        -14745,
+        -114615
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-32",
+      "name": "Fluss",
+      "through": [
+        -230587,
+        161805
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-33",
+      "name": "Fluss",
+      "through": [
+        205275,
+        168158
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-34",
+      "name": "Fluss",
+      "through": [
+        72795,
+        164213
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-35",
+      "name": "Fluss",
+      "through": [
+        -23775,
+        128580
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-36",
+      "name": "Fluss",
+      "through": [
+        206715,
+        122828
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-37",
+      "name": "Fluss",
+      "through": [
+        164655,
+        112860
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-38",
+      "name": "Fluss",
+      "through": [
+        139545,
+        115020
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-39",
+      "name": "Fluss",
+      "through": [
+        243060,
+        104580
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-40",
+      "name": "Fluss",
+      "through": [
+        28238,
+        100485
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-41",
+      "name": "Fluss",
+      "through": [
+        147735,
+        94620
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-42",
+      "name": "Fluss",
+      "through": [
+        151868,
+        69315
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-43",
+      "name": "Fluss",
+      "through": [
+        47940,
+        45825
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-44",
+      "name": "Fluss",
+      "through": [
+        222495,
+        27105
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-45",
+      "name": "Fluss",
+      "through": [
+        289185,
+        25860
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-46",
+      "name": "Fluss",
+      "through": [
+        94358,
+        12675
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-47",
+      "name": "Fluss",
+      "through": [
+        110933,
+        10275
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-48",
+      "name": "Fluss",
+      "through": [
+        -106620,
+        -4545
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-49",
+      "name": "Fluss",
+      "through": [
+        16035,
+        -21997
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-50",
+      "name": "Fluss",
+      "through": [
+        200055,
+        -43980
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-51",
+      "name": "Fluss",
+      "through": [
+        263235,
+        -43267
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-52",
+      "name": "Fluss",
+      "through": [
+        -24825,
+        -44100
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    },
+    {
+      "id": "fluss-53",
+      "name": "Fluss",
+      "through": [
+        275130,
+        -134835
+      ],
+      "either": "No sentence here says who stands on which bank; the ways are invented and drawn far larger than life."
+    }
+  ],
+  "groups": [
+    {
+      "id": "zug",
+      "element": "trek",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "fifteen-days-behind-them",
+        "helvetii-turn-and-follow"
+      ],
+      "keys": [],
+      "note": "The Helvetii with their wagons. Their road is invented.",
+      "for": "helvetii",
+      "size": 0.62,
+      "afloat": [
+        {
+          "from": "fluss-angebot",
+          "to": "wende-einsatz",
+          "why": "Drawn far larger than life, they lap over the rivers beside their way."
+        }
+      ]
+    },
+    {
+      "id": "roemer",
+      "element": "counter.column",
+      "side": "rome",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "fifteen-days-behind-them",
+        "saone-bridged-in-a-day"
+      ],
+      "keys": [],
+      "note": "Caesar's army.",
+      "for": "caesar's army",
+      "men": [
+        {
+          "at": "fluss-angebot",
+          "unknown": true,
+          "assume": "One band of small men stands for them; no number is shown."
+        }
+      ],
+      "leader": {
+        "person": "caesar",
+        "number": false,
+        "keys": [
+          {
+            "at": "fluss-angebot",
+            "show": "large"
+          },
+          {
+            "at": "fluss-geiseln +21.85",
+            "seconds": 1,
+            "show": "hidden"
+          },
+          {
+            "at": "brot-morgen +6.24",
+            "seconds": 1,
+            "show": "small"
+          },
+          {
+            "at": "wende-wahl",
+            "seconds": 0.8,
+            "show": "large"
+          },
+          {
+            "at": "wende-verrat",
+            "seconds": 1,
+            "show": "small"
+          }
+        ]
+      },
+      "afloat": [
+        {
+          "from": "fluss-angebot",
+          "to": "wende-einsatz",
+          "why": "Drawn far larger than life, they lap over the rivers beside their way."
+        }
+      ],
+      "stands": [
+        {
+          "from": "fluss-angebot",
+          "to": "wende-einsatz",
+          "in": "others",
+          "why": "Envoys and riders stand close to it."
+        },
+        {
+          "from": "fluss-angebot",
+          "to": "wende-einsatz",
+          "in": "river",
+          "why": "Drawn far larger than life beside a river; which way they took is invented."
+        }
+      ]
+    },
+    {
+      "id": "divico",
+      "element": "counter.foot",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "divico-offers-peace",
+        "divico-gives-no-hostages"
+      ],
+      "keys": [],
+      "note": "Divico and the envoys. Where they met is assumed: near the bridge.",
+      "for": "divico",
+      "men": [
+        {
+          "at": "fluss-angebot",
+          "few": true,
+          "assume": "No number is handed down; a few men stand for them."
+        }
+      ],
+      "leader": {
+        "person": "divico",
+        "number": false,
+        "keys": [
+          {
+            "at": "fluss-angebot",
+            "show": "large"
+          },
+          {
+            "at": "fluss-geiseln +18.94",
+            "seconds": 1,
+            "show": "small"
+          }
+        ]
+      },
+      "stands": [
+        {
+          "from": "fluss-angebot",
+          "to": "wende-einsatz",
+          "in": "others",
+          "why": "They stand before Caesar."
+        }
+      ],
+      "afloat": [
+        {
+          "from": "fluss-angebot",
+          "to": "wende-einsatz",
+          "why": "Drawn far larger than life, they lap over the rivers beside their way."
+        }
+      ]
+    },
+    {
+      "id": "siedler",
+      "element": "trek",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "divico-offers-peace"
+      ],
+      "keys": [],
+      "note": "The Helvetii settled where Caesar wants them: Divico's offer, not an event.",
+      "for": "helvetii",
+      "size": 0.5,
+      "afloat": [
+        {
+          "from": "fluss-angebot",
+          "to": "wende-einsatz",
+          "why": "Drawn far larger than life, they lap over the rivers beside their way."
+        }
+      ]
+    },
+    {
+      "id": "krieger-1",
+      "element": "counter.foot",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "divico-offers-peace",
+        "tigurini-and-the-old-defeat"
+      ],
+      "keys": [],
+      "note": "Warriors behind Divico: his warning.",
+      "for": "warriors of the helvetii 1",
+      "men": [
+        {
+          "at": "fluss-angebot",
+          "unknown": true,
+          "assume": "One band of small men stands for them; no number is shown."
+        }
+      ],
+      "stands": [
+        {
+          "from": "fluss-angebot",
+          "to": "wende-einsatz",
+          "in": "others",
+          "why": "They step up behind Divico."
+        }
+      ],
+      "afloat": [
+        {
+          "from": "fluss-angebot",
+          "to": "wende-einsatz",
+          "why": "Drawn far larger than life, they lap over the rivers beside their way."
+        }
+      ]
+    },
+    {
+      "id": "krieger-2",
+      "element": "counter.foot",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "divico-offers-peace",
+        "tigurini-and-the-old-defeat"
+      ],
+      "keys": [],
+      "note": "Warriors behind Divico: his warning.",
+      "for": "warriors of the helvetii 2",
+      "men": [
+        {
+          "at": "fluss-angebot",
+          "unknown": true,
+          "assume": "One band of small men stands for them; no number is shown."
+        }
+      ],
+      "stands": [
+        {
+          "from": "fluss-angebot",
+          "to": "wende-einsatz",
+          "in": "others",
+          "why": "They step up behind Divico."
+        }
+      ],
+      "afloat": [
+        {
+          "from": "fluss-angebot",
+          "to": "wende-einsatz",
+          "why": "Drawn far larger than life, they lap over the rivers beside their way."
+        }
+      ]
+    },
+    {
+      "id": "reiter",
+      "element": "counter.horse",
+      "side": "rome",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "five-hundred-riders-beat-four-thousand"
+      ],
+      "keys": [],
+      "note": "Caesar's cavalry, about four thousand; many are Aedui.",
+      "for": "caesar's cavalry",
+      "men": [
+        {
+          "at": "brot-abstand",
+          "horse": 4000,
+          "facts": [
+            "five-hundred-riders-beat-four-thousand"
+          ]
+        }
+      ],
+      "stands": [
+        {
+          "from": "fluss-angebot",
+          "to": "wende-einsatz",
+          "in": "others",
+          "why": "They clash."
+        },
+        {
+          "from": "fluss-angebot",
+          "to": "wende-einsatz",
+          "in": "river",
+          "why": "Drawn far larger than life beside a river; which way they took is invented."
+        }
+      ],
+      "afloat": [
+        {
+          "from": "fluss-angebot",
+          "to": "wende-einsatz",
+          "why": "Drawn far larger than life, they lap over the rivers beside their way."
+        }
+      ]
+    },
+    {
+      "id": "helvetische-reiter",
+      "element": "counter.horse",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "five-hundred-riders-beat-four-thousand"
+      ],
+      "keys": [],
+      "note": "Five hundred horsemen of the Helvetii.",
+      "for": "horsemen of the helvetii",
+      "men": [
+        {
+          "at": "brot-abstand",
+          "horse": 500,
+          "facts": [
+            "five-hundred-riders-beat-four-thousand"
+          ]
+        }
+      ],
+      "stands": [
+        {
+          "from": "fluss-angebot",
+          "to": "wende-einsatz",
+          "in": "others",
+          "why": "They clash."
+        },
+        {
+          "from": "fluss-angebot",
+          "to": "wende-einsatz",
+          "in": "river",
+          "why": "Drawn far larger than life beside a river; which way they took is invented."
+        }
+      ],
+      "afloat": [
+        {
+          "from": "fluss-angebot",
+          "to": "wende-einsatz",
+          "why": "Drawn far larger than life, they lap over the rivers beside their way."
+        }
+      ]
+    },
+    {
+      "id": "getreideschiffe",
+      "element": "boat",
+      "side": "rome",
+      "count": 3,
+      "basis": "source",
+      "facts": [
+        "roman-grain-runs-short"
+      ],
+      "keys": [],
+      "note": "Caesar's grain comes up the Saône on ships. How many is invented.",
+      "size": 1.2,
+      "stands": [
+        {
+          "from": "brot-schiffe",
+          "to": "brot-berg",
+          "in": "others",
+          "why": "They come one behind the other."
+        }
+      ]
+    },
+    {
+      "id": "haeduer-reiter",
+      "element": "counter.horse",
+      "side": "aedui",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "dumnorix-holds-back-the-grain"
+      ],
+      "keys": [],
+      "note": "The Aeduan horsemen in Caesar's army, under Dumnorix.",
+      "for": "dumnorix",
+      "men": [
+        {
+          "at": "brot-morgen",
+          "unknown": true,
+          "assume": "One band of small men stands for them; no number is shown."
+        }
+      ],
+      "leader": {
+        "person": "dumnorix",
+        "number": false,
+        "keys": [
+          {
+            "at": "brot-morgen",
+            "show": "large"
+          },
+          {
+            "at": "wende-wahl",
+            "show": "hidden"
+          }
+        ]
+      },
+      "stands": [
+        {
+          "from": "fluss-angebot",
+          "to": "wende-einsatz",
+          "in": "others",
+          "why": "They ride in Caesar's own army."
+        },
+        {
+          "from": "fluss-angebot",
+          "to": "wende-einsatz",
+          "in": "river",
+          "why": "Drawn far larger than life beside a river; which way they took is invented."
+        }
+      ],
+      "afloat": [
+        {
+          "from": "fluss-angebot",
+          "to": "wende-einsatz",
+          "why": "Drawn far larger than life, they lap over the rivers beside their way."
+        }
+      ]
+    },
+    {
+      "id": "bruder",
+      "element": "counter.foot",
+      "side": "aedui",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "caesar-spares-dumnorix"
+      ],
+      "keys": [],
+      "note": "Diviciacus, Caesar's friend, pleads for his brother.",
+      "for": "diviciacus",
+      "men": [
+        {
+          "at": "brot-morgen",
+          "few": true,
+          "assume": "No number is handed down; a few men stand for them."
+        }
+      ],
+      "leader": {
+        "person": "diviciacus",
+        "number": false,
+        "keys": [
+          {
+            "at": "brot-morgen",
+            "show": "large"
+          },
+          {
+            "at": "wende-wahl",
+            "show": "hidden"
+          }
+        ]
+      },
+      "stands": [
+        {
+          "from": "fluss-angebot",
+          "to": "wende-einsatz",
+          "in": "others",
+          "why": "He steps between them."
+        }
+      ],
+      "afloat": [
+        {
+          "from": "fluss-angebot",
+          "to": "wende-einsatz",
+          "why": "Drawn far larger than life, they lap over the rivers beside their way."
+        }
+      ]
+    },
+    {
+      "id": "entlaufene",
+      "element": "people",
+      "side": "gauls",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "helvetii-turn-and-follow"
+      ],
+      "keys": [],
+      "note": "Runaways bring the news to the Helvetii. How many is invented.",
+      "for": "runaways",
+      "size": 0.3,
+      "afloat": [
+        {
+          "from": "fluss-angebot",
+          "to": "wende-einsatz",
+          "why": "Drawn far larger than life, they lap over the rivers beside their way."
+        }
+      ],
+      "stands": [
+        {
+          "from": "fluss-angebot",
+          "to": "wende-einsatz",
+          "in": "others",
+          "why": "They reach the train."
+        }
+      ]
+    }
+  ],
+  "intents": [
+    {
+      "id": "zug-zieht-0",
+      "do": "march",
+      "group": "zug",
+      "from": "fluss-angebot -14.42",
+      "to": "fluss-angebot -1.6",
+      "start": [
+        -153321,
+        -62565
+      ],
+      "via": [
+        [
+          -145315,
+          -51637
+        ],
+        [
+          -138930,
+          -42888
+        ]
+      ],
+      "facts": [
+        "fifteen-days-behind-them"
+      ]
+    },
+    {
+      "id": "roemer-an-der-saone",
+      "do": "hold",
+      "group": "roemer",
+      "from": "fluss-angebot -1.6",
+      "at": [
+        -130138,
+        -65322
+      ],
+      "fade": 0,
+      "facts": [
+        "saone-bridged-in-a-day"
+      ]
+    },
+    {
+      "id": "divico-steht-14",
+      "do": "hold",
+      "group": "divico",
+      "from": "fluss-angebot",
+      "at": [
+        -145814,
+        -72756
+      ],
+      "fade": 0.6,
+      "facts": [
+        "divico-offers-peace"
+      ]
+    },
+    {
+      "id": "siedler-zieht-16",
+      "do": "march",
+      "group": "siedler",
+      "from": "fluss-angebot +5.13",
+      "to": "fluss-angebot +11.21",
+      "start": [
+        -204952,
+        -7651
+      ],
+      "via": [
+        [
+          -210210,
+          -4132
+        ]
+      ],
+      "facts": [
+        "divico-offers-peace"
+      ],
+      "assume": "The place is a sign for the offer; none was named."
+    },
+    {
+      "id": "krieger-1-steht-17",
+      "do": "hold",
+      "group": "krieger-1",
+      "from": "fluss-angebot +11.85",
+      "at": [
+        -160550,
+        -72391
+      ],
+      "fade": 1,
+      "facts": [
+        "divico-offers-peace"
+      ],
+      "vanish": {
+        "at": "fluss-geiseln +18.94",
+        "seconds": 1.2
+      }
+    },
+    {
+      "id": "krieger-2-steht-18",
+      "do": "hold",
+      "group": "krieger-2",
+      "from": "fluss-angebot +12.82",
+      "at": [
+        -158507,
+        -83565
+      ],
+      "fade": 1,
+      "facts": [
+        "divico-offers-peace"
+      ],
+      "vanish": {
+        "at": "fluss-geiseln +18.94",
+        "seconds": 1.2
+      }
+    },
+    {
+      "id": "divico-zieht-15",
+      "do": "march",
+      "group": "divico",
+      "from": "fluss-geiseln +16.75",
+      "to": "fluss-geiseln +22.58",
+      "via": [
+        [
+          -143784,
+          -68911
+        ],
+        [
+          -145630,
+          -64975
+        ],
+        [
+          -150971,
+          -61510
+        ]
+      ],
+      "facts": [
+        "divico-gives-no-hostages"
+      ],
+      "vanish": 0.8
+    },
+    {
+      "id": "zug-zieht-1",
+      "do": "march",
+      "group": "zug",
+      "from": "fluss-geiseln +22.58",
+      "to": "brot-abstand +1.48",
+      "via": [
+        [
+          -132514,
+          -31910
+        ]
+      ],
+      "facts": [
+        "fifteen-days-behind-them"
+      ],
+      "assume": "The road is invented."
+    },
+    {
+      "id": "roemer-zieht-8",
+      "do": "march",
+      "group": "roemer",
+      "from": "fluss-geiseln +25.49",
+      "to": "brot-abstand +5.92",
+      "via": [
+        [
+          -131497,
+          -56397
+        ]
+      ],
+      "facts": [
+        "fifteen-days-behind-them"
+      ],
+      "assume": "The road is invented."
+    },
+    {
+      "id": "reiter-zieht-19",
+      "do": "march",
+      "group": "reiter",
+      "from": "brot-abstand +0.59",
+      "to": "brot-abstand +7.4",
+      "start": [
+        -130794,
+        -59748
+      ],
+      "via": [
+        [
+          -132755,
+          -43025
+        ]
+      ],
+      "facts": [
+        "five-hundred-riders-beat-four-thousand"
+      ],
+      "fade": 0.5
+    },
+    {
+      "id": "helvetische-reiter-zieht-21",
+      "do": "march",
+      "group": "helvetische-reiter",
+      "from": "brot-abstand +3.7",
+      "to": "brot-abstand +13.31",
+      "start": [
+        -132538,
+        -33021
+      ],
+      "via": [
+        [
+          -132827,
+          -46360
+        ]
+      ],
+      "facts": [
+        "five-hundred-riders-beat-four-thousand"
+      ],
+      "vanish": 1.2
+    },
+    {
+      "id": "reiter-zieht-20",
+      "do": "march",
+      "group": "reiter",
+      "from": "brot-abstand +8.88",
+      "to": "brot-abstand +14.79",
+      "via": [
+        [
+          -131521,
+          -57508
+        ]
+      ],
+      "facts": [
+        "five-hundred-riders-beat-four-thousand"
+      ],
+      "vanish": 1
+    },
+    {
+      "id": "zug-zieht-2",
+      "do": "march",
+      "group": "zug",
+      "from": "brot-abstand +14.05",
+      "to": "brot-schiffe +4.31",
+      "via": [
+        [
+          -130687,
+          -18604
+        ],
+        [
+          -133566,
+          -9645
+        ]
+      ],
+      "facts": [
+        "fifteen-days-behind-them"
+      ],
+      "assume": "The road is invented."
+    },
+    {
+      "id": "roemer-zieht-9",
+      "do": "march",
+      "group": "roemer",
+      "from": "brot-abstand +15.53",
+      "to": "brot-schiffe +5.17",
+      "via": [
+        [
+          -129668,
+          -43091
+        ]
+      ],
+      "facts": [
+        "fifteen-days-behind-them"
+      ],
+      "assume": "The road is invented."
+    },
+    {
+      "id": "schiffe-kommen",
+      "do": "cross",
+      "group": "getreideschiffe",
+      "from": "brot-schiffe",
+      "to": "brot-morgen +1.56",
+      "start": {
+        "points": [
+          [
+            -127185,
+            -58185
+          ],
+          [
+            -129180,
+            -63540
+          ],
+          [
+            -127747,
+            -67635
+          ]
+        ]
+      },
+      "via": [
+        {
+          "points": [
+            [
+              -127695,
+              -57225
+            ],
+            [
+              -129495,
+              -63105
+            ],
+            [
+              -127882,
+              -67125
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -127770,
+              -56715
+            ],
+            [
+              -129105,
+              -62265
+            ],
+            [
+              -127980,
+              -66225
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -127770,
+              -56205
+            ],
+            [
+              -128940,
+              -61305
+            ],
+            [
+              -128317,
+              -65715
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -128415,
+              -55545
+            ],
+            [
+              -129180,
+              -60420
+            ],
+            [
+              -128580,
+              -65145
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -127425,
+              -54345
+            ],
+            [
+              -128385,
+              -59625
+            ],
+            [
+              -128460,
+              -64425
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -126945,
+              -53745
+            ],
+            [
+              -127185,
+              -58185
+            ],
+            [
+              -129180,
+              -63540
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -126660,
+              -52980
+            ],
+            [
+              -127695,
+              -57225
+            ],
+            [
+              -129495,
+              -63105
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -125745,
+              -51945
+            ],
+            [
+              -127770,
+              -56715
+            ],
+            [
+              -129105,
+              -62265
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -124545,
+              -50505
+            ],
+            [
+              -127770,
+              -56205
+            ],
+            [
+              -128940,
+              -61305
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -124597,
+              -49995
+            ],
+            [
+              -128415,
+              -55545
+            ],
+            [
+              -129180,
+              -60420
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -124590,
+              -49485
+            ],
+            [
+              -127425,
+              -54345
+            ],
+            [
+              -128385,
+              -59625
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -124500,
+              -48975
+            ],
+            [
+              -126945,
+              -53745
+            ],
+            [
+              -127185,
+              -58185
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -124500,
+              -48465
+            ],
+            [
+              -126660,
+              -52980
+            ],
+            [
+              -127695,
+              -57225
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -125655,
+              -46905
+            ],
+            [
+              -125745,
+              -51945
+            ],
+            [
+              -127770,
+              -56715
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -125692,
+              -46395
+            ],
+            [
+              -124545,
+              -50505
+            ],
+            [
+              -127770,
+              -56205
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -125557,
+              -45885
+            ],
+            [
+              -124597,
+              -49995
+            ],
+            [
+              -128415,
+              -55545
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -125362,
+              -45405
+            ],
+            [
+              -124590,
+              -49485
+            ],
+            [
+              -127425,
+              -54345
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -125145,
+              -44625
+            ],
+            [
+              -124500,
+              -48975
+            ],
+            [
+              -126945,
+              -53745
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -124905,
+              -44145
+            ],
+            [
+              -124500,
+              -48465
+            ],
+            [
+              -126660,
+              -52980
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -124425,
+              -43545
+            ],
+            [
+              -125655,
+              -46905
+            ],
+            [
+              -125745,
+              -51945
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -124065,
+              -42825
+            ],
+            [
+              -125692,
+              -46395
+            ],
+            [
+              -124545,
+              -50505
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -124147,
+              -42315
+            ],
+            [
+              -125557,
+              -45885
+            ],
+            [
+              -124597,
+              -49995
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -124492,
+              -41925
+            ],
+            [
+              -125362,
+              -45405
+            ],
+            [
+              -124590,
+              -49485
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -124380,
+              -41385
+            ],
+            [
+              -125145,
+              -44625
+            ],
+            [
+              -124500,
+              -48975
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -123825,
+              -40665
+            ],
+            [
+              -124905,
+              -44145
+            ],
+            [
+              -124500,
+              -48465
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -123780,
+              -39945
+            ],
+            [
+              -124425,
+              -43545
+            ],
+            [
+              -125655,
+              -46905
+            ]
+          ]
+        }
+      ],
+      "facts": [
+        "roman-grain-runs-short"
+      ],
+      "vanish": {
+        "at": "brot-morgen +3.9",
+        "seconds": 1.2
+      }
+    },
+    {
+      "id": "zug-zieht-3",
+      "do": "march",
+      "group": "zug",
+      "from": "brot-schiffe +5.17",
+      "to": "brot-morgen +3.12",
+      "via": [
+        [
+          -141879,
+          -3895
+        ],
+        [
+          -151821,
+          -2541
+        ]
+      ],
+      "facts": [
+        "roman-grain-runs-short"
+      ],
+      "assume": "Where they left the river is not told."
+    },
+    {
+      "id": "roemer-zieht-10",
+      "do": "march",
+      "group": "roemer",
+      "from": "brot-schiffe +6.89",
+      "to": "brot-morgen +3.9",
+      "via": [
+        [
+          -132442,
+          -28575
+        ]
+      ],
+      "facts": [
+        "fifteen-days-behind-them"
+      ],
+      "assume": "The road is invented."
+    },
+    {
+      "id": "zug-zieht-4",
+      "do": "march",
+      "group": "zug",
+      "from": "brot-morgen +3.74",
+      "to": "brot-morgen.end",
+      "via": [
+        [
+          -161022,
+          -2303
+        ],
+        [
+          -168566,
+          2352
+        ]
+      ],
+      "facts": [
+        "fifteen-days-behind-them"
+      ],
+      "assume": "The road is invented."
+    },
+    {
+      "id": "roemer-zieht-11",
+      "do": "march",
+      "group": "roemer",
+      "from": "brot-morgen +4.68",
+      "to": "brot-morgen.end",
+      "via": [
+        [
+          -138374,
+          -18434
+        ]
+      ],
+      "facts": [
+        "fifteen-days-behind-them"
+      ],
+      "assume": "The road is invented."
+    },
+    {
+      "id": "haeduer-reiter-steht-23",
+      "do": "hold",
+      "group": "haeduer-reiter",
+      "from": "brot-morgen +7.49",
+      "at": [
+        -157938,
+        -31305
+      ],
+      "fade": 0.8,
+      "facts": [
+        "dumnorix-holds-back-the-grain"
+      ],
+      "vanish": {
+        "at": "brot-berg",
+        "seconds": 0
+      }
+    },
+    {
+      "id": "bruder-zieht-24",
+      "do": "march",
+      "group": "bruder",
+      "from": "brot-morgen +19.65",
+      "to": "brot-morgen +25.73",
+      "start": [
+        -111407,
+        -15652
+      ],
+      "via": [
+        [
+          -119968,
+          -21049
+        ]
+      ],
+      "facts": [
+        "caesar-spares-dumnorix"
+      ],
+      "fade": 0.8,
+      "vanish": {
+        "at": "brot-berg",
+        "seconds": 0
+      }
+    },
+    {
+      "id": "roemer-an-der-gabelung",
+      "do": "hold",
+      "group": "roemer",
+      "from": "wende-wahl -6.33",
+      "at": [
+        -158897,
+        -9034
+      ],
+      "fade": 0,
+      "facts": [
+        "two-days-of-bread-left"
+      ]
+    },
+    {
+      "id": "zug-zieht-5",
+      "do": "march",
+      "group": "zug",
+      "from": "wende-wahl -4.75",
+      "to": "wende-wahl.end",
+      "via": [
+        [
+          -180125,
+          461
+        ],
+        [
+          -191833,
+          -5855
+        ]
+      ],
+      "facts": [
+        "fifteen-days-behind-them"
+      ],
+      "assume": "The road is invented."
+    },
+    {
+      "id": "roemer-zieht-13",
+      "do": "march",
+      "group": "roemer",
+      "from": "wende-wahl +27.69",
+      "to": "wende-verrat.end",
+      "via": [
+        [
+          -162436,
+          2184
+        ],
+        [
+          -168193,
+          15691
+        ]
+      ],
+      "facts": [
+        "two-days-of-bread-left"
+      ],
+      "assume": "Where they turned off is a guess."
+    },
+    {
+      "id": "entlaufene-zieht-25",
+      "do": "march",
+      "group": "entlaufene",
+      "from": "wende-verrat +0.47",
+      "to": "wende-verrat +10.98",
+      "start": [
+        -168968,
+        -12099
+      ],
+      "via": [
+        [
+          -175113,
+          -11924
+        ],
+        [
+          -179688,
+          -10678
+        ]
+      ],
+      "facts": [
+        "helvetii-turn-and-follow"
+      ],
+      "vanish": 0.8
+    },
+    {
+      "id": "zug-zieht-6",
+      "do": "march",
+      "group": "zug",
+      "from": "wende-verrat +10.98",
+      "to": "wende-verrat.end",
+      "via": [
+        [
+          -193083,
+          3086
+        ],
+        [
+          -183754,
+          7245
+        ]
+      ],
+      "facts": [
+        "helvetii-turn-and-follow"
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "text": "500 gegen 4000, nach Caesar",
+      "kind": "counter",
+      "from": "brot-abstand +3.7",
+      "to": "brot-abstand +13.31",
+      "screen": [
+        0.07,
+        0.1
+      ],
+      "facts": [
+        "five-hundred-riders-beat-four-thousand"
+      ]
+    },
+    {
+      "text": "Getreide wird knapp",
+      "kind": "counter",
+      "from": "brot-schiffe +1.03",
+      "to": "brot-schiffe +8.61",
+      "screen": [
+        0.07,
+        0.1
+      ],
+      "facts": [
+        "roman-grain-runs-short"
+      ]
+    },
+    {
+      "text": "Getreide für zwei Tage",
+      "kind": "counter",
+      "from": "wende-wahl +7.28",
+      "to": "wende-wahl +15.82",
+      "screen": [
+        0.07,
+        0.1
+      ],
+      "facts": [
+        "two-days-of-bread-left"
+      ]
+    }
+  ],
+  "signs": [
+    {
+      "id": "wohin-du-willst",
+      "sign": "speech",
+      "from": "fluss-angebot +3.52",
+      "to": "fluss-angebot +10.41",
+      "words": "Sag uns, wohin wir gehen sollen",
+      "on": {
+        "group": "divico"
+      },
+      "beside": "left",
+      "source": "Divico, nach Caesar",
+      "facts": [
+        "divico-offers-peace"
+      ]
+    },
+    {
+      "id": "caesar-fordert",
+      "sign": "speech",
+      "from": "fluss-geiseln +1.46",
+      "to": "fluss-geiseln +9.9",
+      "words": "Geiseln und Ersatz für den Schaden",
+      "on": {
+        "group": "roemer"
+      },
+      "beside": "above",
+      "source": "Caesar",
+      "facts": [
+        "divico-gives-no-hostages"
+      ]
+    },
+    {
+      "id": "divico-lehnt-ab",
+      "sign": "speech",
+      "from": "fluss-geiseln +11.07",
+      "to": "fluss-geiseln +19.66",
+      "words": "Wir nehmen Geiseln, wir geben keine",
+      "on": {
+        "group": "divico"
+      },
+      "beside": "left",
+      "source": "Divico, nach Caesar",
+      "facts": [
+        "divico-gives-no-hostages"
+      ]
+    },
+    {
+      "id": "abstand",
+      "sign": "race",
+      "from": "brot-abstand +20.71",
+      "to": "brot-abstand.end",
+      "words": "Meilen Abstand, höchstens",
+      "between": [
+        "roemer",
+        "zug"
+      ],
+      "number": 6,
+      "facts": [
+        "fifteen-days-behind-them"
+      ]
+    },
+    {
+      "id": "vom-fluss-weg",
+      "sign": "word",
+      "from": "brot-schiffe +13.78",
+      "to": "brot-schiffe.end",
+      "words": "weg vom Fluss",
+      "on": {
+        "group": "zug"
+      },
+      "beside": "above",
+      "facts": [
+        "roman-grain-runs-short"
+      ]
+    },
+    {
+      "id": "leere-strasse",
+      "sign": "plan",
+      "from": "brot-morgen +0.78",
+      "to": "brot-morgen +8.58",
+      "words": "Getreide der Häduer: morgen",
+      "way": [
+        [
+          -175317,
+          33696
+        ],
+        [
+          -160459,
+          18817
+        ],
+        [
+          -145580,
+          1754
+        ],
+        [
+          -138172,
+          -9542
+        ]
+      ],
+      "of": "aedui",
+      "beside": "left",
+      "facts": [
+        "roman-grain-runs-short"
+      ],
+      "assume": "Caesar does not say where the grain was to come from; Bibracte is a guess."
+    },
+    {
+      "id": "bitte-fuer-dumnorix",
+      "sign": "speech",
+      "from": "brot-morgen +22.77",
+      "to": "brot-morgen.end",
+      "words": "Verschone meinen Bruder",
+      "on": {
+        "group": "bruder"
+      },
+      "beside": "right",
+      "source": "Diviciacus, nach Caesar",
+      "facts": [
+        "caesar-spares-dumnorix"
+      ]
+    },
+    {
+      "id": "die-wahl",
+      "sign": "question",
+      "from": "wende-wahl +0.63",
+      "to": "wende-wahl +6.64",
+      "words": "Der Feind oder das Brot?"
+    },
+    {
+      "id": "nach-bibracte",
+      "sign": "plan",
+      "from": "wende-wahl +19.62",
+      "to": "wende-verrat +3.14",
+      "words": "Bibracte: 18 Meilen",
+      "way": [
+        [
+          -158809,
+          -5699
+        ],
+        [
+          -163022,
+          8874
+        ],
+        [
+          -171761,
+          24692
+        ],
+        [
+          -178300,
+          36009
+        ]
+      ],
+      "of": "rome",
+      "beside": "right",
+      "facts": [
+        "two-days-of-bread-left"
+      ],
+      "assume": "Only the distance and the goal are told, not the road."
+    },
+    {
+      "id": "umkehr",
+      "sign": "word",
+      "from": "wende-verrat +21.17",
+      "to": "wende-verrat.end",
+      "words": "Sie kehren um",
+      "on": {
+        "group": "zug"
+      },
+      "beside": "left",
+      "facts": [
+        "helvetii-turn-and-follow"
+      ]
+    }
+  ],
+  "falls": [],
+  "flashes": [],
+  "arrows": [],
+  "moods": [],
+  "on_screen": [
+    {
+      "from": "fluss-angebot",
+      "to": "brot-berg",
+      "why": "View 7 of the storyboard: the whole way from the Saône to Bibracte."
+    },
+    {
+      "from": "wende-wahl",
+      "to": "wende-einsatz",
+      "why": "View 9: the same picture as before the hill."
+    }
+  ],
+  "realms": [
+    {
+      "at": "fluss-angebot",
+      "after": "helvetii-burn-their-towns"
+    }
+  ],
+  "pages": [
+    {
+      "id": "das-angebot",
+      "from": "fluss-angebot +4.49",
+      "to": "fluss-angebot +12.17",
+      "on": [
+        [
+          -209481,
+          -5270
+        ]
+      ],
+      "km": 20,
+      "groups": [
+        "siedler"
+      ],
+      "opens": 1.2,
+      "closes": 1.2,
+      "why": "What Divico offers: to go and stay where Caesar wants. No place is named.",
+      "facts": [
+        "divico-offers-peace"
+      ]
+    }
+  ]
+}

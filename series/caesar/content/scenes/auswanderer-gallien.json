@@ -1,0 +1,1426 @@
+{
+  "format": 1,
+  "title": "Die weite Karte: Eile nach Genf, fünf Legionen, Caesars Gründe, über die Rhône",
+  "script": "die-auswanderer-a",
+  "stage": "gaul",
+  "status": "draft",
+  "timing": {
+    "words_per_minute": 130,
+    "pause": 0.6,
+    "tail": 1.5,
+    "voice": true,
+    "how": "Each beat lasts its speech (content/voice/die-auswanderer-a.json) plus a pause of 0.6 s."
+  },
+  "places": {
+    "am-wall": {
+      "at": [
+        161616,
+        -96961
+      ],
+      "why": "South of the Rhône by Geneva: Caesar says his soldiers guard that bank; the spot is chosen."
+    }
+  },
+  "camera": [
+    {
+      "at": "bruecke-caesar",
+      "look": [
+        180000,
+        -225000
+      ],
+      "width_km": 1220
+    }
+  ],
+  "time": [
+    {
+      "at": "bruecke-caesar",
+      "light": "day",
+      "hour": "Tag",
+      "assume": "No source gives the hour; the light goes with the mood."
+    },
+    {
+      "at": "grenze-legionen",
+      "light": "day",
+      "hour": "Tag",
+      "assume": "No source gives the hour; the light goes with the mood."
+    },
+    {
+      "at": "grenze-triumph",
+      "light": "evening",
+      "hour": "Abend",
+      "seconds": 2,
+      "assume": "No source gives the hour; the light goes with the mood."
+    },
+    {
+      "at": "grenze-rhone",
+      "light": "golden",
+      "hour": "Tiefe Sonne",
+      "seconds": 2,
+      "assume": "Marks the turning point; no source gives the hour."
+    }
+  ],
+  "rivers": [
+    {
+      "id": "rhone",
+      "name": "Rhône",
+      "through": [
+        164616,
+        -74961
+      ],
+      "either": "A picture over 1,000 km wide: the river is a thread here."
+    }
+  ],
+  "groups": [
+    {
+      "id": "caesar",
+      "element": "counter.column",
+      "side": "rome",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "caesar-breaks-the-bridge-at-geneva",
+        "caesar-brings-five-legions",
+        "caesar-leaves-his-province"
+      ],
+      "keys": [],
+      "note": "Caesar with whoever rides beside him, later with his legions.",
+      "for": "caesar",
+      "men": [
+        {
+          "at": "bruecke-caesar",
+          "unknown": true,
+          "assume": "One band of small men stands for them; no number is shown."
+        }
+      ],
+      "leader": {
+        "person": "caesar",
+        "number": false,
+        "keys": [
+          {
+            "at": "bruecke-caesar",
+            "show": "large"
+          },
+          {
+            "at": "grenze-legionen +18.13",
+            "seconds": 1,
+            "show": "small"
+          },
+          {
+            "at": "grenze-rhone",
+            "seconds": 1,
+            "show": "large"
+          }
+        ]
+      },
+      "stands": [
+        {
+          "from": "grenze-legionen",
+          "to": "grenze-warum +6.35",
+          "in": "mountains",
+          "why": "They cross the Alps (Caesar 1.10)."
+        }
+      ]
+    },
+    {
+      "id": "legion",
+      "element": "counter.foot",
+      "side": "rome",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "caesar-breaks-the-bridge-at-geneva"
+      ],
+      "keys": [],
+      "note": "The one legion in the province.",
+      "for": "legion in the province",
+      "men": [
+        {
+          "at": "bruecke-caesar",
+          "unknown": true,
+          "assume": "One band of small men stands for them; no number is shown."
+        }
+      ]
+    },
+    {
+      "id": "aushebung-1",
+      "element": "counter.foot",
+      "side": "rome",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "caesar-breaks-the-bridge-at-geneva"
+      ],
+      "keys": [],
+      "note": "Soldiers raised in the province. How many bands and which roads is invented.",
+      "for": "soldiers of the province",
+      "men": [
+        {
+          "at": "bruecke-caesar",
+          "few": true,
+          "assume": "No number is handed down."
+        }
+      ],
+      "stands": [
+        {
+          "from": "bruecke-caesar",
+          "to": "bruecke-bitte",
+          "in": "others",
+          "why": "Bands on their way to one place."
+        }
+      ]
+    },
+    {
+      "id": "aushebung-2",
+      "element": "counter.foot",
+      "side": "rome",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "caesar-breaks-the-bridge-at-geneva"
+      ],
+      "keys": [],
+      "note": "Soldiers raised in the province. How many bands and which roads is invented.",
+      "for": "soldiers of the province",
+      "men": [
+        {
+          "at": "bruecke-caesar",
+          "few": true,
+          "assume": "No number is handed down."
+        }
+      ],
+      "stands": [
+        {
+          "from": "bruecke-caesar",
+          "to": "bruecke-bitte",
+          "in": "others",
+          "why": "Bands on their way to one place."
+        }
+      ]
+    },
+    {
+      "id": "aushebung-3",
+      "element": "counter.foot",
+      "side": "rome",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "caesar-breaks-the-bridge-at-geneva"
+      ],
+      "keys": [],
+      "note": "Soldiers raised in the province. How many bands and which roads is invented.",
+      "for": "soldiers of the province",
+      "men": [
+        {
+          "at": "bruecke-caesar",
+          "few": true,
+          "assume": "No number is handed down."
+        }
+      ],
+      "stands": [
+        {
+          "from": "bruecke-caesar",
+          "to": "bruecke-bitte",
+          "in": "others",
+          "why": "Bands on their way to one place."
+        }
+      ]
+    },
+    {
+      "id": "aushebung-4",
+      "element": "counter.foot",
+      "side": "rome",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "caesar-breaks-the-bridge-at-geneva"
+      ],
+      "keys": [],
+      "note": "Soldiers raised in the province. How many bands and which roads is invented.",
+      "for": "soldiers of the province",
+      "men": [
+        {
+          "at": "bruecke-caesar",
+          "few": true,
+          "assume": "No number is handed down."
+        }
+      ],
+      "stands": [
+        {
+          "from": "bruecke-caesar",
+          "to": "bruecke-bitte",
+          "in": "others",
+          "why": "Bands on their way to one place."
+        }
+      ]
+    },
+    {
+      "id": "zug",
+      "element": "trek",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "two-ways-out",
+        "dumnorix-opens-the-narrow-way"
+      ],
+      "keys": [],
+      "note": "The people on the narrow way, west past the end of the wall.",
+      "for": "helvetii",
+      "size": 1.1,
+      "stands": [
+        {
+          "from": "grenze-legionen",
+          "to": "grenze-rhone.end",
+          "in": "mountains",
+          "why": "The Jura road, drawn larger than life."
+        }
+      ],
+      "afloat": [
+        {
+          "from": "grenze-legionen",
+          "to": "grenze-rhone.end",
+          "why": "The train is drawn far larger than life and laps over the rivers."
+        }
+      ]
+    },
+    {
+      "id": "wache",
+      "element": "counter.foot",
+      "side": "rome",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "caesar-brings-five-legions"
+      ],
+      "keys": [],
+      "note": "Labienus stays at the wall.",
+      "for": "labienus",
+      "men": [
+        {
+          "at": "grenze-legionen",
+          "unknown": true,
+          "assume": "One band of small men stands for them; no number is shown."
+        }
+      ],
+      "leader": {
+        "person": "labienus",
+        "number": false,
+        "keys": [
+          {
+            "at": "grenze-legionen",
+            "show": "hidden"
+          },
+          {
+            "at": "grenze-legionen +7.86",
+            "seconds": 0.6,
+            "show": "large"
+          },
+          {
+            "at": "grenze-legionen +16.62",
+            "seconds": 1,
+            "show": "hidden"
+          }
+        ]
+      }
+    },
+    {
+      "id": "legion-1",
+      "element": "counter.foot",
+      "side": "rome",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "caesar-brings-five-legions"
+      ],
+      "keys": [],
+      "note": "A legion: three from their winter quarters near Aquileia, two newly raised in Italy. Where the new ones were raised is a guess.",
+      "for": "legion 1 from Italy",
+      "men": [
+        {
+          "at": "grenze-legionen",
+          "unknown": true,
+          "assume": "One band of small men stands for them; no number is shown."
+        }
+      ],
+      "stands": [
+        {
+          "from": "grenze-legionen",
+          "to": "grenze-warum",
+          "in": "others",
+          "why": "They gather."
+        }
+      ],
+      "afloat": [
+        {
+          "from": "grenze-legionen",
+          "to": "grenze-warum",
+          "why": "The bands are larger than life beside the lagoon and the Po."
+        }
+      ]
+    },
+    {
+      "id": "legion-2",
+      "element": "counter.foot",
+      "side": "rome",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "caesar-brings-five-legions"
+      ],
+      "keys": [],
+      "note": "A legion: three from their winter quarters near Aquileia, two newly raised in Italy. Where the new ones were raised is a guess.",
+      "for": "legion 2 from Italy",
+      "men": [
+        {
+          "at": "grenze-legionen",
+          "unknown": true,
+          "assume": "One band of small men stands for them; no number is shown."
+        }
+      ],
+      "stands": [
+        {
+          "from": "grenze-legionen",
+          "to": "grenze-warum",
+          "in": "others",
+          "why": "They gather."
+        }
+      ],
+      "afloat": [
+        {
+          "from": "grenze-legionen",
+          "to": "grenze-warum",
+          "why": "The bands are larger than life beside the lagoon and the Po."
+        }
+      ]
+    },
+    {
+      "id": "legion-3",
+      "element": "counter.foot",
+      "side": "rome",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "caesar-brings-five-legions"
+      ],
+      "keys": [],
+      "note": "A legion: three from their winter quarters near Aquileia, two newly raised in Italy. Where the new ones were raised is a guess.",
+      "for": "legion 3 from Italy",
+      "men": [
+        {
+          "at": "grenze-legionen",
+          "unknown": true,
+          "assume": "One band of small men stands for them; no number is shown."
+        }
+      ],
+      "stands": [
+        {
+          "from": "grenze-legionen",
+          "to": "grenze-warum",
+          "in": "others",
+          "why": "They gather."
+        }
+      ],
+      "afloat": [
+        {
+          "from": "grenze-legionen",
+          "to": "grenze-warum",
+          "why": "The bands are larger than life beside the lagoon and the Po."
+        }
+      ]
+    },
+    {
+      "id": "legion-4",
+      "element": "counter.foot",
+      "side": "rome",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "caesar-brings-five-legions"
+      ],
+      "keys": [],
+      "note": "A legion: three from their winter quarters near Aquileia, two newly raised in Italy. Where the new ones were raised is a guess.",
+      "for": "legion 4 from Italy",
+      "men": [
+        {
+          "at": "grenze-legionen",
+          "unknown": true,
+          "assume": "One band of small men stands for them; no number is shown."
+        }
+      ],
+      "stands": [
+        {
+          "from": "grenze-legionen",
+          "to": "grenze-warum",
+          "in": "others",
+          "why": "They gather."
+        }
+      ],
+      "afloat": [
+        {
+          "from": "grenze-legionen",
+          "to": "grenze-warum",
+          "why": "The bands are larger than life beside the lagoon and the Po."
+        }
+      ]
+    },
+    {
+      "id": "legion-5",
+      "element": "counter.foot",
+      "side": "rome",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "caesar-brings-five-legions"
+      ],
+      "keys": [],
+      "note": "A legion: three from their winter quarters near Aquileia, two newly raised in Italy. Where the new ones were raised is a guess.",
+      "for": "legion 5 from Italy",
+      "men": [
+        {
+          "at": "grenze-legionen",
+          "unknown": true,
+          "assume": "One band of small men stands for them; no number is shown."
+        }
+      ],
+      "stands": [
+        {
+          "from": "grenze-legionen",
+          "to": "grenze-warum",
+          "in": "others",
+          "why": "They gather."
+        }
+      ],
+      "afloat": [
+        {
+          "from": "grenze-legionen",
+          "to": "grenze-warum",
+          "why": "The bands are larger than life beside the lagoon and the Po."
+        }
+      ]
+    },
+    {
+      "id": "bergvolk-1",
+      "element": "counter.foot",
+      "side": "gauls",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "caesar-brings-five-legions"
+      ],
+      "keys": [],
+      "note": "Mountain peoples who bar the way and give up. Where they stood is invented.",
+      "for": "mountain peoples",
+      "men": [
+        {
+          "at": "grenze-legionen",
+          "few": true,
+          "assume": "No number is handed down."
+        }
+      ],
+      "stands": [
+        {
+          "from": "grenze-legionen",
+          "to": "grenze-warum +4.76",
+          "in": "mountains",
+          "why": "They hold the heights (Caesar 1.10)."
+        }
+      ]
+    },
+    {
+      "id": "bergvolk-2",
+      "element": "counter.foot",
+      "side": "gauls",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "caesar-brings-five-legions"
+      ],
+      "keys": [],
+      "note": "Mountain peoples who bar the way and give up. Where they stood is invented.",
+      "for": "mountain peoples",
+      "men": [
+        {
+          "at": "grenze-legionen",
+          "few": true,
+          "assume": "No number is handed down."
+        }
+      ],
+      "stands": [
+        {
+          "from": "grenze-legionen",
+          "to": "grenze-warum +4.76",
+          "in": "mountains",
+          "why": "They hold the heights (Caesar 1.10)."
+        }
+      ]
+    },
+    {
+      "id": "zug-im-plan",
+      "element": "trek",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "caesars-reason-to-stop-them"
+      ],
+      "keys": [],
+      "note": "The same people, on the way it means to go: on the page of Caesar's fear, not on the land.",
+      "for": "helvetii",
+      "size": 1.1,
+      "afloat": [
+        {
+          "from": "grenze-warum",
+          "to": "grenze-triumph",
+          "why": "On a page; it is not there."
+        }
+      ]
+    },
+    {
+      "id": "feld-1",
+      "element": "blaze",
+      "side": "neutral",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "aedui-call-for-help"
+      ],
+      "keys": [],
+      "note": "Fields laid waste in the land of the Aedui, as they complain. Where they burned is invented."
+    },
+    {
+      "id": "feld-2",
+      "element": "blaze",
+      "side": "neutral",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "aedui-call-for-help"
+      ],
+      "keys": [],
+      "note": "Fields laid waste in the land of the Aedui, as they complain. Where they burned is invented."
+    },
+    {
+      "id": "feld-3",
+      "element": "blaze",
+      "side": "neutral",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "aedui-call-for-help"
+      ],
+      "keys": [],
+      "note": "Fields laid waste in the land of the Aedui, as they complain. Where they burned is invented."
+    },
+    {
+      "id": "feld-4",
+      "element": "blaze",
+      "side": "neutral",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "aedui-call-for-help"
+      ],
+      "keys": [],
+      "note": "Fields laid waste in the land of the Aedui, as they complain. Where they burned is invented."
+    }
+  ],
+  "intents": [
+    {
+      "id": "caesar-in-rom",
+      "do": "hold",
+      "group": "caesar",
+      "from": "bruecke-caesar -1.59",
+      "at": [
+        718305,
+        -492196
+      ],
+      "fade": 0,
+      "vanish": {
+        "at": "bruecke-caesar +5.07",
+        "seconds": 0.8
+      },
+      "facts": [
+        "caesar-breaks-the-bridge-at-geneva"
+      ]
+    },
+    {
+      "id": "legion-steht-4",
+      "do": "hold",
+      "group": "legion",
+      "from": "bruecke-caesar -1.59",
+      "at": [
+        144616,
+        -149961
+      ],
+      "fade": 0,
+      "facts": [
+        "caesar-breaks-the-bridge-at-geneva"
+      ],
+      "vanish": {
+        "at": "bruecke-bitte",
+        "seconds": 0
+      }
+    },
+    {
+      "id": "caesar-in-genf",
+      "do": "hold",
+      "group": "caesar",
+      "from": "bruecke-caesar +6.97",
+      "at": [
+        180616,
+        -120961
+      ],
+      "fade": 0.8,
+      "facts": [
+        "caesar-breaks-the-bridge-at-geneva"
+      ],
+      "vanish": {
+        "at": "grenze-legionen +7.25",
+        "seconds": 0.8
+      }
+    },
+    {
+      "id": "aushebung-1-zieht-5",
+      "do": "march",
+      "group": "aushebung-1",
+      "from": "bruecke-caesar +13.31",
+      "to": "bruecke-caesar.end",
+      "start": [
+        109693,
+        -219574
+      ],
+      "via": [
+        [
+          124052,
+          -153137
+        ]
+      ],
+      "facts": [
+        "caesar-breaks-the-bridge-at-geneva"
+      ],
+      "fade": 1,
+      "vanish": {
+        "at": "bruecke-bitte",
+        "seconds": 0
+      }
+    },
+    {
+      "id": "aushebung-2-zieht-6",
+      "do": "march",
+      "group": "aushebung-2",
+      "from": "bruecke-caesar +13.79",
+      "to": "bruecke-caesar.end",
+      "start": [
+        55320,
+        -275402
+      ],
+      "via": [
+        [
+          74305,
+          -209061
+        ]
+      ],
+      "facts": [
+        "caesar-breaks-the-bridge-at-geneva"
+      ],
+      "fade": 1,
+      "vanish": {
+        "at": "bruecke-bitte",
+        "seconds": 0
+      }
+    },
+    {
+      "id": "aushebung-3-zieht-7",
+      "do": "march",
+      "group": "aushebung-3",
+      "from": "bruecke-caesar +14.27",
+      "to": "bruecke-caesar.end",
+      "start": [
+        71728,
+        -330361
+      ],
+      "via": [
+        [
+          78893,
+          -264133
+        ]
+      ],
+      "facts": [
+        "caesar-breaks-the-bridge-at-geneva"
+      ],
+      "fade": 1,
+      "vanish": {
+        "at": "bruecke-bitte",
+        "seconds": 0
+      }
+    },
+    {
+      "id": "aushebung-4-zieht-8",
+      "do": "march",
+      "group": "aushebung-4",
+      "from": "bruecke-caesar +14.74",
+      "to": "bruecke-caesar.end",
+      "start": [
+        -56161,
+        -374602
+      ],
+      "via": [
+        [
+          15913,
+          -319710
+        ]
+      ],
+      "facts": [
+        "caesar-breaks-the-bridge-at-geneva"
+      ],
+      "fade": 1,
+      "vanish": {
+        "at": "bruecke-bitte",
+        "seconds": 0
+      }
+    },
+    {
+      "id": "zug-zieht-9",
+      "do": "march",
+      "group": "zug",
+      "from": "grenze-legionen -6.04",
+      "to": "grenze-warum",
+      "start": [
+        167985,
+        -58317
+      ],
+      "via": [
+        [
+          134112,
+          -81227
+        ],
+        [
+          103364,
+          -76312
+        ],
+        [
+          76497,
+          -71195
+        ]
+      ],
+      "facts": [
+        "two-ways-out"
+      ],
+      "fade": 0.5
+    },
+    {
+      "id": "wache-steht-10",
+      "do": "hold",
+      "group": "wache",
+      "from": "grenze-legionen",
+      "at": [
+        158616,
+        -126961
+      ],
+      "fade": 0.5,
+      "facts": [
+        "caesar-brings-five-legions"
+      ],
+      "vanish": {
+        "at": "grenze-triumph",
+        "seconds": 1
+      }
+    },
+    {
+      "id": "legion-1-zieht-11",
+      "do": "march",
+      "group": "legion-1",
+      "from": "grenze-legionen +10.58",
+      "to": "grenze-legionen +20.25",
+      "start": [
+        690772,
+        -88007
+      ],
+      "via": [
+        [
+          585772,
+          -106007
+        ]
+      ],
+      "facts": [
+        "caesar-brings-five-legions"
+      ],
+      "fade": 0.7,
+      "vanish": 1
+    },
+    {
+      "id": "legion-2-zieht-12",
+      "do": "march",
+      "group": "legion-2",
+      "from": "grenze-legionen +11.03",
+      "to": "grenze-legionen +20.25",
+      "start": [
+        654530,
+        -114281
+      ],
+      "via": [
+        [
+          549530,
+          -132281
+        ]
+      ],
+      "facts": [
+        "caesar-brings-five-legions"
+      ],
+      "fade": 0.7,
+      "vanish": 1
+    },
+    {
+      "id": "legion-3-zieht-13",
+      "do": "march",
+      "group": "legion-3",
+      "from": "grenze-legionen +11.64",
+      "to": "grenze-legionen +20.25",
+      "start": [
+        614155,
+        -101730
+      ],
+      "via": [
+        [
+          509155,
+          -119730
+        ]
+      ],
+      "facts": [
+        "caesar-brings-five-legions"
+      ],
+      "fade": 0.7,
+      "vanish": 1
+    },
+    {
+      "id": "legion-4-zieht-14",
+      "do": "march",
+      "group": "legion-4",
+      "from": "grenze-legionen +12.24",
+      "to": "grenze-legionen +20.25",
+      "start": [
+        513061,
+        -149841
+      ],
+      "via": [
+        [
+          408061,
+          -167841
+        ]
+      ],
+      "facts": [
+        "caesar-brings-five-legions"
+      ],
+      "fade": 0.7,
+      "vanish": 1
+    },
+    {
+      "id": "legion-5-zieht-15",
+      "do": "march",
+      "group": "legion-5",
+      "from": "grenze-legionen +12.69",
+      "to": "grenze-legionen +20.25",
+      "start": [
+        460266,
+        -176129
+      ],
+      "via": [
+        [
+          355266,
+          -194129
+        ]
+      ],
+      "facts": [
+        "caesar-brings-five-legions"
+      ],
+      "fade": 0.7,
+      "vanish": 1
+    },
+    {
+      "id": "ueber-die-alpen",
+      "do": "march",
+      "group": "caesar",
+      "from": "grenze-legionen +18.89",
+      "to": "grenze-warum +2.38",
+      "start": [
+        265610,
+        -196196
+      ],
+      "via": [
+        [
+          211367,
+          -211488
+        ],
+        [
+          148481,
+          -202241
+        ],
+        [
+          104947,
+          -170030
+        ]
+      ],
+      "facts": [
+        "caesar-brings-five-legions"
+      ],
+      "assume": "Which pass he took is not said; only the shortest road.",
+      "fade": 1
+    },
+    {
+      "id": "bergvolk-1-steht-16",
+      "do": "hold",
+      "group": "bergvolk-1",
+      "from": "grenze-legionen +19.65",
+      "at": [
+        225837,
+        -177874
+      ],
+      "fade": 0.8,
+      "facts": [
+        "caesar-brings-five-legions"
+      ]
+    },
+    {
+      "id": "bergvolk-2-steht-18",
+      "do": "hold",
+      "group": "bergvolk-2",
+      "from": "grenze-legionen +19.65",
+      "at": [
+        184765,
+        -239902
+      ],
+      "fade": 0.8,
+      "facts": [
+        "caesar-brings-five-legions"
+      ]
+    },
+    {
+      "id": "bergvolk-1-zieht-17",
+      "do": "march",
+      "group": "bergvolk-1",
+      "from": "grenze-legionen +24.48",
+      "to": "grenze-legionen.end +1.51",
+      "via": [
+        [
+          245837,
+          -132874
+        ]
+      ],
+      "facts": [
+        "caesar-brings-five-legions"
+      ],
+      "vanish": 1
+    },
+    {
+      "id": "bergvolk-2-zieht-19",
+      "do": "march",
+      "group": "bergvolk-2",
+      "from": "grenze-legionen +25.69",
+      "to": "grenze-legionen.end +1.51",
+      "via": [
+        [
+          179765,
+          -284902
+        ]
+      ],
+      "facts": [
+        "caesar-brings-five-legions"
+      ],
+      "vanish": 1
+    },
+    {
+      "id": "zug-im-plan-zieht-20",
+      "do": "march",
+      "group": "zug-im-plan",
+      "from": "grenze-warum +2.54",
+      "to": "grenze-warum +15.24",
+      "start": [
+        -137443,
+        -59088
+      ],
+      "via": [
+        [
+          -183757,
+          -74412
+        ],
+        [
+          -230319,
+          -89388
+        ]
+      ],
+      "facts": [
+        "caesars-reason-to-stop-them"
+      ],
+      "assume": "Only the goal is told, not the way."
+    },
+    {
+      "id": "feld-1-steht-21",
+      "do": "hold",
+      "group": "feld-1",
+      "from": "grenze-warum +15.24",
+      "at": [
+        56849,
+        -16271
+      ],
+      "fade": 0.8,
+      "facts": [
+        "aedui-call-for-help"
+      ],
+      "vanish": {
+        "at": "grenze-triumph",
+        "seconds": 1
+      }
+    },
+    {
+      "id": "feld-2-steht-22",
+      "do": "hold",
+      "group": "feld-2",
+      "from": "grenze-warum +15.87",
+      "at": [
+        34235,
+        -38499
+      ],
+      "fade": 0.8,
+      "facts": [
+        "aedui-call-for-help"
+      ],
+      "vanish": {
+        "at": "grenze-triumph",
+        "seconds": 1
+      }
+    },
+    {
+      "id": "feld-3-steht-23",
+      "do": "hold",
+      "group": "feld-3",
+      "from": "grenze-warum +16.51",
+      "at": [
+        52764,
+        16778
+      ],
+      "fade": 0.8,
+      "facts": [
+        "aedui-call-for-help"
+      ],
+      "vanish": {
+        "at": "grenze-triumph",
+        "seconds": 1
+      }
+    },
+    {
+      "id": "feld-4-steht-24",
+      "do": "hold",
+      "group": "feld-4",
+      "from": "grenze-warum +17.14",
+      "at": [
+        22698,
+        -5471
+      ],
+      "fade": 0.8,
+      "facts": [
+        "aedui-call-for-help"
+      ],
+      "vanish": {
+        "at": "grenze-triumph",
+        "seconds": 1
+      }
+    },
+    {
+      "id": "ueber-die-rhone",
+      "do": "march",
+      "group": "caesar",
+      "from": "grenze-rhone",
+      "to": "grenze-rhone +10.93",
+      "via": [
+        [
+          81236,
+          -140610
+        ],
+        [
+          57653,
+          -101178
+        ]
+      ],
+      "facts": [
+        "caesar-leaves-his-province"
+      ],
+      "assume": "Where he crossed the Rhône is not handed down."
+    }
+  ],
+  "texts": [
+    {
+      "text": "Eine einzige Legion",
+      "kind": "counter",
+      "from": "bruecke-caesar +12.68",
+      "to": "bruecke-caesar.end",
+      "screen": [
+        0.07,
+        0.1
+      ],
+      "facts": [
+        "caesar-breaks-the-bridge-at-geneva"
+      ]
+    },
+    {
+      "text": "Fünf Legionen: drei alte, zwei neue",
+      "kind": "counter",
+      "from": "grenze-legionen +12.09",
+      "to": "grenze-legionen +22.67",
+      "screen": [
+        0.07,
+        0.1
+      ],
+      "facts": [
+        "caesar-brings-five-legions"
+      ]
+    },
+    {
+      "text": "Santonen",
+      "kind": "label",
+      "from": "grenze-warum +5.55",
+      "to": "grenze-warum +15.24",
+      "on": [
+        -355060,
+        -74588
+      ],
+      "without_fact": "label"
+    },
+    {
+      "text": "Römische Provinz",
+      "kind": "label",
+      "from": "grenze-rhone",
+      "to": "grenze-rhone.end",
+      "on": [
+        94834,
+        -274943
+      ],
+      "without_fact": "label"
+    }
+  ],
+  "signs": [
+    {
+      "id": "eile-nach-genf",
+      "sign": "plan",
+      "from": "bruecke-caesar +1.59",
+      "to": "bruecke-caesar +13.47",
+      "words": "Caesar eilt nach Genf",
+      "way": [
+        [
+          698325,
+          -516510
+        ],
+        [
+          577217,
+          -438685
+        ],
+        [
+          494996,
+          -323199
+        ],
+        [
+          379345,
+          -264507
+        ],
+        [
+          286921,
+          -324497
+        ],
+        [
+          192236,
+          -361040
+        ],
+        [
+          103608,
+          -329936
+        ],
+        [
+          66484,
+          -209147
+        ],
+        [
+          115886,
+          -131236
+        ],
+        [
+          164616,
+          -94961
+        ]
+      ],
+      "of": "rome",
+      "beside": "above",
+      "facts": [
+        "caesar-breaks-the-bridge-at-geneva"
+      ],
+      "assume": "Caesar names no road; the coast is the studio's guess."
+    },
+    {
+      "id": "weg-ueber-die-alpen",
+      "sign": "plan",
+      "from": "grenze-legionen +18.13",
+      "to": "grenze-legionen.end",
+      "words": "Der kürzeste Weg",
+      "way": [
+        [
+          405659,
+          -179891
+        ],
+        [
+          265610,
+          -196196
+        ],
+        [
+          203539,
+          -211744
+        ],
+        [
+          132504,
+          -186052
+        ]
+      ],
+      "of": "rome",
+      "beside": "below",
+      "facts": [
+        "caesar-brings-five-legions"
+      ],
+      "assume": "Caesar only says the shortest road; the pass is a guess."
+    },
+    {
+      "id": "hilferuf",
+      "sign": "letter",
+      "from": "grenze-warum +16.66",
+      "to": "grenze-warum.end",
+      "words": "Hilferuf der Häduer",
+      "way": [
+        [
+          3022,
+          2206
+        ],
+        [
+          38283,
+          -77070
+        ],
+        [
+          77327,
+          -137352
+        ]
+      ],
+      "of": "aedui",
+      "facts": [
+        "aedui-call-for-help"
+      ],
+      "assume": "Which way the messengers came is not told."
+    }
+  ],
+  "falls": [],
+  "flashes": [],
+  "arrows": [],
+  "moods": [],
+  "on_screen": [
+    {
+      "from": "bruecke-caesar",
+      "to": "bruecke-bitte",
+      "why": "View 2 of the storyboard: Rome and Geneva in one picture."
+    },
+    {
+      "from": "grenze-legionen",
+      "to": "fluss-saone",
+      "why": "View 5 of the storyboard: the same wide map again, unmoving."
+    }
+  ],
+  "pages": [
+    {
+      "id": "angst-vor-dem-nachbarn",
+      "from": "grenze-warum +1.27",
+      "to": "grenze-warum +15.55",
+      "on": [
+        [
+          45815,
+          -60477
+        ],
+        [
+          -60975,
+          -49315
+        ],
+        [
+          -183757,
+          -74412
+        ],
+        [
+          -284571,
+          -98148
+        ],
+        [
+          -355060,
+          -116588
+        ]
+      ],
+      "km": 62,
+      "groups": [
+        "zug-im-plan"
+      ],
+      "opens": 4,
+      "closes": 1.5,
+      "why": "Caesar's fear: the Helvetii as neighbours of the province, in the land of the Santones. It has not happened.",
+      "facts": [
+        "caesars-reason-to-stop-them"
+      ]
+    }
+  ],
+  "leaves": [
+    {
+      "id": "crassus",
+      "page": "person",
+      "from": "grenze-triumph +4.94",
+      "to": "grenze-triumph +14.22",
+      "who": [
+        "marcus-crassus"
+      ],
+      "words": "Marcus Crassus",
+      "note": "bürgt für Caesars Schulden",
+      "of": "rome",
+      "facts": [
+        "caesar-in-debt-before-spain"
+      ]
+    },
+    {
+      "id": "zwei-gruende",
+      "page": "tellings",
+      "from": "grenze-triumph +14.53",
+      "to": "grenze-triumph.end",
+      "words": "Warum Gallien?",
+      "lines": [
+        {
+          "words": "Weil es dort Triumphe zu holen gibt",
+          "source": "Sueton",
+          "facts": [
+            "suetonius-gaul-for-triumphs"
+          ],
+          "note": "gegen Caesar"
+        },
+        {
+          "words": "In Gallien ist alles ruhig, der Krieg kommt von selbst",
+          "source": "Cassius Dio",
+          "facts": [
+            "dio-gaul-was-quiet"
+          ],
+          "note": "anders als Caesar"
+        }
+      ]
+    }
+  ],
+  "realms": [
+    {
+      "at": "bruecke-caesar",
+      "after": "helvetii-burn-their-towns"
+    }
+  ],
+  "spotlights": [
+    {
+      "on": [
+        "province"
+      ],
+      "from": "grenze-rhone +0.17",
+      "to": "grenze-rhone +4.37",
+      "seconds": 1
+    }
+  ]
+}
