@@ -91,7 +91,11 @@ export class BlockRenderer {
   private sideFinish: Finish | null = null;
   private hour: Hour | null = null;
   private size = [1, 1];
+  private trial = false;
   private readonly noise: T.Texture;
+  /** The marks and tops of all blocks; the second is made when a scene on trial first asks (src/scene/troop-views.ts). */
+  private readonly sheet: { value: T.Texture };
+  private readonly sheets: [T.Texture, T.Texture | null];
 
   constructor(g: BlockGround) {
     this.g = g;
@@ -129,8 +133,11 @@ export class BlockRenderer {
     cube.setAttribute("low", this.fallen);
     this.own = new T.InstancedBufferAttribute(new Float32Array(MAX_BLOCKS * 2), 2);
     cube.setAttribute("carries", this.own);
+    const sheet = markSheet(!!g.map);
+    this.sheets = [sheet, null];
+    this.sheet = { value: sheet };
     const mat = two(new T.MeshToonMaterial({ gradientMap: shade, color: 0xffffff }), (q) => {
-      Object.assign(q.uniforms, { at: { value: sheet }, ew: this.edge, rim: { value: new T.Color(style.pieces["block.commander"].guard_rim) } });
+      Object.assign(q.uniforms, { at: this.sheet, ew: this.edge, rim: { value: new T.Color(style.pieces["block.commander"].guard_rim) } });
       q.vertexShader = q.vertexShader.replace("#include <common>", "#include <common>\nattribute vec4 rect;attribute float low;attribute vec2 carries;varying vec2 tuv,cell,own;varying float top;varying float lit;").replace("#include <begin_vertex>", "#include <begin_vertex>\ntop=step(0.,uv.x);tuv=rect.xy+uv*rect.zw;lit=1.-.68*low;cell=uv;own=carries;");
       q.fragmentShader = q.fragmentShader
         .replace("#include <common>", "#include <common>\nuniform sampler2D at;uniform float ew;uniform vec3 rim;varying vec2 tuv,cell,own;varying float top;varying float lit;")
@@ -139,7 +146,6 @@ export class BlockRenderer {
         .replace("#include <emissivemap_fragment>", "totalEmissiveRadiance+=mk*.16;");
       fades(q);
     }, !!g.map, true);
-    const sheet = markSheet(!!g.map);
     this.blocks = many(this.scene, cube, mat, MAX_BLOCKS, true);
     this.blocks.setColorAt(0, new T.Color());
 
@@ -267,7 +273,7 @@ export class BlockRenderer {
   }
   /** Draws the plan into this.canvas, w × h pixels. `ss`: how many times finer it is drawn before it is made smaller. */
   draw(p: Plan, w: number, h: number, o: { ss?: number; shadow?: number; cities?: CityStand[]; clear?: [number, number, number][]; page?: { plan: Plan; shown: PageShown } | null } = {}): void {
-    const [ss, sub] = fineness(p.troops, o.ss ?? 1.5, h);
+    const [ss, sub] = fineness(p.trial ? "men" : p.troops, o.ss ?? 1.5, h);
     const rt = this.finish.open(w, h, ss);
     this.aim(p.view, w, h);
     const { x, y, mpu } = held(this.g, p.view, w, h);
@@ -300,7 +306,9 @@ export class BlockRenderer {
     this.R.shadowMap.needsUpdate = true;
 
     this.edge.value = this.g.map ? 0 : (style.blocks.edge.width * rt.height) / 1080;
-    this.place(this.troops(p), p.props, p.troops === "blocks" && !this.g.map);
+    this.trial = !!p.trial;
+    this.sheet.value = p.trial ? (this.sheets[1] ??= markSheet(!!this.g.map, true)) : this.sheets[0];
+    this.place(this.troops(p), p.props, (p.troops === "blocks" || !!p.trial) && !this.g.map);
     this.effects.dust(p.dust);
     this.land.trodden(p.trodden);
     this.effects.draw(p.camps, hour, this.light.fires(p.camps.glows, p.t, hour.night));
@@ -325,7 +333,7 @@ export class BlockRenderer {
    */
   side(p: Plan, s: { x: number; y: number; mpp: number; low: number }, w: number, tall: number, h: number, o: { ss?: number } = {}): void {
     const { level: cam } = this;
-    const [ss, sub] = fineness(p.troops, o.ss ?? 1.5, h);
+    const [ss, sub] = fineness(p.trial ? "men" : p.troops, o.ss ?? 1.5, h);
     const finish = (this.sideFinish ??= new Finish(this.noise));
     const rt = finish.open(w, tall, ss);
     const [wide, up] = [w * s.mpp, tall * s.mpp];
@@ -353,7 +361,7 @@ export class BlockRenderer {
 
   /** Who is on a page, alone and seen by the same camera, into a picture of its own. */
   private drawAlone(p: Plan, hour: Hour, w: number, h: number): void {
-    this.place(this.troops(p), p.props, p.troops === "blocks" && !this.g.map);
+    this.place(this.troops(p), p.props, (p.troops === "blocks" || !!p.trial) && !this.g.map);
     this.effects.draw(p.camps, hour, []);
     this.showPortraits(p.portraits);
     const keep = new Set<T.Object3D>([this.blocks, ...(this.pieces?.things ?? []), ...Object.values(this.props), ...[...this.figures.values()].flatMap((f) => f.meshes), ...this.effects.things, ...this.plates.values()]);
@@ -389,7 +397,7 @@ export class BlockRenderer {
       const q = list[i]!;
       seen(this.blocks, i, q);
       this.blocks.setMatrixAt(i, M.compose(P.set(q.x, q.z, -q.y), turn(q), S.set(q.L, q.H, q.W)));
-      this.blocks.setColorAt(i, q.guard ? col.set(style.pieces["block.commander"].guard_rim) : col.set(sideColour(q.side)).multiplyScalar(1.5 * (1 - 0.45 * (q.fallen ?? 0))));
+      this.blocks.setColorAt(i, q.guard ? col.set(style.pieces["block.commander"].guard_rim) : col.set(sideColour(q.side, this.trial)).multiplyScalar(1.5 * (1 - 0.45 * (q.fallen ?? 0))));
       this.marks.array.set(markAt(q.side, q.mark, q.part), i * 4);
       this.fallen.array[i] = q.fallen ?? 0;
       this.own.array.set([q.front ?? 1, q.guard ? 1 : 0], i * 2);

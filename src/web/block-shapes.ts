@@ -153,10 +153,12 @@ const SMALL: Partial<Record<MarkSign, (typeof MARKS)[number]>> = { x: "x small",
 // "trodden" is no side: the pale ground under an army on the campaign map, drawn as low plates.
 const COLOURS: Record<string, SideColours> = { ...SIDE_COLOURS, trodden: style.campaign.trodden };
 const SIDES = Object.keys(COLOURS);
-export const sideColour = (side: string) => COLOURS[side]!.side;
+/** On trial (src/scene/troop-views.ts) the ground under an army is dark earth, without a rim. */
+const colourOf = (side: string, trial: boolean): SideColours => (trial && side === "trodden" ? style.views.ground : COLOURS[side]!);
+export const sideColour = (side: string, trial = false) => colourOf(side, trial).side;
 
 /** `rimmed`: with a light rim round every top, for the campaign map, where a small green block has to show on green land. */
-export function markSheet(rimmed: boolean): T.CanvasTexture {
+export function markSheet(rimmed: boolean, trial = false): T.CanvasTexture {
   const S = 256;
   const c = document.createElement("canvas");
   [c.width, c.height] = [S * MARKS.length, S * SIDES.length];
@@ -170,7 +172,7 @@ export function markSheet(rimmed: boolean): T.CanvasTexture {
       x.clip();
       x.translate(i * S, j * S);
       x.scale(S / 800, S / 800);
-      const o = COLOURS[sd]!;
+      const o = colourOf(sd, trial);
       x.fillStyle = o.top;
       x.fillRect(0, 0, 800, 800);
       for (let k = 0; k < 200; k++) {
