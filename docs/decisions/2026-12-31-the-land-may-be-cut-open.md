@@ -1,6 +1,6 @@
 # 31 December 2026: the land of a battle may be cut open, and Ilipa gets a sundial
 
-The owner saw three trials for the map of a battle ([findings](../lab/battle-map.md), issue [#923](https://github.com/ChrisKre/hannibal-studio/issues/923)) and chose on the cards: "Build it" for the cut, "Build it" for the sundial, "Explore further" for the trumpet.
+The owner saw three trials for the map of a battle ([findings](../lab/battle-map.md), issue [#923](https://github.com/ChrisKre/hannibal-studio/issues/923)) and chose on the cards: "Build it" for the cut, "Build it" for the sundial, "Explore further" for the trumpet. After a second trial with sound he kept that one for Caesar episode 10 (#953).
 
 | Decision | Why |
 |---|---|
