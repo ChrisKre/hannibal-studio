@@ -29,6 +29,10 @@ The banner of the commander is large on the far view, smaller close up, and stan
 | `named-5km-before.jpg`, `named-5km.jpg` | The same at 5 km |
 | `plan-24km.jpg` | At twice his size beside the two fronts, with Hanno's planned way (#976) |
 | `hanno-arrives-5km.jpg` | Hanno behind the Volcae, with his name |
+| `river-hand-over.mp4` | The way down to 5 km and the second in which the fight takes over from the fronts, 10 seconds |
+| `river-men-to-blocks.mp4` | The way up after the fight: men turn back into blocks, 10 seconds |
+| `river-03-…` to `river-11-….jpg` | Stills of the river scene, numbered by its steps |
+| `island-16km.jpg` | Hanno's crossing seen from nearer, for comparison with `river-04-island-50km.jpg` |
 | `standoff-50km-blocks.jpg`, `bank-15km.jpg`, `slope-15km.jpg` | First pass: at 50 km, at the river's edge, on the steepest ground near there |
 | `far-400km-today.jpg`, `far-400km-trial.jpg` | The ground round the army on the far view, today and on trial |
 | `turning-before.jpg`, `turning-after.jpg` | The finished scene `rhone-am-fluss` at 291 s, before and after the repair: its three units at the bank stand up to three degrees otherwise |
@@ -60,12 +64,40 @@ He stands there small from the beginning. A key `{ "at": …, "show": "large", "
 - Stepping together covers up to 2 km of land in six seconds. In the picture the units hardly move, for the land grows under them.
 - Beyond 26 km the blocks keep their size on the ground and grow smaller in the picture; otherwise the units would run into each other.
 - At 24 km men are small dots, and a unit shows only its side and its shape. Blocks also show its kind and how many thousands it stands for.
+- On the way down the fronts must close up as fast as the camera sinks. In 5.6 seconds that is up to 54 units a second over the land, in 9.5 seconds it stays under the 32 the pace check allows.
 - The chain keeps to the track, so it goes through no wood. It turns into no men: at 5 km it is out of the picture.
-- In the fight the scene's own units (`battles`) still take over from the fronts. That change is not built.
+
+## The river scene: from the fronts to the fight and back
+
+`river.ts` puts the armies into the eleven-step scene of [#975](https://github.com/ChrisKre/hannibal-studio/issues/975). Camera, light, words and land are that scene's; only the way down and the way up take longer. **Every place, number and way is a guess of the studio.** The order of events is that of Livy 21.27-28 and Polybius 3.42-43.
+
+**The hand-over.** A unit of the battle names the `group` that stood in the front and has as many figures. The existing hand-over of the battles then lets every man start where he stood. On trial the same happens the other way round when the battle ends (`until`): every man of the group starts where his fighter stood. The fallen fade in the last 1.5 seconds.
+
+| In the fight | Was before | Figures, files | Is afterwards |
+|---|---|---|---|
+| `g1`, `g2`, `g3` | `v-front-nord`, `-mitte`, `-sued`, 8 blocks each | 21, 7 | fled |
+| `gr` | `v-reiter`, 4 blocks | 9, 3 | fled |
+| `t1`, `t2`, `t3` | `v-lager-1` to `-3`, 1 block each | 4, 2 | fled |
+| `h1`, `h2`, `h3` | `hanno-1` to `-3`, 3 blocks each | 10, 5 | the same groups, behind the landed ones |
+| `v1`, `v2`, `v3` | step out of the boats | 25, 5 | `vorn-1` to `-3`, 9 blocks each |
+
+**Hannibal's 46 blocks.** At first: three units of 6 foot, behind each one row of 3 (Hanno's), 10 foot still on the march, Hannibal's own block, twice 4 horse. In the end on the far bank: 27 foot who landed, Hanno's 9, 8 horse and Hannibal; one block stays with the elephants and is not drawn.
+
+**Words of the scene file, all on trial only:**
+
+- `lines`: `groups` may hold lists, whose groups stand behind each other as rows of one unit. `from`: the units come into the line then. `until`: they leave it then and go by their own keys, for all or by group.
+- a battle's `march` with `crowd: true`: men run without order, each for himself, and press forward where they stand. It needs a battle with a `version`.
+- a group's `swims: true`: its blocks lie low in the water, each with a ring.
+- a leader's `stays`: from then on he stands where he stood, while his unit goes.
+- `troops` with `look: "blocks"` and `seconds`: men turn back into blocks, which rise round them.
+- `size` also counts for elephants and rafts.
+
+**What is weak.** At 50 km Hanno's three units and their rafts can be told apart, but the swimmers cannot: the river is six units wide there. At 16 km the crossing can be followed (`island-16km.jpg`), yet a swimming block is still a block. Swimmers need real men at about 3 km, or a small picture of their own. Between his way up to the island and the fifth night Hanno fades out and in; both times he is far from the camera's middle.
 
 ## Make it again
 
 `node scratch/four-views/make.ts` writes the test scenes `content/scenes/trial-*.json` and their script. **Never commit them, and delete them afterwards.** It needs the scene of [#975](https://github.com/ChrisKre/hannibal-studio/issues/975), `content/sketches/rhone-probestueck.json`; give another path as its argument while that file is not on `main`. Then, with both stages built:
 
+- `node scratch/four-views/river.ts [SKETCH]` writes `content/scenes/trial-river.json`; it needs the script and the voice's times of #975 (`content/scripts/rhone-probestueck.json`, `content/voice/rhone-probestueck.json`).
 - `npm run scene -- stills trial-blocks 1` for a picture; `make.ts` holds the names of the scenes.
 - `npm run studio -- clip trial-dive 1 1.5 --fps 30 --size 1280x720` for a piece of the dive; one call stops after five minutes, so draw it in pieces and join them.

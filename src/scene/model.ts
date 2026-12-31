@@ -25,7 +25,7 @@ import { CAMPAIGN, CITY_IDS, type Side, SIDES, TROOP_LOOK } from "./settings.ts"
 import { checkSigns, type Sign, type SignNow, signsAt } from "../kits/signs/index.ts";
 import type { Then } from "./block-map.ts";
 import { arrange, type Chain, checkLines, type InCamp, type TroopLine } from "./troop-lines.ts";
-import { checkViews, onTrial } from "./troop-views.ts";
+import { changing, checkViews, onTrial } from "./troop-views.ts";
 
 export type { Intent } from "./intents.ts";
 
@@ -155,6 +155,8 @@ export interface Group extends Lockable {
   chain?: Chain;
   blocks?: number;
   ranks?: number;
+  /** On trial: it crosses water swimming, its blocks low in it. */
+  swims?: true;
   /** Hand keys. A group its intents move needs none: keys here override the compiled motion only where they are set. */
   keys: GroupKey[];
 }
@@ -631,7 +633,7 @@ export function resolve(given: SceneFile, script: Script, route: RouteFile | nul
   checkMen(file.groups, beats, (p) => place(route, p, named));
   checkHosts(file.groups, beats, onTrial(file));
   checkViews(file, beats);
-  checkLines(file);
+  checkLines(file, beats);
   checkBanks(file, beats);
   checkSigns(scene);
   checkPages(file.pages, (w) => timeOf(w, beats), { groups: file.groups, fighting: [...file.falls.map((x) => x.group), ...file.fights.flatMap((x) => [x.a, x.b]), ...file.battles.flatMap((b) => b.units.map((u) => u.group)), ...(file.halts ?? []).flatMap((x) => x.groups)] });
@@ -906,7 +908,7 @@ export function momentOf(s: Scene, t: number): Moment {
     });
   }
 
-  arrange(s, marks, view.mpu);
+  arrange(s, marks, view.mpu, t);
   fightMarks(s, t, marks);
   const effects: Moment["effects"] = Object.fromEntries(KITS.map((k) => [k.list, []]));
   for (const { list, i, x, told, kit } of kitEntries(s)) {
@@ -955,7 +957,7 @@ export function momentOf(s: Scene, t: number): Moment {
     return [id, look];
   }));
 
-  return { t, beat, view, light, route, moods, marks, effects, snow, texts, signs: signsAt(s, t), realms, grows, spot, cities, troops: f.troops.filter((k) => at(k.at) <= t).at(-1)?.look ?? TROOP_LOOK };
+  return { t, beat, view, light, route, moods, marks, effects, snow, texts, signs: signsAt(s, t), realms, grows, spot, cities, troops: changing(s, t) !== null ? "men" : f.troops.filter((k) => at(k.at) <= t).at(-1)?.look ?? TROOP_LOOK };
 }
 
 /** The fraction of the route nearest a point (to the nearest vertex: enough to tell the lower side). */

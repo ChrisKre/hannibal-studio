@@ -4,11 +4,12 @@
  * quieter ground under the armies of the campaign map. Nothing of it is decided. Without the word every scene is drawn as before.
  * Numbers: `views` in data/block-style.json.
  */
+import tempo from "../../data/battle-tempo.json" with { type: "json" };
 import style from "../../data/block-style.json" with { type: "json" };
 import { bannerFoot, COMMANDERS, type LeaderStand } from "../kits/banner/index.ts";
-import type { Footing } from "./block-ground.ts";
+import { CLOSE, type Footing } from "./block-ground.ts";
 import { shownAt } from "./host.ts";
-import { type BeatTime, type Group, type Mark, place, type Scene, type SceneFile, timeOf } from "./model.ts";
+import { type BeatTime, type Group, type Mark, momentOf, place, type Scene, type SceneFile, timeOf } from "./model.ts";
 import { type Piece, PIECES } from "./pieces.ts";
 
 export const VIEWS = style.views;
@@ -19,21 +20,22 @@ const smooth = (v: number) => clamp(v) ** 2 * (3 - 2 * clamp(v));
 const mix = (a: number, b: number, u: number) => a + (b - a) * u;
 
 /**
- * The size of units on close ground, in place of `sizeAt`: the same on the screen from the battle out to `hold_km`. Wider than
- * that they keep their metres, or neighbours would grow into one another.
+ * The size of units on close ground, in place of `sizeAt`: the same on the screen out to `hold_km`. Wider than that they keep their
+ * metres, or neighbours would grow into one another. Near the ground they are never smaller than a fight draws them, which keeps
+ * its metres too: so nobody swells or shrinks when a fight takes them over.
  */
 export function unitSize(mpu: number): number {
   const hold = (VIEWS.hold_km * 1000) / 1280;
-  return VIEWS.size * Math.min(1, hold / mpu);
+  return Math.max(VIEWS.size * Math.min(1, hold / mpu), mpu < hold ? tempo.unit_m / (CLOSE.unit * mpu) : 0);
 }
 
-/** How far the change from blocks to men is at a second: 0 blocks, 1 men; null while nothing changes. */
+/** How far the change from blocks to men is at a second: 0 blocks, 1 men; null while nothing changes. On the way back the blocks rise again round their men. */
 export function changing(s: Scene, t: number): number | null {
   if (!onTrial(s.file)) return null;
   const k = s.file.troops.findLast((q) => timeOf(q.at, s.beats) <= t);
-  if (!k?.seconds || k.look !== "men") return null;
+  if (!k?.seconds) return null;
   const u = (t - timeOf(k.at, s.beats)) / k.seconds;
-  return u < 1 ? u : null;
+  return u >= 1 ? null : k.look === "men" ? u : 1 - u;
 }
 
 /** How many blocks a unit has: one for 1,000 men where it says its number, else the unit of its kind. */
@@ -85,17 +87,20 @@ export function checkViews(file: SceneFile, beats: BeatTime[]): void {
     if (k.seconds === undefined) continue;
     timeOf(k.at, beats);
     if (!onTrial(file)) throw new Error(`troops "${k.at}": a change over "seconds" is on trial only ("views": "trial")`);
-    if (!(k.seconds > 0) || k.look !== "men") throw new Error(`troops "${k.at}": "seconds" is above 0 and leads to men`);
+    if (!(k.seconds > 0) || k.look === "mass") throw new Error(`troops "${k.at}": "seconds" is above 0 and leads to men or back to blocks`);
   }
-  for (const g of file.groups) if (g.leader?.place && !onTrial(file)) throw new Error(`group ${g.id}: a leader's "place" is on trial only ("views": "trial")`);
+  for (const g of file.groups) {
+    if ((g.leader?.place || g.leader?.stays !== undefined) && !onTrial(file)) throw new Error(`group ${g.id}: a leader's "place" and "stays" are on trial only ("views": "trial")`);
+    if (g.leader?.stays !== undefined) timeOf(g.leader.stays, beats);
+  }
 }
 
 /**
- * The commander's banner on close ground: planted where the scene says (`place`), as long as his men stand, or behind the unit
+ * The commander's banner on close ground (`alone`: his men have gone, `stayed`): planted where the scene says (`place`), as long as his men stand, or behind the unit
  * it leads. He is small until a key says "large": then he grows to the size of `banner_large`. `deep`: how deep that unit is, in metres; `h`: where it looks.
  */
-export function bannerClose(s: Scene, g: Group, n: Mark, h: number, deep: number, wide: number, t: number, on: Footing): LeaderStand | null {
-  if (!g.leader) return null;
+export function bannerClose(s: Scene, g: Group, n: Mark, h: number, deep: number, wide: number, t: number, on: Footing, alone = false): LeaderStand | null {
+  if (!g.leader || (!alone && g.leader.stays !== undefined && t > timeOf(g.leader.stays, s.beats) + 1e-6)) return null;
   const { up, large } = shownAt(g.leader, s.beats, t, 0);
   const alpha = up * n.alpha;
   if (alpha < 0.02) return null;
@@ -108,4 +113,14 @@ export function bannerClose(s: Scene, g: Group, n: Mark, h: number, deep: number
   const back = 0.5 * deep + clear * room;
   const [x, y] = g.leader.place ? place(s.route, g.leader.place, s.named) : [n.x - Math.cos(h) * back, n.y + Math.sin(h) * back];
   return { of: `${n.group}/${n.index}`, person: g.leader.person, name: COMMANDERS[g.leader.person]!.name, number: "", x, y, z: bannerFoot(on, x, y, side), side, alpha, large, go: 0 };
+}
+
+/** The marks of the leaders who stay behind while their men go: as they stood at that second. */
+export function stayed(s: Scene, t: number): Mark[] {
+  return s.file.groups.flatMap((g) => {
+    if (g.leader?.stays === undefined) return [];
+    const from = timeOf(g.leader.stays, s.beats);
+    if (t <= from + 1e-6) return [];
+    return momentOf(s, from).marks.filter((n) => n.group === g.id);
+  });
 }

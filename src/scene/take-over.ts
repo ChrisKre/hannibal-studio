@@ -20,6 +20,8 @@ interface Lag {
   size: number;
   /** Metres it has gone on its way over, one a step of `PACES`. */
   gone?: number[];
+  /** Metres it had gone when it left a battle, and what its unit reckons for it then: its feet go on where they were. */
+  feet?: { had: number; now: number };
 }
 const PACES = 0.1;
 export interface TakeOver {
@@ -58,8 +60,8 @@ function partners(now: readonly Block[], was: readonly Block[]): number[] {
   return to;
 }
 
-/** From the blocks of the last picture before a battle and those of its first one. */
-export function takeOver(from: number, before: readonly Block[], first: readonly Block[]): TakeOver {
+/** From the blocks of the last picture before a battle and those of its first one; `after` a battle the other way round, from its last blocks to those of the units that stay. */
+export function takeOver(from: number, before: readonly Block[], first: readonly Block[], after = false): TakeOver {
   const units = (l: readonly Block[]) => {
     const out = new Map<string, Block[]>();
     for (const b of l) if (b.act && b.L > 0 && !b.fallen) (out.get(b.of) ?? out.set(b.of, []).get(b.of)!).push(b);
@@ -75,7 +77,7 @@ export function takeOver(from: number, before: readonly Block[], first: readonly
       const [b, o] = [now[i]!, old[j]!];
       // Single men stand where their block says they do, which on steps of a slope is not quite the block's own place.
       const at = b.act!.then?.(0) ?? b;
-      const lag = { id: o.act!.id, x: o.x - at.x, y: o.y - at.y, h: wrap(o.h - at.h), size: o.L / b.L };
+      const lag = { id: o.act!.id, x: o.x - at.x, y: o.y - at.y, h: wrap(o.h - at.h), size: o.L / b.L, ...(after ? { feet: { had: o.act!.walked, now: b.act!.walked } } : {}) };
       most = Math.max(most, Math.hypot(lag.x, lag.y) / b.L);
       lags.set(keyOf(b), lag);
     });
@@ -108,6 +110,7 @@ export function onTheirWay(take: TakeOver, l: readonly Block[], t: number, on: F
       }
     }
     const walkedAt = (at: number, walked: number) => {
+      if (lag.feet) return lag.feet.had + walked - lag.feet.now + Math.hypot(lag.x, lag.y) * (1 - left(at));
       if (!then) return walked;
       const [i, end] = [Math.max(0, (at - take.from) / PACES), then(t - take.from - steps * PACES).walked ?? 0];
       if (i >= steps) return walked - end + lag.gone![steps]!;

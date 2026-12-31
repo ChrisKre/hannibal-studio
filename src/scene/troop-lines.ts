@@ -9,16 +9,23 @@ import { courseOf } from "../kits/rampart/index.ts";
 import { type Site, type Camps, ease } from "../kits/kit.ts";
 import { wagon } from "../kits/trek/index.ts";
 import { CLOSE } from "./block-ground.ts";
-import { type Group, type Mark, type Pair, place, type Pos, type Scene, type SceneFile } from "./model.ts";
+import { type BeatTime, type Group, groupAt, type Mark, type Pair, place, type Pos, type Scene, type SceneFile, timeOf } from "./model.ts";
 import { pieceOf } from "./pieces.ts";
 import { onTrial, unitOnTrial, unitSize, VIEWS } from "./troop-views.ts";
 
-/** One closed front: its units from left to right as they look towards `faces`, their front ranks along `front`. */
+/**
+ * One closed front: its units from left to right as they look towards `faces`, their front ranks along `front`. Several groups in
+ * a list of their own stand behind each other, the first one in front, as rows of one unit.
+ */
 export interface TroopLine {
-  groups: string[];
+  groups: (string | string[])[];
   front: Pos[];
   middle: Pos;
   faces: Pos;
+  /** From then on they stand in it; until then they go by their own keys, and the first seconds bring them in. Always, unless said. */
+  from?: string;
+  /** From then on its units leave it and go where their own keys lead; the first seconds take them over to these. By group where they leave one by one. */
+  until?: string | Record<string, string>;
   facts?: string[];
   assume?: string;
 }
@@ -33,6 +40,9 @@ export interface Chain {
   wagon_after: number;
 }
 
+const rows = (l: string | string[]) => (typeof l === "string" ? [l] : l);
+/** When a group leaves its line. */
+const leaves = (l: TroopLine, id: string) => (typeof l.until === "object" ? l.until[id] : l.until);
 const dot = (a: Pair, b: Pair) => a[0] * b[0] + a[1] * b[1];
 /** How large a layout unit of the troops' own pieces is, in metres. */
 const own = (mpu: number) => CLOSE.unit * mpu * unitSize(mpu);
@@ -43,12 +53,20 @@ function sizeOfUnit(g: Group): { deep: number; wide: number } {
     wide: (p.files - 1) * p.gap[1]! + Math.max(p.block[1]!, 0.8 * p.block[0]!) };
 }
 
+/** The free ground between two ranks of blocks. */
+function rankGap(g: Group): number {
+  const p = unitOnTrial(pieceOf(g.element!, g.side!), "blocks", g);
+  return p.gap[0]! - p.block[0]!;
+}
+
 /** Puts the marks of lines and camps where they stand in a picture so wide. */
-export function arrange(s: Scene, marks: Mark[], mpu: number): void {
+export function arrange(s: Scene, marks: Mark[], mpu: number, t: number): void {
   if (!onTrial(s.file)) return;
   const at = (p: Pos) => place(s.route, p, s.named);
   const u = own(mpu);
   for (const line of s.file.lines ?? []) {
+    const come = line.from === undefined ? 1 : ease((t - timeOf(line.from, s.beats)) / VIEWS.line.leaves);
+    if (!come) continue;
     const course = courseOf(line.front.map(at));
     const point = (m: number): Pair => {
       const i = Math.max(0, Math.min(course.at.length - 1.001, m / course.step));
@@ -58,7 +76,12 @@ export function arrange(s: Scene, marks: Mark[], mpu: number): void {
     };
     const middle = at(line.middle);
     const near = course.at.reduce((k, p, i) => (Math.hypot(p[0] - middle[0], p[1] - middle[1]) < Math.hypot(course.at[k]![0] - middle[0], course.at[k]![1] - middle[1]) ? i : k), 0) * course.step;
-    const units = line.groups.map((id) => s.file.groups.find((g) => g.id === id)!).map((g) => ({ g, ...sizeOfUnit(g) }));
+    const units = line.groups.map((l) => {
+      const all = rows(l).map((id) => s.file.groups.find((g) => g.id === id)!).map((g) => ({ g, ...sizeOfUnit(g), from: 0 }));
+      let deep = 0;
+      for (const q of all) (q.from = deep), (deep += q.deep + rankGap(q.g));
+      return { rows: all, deep: deep - rankGap(all.at(-1)!.g), wide: Math.max(...all.map((q) => q.wide)) };
+    });
     const total = units.reduce((a, q) => a + q.wide, 0) + VIEWS.line.gap * (units.length - 1);
     const to = at(line.faces);
     const [first, last] = [course.at[0]!, course.at.at(-1)!];
@@ -92,10 +115,22 @@ export function arrange(s: Scene, marks: Mark[], mpu: number): void {
       }
       out += k.c - c0;
     }
-    for (const { q, mid, n } of stand) {
+    for (const { q: { rows: all }, mid, n } of stand) for (const q of all) {
       // Its front rank a little back from the course, which may be the water's edge.
-      const back = (q.deep / 2 + VIEWS.line.back) * u;
-      for (const m of marks) if (m.group === q.g.id) [m.x, m.y, m.facing] = [mid[0] - n[0] * back, mid[1] - n[1] * back, (Math.atan2(n[0], n[1]) * 180) / Math.PI];
+      const back = (q.from + q.deep / 2 + VIEWS.line.back) * u;
+      const stood: Pair = [mid[0] - n[0] * back, mid[1] - n[1] * back];
+      const until = leaves(line, q.g.id);
+      const left = until === undefined ? 1 : 1 - ease((t - timeOf(until, s.beats)) / VIEWS.line.leaves);
+      if (!left) continue;
+      for (const m of marks) if (m.group === q.g.id) {
+        // Who has left goes by his keys, and brings what he still stood beside them.
+        const key = left < 1 ? groupAt(s, q.g, timeOf(until!, s.beats))[0]! : m;
+        const share = left * come;
+        [m.x, m.y] = [m.x + (stood[0] - key.x) * share, m.y + (stood[1] - key.y) * share];
+        const looks = (Math.atan2(n[0], n[1]) * 180) / Math.PI;
+        // Who comes in turns the short way round.
+        if (left === 1) m.facing = come === 1 ? looks : m.facing + ((((looks - m.facing) % 360) + 540) % 360 - 180) * come;
+      }
     }
   }
   for (const m of marks) {
@@ -110,7 +145,7 @@ export function arrange(s: Scene, marks: Mark[], mpu: number): void {
   }
 }
 /** Whether a group stands where its line or its camp puts it: then it looks where the scene says, however it steps. */
-export const arranged = (file: SceneFile, id: string): boolean => onTrial(file) && (!!file.groups.find((g) => g.id === id)?.inside || !!file.lines?.some((l) => l.groups.includes(id)));
+export const arranged = (s: Scene, id: string, t: number): boolean => onTrial(s.file) && (!!s.file.groups.find((g) => g.id === id)?.inside || !!s.file.lines?.some((l) => l.groups.flat().includes(id) && (l.from === undefined || t >= timeOf(l.from, s.beats)) && (leaves(l, id) === undefined || t <= timeOf(leaves(l, id)!, s.beats))));
 
 /** One link of the chain: a block of a thousand men or a wagon. */
 export interface Link {
@@ -168,22 +203,24 @@ export const cart = (out: Camps, w: Link, id: number, go: number, mpu: number, s
   wagon(out, { x: w.x - 0.18 * VIEWS.chain.wagon * own(mpu) * Math.cos(w.h), y: w.y + 0.18 * VIEWS.chain.wagon * own(mpu) * Math.sin(w.h), h: w.h, id: id + w.i, shown: w.shown, go, team: 1 }, { ...site, man: (VIEWS.chain.wagon * own(mpu)) / 5.2 });
 
 /** Refuses what is not understood. */
-export function checkLines(file: SceneFile): void {
+export function checkLines(file: SceneFile, beats: BeatTime[]): void {
   const trial = onTrial(file);
   const group = (id: string) => file.groups.find((g) => g.id === id);
   if (file.lines && !trial) throw new Error('lines: on trial only ("views": "trial")');
-  const seen = new Set<string>();
+  const seen = new Map<string, number>();
   for (const l of file.lines ?? []) {
     if (!l.facts?.length && !l.assume?.trim()) throw new Error("lines: a line names its facts, or says in \"assume\" that it is a guess");
     if (!(l.front?.length > 1)) throw new Error("lines: a front goes through at least two places");
-    for (const id of l.groups) {
+    for (const id of l.groups.flat()) {
+      const [from, until] = [l.from === undefined ? 0 : timeOf(l.from, beats), leaves(l, id) === undefined ? Infinity : timeOf(leaves(l, id)!, beats)];
+      if (until <= from) throw new Error(`lines: "${id}" leaves its line before it stands in it`);
       if (!/^counter\.(foot|horse)$/.test(group(id)?.element ?? "") || group(id)!.count !== 1) throw new Error(`lines: "${id}" is no group of one unit of foot or horse`);
-      if (seen.has(id)) throw new Error(`lines: "${id}" stands in two lines`);
-      seen.add(id);
+      if (from < (seen.get(id) ?? -1)) throw new Error(`lines: "${id}" stands in two lines at once`);
+      seen.set(id, until);
     }
   }
   for (const g of file.groups) {
-    if (!trial && (g.inside || g.chain || g.blocks !== undefined || g.ranks !== undefined)) throw new Error(`group ${g.id}: "inside", "chain", "blocks" and "ranks" are on trial only ("views": "trial")`);
+    if (!trial && (g.inside || g.chain || g.blocks !== undefined || g.ranks !== undefined || g.swims)) throw new Error(`group ${g.id}: "inside", "chain", "blocks", "ranks" and "swims" are on trial only ("views": "trial")`);
     if (g.inside && group(g.inside.camp)?.element !== "camp") throw new Error(`group ${g.id}: "${g.inside.camp}" is no camp`);
     if (g.blocks !== undefined && (g.men || !(Number.isInteger(g.blocks) && g.blocks > 0))) throw new Error(`group ${g.id}: "blocks" is a whole number, for a unit without "men"`);
     if (g.chain && (g.element !== "counter.column" || !file.land?.tracks?.[g.chain.track] || !(g.chain.wagon_after > 0) || !g.men?.length)) throw new Error(`group ${g.id}: a chain is a counter.column with "men", on a track of the scene's "land"`);

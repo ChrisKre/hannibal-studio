@@ -32,6 +32,8 @@ export interface Leader {
   keys?: LeaderKey[];
   /** On trial (troop-views.ts): where his banner is planted on close ground; without it, behind his unit. */
   place?: Pos;
+  /** On trial: from then on he stands where he stood, while his unit goes, over the river or into a fight. */
+  stays?: string;
   /** False: his men's number does not stand under his name. */
   number?: boolean;
 }
