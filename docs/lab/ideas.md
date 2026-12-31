@@ -55,6 +55,7 @@
 | 43 | [How far a trumpet carries](battle-map.md#how-far-a-trumpet-carries) | Maps, sound | M | Medium | **Picked** 31 Dec 2026 for Caesar episode 10, issue [#953](https://github.com/ChrisKre/hannibal-studio/issues/953); waits for the script |
 | 44 | [Let the picture speak first](gaps.md#let-the-picture-speak-first) | Storytelling, sound | S | Low | Tested 31 Dec 2026 on the Rhône film; waits for the owner |
 | 45 | [One real thing in every episode](gaps.md#one-real-thing-in-every-episode) | Storytelling | S per object | Medium | Tested 31 Dec 2026 with a coin; waits for the owner |
+| 46 | [A rough cut of the whole episode first](whole-episode.md) | Tools, storytelling | S to M | Low | Tested 31 Dec 2026 on Hannibal episode 4; waits for the owner |
 
 ## Tested
 
