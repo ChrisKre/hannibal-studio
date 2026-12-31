@@ -10,6 +10,7 @@
 
 import style from "../../data/block-style.json" with { type: "json" };
 import { elementOf } from "./elements.ts";
+import { checkLand, type LandFile } from "./country.ts";
 import { groupKit, type KitLists, KITS } from "../kits/index.ts";
 import { ease, type Kit, type Told } from "../kits/kit.ts";
 import { checkCuts } from "../kits/cuts/index.ts";
@@ -339,6 +340,8 @@ export interface SceneFile extends Lockable, KitLists {
   /** The rivers armies stand by: which bank each belongs on is said by its group (`banks`). */
   rivers?: SceneRiver[];
   falls?: Fall[];
+  /** The land of a closer campaign view, a trial (#976, src/scene/country.ts); without it the land is drawn as ever. */
+  land?: LandFile;
   snow?: { above_m: number; soft_m: number; around: Pos; radius_km: number; keys: SnowKey[]; facts: string[]; why: string };
   texts: Text[];
   /** The style of its signs, by its name under `signs.styles` in data/block-style.json; without it, the one in use there. */
@@ -505,7 +508,7 @@ const lerp = (a: number, b: number, u: number) => a + (b - a) * u;
 /** The scene with its times worked out and its route loaded: still plain data. */
 export interface Scene {
   /** The file with its optional lists filled in, so that drawing never asks whether they exist. */
-  file: Required<Omit<SceneFile, "route" | "status" | "snow" | "locked">> & Pick<SceneFile, "route" | "status" | "snow" | "locked">;
+  file: Required<Omit<SceneFile, "route" | "status" | "snow" | "land" | "locked">> & Pick<SceneFile, "route" | "status" | "snow" | "land" | "locked">;
   route: RouteFile | null;
   /** Named places in stage metres: the stage's marks and places, and the scene's own over them. */
   named: Record<string, Pair>;
@@ -524,6 +527,7 @@ export function resolve(given: SceneFile, script: Script, route: RouteFile | nul
   const named = { ...stage, ...Object.fromEntries(Object.entries(file.places).map(([k, v]) => [k, v.at])) };
   const beats = beatTimes(script, file.timing, seconds);
   const scene: Scene = { file, route, named, beats, seconds: round(beats[beats.length - 1]!.end + file.timing.tail) };
+  if (file.land) checkLand(file.land);
   // Every time must be readable, and the changes of each list must come in order.
   const ordered = (what: string, list: { at: string }[]) => {
     let last = -Infinity;

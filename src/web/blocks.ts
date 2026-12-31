@@ -13,6 +13,7 @@ import * as T from "three";
 import style from "../../data/block-style.json" with { type: "json" };
 import { type BlockGround, type Footing, footing, held, TILT } from "../scene/block-ground.ts";
 import type { Block, Plan, Portrait, Prop } from "../scene/blocks.ts";
+import type { Country } from "../scene/country.ts";
 import { Banners } from "../kits/banner/draw.ts";
 import { raisedOn } from "../kits/rampart/ground.ts";
 import type { CityStand, Realms } from "../scene/block-map.ts";
@@ -172,6 +173,14 @@ export class BlockRenderer {
   plant(clear: readonly (readonly [number, number])[]): void {
     this.woods.plant(clear);
   }
+  /** The land of a closer campaign view as a scene asks for it, or null: the land as ever. */
+  country(c: Country | null): void {
+    const key = c?.key ?? "";
+    if (key === this.landShown) return;
+    this.landShown = key;
+    this.woods.country(c, this.land.country(c));
+  }
+  private landShown = "";
   /** The realms the ground is coloured by, and how strongly. */
   realms(r: Realms | null, alpha = 1): void {
     this.land.realms(r, alpha);
@@ -272,6 +281,8 @@ export class BlockRenderer {
     const [wide, tall] = [cam.right - cam.left, cam.top - cam.bottom];
     const y0 = this.land.floor(x, y);
 
+    const towards = this.land.countryNow(p.country, mpu);
+    this.light.towards = this.g.map ? 0 : towards;
     const hour = (this.hour = this.light.set(p.light, p.air));
     const { dir } = hour;
     this.land.look(p.t, mpu, p.air.rain, hour.night);
@@ -288,7 +299,7 @@ export class BlockRenderer {
     }
     this.land.show(box, mpu);
     if (this.g.map) this.woods.showMap(p, o.cities ?? [], o.clear ?? [], box, wide);
-    else this.woods.show(box, mpu);
+    else this.woods.show(box, mpu, p.country ? [...p.country.camps.map((c) => [c.x, c.y, 1.12 * c.r] as const), ...p.country.villages.map((c) => [c.x, c.y, 0.95 * c.r] as const)] : []);
     this.cities?.draw(o.cities ?? [], dir, p.light.night, box);
 
     this.light.shadows(dir, [x, y, y0], wide, reach, o.shadow ?? SHADOW, !!this.g.map);

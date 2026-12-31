@@ -8,6 +8,7 @@ import style from "../../data/block-style.json" with { type: "json" };
 import tempo from "../../data/battle-tempo.json" with { type: "json" };
 import { leaning, stride, weighty } from "./block-moves.ts";
 import { battleBlocks, inBattle, LENGTH, siegeOf, wallOf, battlePlaces } from "./battle.ts";
+import { type CountryNow, countryOf, standCamp, standVillages } from "./country.ts";
 import { type Dust, dustAt, type Trodden, trodden } from "./dust.ts";
 import { gather } from "../kits/banner/gather.ts";
 import { bannerFoot, COMMANDERS, type LeaderStand, leaderWide, swingOf } from "../kits/banner/index.ts";
@@ -164,6 +165,8 @@ export interface Plan {
   /** What fights leave in the air and on the ground, where a scene draws its troops as a mass or as men; on a campaign map the trail behind an army. */
   dust: Dust[];
   trodden: Trodden | null;
+  /** The land of a closer campaign view, where the scene asks for it (src/scene/country.ts). */
+  country?: CountryNow;
 }
 
 /** A ship's sail in lengths of the ship: how far before its middle, how high, how far it leans back (radians). */
@@ -732,6 +735,9 @@ export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: M
   const armies: Plan["armies"] = [];
   const flat: Flat = { wakes: [], rings: [], ropes: [], dashes: [] };
   const camps: Camps = { parts: [], soil: [], flames: [], smoke: [], glows: [] };
+  const country = on.map ? null : countryOf(scene, (p) => place(scene.route, p, scene.named));
+  const land: CountryNow = { camps: [], villages: [] };
+  const night = Math.min(1, Math.max(0, ...m.moods.filter((q) => q.mood === "night").map((q) => q.strength)));
   const canoes: { x: number; y: number; z: number; h: number; s: number; alpha: number }[] = [];
   const horses: { x: number; y: number; z: number; alpha: number }[] = [];
   const rafts = m.marks.filter((q) => q.element === "raft" && q.alpha > 0.5);
@@ -982,6 +988,8 @@ export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: M
         const own = on.height(x, y);
         blocks.push({ of, x, y, z: (on.map ? own + ((z - own) * 2) / 3 : own) + tall / 2 + Math.max(0, Math.sin(step)) * 4.2 * wild * k, h: -w, pitch: 0.09 * Math.cos(step) * wild, ...(on.map ? {} : { up: slope(x, y, Math.max(12, L)) }), L, W, H: tall, side: sideOf(n.side), mark: "none", part: [0, 0, 1, 1], guard: true });
       }
+    } else if (country && n.element === "camp") {
+      standCamp(camps, land, country, n, on, H, t, mpu, m.marks, id, night);
     } else if (standGroup(camps, n, { H, t, mpu, size: sizeAt(mpu), height: on.height, map: !!on.map, id, side: sideOf(n.side), marks: m.marks, shore: on.shore, ...onTheWay(n, track, h, speed) })) {
       // Drawn by the collection; the people it puts there stand in the look of the troops.
       const man = manHere(n);
@@ -1074,6 +1082,7 @@ export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: M
   const b = style.campaign.count.share * 1280 * mpu;
   blocks.push(...counted.map((q): Block => ({ ...q, z: q.z - q.H / 2 + (pale.size[1]! * b) / 2, L: q.L + (pale.size[0]! - 1) * b, W: q.W + (pale.size[0]! - 1) * b, H: pale.size[1]! * b, side: "trodden", mark: "none", part: [0, 0, 1, 1] })));
   if (what !== "marks") blocks.push(...fighting(scene, on, t, m.troops));
+  if (country && what === "all") standVillages(camps, land, country, on, H, t, mpu);
   standKits(camps, m.effects, { H, t, mpu, size: sizeAt(mpu), unit: CLOSE.unit, height: on.height, map: !!on.map, man: (T) => style.campaign.men.tall * 1280 * cameraAt(scene, T).mpu, shore: on.shore, ...(on.river ? { river: (x, y, T) => on.river!(x, y, 1280 * cameraAt(scene, T).mpu) } : {}), ...(on.high ? { high: on.high } : {}), soldiers: (group, T) => soldiersAt(scene, bare, group, T, v), beasts: (group, T) => beastsAt(scene, bare, group, T, cameraAt(scene, T)), chosen: (group, T) => soldiersAt(scene, bare, group, T, cameraAt(scene, T)) });
   for (const q of horses) {
     // A swimming horse is led by a line from the nearest canoe (docs/features/storyboard-and-elements/formats.md, element "horse").
@@ -1083,7 +1092,6 @@ export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: M
     flat.ropes.push({ from: [b.x - 0.45 * b.s * cx, b.y - 0.45 * b.s * cy, b.z + 0.12 * b.s], to: [q.x + 6 * u0 * cx, q.y + 6 * u0 * cy, q.z + 3 * u0], alpha: Math.min(q.alpha, b.alpha) });
   }
   if (on.map) leaders.splice(0, leaders.length, ...gather(leaders, 1280 * mpu, Math.sin(TILT), (x, y, side) => bannerFoot(on, x, y, side)));
-  const night = Math.min(1, Math.max(0, ...m.moods.filter((q) => q.mood === "night").map((q) => q.strength)));
   // Dust and trodden ground belong to a scene that shows its troops alive, also in the seconds it draws them as blocks.
   const alive = !on.map && what === "all" && (m.troops !== "blocks" || showsAlive(scene.file.troops));
   for (const l of on.map ? m.leaders ?? [] : []) {
@@ -1102,5 +1110,5 @@ export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: M
     }
     walking.push(...list.men.filter((_, n) => n % 3 === 0).map((w): Pair => [w.x, w.y]));
   }
-  return { t, view: v, troops: m.troops, ...(onTrial(scene.file) ? { trial: true as const } : {}), dust: alive ? dustAt(scene, bare, t) : [], trodden: alive ? trodden(scene, bare, t) : trods.length ? trailGround(trods, [v.x, v.y], 1280 * mpu) : null, light: { rung: m.light.rung, next: m.light.next, mix: m.light.mix, night }, air: airOf((m.effects.weather ?? []) as WeatherNow[], t), blocks, props, portraits, leaders, armies, camps, ...(ramparts.length ? { raised: { list: ramparts, u: CLOSE.unit * u0 } } : {}), flat, units: [...m.marks.filter((q) => q.alpha > 0.02 && q.element !== "ship").map((q): Pair => [q.x, q.y]), ...staying(scene, t, (p) => place(scene.route, p, scene.named)), ...counted.map((q): Pair => [q.x, q.y]), ...walking, ...clearOf(trods)] };
+  return { t, view: v, troops: m.troops, ...(onTrial(scene.file) ? { trial: true as const } : {}), dust: alive ? dustAt(scene, bare, t) : [], trodden: alive ? trodden(scene, bare, t) : trods.length ? trailGround(trods, [v.x, v.y], 1280 * mpu) : null, ...(country ? { country: land } : {}), light: { rung: m.light.rung, next: m.light.next, mix: m.light.mix, night }, air: airOf((m.effects.weather ?? []) as WeatherNow[], t), blocks, props, portraits, leaders, armies, camps, ...(ramparts.length ? { raised: { list: ramparts, u: CLOSE.unit * u0 } } : {}), flat, units: [...m.marks.filter((q) => q.alpha > 0.02 && q.element !== "ship").map((q): Pair => [q.x, q.y]), ...staying(scene, t, (p) => place(scene.route, p, scene.named)), ...counted.map((q): Pair => [q.x, q.y]), ...walking, ...clearOf(trods)] };
 }
