@@ -5623,6 +5623,33 @@
       ],
       "state": "open",
       "issue": 877
+    },
+    {
+      "id": "cut-the-land-open",
+      "what": "The ground at Baecula is cut open along the attack, and in the gap the hill stands in profile, so that the viewer sees what Scipio's light troops climb (sturm-hang). The side view stands only in the gap; the map's own camera stays as it is. The picture says that heights are drawn three times too high. The effect is built once, for Caesar episode 1 (#942), and reused here. The site is not certain: the lab's trial stands at Santo Tomé, our fact names Bailén, and its unit numbers are invented (docs/lab/battle-map.md). Chris on 31 Dec 2026: build it",
+      "episodes": [
+        "baecula"
+      ],
+      "facts": [
+        "livy-stones-on-the-slope-of-baecula",
+        "goldsworthy-baecula-near-bailen"
+      ],
+      "state": "open",
+      "issue": 943
+    },
+    {
+      "id": "field-as-a-sundial",
+      "what": "Roman hours are engraved in the field of Ilipa, and the shadow of a staff sweeps over them from sunrise to the seventh hour, so that the viewer feels how waiting without food wears Hasdrubal's army down (morgen-reiter to kampf-hunger). Only this scene leaves the low, warm light. The day in spring is assumed and the site is disputed; no source gives the number of hours without food (docs/lab/battle-map.md). Chris on 31 Dec 2026: build it",
+      "episodes": [
+        "ilipa"
+      ],
+      "facts": [
+        "ilipa-fought-on-an-empty-stomach",
+        "scipio-turns-his-line-inside-out",
+        "goldsworthy-ilipa-near-seville"
+      ],
+      "state": "open",
+      "issue": 944
     }
   ],
   "research": [
