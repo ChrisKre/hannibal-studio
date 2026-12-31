@@ -136,6 +136,7 @@ What is seen, second by second, for one script on one stage. `src/scene/model.ts
 ```
 
 - **Places** inside a battle are metres `[to the right, ahead]` of its middle `at`, looking `ahead` (degrees from north towards east); a unit's `at` is the middle of its front rank and may also be `{ "place": … }`. `facing` counts from `ahead`: 180 looks back. `piece` names a kind of unit of `data/block-style.json` when it is not the usual one of its side (`block.numidians`).
+- **How many blocks:** a usual unit of foot has 25 `blocks` in 5 `files`. In a scene drawn as blocks from beginning to end they are [larger](../renderer/README.md#what-is-drawn), and it has 9 in 3; its losses count in those.
 - **Steps**, in time order: `march` `to` places (`pace`: `walk` or `charge`); `attack` `on` foes, the first unit at the first foe and so on; `split`: the last `ranks` turn round and are units of their own (`as`); `give` ground by `lengths` until then (below 0: gain it), whoever fights them follows; `lose` so many `blocks` until then, one here, one there; `flee` along the nearest of `ways`, each block for itself; `land` out of the marks of the groups in `from` once these lie still, and `form` up.
 - **Who meets whom** ([#539](https://github.com/ChrisKre/hannibal-studio/issues/539)): with a `version` a battle may say `meet`, `ends` and `losses` instead of most steps. The studio works the steps out ([how](../encounters/formats.md#who-meets-whom)); `steps` then holds only what the scene wants to say itself, and may be empty. This is the whole big fight at the Rhône:
 
