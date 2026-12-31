@@ -1,0 +1,603 @@
+{
+ "format": 1,
+ "script": "nach-cannae-b",
+ "stage": "campaign",
+ "after": "cannae-b",
+ "covers": [
+  "auftakt-maharbal",
+  "auftakt-satz",
+  "marsch-wahl",
+  "marsch-dafuer",
+  "marsch-dagegen",
+  "marsch-frieden",
+  "rom-fabius",
+  "rom-ruestung",
+  "frage-angebot",
+  "frage-boten",
+  "frage-carthalo",
+  "frage-bitten",
+  "frage-manlius",
+  "frage-nein",
+  "frage-schreck",
+  "frage-folge",
+  "capua-virrius",
+  "sueden-karte",
+  "wald-rom",
+  "ringe-haufen",
+  "ringe-hanno",
+  "ringe-krieg",
+  "koenig-ende"
+ ],
+ "rivers": [],
+ "stops": [
+  {
+   "id": "auftakt-maharbal-hannibal",
+   "army": "carthaginian-army",
+   "on": {
+    "card": "auftakt-maharbal",
+    "cast": "hannibal"
+   },
+   "event": "cannae-flight",
+   "place": {
+    "near": "cannae",
+    "east_km": 0,
+    "north_km": 0.5
+   },
+   "ground": "plain",
+   "doing": "camp",
+   "facts": [
+    "maharbal-know-how-to-conquer"
+   ],
+   "assume": "On the field of Cannae, south of the river; the sources name no place for his camp after the battle."
+  },
+  {
+   "id": "auftakt-satz-hannibal",
+   "army": "carthaginian-army",
+   "on": {
+    "card": "auftakt-satz",
+    "cast": "hannibal"
+   },
+   "event": "cannae-flight",
+   "place": {
+    "near": "cannae",
+    "east_km": 0,
+    "north_km": 0.5
+   },
+   "ground": "plain",
+   "doing": "camp",
+   "facts": [
+    "maharbal-know-how-to-conquer"
+   ],
+   "assume": "On the field of Cannae, south of the river; the sources name no place for his camp after the battle."
+  },
+  {
+   "id": "marsch-wahl-hannibal",
+   "army": "carthaginian-army",
+   "on": {
+    "card": "marsch-wahl",
+    "cast": "hannibal"
+   },
+   "event": "cannae-flight",
+   "place": {
+    "near": "cannae",
+    "east_km": 0,
+    "north_km": 0.5
+   },
+   "ground": "plain",
+   "doing": "camp",
+   "facts": [
+    "goldsworthy-march-on-rome-open"
+   ],
+   "assume": "On the field of Cannae, south of the river; the sources name no place for his camp after the battle."
+  },
+  {
+   "id": "marsch-dafuer-hannibal",
+   "army": "carthaginian-army",
+   "on": {
+    "card": "marsch-dafuer",
+    "cast": "hannibal"
+   },
+   "event": "cannae-flight",
+   "place": {
+    "near": "cannae",
+    "east_km": 0,
+    "north_km": 0.5
+   },
+   "ground": "plain",
+   "doing": "camp",
+   "facts": [
+    "goldsworthy-march-on-rome-open"
+   ],
+   "assume": "On the field of Cannae, south of the river; the sources name no place for his camp after the battle."
+  },
+  {
+   "id": "marsch-dagegen-hannibal",
+   "army": "carthaginian-army",
+   "on": {
+    "card": "marsch-dagegen",
+    "cast": "hannibal"
+   },
+   "event": "cannae-flight",
+   "place": {
+    "near": "cannae",
+    "east_km": 0,
+    "north_km": 0.5
+   },
+   "ground": "plain",
+   "doing": "camp",
+   "facts": [
+    "goldsworthy-march-on-rome-open"
+   ],
+   "assume": "On the field of Cannae, south of the river; the sources name no place for his camp after the battle."
+  },
+  {
+   "id": "marsch-frieden-hannibal",
+   "army": "carthaginian-army",
+   "on": {
+    "card": "marsch-frieden",
+    "cast": "hannibal"
+   },
+   "event": "cannae-flight",
+   "place": {
+    "near": "cannae",
+    "east_km": 0,
+    "north_km": 0.5
+   },
+   "ground": "plain",
+   "doing": "camp",
+   "facts": [
+    "goldsworthy-march-on-rome-open"
+   ],
+   "assume": "On the field of Cannae, south of the river; the sources name no place for his camp after the battle."
+  },
+  {
+   "id": "rom-fabius-fabius",
+   "army": "fabius",
+   "on": {
+    "card": "rom-fabius",
+    "cast": "fabius"
+   },
+   "event": "rome-hears-of-cannae",
+   "place": {
+    "near": "rome",
+    "east_km": 14,
+    "north_km": 11
+   },
+   "ground": "plain",
+   "doing": "halt",
+   "facts": [
+    "livy-fabius-calms-rome-after-cannae"
+   ],
+   "assume": "He speaks in the city; the banner stands beside it."
+  },
+  {
+   "id": "frage-angebot-hannibal",
+   "army": "carthaginian-army",
+   "on": {
+    "card": "frage-angebot",
+    "cast": "hannibal"
+   },
+   "event": "cannae-flight",
+   "place": {
+    "near": "cannae",
+    "east_km": 0,
+    "north_km": 0.5
+   },
+   "ground": "plain",
+   "doing": "camp",
+   "facts": [
+    "livy-hannibal-offers-ransom"
+   ],
+   "assume": "On the field of Cannae, south of the river; the sources name no place for his camp after the battle."
+  },
+  {
+   "id": "frage-boten-hannibal",
+   "army": "carthaginian-army",
+   "on": {
+    "card": "frage-boten",
+    "cast": "hannibal"
+   },
+   "event": "cannae-flight",
+   "place": {
+    "near": "cannae",
+    "east_km": 0,
+    "north_km": 0.5
+   },
+   "ground": "plain",
+   "doing": "camp",
+   "facts": [
+    "livy-hannibal-offers-ransom"
+   ],
+   "assume": "On the field of Cannae, south of the river; the sources name no place for his camp after the battle."
+  },
+  {
+   "id": "frage-carthalo-hannibal",
+   "army": "carthaginian-army",
+   "on": {
+    "card": "frage-carthalo",
+    "cast": "hannibal"
+   },
+   "event": "cannae-flight",
+   "place": {
+    "near": "cannae",
+    "east_km": 0,
+    "north_km": 0.5
+   },
+   "ground": "plain",
+   "doing": "camp",
+   "facts": [
+    "livy-carthalo-turned-away"
+   ],
+   "assume": "On the field of Cannae, south of the river; the sources name no place for his camp after the battle."
+  },
+  {
+   "id": "frage-bitten-hannibal",
+   "army": "carthaginian-army",
+   "on": {
+    "card": "frage-bitten",
+    "cast": "hannibal"
+   },
+   "event": "cannae-flight",
+   "place": {
+    "near": "cannae",
+    "east_km": 0,
+    "north_km": 0.5
+   },
+   "ground": "plain",
+   "doing": "camp",
+   "facts": [
+    "livy-senate-refuses-the-ransom"
+   ],
+   "assume": "On the field of Cannae, south of the river; the sources name no place for his camp after the battle."
+  },
+  {
+   "id": "frage-manlius-hannibal",
+   "army": "carthaginian-army",
+   "on": {
+    "card": "frage-manlius",
+    "cast": "hannibal"
+   },
+   "event": "cannae-flight",
+   "place": {
+    "near": "cannae",
+    "east_km": 0,
+    "north_km": 0.5
+   },
+   "ground": "plain",
+   "doing": "camp",
+   "facts": [
+    "livy-senate-refuses-the-ransom"
+   ],
+   "assume": "On the field of Cannae, south of the river; the sources name no place for his camp after the battle."
+  },
+  {
+   "id": "frage-nein-hannibal",
+   "army": "carthaginian-army",
+   "on": {
+    "card": "frage-nein",
+    "cast": "hannibal"
+   },
+   "event": "cannae-flight",
+   "place": {
+    "near": "cannae",
+    "east_km": 0,
+    "north_km": 0.5
+   },
+   "ground": "plain",
+   "doing": "camp",
+   "facts": [
+    "livy-senate-refuses-the-ransom"
+   ],
+   "assume": "On the field of Cannae, south of the river; the sources name no place for his camp after the battle."
+  },
+  {
+   "id": "frage-schreck-hannibal",
+   "army": "carthaginian-army",
+   "on": {
+    "card": "frage-schreck",
+    "cast": "hannibal"
+   },
+   "event": "cannae-flight",
+   "place": {
+    "near": "cannae",
+    "east_km": 0,
+    "north_km": 0.5
+   },
+   "ground": "plain",
+   "doing": "camp",
+   "facts": [
+    "polybius-hannibal-struck-by-rome"
+   ],
+   "assume": "On the field of Cannae, south of the river; the sources name no place for his camp after the battle."
+  },
+  {
+   "id": "frage-folge-hannibal",
+   "army": "carthaginian-army",
+   "on": {
+    "card": "frage-folge",
+    "cast": "hannibal"
+   },
+   "event": "cannae-flight",
+   "place": {
+    "near": "cannae",
+    "east_km": 0,
+    "north_km": 0.5
+   },
+   "ground": "plain",
+   "doing": "camp",
+   "facts": [
+    "goldsworthy-survivors-sent-to-sicily"
+   ],
+   "assume": "On the field of Cannae, south of the river; the sources name no place for his camp after the battle."
+  },
+  {
+   "id": "capua-virrius-hannibal",
+   "army": "carthaginian-army",
+   "on": {
+    "card": "capua-virrius",
+    "cast": "hannibal"
+   },
+   "event": "cannae-flight",
+   "place": {
+    "near": "cannae",
+    "east_km": 0,
+    "north_km": 0.5
+   },
+   "ground": "plain",
+   "doing": "camp",
+   "facts": [
+    "livy-virrius-hopes-to-rule-italy"
+   ],
+   "assume": "On the field of Cannae, south of the river; the sources name no place for his camp after the battle."
+  },
+  {
+   "id": "sueden-karte-hannibal",
+   "army": "carthaginian-army",
+   "on": {
+    "card": "sueden-karte",
+    "cast": "hannibal"
+   },
+   "event": "capua-goes-over",
+   "place": {
+    "near": "capua",
+    "east_km": 24,
+    "north_km": 3
+   },
+   "ground": "hills",
+   "doing": "camp",
+   "facts": [
+    "goldsworthy-war-of-towns"
+   ],
+   "assume": "Hannibal's quarters between Capua and Nola in the autumn; the exact place is ours.",
+   "came": {
+    "how": "time",
+    "facts": [
+     "capua-treaty"
+    ],
+    "assume": "Weeks lie between; scene 5 shows him in Capua."
+   }
+  },
+  {
+   "id": "wald-rom-hannibal",
+   "army": "carthaginian-army",
+   "on": {
+    "card": "wald-rom",
+    "cast": "hannibal"
+   },
+   "event": "capua-goes-over",
+   "place": {
+    "near": "capua",
+    "east_km": 24,
+    "north_km": 3
+   },
+   "ground": "hills",
+   "doing": "camp",
+   "facts": [
+    "goldsworthy-most-serious-crisis"
+   ],
+   "assume": "Hannibal's quarters between Capua and Nola in the autumn; the exact place is ours."
+  },
+  {
+   "id": "ringe-haufen-mago",
+   "army": "mago",
+   "on": {
+    "card": "ringe-haufen",
+    "cast": "mago"
+   },
+   "event": "rings-in-the-senate-house",
+   "place": {
+    "near": "carthage",
+    "east_km": -12,
+    "north_km": -10
+   },
+   "ground": "plain",
+   "doing": "halt",
+   "facts": [
+    "mago-pours-the-rings"
+   ],
+   "assume": "He speaks in the city; the banner stands beside it."
+  },
+  {
+   "id": "ringe-haufen-hannibal",
+   "army": "carthaginian-army",
+   "on": {
+    "card": "ringe-haufen",
+    "cast": "hannibal"
+   },
+   "event": "capua-goes-over",
+   "place": {
+    "near": "capua",
+    "east_km": 24,
+    "north_km": 3
+   },
+   "ground": "hills",
+   "doing": "camp",
+   "facts": [
+    "mago-pours-the-rings"
+   ],
+   "assume": "Hannibal's quarters between Capua and Nola in the autumn; the exact place is ours."
+  },
+  {
+   "id": "ringe-hanno-mago",
+   "army": "mago",
+   "on": {
+    "card": "ringe-hanno",
+    "cast": "mago"
+   },
+   "event": "rings-in-the-senate-house",
+   "place": {
+    "near": "carthage",
+    "east_km": -12,
+    "north_km": -10
+   },
+   "ground": "plain",
+   "doing": "halt",
+   "facts": [
+    "livy-hanno-asks-mago"
+   ],
+   "assume": "He speaks in the city; the banner stands beside it."
+  },
+  {
+   "id": "ringe-hanno-hannibal",
+   "army": "carthaginian-army",
+   "on": {
+    "card": "ringe-hanno",
+    "cast": "hannibal"
+   },
+   "event": "capua-goes-over",
+   "place": {
+    "near": "capua",
+    "east_km": 24,
+    "north_km": 3
+   },
+   "ground": "hills",
+   "doing": "camp",
+   "facts": [
+    "livy-hanno-asks-mago"
+   ],
+   "assume": "Hannibal's quarters between Capua and Nola in the autumn; the exact place is ours."
+  },
+  {
+   "id": "ringe-krieg-hannibal",
+   "army": "carthaginian-army",
+   "on": {
+    "card": "ringe-krieg",
+    "cast": "hannibal"
+   },
+   "event": "capua-goes-over",
+   "place": {
+    "near": "capua",
+    "east_km": 24,
+    "north_km": 3
+   },
+   "ground": "hills",
+   "doing": "camp",
+   "facts": [
+    "livy-carthage-votes-reinforcements"
+   ],
+   "assume": "Hannibal's quarters between Capua and Nola in the autumn; the exact place is ours."
+  },
+  {
+   "id": "koenig-ende-hannibal",
+   "army": "carthaginian-army",
+   "on": {
+    "card": "koenig-ende",
+    "cast": "hannibal"
+   },
+   "event": "capua-goes-over",
+   "place": {
+    "near": "capua",
+    "east_km": 24,
+    "north_km": 3
+   },
+   "ground": "hills",
+   "doing": "camp",
+   "facts": [
+    "livy-xenophanes-fools-the-praetor"
+   ],
+   "assume": "Hannibal's quarters between Capua and Nola in the autumn; the exact place is ours."
+  }
+ ],
+ "passing": [
+  {
+   "card": "marsch-dafuer",
+   "cast": "heer",
+   "why": "The march on Rome that never happened; the pale men stand nowhere."
+  },
+  {
+   "card": "marsch-dagegen",
+   "cast": "heer",
+   "why": "The march on Rome that never happened; the pale men stand nowhere."
+  },
+  {
+   "card": "marsch-dagegen",
+   "cast": "entsatz",
+   "why": "Red armies that might have come to help; they never existed."
+  },
+  {
+   "card": "rom-fabius",
+   "cast": "reiter-eins",
+   "why": "One of Fabius' riders, on the road through the whole beat."
+  },
+  {
+   "card": "rom-fabius",
+   "cast": "reiter-zwei",
+   "why": "One of Fabius' riders, on the road through the whole beat."
+  },
+  {
+   "card": "rom-ruestung",
+   "cast": "neue",
+   "why": "New troops of Rome before their own gate; they do not march in this film."
+  },
+  {
+   "card": "frage-angebot",
+   "cast": "gefangene",
+   "why": "Prisoners in Hannibal's hands, no army of their own."
+  },
+  {
+   "card": "frage-boten",
+   "cast": "boten",
+   "why": "Messengers on the road through the whole beat."
+  },
+  {
+   "card": "frage-carthalo",
+   "cast": "carthalo",
+   "why": "A messenger on the road; he turns round within the beat."
+  },
+  {
+   "card": "frage-schreck",
+   "cast": "zehn",
+   "why": "Prisoners who walk back to Hannibal within the beat."
+  },
+  {
+   "card": "frage-folge",
+   "cast": "legionen",
+   "why": "The survivors walk to Sicily through the whole beat; episode 13 finds them there."
+  },
+  {
+   "card": "sueden-karte",
+   "cast": "staedte",
+   "why": "The garrisons of red towns, each in its own town; no field army."
+  },
+  {
+   "card": "ringe-krieg",
+   "cast": "schiffe",
+   "why": "Ships that lie at anchor off Carthage and do not sail."
+  },
+  {
+   "card": "koenig-ende",
+   "cast": "schiff",
+   "why": "The envoys' ship is at sea through the whole beat."
+  }
+ ],
+ "leaves": [
+  {
+   "army": "new-legions-of-216",
+   "why": "The army was destroyed at Cannae."
+  },
+  {
+   "army": "terentius-varro",
+   "why": "He goes from Venusia to Canusium; scene 3 shows it on the ground of Cannae."
+  }
+ ]
+}

@@ -1,0 +1,5242 @@
+{
+  "format": 1,
+  "script": "nach-cannae-b",
+  "episode": "nach-cannae",
+  "version": 1,
+  "fidelity": "board",
+  "changes": [
+    {
+      "version": 1,
+      "what": "First storyboard of episode 11: nine scenes, eight cuts, four maps, nothing drawn. What is doubted or never happened casts no shadow, from the word 'erfunden' on.",
+      "answers": []
+    }
+  ],
+  "approved": null,
+  "ideas": [
+    {
+      "id": "no-shadow-for-the-doubted",
+      "state": "used",
+      "beats": [
+        "auftakt-abend",
+        "auftakt-maharbal",
+        "marsch-wahl",
+        "marsch-dafuer",
+        "marsch-dagegen",
+        "canusium-flucht",
+        "capua-vater"
+      ]
+    },
+    {
+      "id": "stimmt-das",
+      "state": "used",
+      "beats": [
+        "marsch-wahl",
+        "capua-vater"
+      ]
+    }
+  ],
+  "header": {
+    "stages": [
+      {
+        "stage": "cannae",
+        "beats": "Scene 1, auftakt-abend",
+        "why": "One evening, one man who does not want to rest."
+      },
+      {
+        "stage": "campaign",
+        "beats": "Scene 2, auftakt-maharbal to marsch-frieden",
+        "why": "The march that never happened, with its reasons for and against."
+      },
+      {
+        "stage": "cannae",
+        "beats": "Scene 3, feld-morgen to canusium-varro",
+        "why": "What is left of an army, and who picks it up."
+      },
+      {
+        "stage": "campaign",
+        "beats": "Scene 4, rom-angst to capua-virrius",
+        "why": "Rome says no: question and answer between two places in one view."
+      },
+      {
+        "stage": "kampanien",
+        "beats": "Scene 5, capua-vertrag to capua-freiheit",
+        "why": "The largest prize of the war, and its price."
+      },
+      {
+        "stage": "campaign",
+        "beats": "Scene 6, sueden-karte",
+        "why": "What the victory was worth, in colours."
+      },
+      {
+        "stage": "kampanien",
+        "beats": "Scene 7, sueden-hafen to nola-ergebnis",
+        "why": "The first who does not lose against him: Marcellus."
+      },
+      {
+        "stage": "po-plain",
+        "beats": "Scene 8, wald-falle to wald-ende",
+        "why": "The last blow of the year."
+      },
+      {
+        "stage": "campaign",
+        "beats": "Scene 9, wald-rom to koenig-ende",
+        "why": "Rome holds, Carthage waits, a king comes."
+      }
+    ],
+    "theme": "Block style, signs in the medieval book. No drawn scene; three moments could be shown in real men (Scipio's sword, the garden in Capua, twice), if the owner wants them.",
+    "light": "Given by sources: the evening of the battle, the night of the break-out, the morning after, the sunset in the garden. Everything else is assumed and marked on its card.",
+    "counters": "Small men everywhere. Of the sixteen red groups of Cannae three are left.",
+    "standards": "Hannibal, Maharbal, young Scipio, Varro, Fabius, Marcellus, Postumius and Mago. Hannibal's stands still for most of the episode: that is its story.",
+    "effects": "One short fight, nola-ausfall, 20 seconds. The weight lies on the empty road, the closed door and the falling forest.",
+    "needs": [
+      "Men, banners and ways without a shadow, as the sign for what is doubted (#878)",
+      "Walled towns close up: Canusium, Capua, Nola, Naples",
+      "Many small lamps in Rome; a crowd without weapons",
+      "Trees that fall in a wave; dust",
+      "A heap of golden rings; graves; single men on a road",
+      "The strength of an army as a column that grows shorter",
+      "Towns that flicker before they change sides"
+    ],
+    "open": [
+      "The clash with episode 5 (#875): there a disputed story gives young Scipio a huge shadow; here doubt takes the shadow away. Proposal: a shadow stands for what is certain, and his goes when the narrator names the doubt",
+      "Whether the missing shadow becomes a rule for the whole series; here it is used at seven beats only",
+      "Where the Litana forest lay; ours stands south of Mutina",
+      "The ground of Campania is new, with this pull request; its coast is today's"
+    ]
+  },
+  "beats": [
+    {
+      "id": "auftakt-abend",
+      "made_from": "a0a9fd004f63",
+      "stage": "cannae",
+      "camera": {
+        "start": "Scene 1. The field of Cannae on the evening of the battle, 4 km wide",
+        "end": "The same: the camera stands still",
+        "why": "Where episode 10 stopped, seen from near; the only close look at the two men"
+      },
+      "happens": "The same evening, the same field. Officers crowd round Hannibal's banner, close, and they want to rest. A few steps away one rider's banner stands apart, with its horses turned to the north-west.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "In the middle of his officers",
+          "facts": [
+            "maharbal-know-how-to-conquer"
+          ]
+        },
+        {
+          "id": "offiziere",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Round him",
+          "facts": [
+            "maharbal-know-how-to-conquer"
+          ]
+        },
+        {
+          "id": "maharbal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "maharbal",
+          "do": [
+            "appear"
+          ],
+          "where": "Apart from them",
+          "facts": [
+            "maharbal-know-how-to-conquer"
+          ]
+        },
+        {
+          "id": "reiter",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "turn"
+          ],
+          "where": "Beside Maharbal",
+          "facts": [
+            "maharbal-know-how-to-conquer"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside the officers",
+          "facts": [
+            "maharbal-know-how-to-conquer"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "fact",
+        "facts": [
+          "maharbal-know-how-to-conquer"
+        ]
+      },
+      "effects": [
+        "Weather: clear",
+        "All of them cast long shadows in the low sun, Maharbal too: his goes at marsch-wahl, when the narrator names the doubt",
+        "The camera is low enough that nobody misses the shadows",
+        "Cannot be drawn yet: one single rider who rides up and points"
+      ],
+      "words": [
+        "Word on the map: 'Ruht euch aus!'",
+        "Label: 'Maharbal'"
+      ],
+      "sound": "Laughter, a cup, far off a horse",
+      "sources": [
+        {
+          "element": "hannibal: In the middle of his officers",
+          "tag": "fact",
+          "facts": [
+            "maharbal-know-how-to-conquer"
+          ]
+        },
+        {
+          "element": "offiziere: Round him",
+          "tag": "fact",
+          "facts": [
+            "maharbal-know-how-to-conquer"
+          ]
+        },
+        {
+          "element": "maharbal: Apart from them",
+          "tag": "fact",
+          "facts": [
+            "maharbal-know-how-to-conquer"
+          ]
+        },
+        {
+          "element": "reiter: Beside Maharbal",
+          "tag": "fact",
+          "facts": [
+            "maharbal-know-how-to-conquer"
+          ]
+        },
+        {
+          "element": "wort: Beside the officers",
+          "tag": "fact",
+          "facts": [
+            "maharbal-know-how-to-conquer"
+          ]
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One small man stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "auftakt-maharbal",
+      "made_from": "a720e7d0f5fc",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 2. The middle of Italy, 520 km wide: Rome and Cannae in one picture",
+        "end": "The same: the camera stands still",
+        "why": "Rome and Cannae have to stand in one picture: the whole question is the way between them"
+      },
+      "happens": "The camera is high above Italy again. A thin line of light runs from Cannae to Rome, fast, and waits before the gate like a dog before a door. Hannibal's banner does not move.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "At Cannae, small",
+          "facts": [
+            "maharbal-know-how-to-conquer"
+          ]
+        },
+        {
+          "id": "worte",
+          "element": "sign.speech",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside Hannibal, on the side towards Rome",
+          "facts": [
+            "maharbal-know-how-to-conquer"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "fact",
+        "facts": [
+          "maharbal-know-how-to-conquer"
+        ]
+      },
+      "effects": [
+        "Weather: clear",
+        "The line has no shadow, no dust and no tracks: it never happened",
+        "Cannot be drawn yet: men and banners without a shadow, as the sign for what is doubted (#878)",
+        "Cannot be drawn yet: a line of light that runs ahead"
+      ],
+      "words": [
+        "Speech bubble: 'In fünf Tagen speist du als Sieger auf dem Kapitol!' Maharbal, nach Livius 22.51"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: At Cannae, small",
+          "tag": "fact",
+          "facts": [
+            "maharbal-know-how-to-conquer"
+          ]
+        },
+        {
+          "element": "worte: Beside Hannibal, on the side towards Rome",
+          "tag": "fact",
+          "facts": [
+            "maharbal-know-how-to-conquer"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "auftakt-satz",
+      "made_from": "6db6611c8b2c",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 2. The middle of Italy, 520 km wide: Rome and Cannae in one picture",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The line goes out, from Rome back to Cannae, piece by piece. Night falls over the camp. Only the sentence stays for a moment.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "At Cannae, small",
+          "facts": [
+            "maharbal-know-how-to-conquer"
+          ]
+        },
+        {
+          "id": "worte",
+          "element": "sign.speech",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside Hannibal",
+          "facts": [
+            "maharbal-know-how-to-conquer"
+          ]
+        }
+      ],
+      "time": {
+        "light": "night",
+        "hour": "night",
+        "sure": "assumed",
+        "why": "Livy: the talk was on the evening of the battle; the night follows it."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: men and banners without a shadow, as the sign for what is doubted (#878)"
+      ],
+      "words": [
+        "Speech bubble: 'Zu siegen verstehst du. Einen Sieg zu nutzen nicht.' Maharbal, nach Livius 22.51"
+      ],
+      "sound": "The line goes out like a candle",
+      "sources": [
+        {
+          "element": "hannibal: At Cannae, small",
+          "tag": "fact",
+          "facts": [
+            "maharbal-know-how-to-conquer"
+          ]
+        },
+        {
+          "element": "worte: Beside Hannibal",
+          "tag": "fact",
+          "facts": [
+            "maharbal-know-how-to-conquer"
+          ]
+        },
+        {
+          "element": "Many Romans believed that this one day saved the city",
+          "tag": "fact",
+          "facts": [
+            "maharbal-know-how-to-conquer"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "titel",
+      "made_from": "991d9e0dc35f",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 2. The middle of Italy, 520 km wide: Rome and Cannae in one picture",
+        "end": "The same: the camera stands still",
+        "why": "The title page of the series, 8 seconds"
+      },
+      "happens": "The scorched page of the chronicle. In its window: the dark road between Cannae and Rome.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "titel",
+          "element": "sign.question",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "On the page",
+          "tag": "assumed",
+          "why": "The episode's title, no claim"
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "no hour",
+        "sure": "assumed",
+        "why": "A title, not a moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "Drawn by the studio's own title card; the fire opens over the view of this scene"
+      ],
+      "words": [
+        "Title: 'Folge 11: Nach Cannae'"
+      ],
+      "sources": [
+        {
+          "element": "titel: On the page",
+          "tag": "assumed",
+          "why": "The episode's title, no claim"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "marsch-wahl",
+      "made_from": "70fd2d74547e",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 2. The middle of Italy, 520 km wide: Rome and Cannae in one picture",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The word 'erfunden' falls, and Maharbal's horsemen beside Hannibal lose their shadows. They stand there like cut paper, and fade. What stays is real: the banner, and the road to Rome, lit and empty from end to end.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "At Cannae",
+          "facts": [
+            "goldsworthy-march-on-rome-open"
+          ]
+        },
+        {
+          "id": "weg",
+          "element": "arrow.move",
+          "do": [
+            "grow"
+          ],
+          "where": "From Cannae to Rome",
+          "facts": [
+            "hoyos-army-to-rome-in-three-weeks"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "First use of the sign of doubt; the narrator's own sentence explains it: 'Das Gespräch ist wahrscheinlich erfunden'",
+        "Maharbal's talk is doubted (goldsworthy-maharbal-scene-doubted): he and his line cast no shadow from the word 'erfunden' on (#878)",
+        "Cannot be drawn yet: men and banners without a shadow, as the sign for what is doubted (#878)"
+      ],
+      "words": [
+        "Word at the way: 'Der Weg ist frei'"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: At Cannae",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-march-on-rome-open"
+          ]
+        },
+        {
+          "element": "weg: From Cannae to Rome",
+          "tag": "fact",
+          "facts": [
+            "hoyos-army-to-rome-in-three-weeks"
+          ]
+        },
+        {
+          "element": "The course of the road",
+          "tag": "invented",
+          "why": "It shows a direction, not a known march"
+        },
+        {
+          "element": "The talk is probably made up",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-maharbal-scene-doubted"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "marsch-dafuer",
+      "made_from": "4cdaec3a1acf",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 2. The middle of Italy, 520 km wide: Rome and Cannae in one picture",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Pale green men walk the road in one breath, three week marks behind them, and draw a ring round Rome. They cast no shadow. On the long wall only a few lights burn.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "heer",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "appear"
+          ],
+          "where": "Round Rome, pale",
+          "facts": [
+            "hoyos-army-to-rome-in-three-weeks"
+          ]
+        },
+        {
+          "id": "weg",
+          "element": "arrow.move",
+          "do": [
+            "grow"
+          ],
+          "where": "From Cannae to Rome, with three marks",
+          "facts": [
+            "hoyos-army-to-rome-in-three-weeks"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "At Cannae, small",
+          "facts": [
+            "goldsworthy-march-on-rome-open"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "The real banner stays at Cannae with its shadow; so nobody takes the ring for true",
+        "Cannot be drawn yet: men and banners without a shadow, as the sign for what is doubted (#878)"
+      ],
+      "words": [
+        "Word at the way: 'Drei Wochen'"
+      ],
+      "sources": [
+        {
+          "element": "heer: Round Rome, pale",
+          "tag": "fact",
+          "facts": [
+            "hoyos-army-to-rome-in-three-weeks"
+          ]
+        },
+        {
+          "element": "weg: From Cannae to Rome, with three marks",
+          "tag": "fact",
+          "facts": [
+            "hoyos-army-to-rome-in-three-weeks"
+          ]
+        },
+        {
+          "element": "hannibal: At Cannae, small",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-march-on-rome-open"
+          ]
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One small man stands for many; the sources give only the order of things"
+        },
+        {
+          "element": "The ring round Rome",
+          "tag": "assumed",
+          "why": "What Hoyos thinks possible, not what happened"
+        },
+        {
+          "element": "About four hundred kilometres",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-rome-too-far-for-cavalry"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "marsch-dagegen",
+      "made_from": "bfc9fce48eb6",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 2. The middle of Italy, 520 km wide: Rome and Cannae in one picture",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The same pale ring. Now red men come up behind it from two sides, pale as well, and the ring begins to starve. Far in the south small towns flicker, and nobody is there to catch them.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "heer",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "fade"
+          ],
+          "where": "Round Rome, pale",
+          "facts": [
+            "goldsworthy-march-on-rome-open"
+          ]
+        },
+        {
+          "id": "entsatz",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "appear",
+            "move"
+          ],
+          "where": "From the hills and from the south, pale",
+          "facts": [
+            "goldsworthy-march-on-rome-open"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "At Cannae, small",
+          "facts": [
+            "goldsworthy-march-on-rome-open"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside the red men",
+          "facts": [
+            "goldsworthy-march-on-rome-open"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Then everything pale vanishes at once, and the plain map is left",
+        "Cannot be drawn yet: men and banners without a shadow, as the sign for what is doubted (#878)",
+        "Cannot be drawn yet: towns that flicker"
+      ],
+      "words": [
+        "Word on the map: 'Hilfe für Rom'"
+      ],
+      "sources": [
+        {
+          "element": "heer: Round Rome, pale",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-march-on-rome-open"
+          ]
+        },
+        {
+          "element": "entsatz: From the hills and from the south, pale",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-march-on-rome-open"
+          ]
+        },
+        {
+          "element": "hannibal: At Cannae, small",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-march-on-rome-open"
+          ]
+        },
+        {
+          "element": "wort: Beside the red men",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-march-on-rome-open"
+          ]
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One small man stands for many; the sources give only the order of things"
+        },
+        {
+          "element": "Red armies that come to help",
+          "tag": "assumed",
+          "why": "A reason against the march, not an event"
+        },
+        {
+          "element": "Three weeks to prepare",
+          "tag": "fact",
+          "facts": [
+            "lazenby-rome-had-three-weeks"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "marsch-frieden",
+      "made_from": "4e103d132068",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 2. The middle of Italy, 520 km wide: Rome and Cannae in one picture",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The map is quiet. Three old marks glow: Trebia, the lake, Cannae. Beside Rome squares fall away, row after row, until few are left. Hannibal's banner stays where it is and waits.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "At Cannae",
+          "facts": [
+            "goldsworthy-march-on-rome-open"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside Rome",
+          "facts": [
+            "goldsworthy-hundred-thousand-lost"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "Waiting is the picture: for four seconds nothing comes from Rome",
+        "Cannot be drawn yet: the strength of an army as a column that grows shorter"
+      ],
+      "words": [
+        "Word on the map: '100.000 Mann verloren'"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: At Cannae",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-march-on-rome-open"
+          ]
+        },
+        {
+          "element": "wort: Beside Rome",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-hundred-thousand-lost"
+          ]
+        },
+        {
+          "element": "Killed, wounded or captured, in two years",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-hundred-thousand-lost"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "feld-morgen",
+      "made_from": "a0c36378f162",
+      "stage": "cannae",
+      "camera": {
+        "start": "Scene 3. The field of Cannae, its camps, then Canusium",
+        "end": "The same: the camera stands still",
+        "why": "Back on the ground of the battle: the same dead lie on the same spot"
+      },
+      "happens": "First light on the field. Men in green go slowly along its edge and do not go in. Inside, the fallen lie row upon row. At one place some of them stop, and more and more come and look.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "sammler",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Round the field",
+          "facts": [
+            "livy-field-the-next-day"
+          ]
+        },
+        {
+          "id": "gefallene",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [],
+          "where": "Where the ring was",
+          "facts": [
+            "livy-field-the-next-day"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the field",
+          "facts": [
+            "livy-field-the-next-day"
+          ]
+        }
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "daybreak",
+        "sure": "fact",
+        "facts": [
+          "livy-field-the-next-day"
+        ]
+      },
+      "effects": [
+        "Weather: clear",
+        "The Numidian and the Roman are only spoken; the picture shows the men who stand still"
+      ],
+      "words": [
+        "Word on the map: 'Der Morgen danach'"
+      ],
+      "sound": "Birds; nothing else for five seconds",
+      "sources": [
+        {
+          "element": "sammler: Round the field",
+          "tag": "fact",
+          "facts": [
+            "livy-field-the-next-day"
+          ]
+        },
+        {
+          "element": "gefallene: Where the ring was",
+          "tag": "fact",
+          "facts": [
+            "livy-field-the-next-day"
+          ]
+        },
+        {
+          "element": "wort: Over the field",
+          "tag": "fact",
+          "facts": [
+            "livy-field-the-next-day"
+          ]
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One small man stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "feld-lager",
+      "made_from": "1a80f2fb4c09",
+      "stage": "cannae",
+      "camera": {
+        "start": "Scene 3. The field of Cannae, its camps, then Canusium",
+        "end": "Opens once from 6 to 12 km",
+        "why": "The camera only opens: the river and the camps are those of episode 10"
+      },
+      "happens": "The night before. A gate, and out of it a narrow wedge of red men, through loose riders, to the larger camp. Behind them the fires burn on, and most of the tents stay closed.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "durchbruch",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move",
+            "fight"
+          ],
+          "where": "From the small camp to the large one",
+          "facts": [
+            "livy-tuditanus-breaks-out"
+          ]
+        },
+        {
+          "id": "numider",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "move",
+            "fight"
+          ],
+          "where": "Round them",
+          "facts": [
+            "livy-tuditanus-breaks-out"
+          ]
+        },
+        {
+          "id": "lager-klein",
+          "element": "camp",
+          "side": "rome",
+          "do": [],
+          "where": "South of the river",
+          "facts": [
+            "livy-tuditanus-breaks-out"
+          ]
+        },
+        {
+          "id": "lager-rom",
+          "element": "camp",
+          "side": "rome",
+          "do": [],
+          "where": "North of the river",
+          "facts": [
+            "livy-tuditanus-breaks-out"
+          ]
+        },
+        {
+          "id": "lager",
+          "element": "camp",
+          "side": "carthage",
+          "do": [],
+          "where": "Opposite it",
+          "facts": [
+            "livy-tuditanus-breaks-out"
+          ]
+        },
+        {
+          "id": "feuer",
+          "element": "fire",
+          "side": "neutral",
+          "do": [],
+          "where": "In the camps",
+          "facts": [
+            "livy-tuditanus-breaks-out"
+          ]
+        },
+        {
+          "id": "weg",
+          "element": "arrow.move",
+          "do": [
+            "grow"
+          ],
+          "where": "From one camp to the other",
+          "facts": [
+            "livy-tuditanus-breaks-out"
+          ]
+        }
+      ],
+      "time": {
+        "light": "night",
+        "hour": "night",
+        "sure": "fact",
+        "facts": [
+          "livy-tuditanus-breaks-out"
+        ]
+      },
+      "effects": [
+        "Weather: clear",
+        "The closed tents are what Torquatus remembers at frage-manlius: hold them for three seconds"
+      ],
+      "words": [
+        "Word at the way: '600 Mann brechen durch'"
+      ],
+      "sound": "Whispers, then hooves",
+      "sources": [
+        {
+          "element": "durchbruch: From the small camp to the large one",
+          "tag": "fact",
+          "facts": [
+            "livy-tuditanus-breaks-out"
+          ]
+        },
+        {
+          "element": "numider: Round them",
+          "tag": "fact",
+          "facts": [
+            "livy-tuditanus-breaks-out"
+          ]
+        },
+        {
+          "element": "lager-klein: South of the river",
+          "tag": "fact",
+          "facts": [
+            "livy-tuditanus-breaks-out"
+          ]
+        },
+        {
+          "element": "lager-rom: North of the river",
+          "tag": "fact",
+          "facts": [
+            "livy-tuditanus-breaks-out"
+          ]
+        },
+        {
+          "element": "lager: Opposite it",
+          "tag": "fact",
+          "facts": [
+            "livy-tuditanus-breaks-out"
+          ]
+        },
+        {
+          "element": "feuer: In the camps",
+          "tag": "fact",
+          "facts": [
+            "livy-tuditanus-breaks-out"
+          ]
+        },
+        {
+          "element": "weg: From one camp to the other",
+          "tag": "fact",
+          "facts": [
+            "livy-tuditanus-breaks-out"
+          ]
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One small man stands for many; the sources give only the order of things"
+        },
+        {
+          "element": "Shields on the right side, towards the javelins",
+          "tag": "fact",
+          "facts": [
+            "livy-tuditanus-breaks-out"
+          ]
+        },
+        {
+          "element": "The places of the camps",
+          "tag": "assumed",
+          "why": "As in episode 10"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "feld-paullus",
+      "made_from": "dcaadf9d7b69",
+      "stage": "cannae",
+      "camera": {
+        "start": "Scene 3. The field of Cannae, its camps, then Canusium",
+        "end": "Closes once to 5.9 km",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Fresh earth in long rows for the green dead. Beyond it the red ones lie where they fell. Hannibal's banner stands before one single grave, apart from all others.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [
+            "move"
+          ],
+          "where": "Before the single grave",
+          "facts": [
+            "goldsworthy-paullus-buried"
+          ]
+        },
+        {
+          "id": "sammler",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [],
+          "where": "Beside the rows of graves",
+          "facts": [
+            "livy-hannibal-buries-his-dead"
+          ]
+        },
+        {
+          "id": "gefallene",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [],
+          "where": "Where the ring was",
+          "facts": [
+            "livy-hannibal-buries-his-dead"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: graves"
+      ],
+      "words": [
+        "Label: 'Das Grab des Paullus'"
+      ],
+      "sound": "Spades; then not even those",
+      "sources": [
+        {
+          "element": "hannibal: Before the single grave",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-paullus-buried"
+          ]
+        },
+        {
+          "element": "sammler: Beside the rows of graves",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-buries-his-dead"
+          ]
+        },
+        {
+          "element": "gefallene: Where the ring was",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-buries-his-dead"
+          ]
+        },
+        {
+          "element": "Where the graves lay",
+          "tag": "invented",
+          "why": "No source says so"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "canusium-stadt",
+      "made_from": "deba7500c8b7",
+      "stage": "cannae",
+      "camera": {
+        "start": "Scene 3. The field of Cannae, its camps, then Canusium",
+        "end": "Travels once, slowly, twelve kilometres to the south-west, and stands",
+        "why": "No cut: Canusium is so near that one can go there with the fugitives"
+      },
+      "happens": "The camera goes along the river to a small walled town, and with it go tired men, in twos and threes. The gate stands open. Among the lights inside, one banner is set up: a very young one.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "fluechtlinge",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "On the road to the gate",
+          "facts": [
+            "livy-busa-of-canusium"
+          ]
+        },
+        {
+          "id": "scipio-africanus",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "scipio-africanus",
+          "do": [
+            "appear"
+          ],
+          "where": "In the town",
+          "facts": [
+            "livy-young-scipio-at-canusium"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside him",
+          "facts": [
+            "livy-young-scipio-at-canusium"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "His banner is the one from episode 5 (sohn-name)",
+        "Cannot be drawn yet: a small walled town"
+      ],
+      "words": [
+        "Word on the map: 'Scipio, neunzehn Jahre'",
+        "City name: 'Canusium'"
+      ],
+      "sources": [
+        {
+          "element": "fluechtlinge: On the road to the gate",
+          "tag": "fact",
+          "facts": [
+            "livy-busa-of-canusium"
+          ]
+        },
+        {
+          "element": "scipio-africanus: In the town",
+          "tag": "fact",
+          "facts": [
+            "livy-young-scipio-at-canusium"
+          ]
+        },
+        {
+          "element": "wort: Beside him",
+          "tag": "fact",
+          "facts": [
+            "livy-young-scipio-at-canusium"
+          ]
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One small man stands for many; the sources give only the order of things"
+        },
+        {
+          "element": "Wall and gate of Canusium",
+          "tag": "invented",
+          "why": "We know that it had walls, not where"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "canusium-flucht",
+      "made_from": "8ff804946dcb",
+      "stage": "cannae",
+      "camera": {
+        "start": "Scene 3. The field of Cannae, its camps, then Canusium",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Night. The wall holds, but one light leaves the town on the side of the sea. A dotted way grows after it, over the hills, to the water, and further.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "scipio-africanus",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "scipio-africanus",
+          "do": [],
+          "where": "In the town",
+          "facts": [
+            "livy-scipio-draws-his-sword"
+          ]
+        },
+        {
+          "id": "feuer",
+          "element": "fire",
+          "side": "neutral",
+          "do": [],
+          "where": "In the town",
+          "facts": [
+            "livy-scipio-draws-his-sword"
+          ]
+        },
+        {
+          "id": "weg",
+          "element": "arrow.move",
+          "do": [
+            "grow"
+          ],
+          "where": "From Canusium to the sea",
+          "facts": [
+            "livy-scipio-draws-his-sword"
+          ]
+        }
+      ],
+      "time": {
+        "light": "night",
+        "hour": "night",
+        "sure": "assumed",
+        "why": "No source gives the hour; night suits a secret."
+      },
+      "effects": [
+        "Weather: clear",
+        "The way casts no shadow and breaks off: it does not happen",
+        "Cannot be drawn yet: men and banners without a shadow, as the sign for what is doubted (#878)"
+      ],
+      "words": [
+        "Word at the way: 'Über das Meer fliehen?'"
+      ],
+      "sources": [
+        {
+          "element": "scipio-africanus: In the town",
+          "tag": "fact",
+          "facts": [
+            "livy-scipio-draws-his-sword"
+          ]
+        },
+        {
+          "element": "feuer: In the town",
+          "tag": "fact",
+          "facts": [
+            "livy-scipio-draws-his-sword"
+          ]
+        },
+        {
+          "element": "weg: From Canusium to the sea",
+          "tag": "fact",
+          "facts": [
+            "livy-scipio-draws-his-sword"
+          ]
+        },
+        {
+          "element": "The course of the way",
+          "tag": "invented",
+          "why": "They only talk about it; nobody leaves"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "canusium-schwert",
+      "made_from": "3a6ad659258a",
+      "stage": "cannae",
+      "camera": {
+        "start": "Scene 3. The field of Cannae, its camps, then Canusium",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "One banner goes to one house. The light in it flickers, a blade flashes once, and then light after light in the town turns towards it, until the whole town is bright.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "scipio-africanus",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "scipio-africanus",
+          "do": [
+            "move"
+          ],
+          "where": "In the town, at the lit house",
+          "facts": [
+            "livy-scipio-draws-his-sword"
+          ]
+        },
+        {
+          "id": "feuer",
+          "element": "fire",
+          "side": "neutral",
+          "do": [],
+          "where": "In the town",
+          "facts": [
+            "livy-scipio-draws-his-sword"
+          ]
+        },
+        {
+          "id": "worte",
+          "element": "sign.speech",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside Scipio",
+          "facts": [
+            "livy-scipio-draws-his-sword"
+          ]
+        }
+      ],
+      "time": {
+        "light": "night",
+        "hour": "night",
+        "sure": "assumed",
+        "why": "As before."
+      },
+      "effects": [
+        "Weather: clear",
+        "His long shadow of episode 5 falls over the houses for a moment (#875)",
+        "Cannot be drawn yet: one single man with a drawn sword: a short moment in real men, for the owner to judge"
+      ],
+      "words": [
+        "Speech bubble: 'Ich lasse Rom nicht im Stich, und keiner von euch wird es tun!' Scipio, nach Livius 22.53"
+      ],
+      "sound": "Metal, then silence, then many voices one after the other",
+      "sources": [
+        {
+          "element": "scipio-africanus: In the town, at the lit house",
+          "tag": "fact",
+          "facts": [
+            "livy-scipio-draws-his-sword"
+          ]
+        },
+        {
+          "element": "feuer: In the town",
+          "tag": "fact",
+          "facts": [
+            "livy-scipio-draws-his-sword"
+          ]
+        },
+        {
+          "element": "worte: Beside Scipio",
+          "tag": "fact",
+          "facts": [
+            "livy-scipio-draws-his-sword"
+          ]
+        },
+        {
+          "element": "He makes each of them swear the same oath",
+          "tag": "fact",
+          "facts": [
+            "livy-scipio-draws-his-sword"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "canusium-varro",
+      "made_from": "d5b5ebbad392",
+      "stage": "cannae",
+      "camera": {
+        "start": "Scene 3. The field of Cannae, its camps, then Canusium",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Morning. From the south a red column with Varro's banner comes up to the town, and out of the gate others go to meet it. Two small red marks become one, and it looks almost like an army.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "terentius-varro",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "terentius-varro",
+          "do": [
+            "move"
+          ],
+          "where": "At the head of his column",
+          "facts": [
+            "livy-varro-gathers-the-survivors"
+          ]
+        },
+        {
+          "id": "schar",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "From the south to the gate",
+          "facts": [
+            "livy-varro-gathers-the-survivors"
+          ]
+        },
+        {
+          "id": "besatzung",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "Before the town",
+          "facts": [
+            "livy-varro-gathers-the-survivors"
+          ]
+        },
+        {
+          "id": "scipio-africanus",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "scipio-africanus",
+          "do": [],
+          "where": "In the town",
+          "facts": [
+            "livy-varro-gathers-the-survivors"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the men before the town",
+          "facts": [
+            "livy-varro-gathers-the-survivors"
+          ]
+        }
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "morning",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "Three groups where there were sixteen: the viewer remembers the block of Cannae"
+      ],
+      "words": [
+        "Word on the map: 'Wieder 10.000 Mann und mehr'",
+        "City name: 'Canusium'"
+      ],
+      "sources": [
+        {
+          "element": "terentius-varro: At the head of his column",
+          "tag": "fact",
+          "facts": [
+            "livy-varro-gathers-the-survivors"
+          ]
+        },
+        {
+          "element": "schar: From the south to the gate",
+          "tag": "fact",
+          "facts": [
+            "livy-varro-gathers-the-survivors"
+          ]
+        },
+        {
+          "element": "besatzung: Before the town",
+          "tag": "fact",
+          "facts": [
+            "livy-varro-gathers-the-survivors"
+          ]
+        },
+        {
+          "element": "scipio-africanus: In the town",
+          "tag": "fact",
+          "facts": [
+            "livy-varro-gathers-the-survivors"
+          ]
+        },
+        {
+          "element": "wort: Over the men before the town",
+          "tag": "fact",
+          "facts": [
+            "livy-varro-gathers-the-survivors"
+          ]
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One small man stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "rom-angst",
+      "made_from": "e61cc9d6778f",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 4. Rome and the roads to the south, 240 km wide; then the view of scene 2",
+        "end": "The same: the camera stands still",
+        "why": "What we know in Canusium, nobody knows in Rome: a cut to those who are in the dark"
+      },
+      "happens": "Rome at night, wide awake. Lights move in every street, and all of them drift to the southern gate. From the south nothing comes, and that is the worst.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "feuer",
+          "element": "fire",
+          "side": "neutral",
+          "do": [
+            "appear"
+          ],
+          "where": "In the streets of Rome",
+          "facts": [
+            "livy-rome-believes-all-lost"
+          ]
+        },
+        {
+          "id": "gedanke",
+          "element": "sign.thought",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside Rome",
+          "facts": [
+            "livy-rome-believes-all-lost"
+          ]
+        }
+      ],
+      "time": {
+        "light": "night",
+        "hour": "night",
+        "sure": "assumed",
+        "why": "No source gives the hour; night suits the fear."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: many small lamps in one city"
+      ],
+      "words": [
+        "Thought cloud: 'Beide Konsuln tot. Er kommt!' In Rom, nach Livius 22.54"
+      ],
+      "sound": "Crying from many houses at once",
+      "sources": [
+        {
+          "element": "feuer: In the streets of Rome",
+          "tag": "fact",
+          "facts": [
+            "livy-rome-believes-all-lost"
+          ]
+        },
+        {
+          "element": "gedanke: Beside Rome",
+          "tag": "fact",
+          "facts": [
+            "livy-rome-believes-all-lost"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "rom-fabius",
+      "made_from": "9b4bb8ed30e0",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 4. Rome and the roads to the south, 240 km wide; then the view of scene 2",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "An old banner steps out of the crowd: Fabius. Two riders leave on two roads, and behind them the gates close. The lights in the streets stop moving.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "fabius",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "fabius",
+          "do": [
+            "appear"
+          ],
+          "where": "Beside Rome",
+          "facts": [
+            "livy-fabius-calms-rome-after-cannae"
+          ]
+        },
+        {
+          "id": "reiter-eins",
+          "element": "counter.horse",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "On the Via Latina",
+          "facts": [
+            "livy-fabius-calms-rome-after-cannae"
+          ]
+        },
+        {
+          "id": "reiter-zwei",
+          "element": "counter.horse",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "On the Via Appia",
+          "facts": [
+            "livy-fabius-calms-rome-after-cannae"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside Fabius",
+          "facts": [
+            "livy-fabius-calms-rome-after-cannae"
+          ]
+        }
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "morning",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Word on the map: 'Zuerst Gewissheit'",
+        "Road names: 'Via Latina', 'Via Appia'"
+      ],
+      "sound": "A gate, then two horses that get quieter",
+      "sources": [
+        {
+          "element": "fabius: Beside Rome",
+          "tag": "fact",
+          "facts": [
+            "livy-fabius-calms-rome-after-cannae"
+          ]
+        },
+        {
+          "element": "reiter-eins: On the Via Latina",
+          "tag": "fact",
+          "facts": [
+            "livy-fabius-calms-rome-after-cannae"
+          ]
+        },
+        {
+          "element": "reiter-zwei: On the Via Appia",
+          "tag": "fact",
+          "facts": [
+            "livy-fabius-calms-rome-after-cannae"
+          ]
+        },
+        {
+          "element": "wort: Beside Fabius",
+          "tag": "fact",
+          "facts": [
+            "livy-fabius-calms-rome-after-cannae"
+          ]
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One small man stands for many; the sources give only the order of things"
+        },
+        {
+          "element": "He himself had never dared a great battle",
+          "tag": "fact",
+          "facts": [
+            "fabius-refuses-battle"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "rom-brief",
+      "made_from": "78fbaffe4c15",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 4. Rome and the roads to the south, 240 km wide; then the view of scene 2",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "A letter is opened, and its words stand over the land. One looks to the south: the line of light from Cannae, the one everybody fears, does not come.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "karte",
+          "element": "sign.source",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the land between Rome and Cannae",
+          "facts": [
+            "livy-varros-letter-from-canusium"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "The empty road is answered here: it stays empty"
+      ],
+      "words": [
+        "Card with source: 'Paullus ist tot, das Heer geschlagen. Hannibal sitzt bei Cannae und feilscht.' Varros Brief, nach Livius 22.56"
+      ],
+      "sound": "Paper; a breath",
+      "sources": [
+        {
+          "element": "karte: Over the land between Rome and Cannae",
+          "tag": "fact",
+          "facts": [
+            "livy-varros-letter-from-canusium"
+          ]
+        },
+        {
+          "element": "The letter's words",
+          "tag": "assumed",
+          "why": "Shortened by us; Livy gives them as a report"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "rom-trauer",
+      "made_from": "01021eabc1bc",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 4. Rome and the roads to the south, 240 km wide; then the view of scene 2",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "One light after another goes out, house by house. In one square a stone slab is moved, and four small lights go down under it.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "feuer",
+          "element": "fire",
+          "side": "neutral",
+          "do": [
+            "fade"
+          ],
+          "where": "In Rome, going out",
+          "facts": [
+            "livy-mourning-limited-to-thirty-days"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside Rome",
+          "facts": [
+            "livy-mourning-limited-to-thirty-days"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "No picture of the victims: four lights are enough",
+        "Cannot be drawn yet: many small lamps in one city",
+        "Cannot be drawn yet: a square in Rome seen from near"
+      ],
+      "words": [
+        "Word on the map: 'Dreißig Tage Trauer'"
+      ],
+      "sound": "No music. A stone on stone",
+      "sources": [
+        {
+          "element": "feuer: In Rome, going out",
+          "tag": "fact",
+          "facts": [
+            "livy-mourning-limited-to-thirty-days"
+          ]
+        },
+        {
+          "element": "wort: Beside Rome",
+          "tag": "fact",
+          "facts": [
+            "livy-mourning-limited-to-thirty-days"
+          ]
+        },
+        {
+          "element": "Four people buried alive on the cattle market",
+          "tag": "fact",
+          "facts": [
+            "livy-vestals-and-buried-alive"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "rom-ruestung",
+      "made_from": "806fc6232998",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 4. Rome and the roads to the south, 240 km wide; then the view of scene 2",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Shields come down from temple walls and are handed on, from hand to hand. Before the gate new rows form, very young faces first. Then a long row of men without armour; each is asked, each nods.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "neue",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "appear"
+          ],
+          "where": "Before the gates of Rome",
+          "facts": [
+            "livy-slaves-armed-after-cannae"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside them",
+          "facts": [
+            "livy-slaves-armed-after-cannae"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Volunteers, says the source: the nod has to be seen",
+        "Cannot be drawn yet: men without armour who get shields"
+      ],
+      "words": [
+        "Word on the map: '8.000 Sklaven als Soldaten'"
+      ],
+      "sound": "A question and an answer, again and again",
+      "sources": [
+        {
+          "element": "neue: Before the gates of Rome",
+          "tag": "fact",
+          "facts": [
+            "livy-slaves-armed-after-cannae"
+          ]
+        },
+        {
+          "element": "wort: Beside them",
+          "tag": "fact",
+          "facts": [
+            "livy-slaves-armed-after-cannae"
+          ]
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One small man stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "frage-angebot",
+      "made_from": "78131a829e07",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 4. Rome and the roads to the south, 240 km wide; then the view of scene 2",
+        "end": "Opens once from 240 to 520 km, so that Rome and Hannibal stand in one picture, and stays",
+        "why": "No cut: the question goes from Cannae to Rome and the answer comes back, all in this one view"
+      },
+      "happens": "The camera opens to the south until Hannibal stands in the picture too. Before him two groups of prisoners. One walks away, free, to its towns. Before the other he holds out an open hand.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "At Cannae",
+          "facts": [
+            "livy-hannibal-offers-ransom"
+          ]
+        },
+        {
+          "id": "gefangene",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [],
+          "where": "Before him",
+          "facts": [
+            "livy-hannibal-offers-ransom"
+          ]
+        },
+        {
+          "id": "worte",
+          "element": "sign.speech",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside Hannibal",
+          "facts": [
+            "livy-hannibal-offers-ransom"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Speech bubble: 'Ich kämpfe um Ehre und um Macht, nicht um euren Untergang!' Hannibal, nach Livius 22.58"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: At Cannae",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-offers-ransom"
+          ]
+        },
+        {
+          "element": "gefangene: Before him",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-offers-ransom"
+          ]
+        },
+        {
+          "element": "worte: Beside Hannibal",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-offers-ransom"
+          ]
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One small man stands for many; the sources give only the order of things"
+        },
+        {
+          "element": "The allies go home without a price",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-offers-ransom"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "frage-boten",
+      "made_from": "1c82121994c3",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 4. Rome and the roads to the south, 240 km wide; then the view of scene 2",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Eleven small riders set out for Rome, ten red ones and a green one. On the road that was empty for so long somebody goes at last, and he brings a question.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "boten",
+          "element": "counter.horse",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "On the road to Rome",
+          "facts": [
+            "livy-hannibal-offers-ransom"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "At Cannae, small",
+          "facts": [
+            "livy-hannibal-offers-ransom"
+          ]
+        },
+        {
+          "id": "weg",
+          "element": "arrow.move",
+          "do": [
+            "grow"
+          ],
+          "where": "From Cannae towards Rome",
+          "facts": [
+            "livy-hannibal-offers-ransom"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "This line is real: it has dust and shadow, unlike the pale one at the beginning"
+      ],
+      "words": [
+        "Word at the way: 'Zehn Gefangene und Carthalo'"
+      ],
+      "sources": [
+        {
+          "element": "boten: On the road to Rome",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-offers-ransom"
+          ]
+        },
+        {
+          "element": "hannibal: At Cannae, small",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-offers-ransom"
+          ]
+        },
+        {
+          "element": "weg: From Cannae towards Rome",
+          "tag": "fact",
+          "facts": [
+            "livy-hannibal-offers-ransom"
+          ]
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One small man stands for many; the sources give only the order of things"
+        },
+        {
+          "element": "The course of the road",
+          "tag": "invented",
+          "why": "It shows a direction"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "frage-carthalo",
+      "made_from": "fa3c5428a7a7",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 4. Rome and the roads to the south, 240 km wide; then the view of scene 2",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "One single man stands in the road, a bundle of rods on his shoulder. The green rider stops. The sun sinks. He turns his horse.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "carthalo",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "move",
+            "turn"
+          ],
+          "where": "On the road, a day before Rome",
+          "facts": [
+            "livy-carthalo-turned-away"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "At Cannae, small",
+          "facts": [
+            "livy-carthalo-turned-away"
+          ]
+        },
+        {
+          "id": "worte",
+          "element": "sign.speech",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the road",
+          "facts": [
+            "livy-carthalo-turned-away"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "fact",
+        "facts": [
+          "livy-carthalo-turned-away"
+        ]
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: one single man on a road"
+      ],
+      "words": [
+        "Speech bubble: 'Verlass unser Land, bevor es Nacht wird!' Ein Amtsdiener, nach Livius 22.58"
+      ],
+      "sound": "Hooves that come, stop, and go again",
+      "sources": [
+        {
+          "element": "carthalo: On the road, a day before Rome",
+          "tag": "fact",
+          "facts": [
+            "livy-carthalo-turned-away"
+          ]
+        },
+        {
+          "element": "hannibal: At Cannae, small",
+          "tag": "fact",
+          "facts": [
+            "livy-carthalo-turned-away"
+          ]
+        },
+        {
+          "element": "worte: Over the road",
+          "tag": "fact",
+          "facts": [
+            "livy-carthalo-turned-away"
+          ]
+        },
+        {
+          "element": "Where they met",
+          "tag": "invented",
+          "why": "Livy says only: on the way"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "frage-bitten",
+      "made_from": "e79b129df00e",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 4. Rome and the roads to the south, 240 km wide; then the view of scene 2",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The steps of the Senate. A sea of small lights, and out of it hands. The door closes, and the hands stay up.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [
+            "fade"
+          ],
+          "where": "At Cannae, small",
+          "facts": [
+            "livy-senate-refuses-the-ransom"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside Rome",
+          "facts": [
+            "livy-senate-refuses-the-ransom"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: a crowd before one house in Rome"
+      ],
+      "words": [
+        "Word on the map: 'Gebt uns unsere Söhne zurück'"
+      ],
+      "sound": "Many voices, a door, then dull",
+      "sources": [
+        {
+          "element": "hannibal: At Cannae, small",
+          "tag": "fact",
+          "facts": [
+            "livy-senate-refuses-the-ransom"
+          ]
+        },
+        {
+          "element": "wort: Beside Rome",
+          "tag": "fact",
+          "facts": [
+            "livy-senate-refuses-the-ransom"
+          ]
+        },
+        {
+          "element": "Another telling exists; the narrator says so",
+          "tag": "fact",
+          "facts": [
+            "livy-senate-refuses-the-ransom"
+          ]
+        },
+        {
+          "element": "Buying them back would have been cheaper",
+          "tag": "fact",
+          "facts": [
+            "livy-slaves-armed-after-cannae"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "frage-manlius",
+      "made_from": "e980e5a56691",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 4. Rome and the roads to the south, 240 km wide; then the view of scene 2",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "In the light of Rome stands one hard sentence. Behind it, pale, for two seconds, the night picture comes back: a gate, fires, and closed tents.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "worte",
+          "element": "sign.speech",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside Rome",
+          "facts": [
+            "livy-senate-refuses-the-ransom"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "At Cannae, small",
+          "facts": [
+            "livy-senate-refuses-the-ransom"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "On a scorched page: a memory, laid over the map (#928). The picture of the card does not show the page yet"
+      ],
+      "words": [
+        "Speech bubble: 'Wer im Zelt auf den Feind gewartet hat, den kaufen wir nicht zurück!' Torquatus, nach Livius 22.60"
+      ],
+      "sources": [
+        {
+          "element": "worte: Beside Rome",
+          "tag": "fact",
+          "facts": [
+            "livy-senate-refuses-the-ransom"
+          ]
+        },
+        {
+          "element": "hannibal: At Cannae, small",
+          "tag": "fact",
+          "facts": [
+            "livy-senate-refuses-the-ransom"
+          ]
+        },
+        {
+          "element": "Seven thousand armed men in the camp, says Torquatus",
+          "tag": "fact",
+          "facts": [
+            "livy-senate-refuses-the-ransom"
+          ]
+        },
+        {
+          "element": "The night in the camp",
+          "tag": "fact",
+          "facts": [
+            "livy-tuditanus-breaks-out"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "frage-nein",
+      "made_from": "a474d06cba1a",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 4. Rome and the roads to the south, 240 km wide; then the view of scene 2",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The door opens. One word. The lights before the Senate sink, row after row.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside Rome",
+          "facts": [
+            "livy-senate-refuses-the-ransom"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "At Cannae, small",
+          "facts": [
+            "livy-senate-refuses-the-ransom"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "The shortest word of the episode stands alone for a long time"
+      ],
+      "words": [
+        "Word on the map: 'Nein'"
+      ],
+      "sound": "A door; then only steps",
+      "sources": [
+        {
+          "element": "wort: Beside Rome",
+          "tag": "fact",
+          "facts": [
+            "livy-senate-refuses-the-ransom"
+          ]
+        },
+        {
+          "element": "hannibal: At Cannae, small",
+          "tag": "fact",
+          "facts": [
+            "livy-senate-refuses-the-ransom"
+          ]
+        },
+        {
+          "element": "Polybius' deeper reason",
+          "tag": "fact",
+          "facts": [
+            "polybius-hannibal-struck-by-rome"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "frage-schreck",
+      "made_from": "b0ebd1898876",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 4. Rome and the roads to the south, 240 km wide; then the view of scene 2",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The ten walk back to the south, and one light goes with them as far as the gate. On his hill at Cannae Hannibal's banner faces north. For the first time he looks at Rome, and Rome does not look back.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "zehn",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "On the road to the south",
+          "facts": [
+            "livy-senate-refuses-the-ransom"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "At Cannae, turned to the north",
+          "facts": [
+            "polybius-hannibal-struck-by-rome"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside Hannibal",
+          "facts": [
+            "polybius-hannibal-struck-by-rome"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "Told in words only: no killing in the picture"
+      ],
+      "words": [
+        "Word on the map: 'Rom bleibt unbeugsam'"
+      ],
+      "sources": [
+        {
+          "element": "zehn: On the road to the south",
+          "tag": "fact",
+          "facts": [
+            "livy-senate-refuses-the-ransom"
+          ]
+        },
+        {
+          "element": "hannibal: At Cannae, turned to the north",
+          "tag": "fact",
+          "facts": [
+            "polybius-hannibal-struck-by-rome"
+          ]
+        },
+        {
+          "element": "wort: Beside Hannibal",
+          "tag": "fact",
+          "facts": [
+            "polybius-hannibal-struck-by-rome"
+          ]
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One small man stands for many; the sources give only the order of things"
+        },
+        {
+          "element": "He has some killed and sells the others",
+          "tag": "fact",
+          "facts": [
+            "polybius-hannibal-struck-by-rome"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "frage-folge",
+      "made_from": "974ad67f9cfa",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 4. Rome and the roads to the south, 240 km wide; then the view of scene 2",
+        "end": "Opens once from 520 to 1,500 km; at the end it goes back to 520",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The camera opens to the far south. Two small red groups walk down the whole of Italy and over the strait. Sicily takes them in, and behind them the way goes out.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "legionen",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "From Canusium to Sicily",
+          "facts": [
+            "goldsworthy-survivors-sent-to-sicily"
+          ]
+        },
+        {
+          "id": "weg",
+          "element": "arrow.move",
+          "do": [
+            "grow"
+          ],
+          "where": "Down to the strait and over",
+          "facts": [
+            "goldsworthy-survivors-sent-to-sicily"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "At Cannae, small",
+          "facts": [
+            "goldsworthy-survivors-sent-to-sicily"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "These two groups wait in Sicily: Marcellus finds them in episode 13, young Scipio takes them to Africa"
+      ],
+      "words": [
+        "Word at the way: 'Zwei Legionen zur Strafe'"
+      ],
+      "sources": [
+        {
+          "element": "legionen: From Canusium to Sicily",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-survivors-sent-to-sicily"
+          ]
+        },
+        {
+          "element": "weg: Down to the strait and over",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-survivors-sent-to-sicily"
+          ]
+        },
+        {
+          "element": "hannibal: At Cannae, small",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-survivors-sent-to-sicily"
+          ]
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One small man stands for many; the sources give only the order of things"
+        },
+        {
+          "element": "The course of the way",
+          "tag": "invented",
+          "why": "The sources give start and end"
+        },
+        {
+          "element": "Varro is thanked in Rome",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-varro-thanked"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "capua-virrius",
+      "made_from": "10b47aadf773",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 4. Rome and the roads to the south, 240 km wide; then the view of scene 2",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The colour of the south begins to waver, town after town. The largest of them flickers: Capua. A voice speaks out of it.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "worte",
+          "element": "sign.speech",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Below Capua",
+          "facts": [
+            "livy-virrius-hopes-to-rule-italy"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "At Cannae, small",
+          "facts": [
+            "livy-virrius-hopes-to-rule-italy"
+          ]
+        }
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "autumn, evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: towns that flicker before they change sides"
+      ],
+      "words": [
+        "Speech bubble: 'Dann herrscht Capua über Italien!' Vibius Virrius, nach Livius 23.6",
+        "City name: 'Capua'"
+      ],
+      "sources": [
+        {
+          "element": "worte: Below Capua",
+          "tag": "fact",
+          "facts": [
+            "livy-virrius-hopes-to-rule-italy"
+          ]
+        },
+        {
+          "element": "hannibal: At Cannae, small",
+          "tag": "fact",
+          "facts": [
+            "livy-virrius-hopes-to-rule-italy"
+          ]
+        },
+        {
+          "element": "Varro himself told them how bad it was",
+          "tag": "fact",
+          "facts": [
+            "livy-varro-tells-capua-how-bad-it-is"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "capua-vertrag",
+      "made_from": "6c0b80a1ae2c",
+      "stage": "kampanien",
+      "camera": {
+        "start": "Scene 5. Capua, 8 km wide",
+        "end": "The same: the camera stands still",
+        "why": "A cut down to the ground: the prize of the year has to be seen from near"
+      },
+      "happens": "A large rich town in a green plain. Hannibal's banner stands before its gate, and the words of a treaty stand below. In one house in the town the windows are shut, and steam comes out.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [
+            "appear"
+          ],
+          "where": "Before the gate",
+          "facts": [
+            "capua-treaty"
+          ]
+        },
+        {
+          "id": "karte",
+          "element": "sign.source",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "At the lower edge",
+          "facts": [
+            "capua-treaty"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Treaty and steam in one picture: that is the point",
+        "Cannot be drawn yet: a walled town close up"
+      ],
+      "words": [
+        "Card with source: 'Kein Karthager befiehlt einem Bürger Capuas.' Der Vertrag, nach Livius 23.7",
+        "City name: 'Capua'"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: Before the gate",
+          "tag": "fact",
+          "facts": [
+            "capua-treaty"
+          ]
+        },
+        {
+          "element": "karte: At the lower edge",
+          "tag": "fact",
+          "facts": [
+            "capua-treaty"
+          ]
+        },
+        {
+          "element": "Wall and houses of Capua",
+          "tag": "invented",
+          "why": "Its land and place are real; the course of the wall is ours"
+        },
+        {
+          "element": "Romans locked into the baths",
+          "tag": "fact",
+          "facts": [
+            "livy-romans-killed-in-the-baths"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "capua-einzug",
+      "made_from": "133aa0b8d99f",
+      "stage": "kampanien",
+      "camera": {
+        "start": "Scene 5. Capua, 8 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The gate stands open, and the whole town comes out to look. The green army stops outside; one banner goes in. Then evening light in one house, a long table, and one cup that nobody lifts.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [
+            "move"
+          ],
+          "where": "Through the gate into the town",
+          "facts": [
+            "livy-capua-comes-out-to-see-hannibal"
+          ]
+        },
+        {
+          "id": "heer",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Before the gate",
+          "facts": [
+            "livy-capua-comes-out-to-see-hannibal"
+          ]
+        },
+        {
+          "id": "volk",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "appear"
+          ],
+          "where": "Before the gate, looking",
+          "facts": [
+            "livy-capua-comes-out-to-see-hannibal"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside the lit house",
+          "facts": [
+            "livy-young-calavius-and-the-sword"
+          ]
+        }
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "late afternoon",
+        "sure": "fact",
+        "facts": [
+          "livy-young-calavius-and-the-sword"
+        ]
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: a crowd without weapons"
+      ],
+      "words": [
+        "Word on the map: 'Ein Gast trinkt nicht'"
+      ],
+      "sound": "Cheers; then cups, and one voice that says no",
+      "sources": [
+        {
+          "element": "hannibal: Through the gate into the town",
+          "tag": "fact",
+          "facts": [
+            "livy-capua-comes-out-to-see-hannibal"
+          ]
+        },
+        {
+          "element": "heer: Before the gate",
+          "tag": "fact",
+          "facts": [
+            "livy-capua-comes-out-to-see-hannibal"
+          ]
+        },
+        {
+          "element": "volk: Before the gate, looking",
+          "tag": "fact",
+          "facts": [
+            "livy-capua-comes-out-to-see-hannibal"
+          ]
+        },
+        {
+          "element": "wort: Beside the lit house",
+          "tag": "fact",
+          "facts": [
+            "livy-young-calavius-and-the-sword"
+          ]
+        },
+        {
+          "element": "Wall and houses of Capua",
+          "tag": "invented",
+          "why": "Its land and place are real; the course of the wall is ours"
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One small man stands for many; the sources give only the order of things"
+        },
+        {
+          "element": "The feast began in broad daylight",
+          "tag": "fact",
+          "facts": [
+            "livy-young-calavius-and-the-sword"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "capua-schwert",
+      "made_from": "f937579c1182",
+      "stage": "kampanien",
+      "camera": {
+        "start": "Scene 5. Capua, 8 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The sun goes down over the town. Behind the lit house lies a garden, and in it two small figures. A fold of cloth is drawn back, and there is a flash.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "In the house, at the table",
+          "facts": [
+            "livy-young-calavius-and-the-sword"
+          ]
+        },
+        {
+          "id": "feuer",
+          "element": "fire",
+          "side": "neutral",
+          "do": [
+            "appear"
+          ],
+          "where": "In the house and the garden",
+          "facts": [
+            "livy-young-calavius-and-the-sword"
+          ]
+        },
+        {
+          "id": "worte",
+          "element": "sign.speech",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside the garden",
+          "facts": [
+            "livy-young-calavius-and-the-sword"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "sunset",
+        "sure": "fact",
+        "facts": [
+          "livy-young-calavius-and-the-sword"
+        ]
+      },
+      "effects": [
+        "Weather: clear",
+        "Hannibal's banner stands a few steps away and knows nothing",
+        "Cannot be drawn yet: a garden with two figures: a short moment in real men, for the owner to judge",
+        "On a scorched page: a story that only Livy tells (#928). The picture of the card does not show the page yet"
+      ],
+      "words": [
+        "Speech bubble: 'Mit seinem Blut erneuere ich unser Bündnis mit Rom!' Der junge Calavius, nach Livius 23.8"
+      ],
+      "sound": "Crickets, music from the house",
+      "sources": [
+        {
+          "element": "hannibal: In the house, at the table",
+          "tag": "fact",
+          "facts": [
+            "livy-young-calavius-and-the-sword"
+          ]
+        },
+        {
+          "element": "feuer: In the house and the garden",
+          "tag": "fact",
+          "facts": [
+            "livy-young-calavius-and-the-sword"
+          ]
+        },
+        {
+          "element": "worte: Beside the garden",
+          "tag": "fact",
+          "facts": [
+            "livy-young-calavius-and-the-sword"
+          ]
+        },
+        {
+          "element": "Wall and houses of Capua",
+          "tag": "invented",
+          "why": "Its land and place are real; the course of the wall is ours"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "capua-vater",
+      "made_from": "48284793b0b0",
+      "stage": "kampanien",
+      "camera": {
+        "start": "Scene 5. Capua, 8 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The two figures in the last light. One steps in front of the other. Something small and bright flies in a bow over the wall. Then the lit house again, and beside the banner a seat is taken.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "At the table",
+          "facts": [
+            "livy-young-calavius-and-the-sword"
+          ]
+        },
+        {
+          "id": "feuer",
+          "element": "fire",
+          "side": "neutral",
+          "do": [],
+          "where": "In the house and the garden",
+          "facts": [
+            "livy-young-calavius-and-the-sword"
+          ]
+        },
+        {
+          "id": "worte",
+          "element": "sign.speech",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside the garden",
+          "facts": [
+            "livy-young-calavius-and-the-sword"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "dusk",
+        "sure": "fact",
+        "facts": [
+          "livy-young-calavius-and-the-sword"
+        ]
+      },
+      "effects": [
+        "Weather: clear",
+        "'So erzählt es Livius': on this word the two lose their shadows, the sign of doubt from marsch-wahl",
+        "Cannot be drawn yet: a garden with two figures: a short moment in real men, for the owner to judge"
+      ],
+      "words": [
+        "Speech bubble: 'Dann musst du zuerst mich durchbohren!' Sein Vater, nach Livius 23.9"
+      ],
+      "sound": "A sword falls into grass on the other side of the wall",
+      "sources": [
+        {
+          "element": "hannibal: At the table",
+          "tag": "fact",
+          "facts": [
+            "livy-young-calavius-and-the-sword"
+          ]
+        },
+        {
+          "element": "feuer: In the house and the garden",
+          "tag": "fact",
+          "facts": [
+            "livy-young-calavius-and-the-sword"
+          ]
+        },
+        {
+          "element": "worte: Beside the garden",
+          "tag": "fact",
+          "facts": [
+            "livy-young-calavius-and-the-sword"
+          ]
+        },
+        {
+          "element": "Wall and houses of Capua",
+          "tag": "invented",
+          "why": "Its land and place are real; the course of the wall is ours"
+        },
+        {
+          "element": "The father's words",
+          "tag": "assumed",
+          "why": "Shortened by us"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "capua-freiheit",
+      "made_from": "199c1241fcb3",
+      "stage": "kampanien",
+      "camera": {
+        "start": "Scene 5. Capua, 8 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Bright day. A square full of people, and none of them moves. Two men lead a third one through them in chains, out to the gate. A cloth falls over his head.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "wachen",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "On the way to the gate",
+          "facts": [
+            "livy-decius-magius-taken-away"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "In the town",
+          "facts": [
+            "livy-decius-magius-taken-away"
+          ]
+        },
+        {
+          "id": "worte",
+          "element": "sign.speech",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside the prisoner",
+          "facts": [
+            "livy-decius-magius-taken-away"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "the next day",
+        "sure": "fact",
+        "facts": [
+          "livy-young-calavius-and-the-sword"
+        ]
+      },
+      "effects": [
+        "Weather: clear",
+        "The answer to the treaty of capua-vertrag",
+        "Cannot be drawn yet: one single man in chains"
+      ],
+      "words": [
+        "Speech bubble: 'Das ist die Freiheit, die ihr haben wolltet!' Decius Magius, nach Livius 23.10"
+      ],
+      "sound": "Chains in a silent crowd",
+      "sources": [
+        {
+          "element": "wachen: On the way to the gate",
+          "tag": "fact",
+          "facts": [
+            "livy-decius-magius-taken-away"
+          ]
+        },
+        {
+          "element": "hannibal: In the town",
+          "tag": "fact",
+          "facts": [
+            "livy-decius-magius-taken-away"
+          ]
+        },
+        {
+          "element": "worte: Beside the prisoner",
+          "tag": "fact",
+          "facts": [
+            "livy-decius-magius-taken-away"
+          ]
+        },
+        {
+          "element": "Wall and houses of Capua",
+          "tag": "invented",
+          "why": "Its land and place are real; the course of the wall is ours"
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One small man stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "sueden-karte",
+      "made_from": "d9c217bd8095",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 6. The middle of Italy, as in scene 2",
+        "end": "The same: the camera stands still",
+        "why": "The view in which the question was asked; now it shows the answer in colours"
+      },
+      "happens": "The wide map again, and it has changed. In the south green spots spread, but they do not touch: between them red towns stand like nails. And above them the whole middle stays red.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Near Capua",
+          "facts": [
+            "goldsworthy-war-of-towns"
+          ]
+        },
+        {
+          "id": "staedte",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "appear"
+          ],
+          "where": "In the red towns of the south",
+          "facts": [
+            "hoyos-allies-in-patches"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the middle of Italy",
+          "facts": [
+            "goldsworthy-most-allies-stay"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "First he looks like the winner; then the red towns light up one by one"
+      ],
+      "words": [
+        "Word on the map: 'Die meisten bleiben Rom treu'",
+        "City name: 'Capua'"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: Near Capua",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-war-of-towns"
+          ]
+        },
+        {
+          "element": "staedte: In the red towns of the south",
+          "tag": "fact",
+          "facts": [
+            "hoyos-allies-in-patches"
+          ]
+        },
+        {
+          "element": "wort: Over the middle of Italy",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-most-allies-stay"
+          ]
+        },
+        {
+          "element": "Borders of the areas",
+          "tag": "assumed",
+          "why": "A reading, as on the campaign map"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "sueden-hafen",
+      "made_from": "738ffa0c81cd",
+      "stage": "kampanien",
+      "camera": {
+        "start": "Scene 7. Campania with Naples, Vesuvius and Nola, 60 km wide; then Nola, 6 km",
+        "end": "The same: the camera stands still",
+        "why": "Harbour, Capua and Nola in one picture: so the viewer sees why he needs which town"
+      },
+      "happens": "The bay of Naples with its volcano, and a city with high walls at the sea. Hannibal's banner comes near, looks up at them, and turns away, twice. Inland a small town lights up: Nola.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [
+            "move"
+          ],
+          "where": "Before Naples, then away from it",
+          "facts": [
+            "livy-ambush-before-naples"
+          ]
+        },
+        {
+          "id": "weg",
+          "element": "arrow.move",
+          "do": [
+            "grow"
+          ],
+          "where": "To the walls of Naples",
+          "facts": [
+            "livy-ambush-before-naples"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "A sail out at sea that finds no harbour",
+        "Cannot be drawn yet: walled towns close up"
+      ],
+      "words": [
+        "Word at the way: 'Zweimal vergeblich'",
+        "City names: 'Neapel', 'Nola', 'Capua'",
+        "Name: 'Vesuv'"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: Before Naples, then away from it",
+          "tag": "fact",
+          "facts": [
+            "livy-ambush-before-naples"
+          ]
+        },
+        {
+          "element": "weg: To the walls of Naples",
+          "tag": "fact",
+          "facts": [
+            "livy-ambush-before-naples"
+          ]
+        },
+        {
+          "element": "The walls",
+          "tag": "invented",
+          "why": "Drawn as simple rings"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "nola-rat",
+      "made_from": "cad273738bdb",
+      "stage": "kampanien",
+      "camera": {
+        "start": "Scene 7. Campania with Naples, Vesuvius and Nola, 60 km wide; then Nola, 6 km",
+        "end": "Closes once from 60 to 6 km and stays until the end of the scene",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The camera goes down to Nola. At the front gate they talk to Hannibal's men, friendly, for a long time. At the back a single rider leaves the town and is gone.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [
+            "move"
+          ],
+          "where": "Before the town, with his line",
+          "facts": [
+            "livy-nola-senate-plays-for-time"
+          ]
+        },
+        {
+          "id": "linie",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "appear"
+          ],
+          "where": "North of the town",
+          "facts": [
+            "livy-nola-senate-plays-for-time"
+          ]
+        },
+        {
+          "id": "weg",
+          "element": "arrow.move",
+          "do": [
+            "grow"
+          ],
+          "where": "Out of the back gate",
+          "facts": [
+            "livy-nola-senate-plays-for-time"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "At the front gate",
+          "facts": [
+            "livy-nola-senate-plays-for-time"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Two signs because there are two voices: the loud one first, the secret one when it is gone"
+      ],
+      "words": [
+        "Word on the map: 'Laut: Wir verhandeln noch'",
+        "Word at the way: 'Heimlich: Hilfe!'"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: Before the town, with his line",
+          "tag": "fact",
+          "facts": [
+            "livy-nola-senate-plays-for-time"
+          ]
+        },
+        {
+          "element": "linie: North of the town",
+          "tag": "fact",
+          "facts": [
+            "livy-nola-senate-plays-for-time"
+          ]
+        },
+        {
+          "element": "weg: Out of the back gate",
+          "tag": "fact",
+          "facts": [
+            "livy-nola-senate-plays-for-time"
+          ]
+        },
+        {
+          "element": "wort: At the front gate",
+          "tag": "fact",
+          "facts": [
+            "livy-nola-senate-plays-for-time"
+          ]
+        },
+        {
+          "element": "Wall, gates and camps of Nola",
+          "tag": "invented",
+          "why": "Livy names three gates towards the enemy; where they stood is ours"
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One small man stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "nola-lage",
+      "made_from": "3a02805b18e4",
+      "stage": "kampanien",
+      "camera": {
+        "start": "Scene 7. Campania with Naples, Vesuvius and Nola, 60 km wide; then Nola, 6 km",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Night. Red men camp inside the walls, the green line lies outside, and between the two small lights go to and fro, over the wall. Marcellus' banner stands in the middle of it.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "marcellus",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "marcellus",
+          "do": [
+            "appear"
+          ],
+          "where": "In the town",
+          "facts": [
+            "livy-marcellus-sallies-from-nola"
+          ]
+        },
+        {
+          "id": "roemer",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "appear"
+          ],
+          "where": "In the town",
+          "facts": [
+            "livy-marcellus-sallies-from-nola"
+          ]
+        },
+        {
+          "id": "linie",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [],
+          "where": "North of the town",
+          "facts": [
+            "livy-marcellus-sallies-from-nola"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Behind his line",
+          "facts": [
+            "livy-marcellus-sallies-from-nola"
+          ]
+        },
+        {
+          "id": "feuer",
+          "element": "fire",
+          "side": "neutral",
+          "do": [],
+          "where": "At the wall",
+          "facts": [
+            "livy-marcellus-sallies-from-nola"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside Marcellus",
+          "facts": [
+            "livy-marcellus-sallies-from-nola"
+          ]
+        }
+      ],
+      "time": {
+        "light": "night",
+        "hour": "night",
+        "sure": "fact",
+        "facts": [
+          "livy-marcellus-sallies-from-nola"
+        ]
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Word on the map: 'Zwischen zwei Gegnern'"
+      ],
+      "sound": "A whisper over the wall",
+      "sources": [
+        {
+          "element": "marcellus: In the town",
+          "tag": "fact",
+          "facts": [
+            "livy-marcellus-sallies-from-nola"
+          ]
+        },
+        {
+          "element": "roemer: In the town",
+          "tag": "fact",
+          "facts": [
+            "livy-marcellus-sallies-from-nola"
+          ]
+        },
+        {
+          "element": "linie: North of the town",
+          "tag": "fact",
+          "facts": [
+            "livy-marcellus-sallies-from-nola"
+          ]
+        },
+        {
+          "element": "hannibal: Behind his line",
+          "tag": "fact",
+          "facts": [
+            "livy-marcellus-sallies-from-nola"
+          ]
+        },
+        {
+          "element": "feuer: At the wall",
+          "tag": "fact",
+          "facts": [
+            "livy-marcellus-sallies-from-nola"
+          ]
+        },
+        {
+          "element": "wort: Beside Marcellus",
+          "tag": "fact",
+          "facts": [
+            "livy-marcellus-sallies-from-nola"
+          ]
+        },
+        {
+          "element": "Wall, gates and camps of Nola",
+          "tag": "invented",
+          "why": "Livy names three gates towards the enemy; where they stood is ours"
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One small man stands for many; the sources give only the order of things"
+        },
+        {
+          "element": "The people talk to Hannibal by night",
+          "tag": "fact",
+          "facts": [
+            "livy-marcellus-sallies-from-nola"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "nola-tore",
+      "made_from": "57c439deca9e",
+      "stage": "kampanien",
+      "camera": {
+        "start": "Scene 7. Campania with Naples, Vesuvius and Nola, 60 km wide; then Nola, 6 km",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "From above into the town: behind three closed gates stand three packed columns. All streets behind them are empty. Nobody on the wall.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "roemer",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "Behind the three gates",
+          "facts": [
+            "livy-marcellus-sallies-from-nola"
+          ]
+        },
+        {
+          "id": "marcellus",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "marcellus",
+          "do": [],
+          "where": "Behind the middle column",
+          "facts": [
+            "livy-marcellus-sallies-from-nola"
+          ]
+        },
+        {
+          "id": "linie",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [],
+          "where": "North of the town",
+          "facts": [
+            "livy-marcellus-sallies-from-nola"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Behind his line",
+          "facts": [
+            "livy-marcellus-sallies-from-nola"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside the columns",
+          "facts": [
+            "livy-marcellus-sallies-from-nola"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "morning",
+        "sure": "assumed",
+        "why": "Livy: day after day he led his men out; the hour is not told."
+      },
+      "effects": [
+        "Weather: clear",
+        "We see into the town, Hannibal does not: the reverse of the camp at Geronium (episode 9)"
+      ],
+      "words": [
+        "Word on the map: 'Hinter drei Toren'"
+      ],
+      "sound": "Thousands who try to make no sound",
+      "sources": [
+        {
+          "element": "roemer: Behind the three gates",
+          "tag": "fact",
+          "facts": [
+            "livy-marcellus-sallies-from-nola"
+          ]
+        },
+        {
+          "element": "marcellus: Behind the middle column",
+          "tag": "fact",
+          "facts": [
+            "livy-marcellus-sallies-from-nola"
+          ]
+        },
+        {
+          "element": "linie: North of the town",
+          "tag": "fact",
+          "facts": [
+            "livy-marcellus-sallies-from-nola"
+          ]
+        },
+        {
+          "element": "hannibal: Behind his line",
+          "tag": "fact",
+          "facts": [
+            "livy-marcellus-sallies-from-nola"
+          ]
+        },
+        {
+          "element": "wort: Beside the columns",
+          "tag": "fact",
+          "facts": [
+            "livy-marcellus-sallies-from-nola"
+          ]
+        },
+        {
+          "element": "Wall, gates and camps of Nola",
+          "tag": "invented",
+          "why": "Livy names three gates towards the enemy; where they stood is ours"
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One small man stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "nola-hannibal",
+      "made_from": "95d0fcae4f72",
+      "stage": "kampanien",
+      "camera": {
+        "start": "Scene 7. Campania with Naples, Vesuvius and Nola, 60 km wide; then Nola, 6 km",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Outside. The wall is empty from end to end. The green line grows loose; groups turn round and run back for ladders. The order of the front is gone, and the gates are still closed.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "linie",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "turn",
+            "move"
+          ],
+          "where": "North of the town, loosening",
+          "facts": [
+            "livy-marcellus-sallies-from-nola"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Behind his line",
+          "facts": [
+            "livy-marcellus-sallies-from-nola"
+          ]
+        },
+        {
+          "id": "roemer",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [],
+          "where": "Behind the three gates",
+          "facts": [
+            "livy-marcellus-sallies-from-nola"
+          ]
+        },
+        {
+          "id": "marcellus",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "marcellus",
+          "do": [],
+          "where": "Behind them",
+          "facts": [
+            "livy-marcellus-sallies-from-nola"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside Hannibal",
+          "facts": [
+            "livy-marcellus-sallies-from-nola"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "morning",
+        "sure": "assumed",
+        "why": "As before."
+      },
+      "effects": [
+        "Weather: clear",
+        "This time he is the one who sees an empty wall and draws the wrong conclusion"
+      ],
+      "words": [
+        "Word on the map: 'Holt die Leitern!'"
+      ],
+      "sources": [
+        {
+          "element": "linie: North of the town, loosening",
+          "tag": "fact",
+          "facts": [
+            "livy-marcellus-sallies-from-nola"
+          ]
+        },
+        {
+          "element": "hannibal: Behind his line",
+          "tag": "fact",
+          "facts": [
+            "livy-marcellus-sallies-from-nola"
+          ]
+        },
+        {
+          "element": "roemer: Behind the three gates",
+          "tag": "fact",
+          "facts": [
+            "livy-marcellus-sallies-from-nola"
+          ]
+        },
+        {
+          "element": "marcellus: Behind them",
+          "tag": "fact",
+          "facts": [
+            "livy-marcellus-sallies-from-nola"
+          ]
+        },
+        {
+          "element": "wort: Beside Hannibal",
+          "tag": "fact",
+          "facts": [
+            "livy-marcellus-sallies-from-nola"
+          ]
+        },
+        {
+          "element": "Wall, gates and camps of Nola",
+          "tag": "invented",
+          "why": "Livy names three gates towards the enemy; where they stood is ours"
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One small man stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "nola-ausfall",
+      "made_from": "63fe429e642b",
+      "stage": "kampanien",
+      "camera": {
+        "start": "Scene 7. Campania with Naples, Vesuvius and Nola, 60 km wide; then Nola, 6 km",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The middle gate flies open. Trumpets, shouting, a red wedge that runs into the loose line. Then the gate on the left and the one on the right, and the ends of the line break too.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "roemer",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move",
+            "fight"
+          ],
+          "where": "Out of three gates",
+          "facts": [
+            "livy-marcellus-sallies-from-nola"
+          ]
+        },
+        {
+          "id": "linie",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "fight",
+            "rout",
+            "die"
+          ],
+          "where": "North of the town",
+          "facts": [
+            "livy-marcellus-sallies-from-nola"
+          ]
+        },
+        {
+          "id": "marcellus",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "marcellus",
+          "do": [
+            "move"
+          ],
+          "where": "At the middle gate",
+          "facts": [
+            "livy-marcellus-sallies-from-nola"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Behind his line",
+          "facts": [
+            "livy-marcellus-sallies-from-nola"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "morning",
+        "sure": "assumed",
+        "why": "As before."
+      },
+      "effects": [
+        "Weather: clear",
+        "A short fight, 20 seconds: middle first, then both wings, as Livy tells it",
+        "No sign: the three gates say it"
+      ],
+      "words": [],
+      "sound": "Silence, one trumpet, everything",
+      "sources": [
+        {
+          "element": "roemer: Out of three gates",
+          "tag": "fact",
+          "facts": [
+            "livy-marcellus-sallies-from-nola"
+          ]
+        },
+        {
+          "element": "linie: North of the town",
+          "tag": "fact",
+          "facts": [
+            "livy-marcellus-sallies-from-nola"
+          ]
+        },
+        {
+          "element": "marcellus: At the middle gate",
+          "tag": "fact",
+          "facts": [
+            "livy-marcellus-sallies-from-nola"
+          ]
+        },
+        {
+          "element": "hannibal: Behind his line",
+          "tag": "fact",
+          "facts": [
+            "livy-marcellus-sallies-from-nola"
+          ]
+        },
+        {
+          "element": "Wall, gates and camps of Nola",
+          "tag": "invented",
+          "why": "Livy names three gates towards the enemy; where they stood is ours"
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One small man stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "nola-ergebnis",
+      "made_from": "d4d8f343638f",
+      "stage": "kampanien",
+      "camera": {
+        "start": "Scene 7. Campania with Naples, Vesuvius and Nola, 60 km wide; then Nola, 6 km",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The dust settles. The green column moves off to the north-west and grows small. On the wall of Nola the first helmets show, then more. Marcellus' banner stands on the ground he came out of.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "abzug",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Away from the town",
+          "facts": [
+            "livy-marcellus-sallies-from-nola"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [
+            "move"
+          ],
+          "where": "With it",
+          "facts": [
+            "livy-marcellus-sallies-from-nola"
+          ]
+        },
+        {
+          "id": "marcellus",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "marcellus",
+          "do": [],
+          "where": "At the gate",
+          "facts": [
+            "livy-marcellus-sallies-from-nola"
+          ]
+        },
+        {
+          "id": "roemer",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [],
+          "where": "At the gates",
+          "facts": [
+            "livy-marcellus-sallies-from-nola"
+          ]
+        },
+        {
+          "id": "karte",
+          "element": "sign.source",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "At the lower edge",
+          "facts": [
+            "livy-nola-losses-doubted",
+            "goldsworthy-livy-inflated-battles"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "Small in men, large in meaning: he leaves. That is all the picture claims"
+      ],
+      "words": [
+        "Card with source: 'Vielleicht nur ein kleines Gefecht.' Livius 23.16; Goldsworthy"
+      ],
+      "sources": [
+        {
+          "element": "abzug: Away from the town",
+          "tag": "fact",
+          "facts": [
+            "livy-marcellus-sallies-from-nola"
+          ]
+        },
+        {
+          "element": "hannibal: With it",
+          "tag": "fact",
+          "facts": [
+            "livy-marcellus-sallies-from-nola"
+          ]
+        },
+        {
+          "element": "marcellus: At the gate",
+          "tag": "fact",
+          "facts": [
+            "livy-marcellus-sallies-from-nola"
+          ]
+        },
+        {
+          "element": "roemer: At the gates",
+          "tag": "fact",
+          "facts": [
+            "livy-marcellus-sallies-from-nola"
+          ]
+        },
+        {
+          "element": "karte: At the lower edge",
+          "tag": "fact",
+          "facts": [
+            "livy-nola-losses-doubted",
+            "goldsworthy-livy-inflated-battles"
+          ]
+        },
+        {
+          "element": "Wall, gates and camps of Nola",
+          "tag": "invented",
+          "why": "Livy names three gates towards the enemy; where they stood is ours"
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One small man stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "wald-falle",
+      "made_from": "848e88e4b974",
+      "stage": "po-plain",
+      "camera": {
+        "start": "Scene 8. A forest road in the plain of the Po, 9 km wide",
+        "end": "The same: the camera stands still",
+        "why": "A place of its own: nothing else in the episode happens in the north"
+      },
+      "happens": "Far in the north a road runs into a dark forest. A long red column goes in, man behind man. Close to the trunks: in every one a thin fresh cut.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "kolonne",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "On the forest road",
+          "facts": [
+            "livy-litana-the-falling-forest"
+          ]
+        },
+        {
+          "id": "lucius-postumius",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "lucius-postumius",
+          "do": [
+            "move"
+          ],
+          "where": "At its head",
+          "facts": [
+            "livy-litana-the-falling-forest"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the column",
+          "facts": [
+            "livy-litana-the-falling-forest"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: grey, no wind",
+        "Not a single Gaul in the picture; only the cuts",
+        "Cannot be drawn yet: trees that can be sawn and fall (a forest as a trap)"
+      ],
+      "words": [
+        "Word on the map: '25.000 Mann'"
+      ],
+      "sound": "Steps on soft ground; one trunk that creaks",
+      "sources": [
+        {
+          "element": "kolonne: On the forest road",
+          "tag": "fact",
+          "facts": [
+            "livy-litana-the-falling-forest"
+          ]
+        },
+        {
+          "element": "lucius-postumius: At its head",
+          "tag": "fact",
+          "facts": [
+            "livy-litana-the-falling-forest"
+          ]
+        },
+        {
+          "element": "wort: Over the column",
+          "tag": "fact",
+          "facts": [
+            "livy-litana-the-falling-forest"
+          ]
+        },
+        {
+          "element": "Place of the forest",
+          "tag": "assumed",
+          "why": "Livy gives only its name, Litana, in the land of the Boii; ours lies south of Mutina"
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One small man stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "wald-ende",
+      "made_from": "067e20732acf",
+      "stage": "po-plain",
+      "camera": {
+        "start": "Scene 8. A forest road in the plain of the Po, 9 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "One push at the edge. The fall runs along the road like a wave, from both sides, and the road is gone. Out of the dust step the Gauls. Then a dark temple, and something golden.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "kolonne",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "fight",
+            "die"
+          ],
+          "where": "On the forest road",
+          "facts": [
+            "livy-litana-the-falling-forest"
+          ]
+        },
+        {
+          "id": "gallier",
+          "element": "counter.foot",
+          "side": "gauls",
+          "do": [
+            "appear",
+            "move",
+            "fight"
+          ],
+          "where": "On both sides of the road",
+          "facts": [
+            "livy-litana-the-falling-forest"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the road",
+          "facts": [
+            "livy-litana-the-falling-forest"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: dust",
+        "The skull is only spoken; the picture shows a golden glint in the dark",
+        "Cannot be drawn yet: trees that fall in a wave",
+        "Cannot be drawn yet: dust"
+      ],
+      "words": [
+        "Word on the map: 'Kaum zehn entkommen'"
+      ],
+      "sound": "One crack, then a roar that runs past; then nothing",
+      "sources": [
+        {
+          "element": "kolonne: On the forest road",
+          "tag": "fact",
+          "facts": [
+            "livy-litana-the-falling-forest"
+          ]
+        },
+        {
+          "element": "gallier: On both sides of the road",
+          "tag": "fact",
+          "facts": [
+            "livy-litana-the-falling-forest"
+          ]
+        },
+        {
+          "element": "wort: Over the road",
+          "tag": "fact",
+          "facts": [
+            "livy-litana-the-falling-forest"
+          ]
+        },
+        {
+          "element": "Place of the forest",
+          "tag": "assumed",
+          "why": "Livy gives only its name, Litana, in the land of the Boii; ours lies south of Mutina"
+        },
+        {
+          "element": "Number of men and their exact places",
+          "tag": "invented",
+          "why": "One small man stands for many; the sources give only the order of things"
+        },
+        {
+          "element": "The skull in gold",
+          "tag": "fact",
+          "facts": [
+            "livy-postumius-skull-cup"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "wald-rom",
+      "made_from": "cccb48b8bae7",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 9. The sea between Carthage, Italy and Macedonia, 1,500 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One wide view for the end of the episode: Rome, Carthage and Macedonia, one after the other, without a cut"
+      },
+      "happens": "The whole sea from above. The red of Italy has shrunk to the middle of the land, with a green edge in the north and in the south. It does not shrink any further.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Near Capua",
+          "facts": [
+            "goldsworthy-most-serious-crisis"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside Rome",
+          "facts": [
+            "goldsworthy-most-serious-crisis"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "The heart beats: the red glows once, softly, and holds"
+      ],
+      "words": [
+        "Word on the map: 'Niemand spricht von Frieden'"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: Near Capua",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-most-serious-crisis"
+          ]
+        },
+        {
+          "element": "wort: Beside Rome",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-most-serious-crisis"
+          ]
+        },
+        {
+          "element": "Who went over",
+          "tag": "fact",
+          "facts": [
+            "livy-peoples-who-went-over"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "ringe-haufen",
+      "made_from": "c21c59c4d297",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 9. The sea between Carthage, Italy and Macedonia, 1,500 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The light goes over the sea to Carthage. Mago's banner stands before the council, and on the stone floor grows a heap of gold, ring upon ring.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "mago",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "mago",
+          "do": [
+            "appear"
+          ],
+          "where": "At Carthage",
+          "facts": [
+            "mago-pours-the-rings"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Near Capua, small",
+          "facts": [
+            "mago-pours-the-rings"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the sea beside Carthage",
+          "facts": [
+            "mago-pours-the-rings"
+          ]
+        }
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "no hour",
+        "sure": "assumed",
+        "why": "No source gives the hour."
+      },
+      "effects": [
+        "Weather: clear",
+        "Each ring was a man on the field of Cannae: the sound of the rings is the sound of the morning after",
+        "Cannot be drawn yet: a heap of golden rings on a floor"
+      ],
+      "words": [
+        "Word on the map: 'Ein Haufen goldener Ringe'",
+        "City name: 'Karthago'"
+      ],
+      "sound": "Rings on stone, for a long time",
+      "sources": [
+        {
+          "element": "mago: At Carthage",
+          "tag": "fact",
+          "facts": [
+            "mago-pours-the-rings"
+          ]
+        },
+        {
+          "element": "hannibal: Near Capua, small",
+          "tag": "fact",
+          "facts": [
+            "mago-pours-the-rings"
+          ]
+        },
+        {
+          "element": "wort: Over the sea beside Carthage",
+          "tag": "fact",
+          "facts": [
+            "mago-pours-the-rings"
+          ]
+        },
+        {
+          "element": "Only knights wore them, he explains",
+          "tag": "fact",
+          "facts": [
+            "mago-pours-the-rings"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "ringe-hanno",
+      "made_from": "97a8d392d71b",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 9. The sea between Carthage, Italy and Macedonia, 1,500 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The council cheers. One man remains seated: Hanno. Three questions stand over the sea, one after the other, and after each one it is quieter.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "worte",
+          "element": "sign.speech",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside Carthage",
+          "facts": [
+            "livy-hanno-asks-mago"
+          ]
+        },
+        {
+          "id": "mago",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "mago",
+          "do": [],
+          "where": "At Carthage",
+          "facts": [
+            "livy-hanno-asks-mago"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Near Capua, small",
+          "facts": [
+            "livy-hanno-asks-mago"
+          ]
+        }
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "no hour",
+        "sure": "assumed",
+        "why": "As before."
+      },
+      "effects": [
+        "Weather: clear",
+        "While he asks, the red middle of Italy glows again: the map answers for Mago"
+      ],
+      "words": [
+        "Speech bubble: 'Hat auch nur ein Volk der Latiner gewechselt? Bittet Rom um Frieden?' Hanno, nach Livius 23.12"
+      ],
+      "sources": [
+        {
+          "element": "worte: Beside Carthage",
+          "tag": "fact",
+          "facts": [
+            "livy-hanno-asks-mago"
+          ]
+        },
+        {
+          "element": "mago: At Carthage",
+          "tag": "fact",
+          "facts": [
+            "livy-hanno-asks-mago"
+          ]
+        },
+        {
+          "element": "hannibal: Near Capua, small",
+          "tag": "fact",
+          "facts": [
+            "livy-hanno-asks-mago"
+          ]
+        },
+        {
+          "element": "He had warned them before the war",
+          "tag": "fact",
+          "facts": [
+            "livy-hanno-warns-carthage"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "ringe-krieg",
+      "made_from": "fbeab5d53b9d",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 9. The sea between Carthage, Italy and Macedonia, 1,500 km wide",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Hands go up in the hall. In the harbour ships are ready, elephants and riders on the quay. The ropes stay tied. Italy lies on the other side of the water, and nothing goes there.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "schiffe",
+          "element": "ship",
+          "side": "carthage",
+          "do": [
+            "appear"
+          ],
+          "where": "Off Carthage, at anchor",
+          "facts": [
+            "livy-carthage-votes-reinforcements"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Near Capua, small",
+          "facts": [
+            "livy-carthage-votes-reinforcements"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the sea",
+          "facts": [
+            "livy-carthage-votes-reinforcements"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Word on the map: 'Versprochen, aber nicht geschickt'"
+      ],
+      "sound": "Water against tied ships",
+      "sources": [
+        {
+          "element": "schiffe: Off Carthage, at anchor",
+          "tag": "fact",
+          "facts": [
+            "livy-carthage-votes-reinforcements"
+          ]
+        },
+        {
+          "element": "hannibal: Near Capua, small",
+          "tag": "fact",
+          "facts": [
+            "livy-carthage-votes-reinforcements"
+          ]
+        },
+        {
+          "element": "wort: Over the sea",
+          "tag": "fact",
+          "facts": [
+            "livy-carthage-votes-reinforcements"
+          ]
+        },
+        {
+          "element": "Four thousand Numidians and forty elephants",
+          "tag": "fact",
+          "facts": [
+            "livy-carthage-votes-reinforcements"
+          ]
+        },
+        {
+          "element": "Number and place of the ships",
+          "tag": "invented",
+          "why": "No source gives them"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "koenig-ende",
+      "made_from": "84676d52ed72",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 9. The sea between Carthage, Italy and Macedonia, 1,500 km wide",
+        "end": "Stands still; the last picture is held four seconds",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "From the east a ship comes to the far south of Italy. A small group goes north on foot, at night, towards Hannibal. Red men close round it. A tent, a lamp, a Roman at a table, and one man who has to answer.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "schiff",
+          "element": "boat",
+          "side": "neutral",
+          "do": [
+            "move"
+          ],
+          "where": "From Macedonia to the south of Italy",
+          "facts": [
+            "livy-xenophanes-fools-the-praetor"
+          ]
+        },
+        {
+          "id": "weg",
+          "element": "arrow.move",
+          "do": [
+            "grow"
+          ],
+          "where": "From Macedonia over the sea and north through Apulia",
+          "facts": [
+            "livy-xenophanes-fools-the-praetor"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Near Capua, small",
+          "facts": [
+            "livy-xenophanes-fools-the-praetor"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "The way stops in the middle of red Apulia and waits for episode 12",
+        "Cannot be drawn yet: a tent with one lamp: the cliffhanger"
+      ],
+      "words": [
+        "Word at the way: 'König Philipps Gesandte'",
+        "Name of the land: 'Makedonien'"
+      ],
+      "sound": "A chair is moved; somebody clears their throat",
+      "sources": [
+        {
+          "element": "schiff: From Macedonia to the south of Italy",
+          "tag": "fact",
+          "facts": [
+            "livy-xenophanes-fools-the-praetor"
+          ]
+        },
+        {
+          "element": "weg: From Macedonia over the sea and north through Apulia",
+          "tag": "fact",
+          "facts": [
+            "livy-xenophanes-fools-the-praetor"
+          ]
+        },
+        {
+          "element": "hannibal: Near Capua, small",
+          "tag": "fact",
+          "facts": [
+            "livy-xenophanes-fools-the-praetor"
+          ]
+        },
+        {
+          "element": "The course of the voyage",
+          "tag": "assumed",
+          "why": "Livy: they landed at the temple of Juno Lacinia near Croton and went north"
+        }
+      ],
+      "changed_in": 1
+    }
+  ]
+}
