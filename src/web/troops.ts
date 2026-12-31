@@ -264,7 +264,7 @@ export class TroopFigures {
     let seat = base;
     if (rides) {
       const g = this.joint(base, 0, 0, 0, 0).clone();
-      this.put("h.blanket", g, c.top, 1.7 * dark);
+      if (!act.led) this.put("h.blanket", g, c.top, 1.7 * dark);
       this.put("h.body", g, null, dark * (0.8 + 0.9 * H(k, 14)));
       for (const [px, ph] of [[0.28, 0], [-0.3, 2.2]] as const) this.put("h.left", this.joint(g, px, 0.6, 0, Math.sin(s / 2 + ph * (1 - 0.35 * fast)) * (0.7 + 0.35 * fast) * go), null, dark);
       seat = this.joint(base, -0.04, 0.42, 0, 0).clone();

@@ -35,6 +35,8 @@ The banner of the commander is large on the far view, smaller close up, and stan
 | `river-04-island.mp4` | Hanno's men cross on rafts and swimming, from 50 to 16 km, 10 seconds |
 | `river-04-island.jpg` | The same, cut out of one picture and enlarged |
 | `river-10-flight.mp4` | The ring breaks and the Volcae flee, 10 seconds |
+| `closer-horses.jpg` | 2 km wide, enlarged: boats of `size` 1.8 lead horses of `size` 2.2 (the 40-second trial of #975) |
+| `closer-hanno-camp.jpg`, `closer-hanno-fight.jpg` | Hanno's banner behind the camp and in the fight |
 | `standoff-50km-blocks.jpg`, `bank-15km.jpg`, `slope-15km.jpg` | First pass: at 50 km, at the river's edge, on the steepest ground near there |
 | `far-400km-today.jpg`, `far-400km-trial.jpg` | The ground round the army on the far view, today and on trial |
 | `turning-before.jpg`, `turning-after.jpg` | The finished scene `rhone-am-fluss` at 291 s, before and after the repair: its three units at the bank stand up to three degrees otherwise |
@@ -93,7 +95,8 @@ He stands there small from the beginning. A key `{ "at": …, "show": "large", "
 - `haste` on an end of the battle or a `flee` step, 1 to 1.6: they run faster, to be out of the picture in time. The last ones fade with the fallen.
 - a leader's `stays`: from then on he stands where he stood, while his unit goes.
 - `troops` with `look: "blocks"` and `seconds`: men turn back into blocks, which rise round them.
-- `size` also counts for elephants and rafts.
+- `size` also counts for elephants, rafts, boats and swimming horses. A boat is as large as it says (elsewhere there are two sizes only), and seats six from 1.2 on. Every boat leads horses, also a large one. A horse swims a rope's length behind the stern as far as the water reaches there, and wears no cloth.
+- `leader` of a group in a battle: the banner stays with the men while they fight and while they walk back to their places. It follows the way they looked over the last six seconds, so it does not swing round with every turn.
 
 **The island** (`river-04-island.mp4`). At 50 km neither rafts nor swimmers can be recognised: the river is six units wide there. So the camera goes to 16 km for six seconds, one calm move in and one out. That is a trial Studio_Lead agreed to; Chris has not judged it.
 
