@@ -219,11 +219,11 @@ export class TroopFigures {
     }
   }
   /** An elephant and its driver. Its legs on one side follow each other, as an elephant's do. */
-  private elephant({ q, act, tall, step, go }: Figure): void {
+  private elephant({ q, act, x: fx, y: fy, tall, step, go }: Figure): void {
     const c = C[q.side]!, light = menLight(q.side);
     const s = step * Math.PI;
     const sway = (q.roll ?? 0) + 0.03 * Math.sin(s) * go;
-    this.M.compose(this.P.set(q.x, q.z - q.H / 2 + 0.012 * tall * Math.abs(Math.cos(s)) * go, -q.y), this.Q.setFromEuler(this.E.set(sway, -q.h, q.pitch ?? 0)), this.S.setScalar(tall));
+    this.M.compose(this.P.set(fx, q.z - q.H / 2 + 0.012 * tall * Math.abs(Math.cos(s)) * go, -fy), this.Q.setFromEuler(this.E.set(sway, -q.h, q.pitch ?? 0)), this.S.setScalar(tall));
     const base = this.M.clone();
     this.put("e.body", base, null, 1.05);
     this.put("e.cloth", base, c.top, 1.5 * light);
