@@ -1363,10 +1363,10 @@
       "to": "wende-pferd.end",
       "words": "Caesar bleibt",
       "on": [
-        -640,
-        0
+        -800,
+        600
       ],
-      "beside": "right",
+      "beside": "above",
       "facts": [
         "caesar-sends-the-horses-away"
       ]
