@@ -10,5 +10,8 @@
   "status": "compared",
   "compared": {
     "hash": "adf78c8eb7bdaaff5deba698503f2566b2d7c0ad4fdb68814c1d6eb1ea49c77b"
-  }
+  },
+  "disputed_by": [
+    "polybius-seven-days-to-new-carthage"
+  ]
 }

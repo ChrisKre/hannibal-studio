@@ -1,0 +1,18 @@
+{
+  "claim": "Appian and Livy take the men whom Hannibal had brought from Italy for Italians; Walbank sees some support for this in the Italian deserters to Hannibal who fought desperately on the Macedonian side at Corinth in 198",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "walbank-polybius-3-1979-p785"
+    },
+    {
+      "source": "polybius-shuckburgh-15-11",
+      "words": "on the rear of the whole the men whom he had brought from Italy"
+    }
+  ],
+  "status": "compared",
+  "hook": "The men Hannibal brought from Italy: were they Italians?",
+  "compared": {
+    "hash": "7ee80a534dff0c5b03a5feda5a5e4cd10455f4034fad5446fb070b96d2cd1d87"
+  }
+}

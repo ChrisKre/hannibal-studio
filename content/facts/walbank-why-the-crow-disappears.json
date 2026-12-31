@@ -1,0 +1,14 @@
+{
+  "claim": "Walbank reports the view of Sordi that Polybius does not mention the boarding bridges later because he took this account from Philinus, who stressed them here to explain how Carthage could lose although its seamen were better",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "walbank-polybius-3-1979-p758"
+    }
+  ],
+  "status": "compared",
+  "hook": "Rome's boarding bridge drops out of the story. Why?",
+  "compared": {
+    "hash": "6cbd70bf41ad056730953da9af0acdde916b8cd0838aa2ae4b635d3060a71e3e"
+  }
+}

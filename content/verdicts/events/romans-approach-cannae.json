@@ -1,8 +1,8 @@
 {
   "event": "romans-approach-cannae",
-  "hash": "d2470820e9581518129cedf8060a2c2a2fb4d3cd0e880f3d5b0dbe577677f7eb",
+  "hash": "8a4fd271ef62da7c7c2da4ea694e8c868fb8c733260ac2b010512d4603f506a6",
   "verdict": "supported",
-  "reason": "Polybius 3.110 [1] has the army camp about fifty stades from the enemy. [3]-[4] name Lucius and Gaius, the consuls, as its leaders. The year 216 is guessed, and the passages do not contradict it.",
+  "reason": "Polybius 3.110 [1] in the Greek has the Romans camp about fifty stades from the enemy, and [2]-[4] shows both Lucius (Aemilius) and Gaius (Terentius) in command there. The guessed 216 is not contradicted.",
   "by": "fact-verifier",
-  "date": "2026-12-14"
+  "date": "2026-12-31"
 }

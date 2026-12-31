@@ -1,8 +1,8 @@
 {
   "event": "oath-at-the-altar-237",
-  "hash": "869b1ac9e684205871d2920a6ec154500e00425c50217d73ade98153a8e57578",
+  "hash": "f9ed66d67743823b5170fc6dc7cb72943509fbd457e2eaa735fd2104e8705fd6",
   "verdict": "supported",
-  "reason": "Polybius 3.11 and Livy 21.1 [4] give the oath at the altar at nine (Livy: about nine) before the crossing to Spain; the guessed 238-237 is not contradicted.",
+  "reason": "Polybius 3.11 has Hannibal, nine years old, swear at the altar as his father was about to leave for Iberia (Livy 21.1.4: about nine), and Lazenby p20 puts that departure in 237, inside the guessed span.",
   "by": "fact-verifier",
-  "date": "2026-12-28"
+  "date": "2026-12-31"
 }

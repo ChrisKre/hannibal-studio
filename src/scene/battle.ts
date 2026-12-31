@@ -8,15 +8,15 @@
  * block is not a counted loss. While a battle lasts, its blocks stand in for the marks of the groups that fight in it.
  * docs/features/scenes/formats.md describes the file.
  */
-import style from "../../data/block-style.json" with { type: "json" };
 import tempo from "../../data/battle-tempo.json" with { type: "json" };
-import { type Block, gaulish, H, manOf, type MarkSign, pieceOf, sideOf } from "./blocks.ts";
+import { type Block, gaulish, H, manOf, type MarkSign, sideOf } from "./blocks.ts";
+import { kindOfPiece, madeFor, pieceOf, PIECES } from "./pieces.ts";
 import { ringReach } from "../kits/wagon-ring/index.ts";
 import type { Footing } from "./block-ground.ts";
 import { inRow, level } from "./block-rows.ts";
 import { checkMeetings, type End, type Meet, ordered } from "./encounter.ts";
 import { advance, alongTrail, BENDS, type Bends, behind, beside, dir, gentle, headingTo, type Lead, right, setOut, softened, wayInFile, wrap } from "./lead.ts";
-import { along, type BeatTime, type Group, groupAt, type Lockable, type Pair, place, type Pos, type Scene, timeOf, type Troops } from "./model.ts";
+import { along, type BeatTime, type Group, groupAt, type Lockable, type Pair, place, type Pos, type Scene, showsAlive, timeOf, type Troops } from "./model.ts";
 
 // ---- The file --------------------------------------------------------------------------------------------------------
 
@@ -196,19 +196,11 @@ export function siegeOf(s: Scene, group: string, t: number): { war: number; fell
 // ---- Working it out ----------------------------------------------------------------------------------------------------
 
 const FPS = 30;
-interface Piece {
-  block: number[];
-  gap: number[];
-  mark: string;
-  /** Open order: its blocks keep their own distance in a fight too. */
-  loose?: number;
-}
-const PIECES = style.pieces as unknown as Record<string, Piece>;
 /** The length everything is counted in: one block of foot, in metres. */
 export const LENGTH = PIECES["block.foot"]!.block[0]! * tempo.unit_m;
 
 /** Horse has a tempo of its own: faster, wider turns of the wheel, blows and falls in quicker order (#511). */
-export const rides = (piece: string) => piece === "block.horse" || piece === "block.numidians";
+export const rides = (piece: string) => ["block.horse", "block.numidians"].includes(kindOfPiece(piece));
 export const tempoOf = (u: { piece: string }) => (rides(u.piece) ? { ...tempo, ...tempo.horse } : { ...tempo, mill: 0.1 });
 
 /** How a unit's blocks stand: a block's length, the way from one to the next (behind, beside) and a block's own size, in metres. */
@@ -684,7 +676,7 @@ export function workOut(s: Scene, b: Battle, stop = Infinity, runs: Runs = []): 
   };
   for (const g of b.units) {
     const group = s.file.groups.find((q) => q.id === g.group)!;
-    const piece = g.piece ?? pieceOf(group.element!, group.side!);
+    const piece = madeFor(g.piece ?? pieceOf(group.element!, group.side!), showsAlive(s.file.troops));
     const { L: size, gap } = spacing(piece, free);
     const at = !g.at ? o : Array.isArray(g.at) ? here(g.at) : place(s.route, g.at.place, s.named);
     const on = g.at && !Array.isArray(g.at) && typeof g.at.place === "object" && "route" in g.at.place ? g.at.place : null;
@@ -1030,7 +1022,7 @@ export function workOut(s: Scene, b: Battle, stop = Infinity, runs: Runs = []): 
           up.push(m);
           // Nobody stands like a stone: he drifts a very little about his place, more once his unit is in a fight; the rows stay.
           const calm = u.on || u.met < Infinity ? 1 : 0.35;
-          const wild = (free ? 0.12 : u.piece === "block.gauls" ? 1 : 0.3) * calm;
+          const wild = (free ? 0.12 : kindOfPiece(u.piece) === "block.gauls" ? 1 : 0.3) * calm;
           const pace = tempoOf(u);
           let [tx, ty] = post(u, i, f);
           // Horse at its foe never stands: it wheels in and out of the line.
@@ -1290,7 +1282,7 @@ function blocksAt(s: Scene, on: Footing, t: number, troops: Troops = "blocks"): 
     // It falls: tips away from the blow, faster and faster, and lies flat and dark where it fell.
     const down = q.fallen * q.fallen;
     const size = K * q.shown * (1 + 0.12 * down);
-    const tall = p.block[2]! * (q.unit.piece === "block.gauls" ? gaulish(q.id) : 1) * K * q.shown * (1 - 0.8 * down);
+    const tall = p.block[2]! * (kindOfPiece(q.unit.piece) === "block.gauls" ? gaulish(q.id) : 1) * K * q.shown * (1 - 0.8 * down);
     const { up, foot: deep } = level(on, x, y, L);
     const foot = deep * (1 - down);
     // Out of a boat he is seen from the bank on. Who is still in the water long after is seen there, and the check names him.

@@ -1,8 +1,8 @@
 {
   "event": "rome-builds-a-fleet",
-  "hash": "a7d46bc1546f98793d6b6d2ecf399aef144cac63f61cf231e2fda5cb34290dcd",
+  "hash": "eb029b85135b1b0403c7d6f8140e54c8cf9788f3d4c9ce731ee11993f6d67bcd",
   "verdict": "supported",
-  "reason": "Polybius 1.20-1.21 tell of the decision, the building and the launch, after Agrigentum; 261-260 is marked as a guess and nothing in the passages contradicts it.",
+  "reason": "Polybius 1.20-21 tells the decision after Agrigentum to build a hundred quinqueremes and twenty triremes, and their completion; nothing in the passages contradicts the guessed date 261-260.",
   "by": "fact-verifier",
-  "date": "2026-12-29"
+  "date": "2026-12-31"
 }

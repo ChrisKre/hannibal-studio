@@ -27,6 +27,7 @@ import { F, fades, many, noiseSheet, shade, two } from "./block-material.ts";
 import { Pages, type PageShown } from "./block-page.ts";
 import { setWeather } from "./block-weather.ts";
 import { Woods } from "./block-woods.ts";
+import { Pieces } from "./block-pieces.ts";
 import { boatShape, markAt, markSheet, PLAIN, raftShape, shipShape, sideColour, tuskShape } from "./block-shapes.ts";
 
 /** A block's top: its sign as far as it carries one, and one edge that is smoothed and equally wide everywhere (own: sign, gold rim). */
@@ -81,6 +82,7 @@ export class BlockRenderer {
   private readonly cam = new T.OrthographicCamera(-1, 1, 1, -1, 10, 1);
   readonly drawer: string;
   private size = [1, 1];
+  private readonly noise: T.Texture;
 
   constructor(g: BlockGround) {
     this.g = g;
@@ -98,7 +100,7 @@ export class BlockRenderer {
     this.R.outputColorSpace = T.LinearSRGBColorSpace;
     this.scene.background = new T.Color(0x05060a);
 
-    const nz = noiseSheet();
+    const nz = (this.noise = noiseSheet());
     this.land = new Land(this.scene, g, this.on, nz);
     this.light = new Light(this.scene, this.land.fill, nz, !!g.map);
 
@@ -135,6 +137,8 @@ export class BlockRenderer {
     this.finish = new Finish(nz);
   }
 
+  /** Blocks as cut pieces, made when a close picture first shows troops as blocks. */
+  private pieces: Pieces | null = null;
   /** The figures of each look, made when a picture first asks for them. */
   private readonly figures = new Map<Troops, TroopFigures>();
   /** Draws the troops in the plan's look and gives back what stays a block. */
@@ -276,7 +280,7 @@ export class BlockRenderer {
     this.R.shadowMap.needsUpdate = true;
 
     this.edge.value = this.g.map ? 0 : (style.blocks.edge.width * rt.height) / 1080;
-    this.place(this.troops(p), p.props);
+    this.place(this.troops(p), p.props, p.troops === "blocks" && !this.g.map);
     this.effects.dust(p.dust);
     this.land.trodden(p.trodden);
     this.effects.draw(p.camps, hour, this.light.fires(p.camps.glows, p.t, hour.night));
@@ -295,14 +299,14 @@ export class BlockRenderer {
 
   /** Who is on a page, alone and seen by the same camera, into a picture of its own. */
   private drawAlone(p: Plan, hour: Hour, w: number, h: number): void {
-    this.place(this.troops(p), p.props);
+    this.place(this.troops(p), p.props, p.troops === "blocks" && !this.g.map);
     this.effects.draw(p.camps, hour, []);
     this.showPortraits(p.portraits);
-    const keep = new Set<T.Object3D>([this.blocks, ...Object.values(this.props), ...[...this.figures.values()].flatMap((f) => f.meshes), ...this.effects.things, ...this.plates.values()]);
+    const keep = new Set<T.Object3D>([this.blocks, ...(this.pieces?.things ?? []), ...Object.values(this.props), ...[...this.figures.values()].flatMap((f) => f.meshes), ...this.effects.things, ...this.plates.values()]);
     this.pages.draw(this.R, this.scene, this.cam, keep, w, h);
   }
 
-  private place(list: Block[], props: Prop[]): void {
+  private place(list: Block[], props: Prop[], cut: boolean): void {
     const [M, P, S, Y, X, Z, up] = [new T.Matrix4(), new T.Vector3(), new T.Vector3(), new T.Vector3(0, 1, 0), new T.Vector3(1, 0, 0), new T.Vector3(0, 0, 1), new T.Vector3()];
     const [qa, qb, col] = [new T.Quaternion(), new T.Quaternion(), new T.Color()];
     const turn = (o: Block | Prop) => {
@@ -323,6 +327,9 @@ export class BlockRenderer {
       o.count = n[k]!;
       o.instanceMatrix.needsUpdate = o.geometry.attributes.there!.needsUpdate = true;
     }
+    if (cut) (this.pieces ??= new Pieces(this.scene, this.noise)).draw(list, turn);
+    else this.pieces?.draw([], turn);
+    if (cut) list = [];
     const shown = Math.min(list.length, MAX_BLOCKS);
     for (let i = 0; i < shown; i++) {
       const q = list[i]!;

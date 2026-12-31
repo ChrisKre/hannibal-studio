@@ -1,8 +1,8 @@
 {
   "event": "aetolians-ally-with-rome",
-  "hash": "5005a3d7dffa8a507477b02a31108046a8433ddbbfc4742c3e776e25ab1d1ad4",
+  "hash": "20a45d2d050158d2394f9783b14e4b410538f08b2d7afbef7d2f1a8fed4b3cc0",
   "verdict": "supported",
-  "reason": "Goldsworthy p257 gives the alliance against Philip and dates it to 211, matching the guess.",
+  "reason": "Goldsworthy p257 reports the treaty between Rome and the League, directed at Philip, under 211; Walbank p779 notes a rival dating to 212 but keeps 211, so the guessed year is not contradicted.",
   "by": "fact-verifier",
-  "date": "2026-12-28"
+  "date": "2026-12-31"
 }

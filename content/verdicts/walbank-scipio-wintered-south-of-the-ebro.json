@@ -1,0 +1,9 @@
+{
+  "fact": "walbank-scipio-wintered-south-of-the-ebro",
+  "hash": "4b8e8b3bb945e3e9df82d5f166b71309c76bf2af1cb88494ea828d44bdaa8cb3",
+  "verdict": "supported",
+  "reason": "The note on 9.7, running from page 779 to 780, gives Gauthier's Júcar starting point and his assumption about the Ebro and the winter; Polybius 10.9 has the arrival at New Carthage on the seventh day.",
+  "by": "fact-verifier",
+  "date": "2026-12-31",
+  "doubted": true
+}

@@ -1,0 +1,14 @@
+{
+  "claim": "Walbank reports the view of Musti that Polybius linked Hamilcar's part to his unbeaten position in 241, which was the Punic view, while Fabius had him worn out",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "walbank-polybius-3-1979-p764"
+    }
+  ],
+  "status": "compared",
+  "hook": "Unbeaten or worn out? The ancient views of Hamilcar differ",
+  "compared": {
+    "hash": "61596a33e7358087561750d876029441654ab3147e08e37554bab3eef989df83"
+  }
+}

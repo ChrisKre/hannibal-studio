@@ -10,5 +10,8 @@
   "status": "compared",
   "compared": {
     "hash": "6c6c02124ad0e953557ddf28cb43fcc569d36368ca90b8d8456f03fa44366ed9"
-  }
+  },
+  "disputed_by": [
+    "livy-hanno-warns-carthage"
+  ]
 }

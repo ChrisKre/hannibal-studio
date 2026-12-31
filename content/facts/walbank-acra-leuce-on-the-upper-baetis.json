@@ -1,0 +1,17 @@
+{
+  "claim": "Walbank reports the view of Sumner that Acra Leuce lay on the upper Baetis, and that on the east coast Hamilcar did not get beyond the place where Cartagena stands",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "walbank-polybius-3-1979-p759"
+    }
+  ],
+  "status": "compared",
+  "hook": "Was Hamilcar's White Fort not on the coast at all?",
+  "disputed_by": [
+    "hoyos-acra-leuce"
+  ],
+  "compared": {
+    "hash": "13a479e9929f39243910f067e0871c55486d4ea6cb436ba97818aaf5313c5a20"
+  }
+}

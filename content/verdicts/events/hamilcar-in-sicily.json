@@ -1,8 +1,8 @@
 {
   "event": "hamilcar-in-sicily",
-  "hash": "d1af22115a6b079a716de5e9e7f5007763958b4e5b576e94155b59fb95eba064",
+  "hash": "efd3f94571d6dd45dbf1929d7f527962b91547abe01feddf2dca799824dd9f18",
   "verdict": "supported",
-  "reason": "Polybius 1.56 puts Hamilcar himself at Hercte and 1.58 at Eryx, both in Sicily; Hoyos c1.1 gives 247 for the start, and nothing contradicts the guessed end in 241.",
+  "reason": "Polybius 1.56 (Hercte) and 1.58 (Eryx) put Hamilcar himself on both heights in Sicily, and Hoyos c1.1 dates the start to 247, which fits the guessed span.",
   "by": "fact-verifier",
-  "date": "2026-12-29"
+  "date": "2026-12-31"
 }

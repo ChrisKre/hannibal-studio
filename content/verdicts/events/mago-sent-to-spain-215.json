@@ -1,8 +1,8 @@
 {
   "event": "mago-sent-to-spain-215",
-  "hash": "36cf8a96468b502b4a0d5a088b89071df3d5a43062ed3bfead21380394113627",
+  "hash": "6ff2147bcd0ce0c776e473cccec45feb20a0c1f296b6de708c43bd05a730a3fb",
   "verdict": "supported",
-  "reason": "Livy 23.32 has the news reach Carthage and Mago's force redirected from Italy to Spain, and Hoyos c10.4 fits the guessed 215; Goldsworthy p226, listed as telling it, does not mention Mago.",
+  "reason": "Livy 23.32 [5]-[7] and [11] places the news and the decision at Carthage, from where Mago was about to cross to Italy, and has him sent to Spain with his fleet and troops. Lazenby p98 tells it under 215, which fits the guess.",
   "by": "fact-verifier",
-  "date": "2026-12-28"
+  "date": "2026-12-31"
 }

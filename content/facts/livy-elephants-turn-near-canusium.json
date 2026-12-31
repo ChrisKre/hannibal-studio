@@ -35,5 +35,8 @@
   "status": "compared",
   "compared": {
     "hash": "786a5f16dbefecaf82b6c5206b406beee1bd0b98b40bbb2d6406e03bf432bbe8"
-  }
+  },
+  "disputed_by": [
+    "lazenby-marcellus-victory-doubtful"
+  ]
 }
