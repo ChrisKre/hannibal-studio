@@ -26,7 +26,7 @@
     "east_km": -14,
     "north_km": 14
    },
-   "ground": "plain",
+   "ground": "hills",
    "doing": "halt",
    "facts": [
     "livy-hieronymus-dressed-as-a-king"
@@ -46,7 +46,7 @@
     "east_km": 10,
     "north_km": 0
    },
-   "ground": "plain",
+   "ground": "hills",
    "doing": "camp",
    "facts": [
     "polybius-hippocrates-and-epicydes"
@@ -66,7 +66,7 @@
     "east_km": -14,
     "north_km": 14
    },
-   "ground": "plain",
+   "ground": "hills",
    "doing": "halt",
    "facts": [
     "polybius-hippocrates-and-epicydes"
@@ -86,7 +86,7 @@
     "east_km": -14,
     "north_km": 14
    },
-   "ground": "plain",
+   "ground": "hills",
    "doing": "halt",
    "facts": [
     "livy-hieronymus-asks-about-cannae"
@@ -106,7 +106,7 @@
     "east_km": -154,
     "north_km": 44
    },
-   "ground": "valley",
+   "ground": "hills",
    "doing": "camp",
    "facts": [
     "livy-himilco-takes-agrigentum"
@@ -126,7 +126,7 @@
     "east_km": -22,
     "north_km": 20
    },
-   "ground": "plain",
+   "ground": "hills",
    "doing": "camp",
    "facts": [
     "livy-marcellus-catches-hippocrates-at-acrillae"
@@ -146,7 +146,7 @@
     "east_km": -154,
     "north_km": 44
    },
-   "ground": "valley",
+   "ground": "hills",
    "doing": "camp",
    "facts": [
     "livy-himilco-takes-agrigentum"
@@ -166,7 +166,7 @@
     "east_km": -22,
     "north_km": 20
    },
-   "ground": "plain",
+   "ground": "hills",
    "doing": "camp",
    "facts": [
     "livy-moericus-opens-the-gate"
