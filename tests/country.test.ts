@@ -54,7 +54,9 @@ test("A camp and a village keep their size on the ground, and the battle its lig
     assert.equal(p.country!.camps[0]!.r, SIZES.camp.half);
     assert.equal(p.country!.villages[0]!.r, SIZES.village.half);
   }
-  assert.deepEqual(brightAt(3.9, false), { lift: 1, shade: 0, edge: 1 });
+  assert.deepEqual(brightAt(3.9, false), { lift: 1, shade: 0, edge: 1, night: { lift: 1, tint: [1, 1, 1] } });
+  const { lift, tint } = brightAt(18.75, false).night;
+  assert.ok(lift > 1.5 && tint[2] > tint[0], "a night of a campaign view is blue, not dark");
   const [a, b] = [brightAt(18.75, false), brightAt(39, false)];
   assert.ok(a.shade === b.shade && a.edge === b.edge, "every campaign view has the same corners");
 });
