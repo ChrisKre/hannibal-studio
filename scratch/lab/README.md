@@ -15,6 +15,7 @@ Prototypes of the innovation lab ([ideas](../../docs/lab/ideas.md)). Throw-away 
 | `entrance/` | 31, the long shadow | `stage.ts` cuts the plain west of the Ticino out of the Copernicus tiles, `page.ts` is the scene in the studio's own renderer, `figure.ts` the shape that throws the shadow, `sound.py` the noises, `film.ts` the runner (a browser of its own for each worker: pages of one browser wait for one another) |
 | `eclipse/`, `king/`, `live/` | [Round 4](../../docs/lab/round-4.md) | `eclipse/` throws the reckoned shadow of the Moon on the globe; `king/` bakes a relief, looks for the ways and draws 27 years of a king; `live/` is a page with the army in the Alps at this minute. How to run them stands on that page |
 | `card.py` | | Cards of parchment for clips drawn in Python |
+| `blockstyle/` | [Block workshop](../../docs/lab/block-workshop.md) | Three trials of a block made of people; its own [README](blockstyle/README.md) says how to run them |
 | `film.mjs`, `say.ts` | | Films a page that has `draw(second)`; speaks lines with the studio's own voice |
 
 Python needs `numpy scipy pillow tifffile imagecodecs`; `film.mjs` needs Playwright (`NODE_PATH=$(npm root -g)`).

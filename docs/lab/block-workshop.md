@@ -1,10 +1,10 @@
 # Workshop: what a block could be
 
-**Open, waiting for the owner's answer.** The third of three workshops on the block style (issue #915); the look (Arts_Effects) and the movement (#902) are the others. The question: what could a block tell that no other channel's block does? The common answer of all three trials: **a block is not a sign for troops, it is made of people.** The list of all ideas is [ideas](ideas.md); how to run the trials: [scratch/lab/blockstyle](../../scratch/lab/blockstyle/README.md).
+**Answered: none for now.** The owner on 31 December 2026, asked which of the three to explore further: "None for now". All three stay here for a later series told in blocks; the lab makes no further version, and nothing of them goes into Hannibal or Caesar. This was the third of three workshops on the block style (issue #915); the look (Arts_Effects) and the movement (#902) are the others. The question: what could a block tell that no other channel's block does? The common answer of all three trials: **a block is not a sign for troops, it is made of people.** The list of all ideas is [ideas](ideas.md); how to run the trials: [scratch/lab/blockstyle](../../scratch/lab/blockstyle/README.md).
 
 Small men stay the default in Hannibal and Caesar ([look](../decisions.md#the-look)), so **all three are explorations**, and none is proposed as a scene of an episode. Each says whether it could stand beside the men.
 
-| Direction | Serves | In Hannibal, with small men | Rule it breaks | Effort (guess) | Recommended |
+| Direction | Serves | In Hannibal, with small men | Rule it breaks | Effort (guess) | The lab had recommended |
 |---|---|---|---|---|---|
 | [The land raises its blocks](#the-land-raises-its-blocks) | Episode 11 `nach-cannae`, beats `marsch-frieden` and `frage-folge`; planted in episode 3, `plan-maenner` | Could stand beside them: it counts a country, it shows no troops. Needs the owner's word | None | S to M | Explore further, first of the three |
 | [The block that crumbles](#the-block-that-crumbles) | Episode 4, beats `abstieg-schnee` and `ebene-zahl` | No, it would be an exception to the default | "A fallen block tips over and stays lying", for marches only | M | Keep it for a series told in blocks |
