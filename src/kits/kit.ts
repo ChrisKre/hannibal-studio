@@ -86,6 +86,8 @@ export interface Soil {
   /** Metres of one of the camp's own units. */
   k: number;
   square: boolean;
+  /** How bare it is trodden, 0 to 1; all of it unless said. */
+  worn?: number;
 }
 /** One soft puff that faces the camera. `id` alone gives it its shape. */
 export interface Puff {
@@ -135,6 +137,26 @@ export interface Shield {
   /** How tall the man is whose shield it is, in metres. */
   tall: number;
 }
+/** What a man does with his hands while he is not in his ranks. */
+export type Work = "stand" | "dig" | "hammer" | "pull" | "bend" | "carry" | "sit";
+/** A soldier who has left his ranks: where he is instead and what he does there. The renderer draws the same man. */
+export interface Busy {
+  x: number;
+  y: number;
+  /** Heading clockwise from east in radians. */
+  h: number;
+  /** Metres he has gone, and how much he walks, 0 to 1. */
+  walked: number;
+  go: number;
+  work: Work;
+  /** How much he is at it, 0 to 1. */
+  busy: number;
+  /** He carries shield and weapon. */
+  armed: boolean;
+  there: number;
+  /** He stands in his ranks again; only his feet go on counting from the way he has gone. */
+  back?: true;
+}
 /** What effects, camps and cities put on the ground: pieces, trodden soil, flames, smoke and the glow of fires. */
 export interface Camps {
   parts: Part[];
@@ -146,6 +168,8 @@ export interface Camps {
   shields?: Shield[];
   /** The men (`Soldier.id`) who carry no shield of their own now: it hangs on another, or he has thrown it away. */
   bare?: Set<string>;
+  /** The men (`Soldier.id`) who are at work outside their ranks. */
+  busy?: Map<string, Busy>;
 }
 
 /** One man where he stands at a second, for an effect that leaves troops or meets them. */

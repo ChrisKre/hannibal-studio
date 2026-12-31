@@ -1,0 +1,18 @@
+{
+  "claim": "Polybius speaks of men who were about to sail to Italy from Carthage; Walbank finds Larsen's view convincing that they were being sent to Hannibal and not to Rome",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "walbank-polybius-3-1979-p784"
+    },
+    {
+      "source": "polybius-shuckburgh-14-10",
+      "words": "those who were to sail to Italy went straight from the council chamber to the sea"
+    }
+  ],
+  "status": "compared",
+  "hook": "Who were the men on the ships for Italy looking for?",
+  "compared": {
+    "hash": "d80c5c79bc54a2517dc3842369663066ba71ff26aacb136e721e73486c6c32b2"
+  }
+}

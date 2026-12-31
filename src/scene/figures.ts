@@ -3,7 +3,8 @@
  * exactly these (src/web/troops.ts) and the scene check measures exactly these (men-check.ts), so what the check finds
  * sound is what the film shows. Everything follows from the plan's blocks and the second.
  */
-import { type Act, type Block, H } from "./blocks.ts";
+import type { Busy } from "../kits/kit.ts";
+import { type Act, type Block, H, soldierId } from "./blocks.ts";
 import { menOf, noise, sizeOfMen, smooth } from "./men.ts";
 
 const TAU = 2 * Math.PI;
@@ -28,6 +29,8 @@ export interface Figure {
   /** How tall he is, and the ground he has, in metres. */
   tall: number;
   room: number;
+  /** He is out of his ranks, at work or at rest. */
+  busy?: Busy;
 }
 /** How far a man goes on one step, against his height: what his legs reach at full swing, so that no foot slides. */
 export const STRIDE = { man: 0.52, rider: 0.37, elephant: 0.39 } as const;
@@ -95,9 +98,16 @@ function makeRoom(all: Figure[]): void {
   }
 }
 
-/** Every man, rider, horse and elephant of these blocks at a second. */
-export function figures(list: readonly Block[], t: number): Figure[] {
+/** Every man, rider, horse and elephant of these blocks at a second. `busy`: who is out of his ranks, and where. */
+export function figures(list: readonly Block[], t: number, busy?: ReadonlyMap<string, Busy>): Figure[] {
   const all = list.flatMap((q) => (q.act ? drawn(q, t) : []));
+  if (busy?.size)
+    for (const f of all) {
+      const b = busy.get(soldierId(f.q, f.k));
+      if (!b) continue;
+      f.step += b.walked / (f.tall * (f.act.kind === "man" ? STRIDE.man : STRIDE.rider));
+      if (!b.back) Object.assign(f, { x: b.x, y: b.y, h: b.h, go: b.go, gait: 1, cut: 0, there: f.there * b.there, busy: b });
+    }
   // Who is still in his boat needs no room ashore.
   for (const f of all) if (f.act.seen) f.there *= f.act.seen(f.x, f.y);
   makeRoom(all);

@@ -1,0 +1,14 @@
+{
+  "claim": "Walbank reports the view of Bosch-Gimpera that Hannibal crossed the Pyrenees by the Col de la Perche, from Puigcerdà to Perpignan, and not by the Col du Perthus; Grosse argues against it",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "walbank-polybius-3-1979-p768"
+    }
+  ],
+  "status": "compared",
+  "hook": "Even in the Pyrenees Hannibal's pass is in dispute",
+  "compared": {
+    "hash": "fb491c8cb1c22482a08d4d0460ad2bc4077d3902e06d28523a0e57c10efed992"
+  }
+}

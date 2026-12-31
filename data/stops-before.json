@@ -1,0 +1,13 @@
+{
+  "about": "The storyboards from before the rule of 30 December 2026 that every new and changed storyboard says where its armies stop (#894, docs/features/scenes/formats.md#stops). Each with a hash of what it said then of its cards on wide maps (boardHash in src/scene/stops.ts). While it is the same, `npm run check` asks for nothing; once a card there changes, the board needs its stops. alpenuebergang-a (version 2) and fabius-b were approved with #919 minutes before the rule was merged, so they count as from before it. Nothing else is added here: a line only goes.",
+  "boards": {
+    "alpenuebergang-a": "c1f38f6a24b07215",
+    "der-schwur-b": "e22c648493809d84",
+    "fabius-b": "dba1a00559816ffb",
+    "krieg-in-der-toga-b": "6073b6164440d675",
+    "sagunt-b": "92bcad5922a20de5",
+    "ticinus-b": "f872cdd4f4da2777",
+    "trasimenischer-see-b": "d9a4d6aa0a91defc",
+    "trebia-b": "f9138c13683923af"
+  }
+}

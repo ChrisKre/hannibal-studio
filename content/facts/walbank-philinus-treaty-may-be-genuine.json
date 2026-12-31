@@ -1,0 +1,17 @@
+{
+  "claim": "Walbank reports that Meister, Mitchell and Hampl accept the treaty of Philinus as genuine, which Polybius denied; Meister dates it to 306, and Mitchell takes it for the treaty that Livy gives in 306",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "walbank-polybius-3-1979-p767"
+    }
+  ],
+  "status": "compared",
+  "hook": "Modern scholars believe in a treaty that Polybius says never existed",
+  "disputed_by": [
+    "polybius-philinus-treaty-never-existed"
+  ],
+  "compared": {
+    "hash": "6fe9859c2ac71ba956392a51cdedfb3bf11bd88d7751bf392c77e92b37a73d0e"
+  }
+}

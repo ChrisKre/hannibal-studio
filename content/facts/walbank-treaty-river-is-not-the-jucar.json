@@ -1,0 +1,14 @@
+{
+  "claim": "Carcopino took the Ebro of the treaty to be the Júcar; Walbank finds that Gauthier has convincingly refuted this, and Eucken and Sumner reject it too",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "walbank-polybius-3-1979-p760"
+    }
+  ],
+  "status": "compared",
+  "hook": "Was the river in the treaty another river? Walbank says the Júcar is ruled out",
+  "compared": {
+    "hash": "c2fd62710f0fcb6f77c8197b7c895cf55a6a21bf9d1696c84644dbf566812cff"
+  }
+}

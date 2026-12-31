@@ -1,8 +1,8 @@
 {
   "event": "rome-leaves-saguntum-alone",
-  "hash": "9e824a82240c4e3b8f4765739b29da7c741082eea89633cd8d8f10a3222df0f7",
+  "hash": "ec10393b0a1f5e242213bfd0a5b3e1b2b01235e103e8c5ff1f5f8643a9793200",
   "verdict": "supported",
-  "reason": "Hoyos c8.1 and Goldsworthy p149 and p150 all say no Roman help was sent during the siege, which fits the guessed 219.",
+  "reason": "Hoyos c8.1, Goldsworthy p149-150 and Lazenby p28 all say that Rome gave the besieged city no aid. Hoyos dates the siege from about May 219 to the turn of the year, which fits the guessed 219.",
   "by": "fact-verifier",
-  "date": "2026-12-28"
+  "date": "2026-12-31"
 }

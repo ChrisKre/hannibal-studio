@@ -10,5 +10,9 @@
   "status": "compared",
   "compared": {
     "hash": "437ea7aa6b3ebc62dde80507c1a68b69f52c1124d3401bb6afde509fc1b62f57"
-  }
+  },
+  "disputed_by": [
+    "polybius-sempronius-forty-days",
+    "sempronius-men-march-forty-days"
+  ]
 }

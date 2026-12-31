@@ -1,8 +1,8 @@
 {
   "event": "gnaeus-goes-to-spain",
-  "hash": "939e8bc09dadff828053de1f024970628ef72065578a11d2b4337db1ff69e594",
+  "hash": "b71631361e76af03e0040110ed234090cf78fe2055ed468caefe60e45b743ec9",
   "verdict": "supported",
-  "reason": "Polybius 3.49 (Shuckburgh) and Goldsworthy p162 both have Publius send Gnaeus to Spain while he returns to Italy. The year 218 is marked guessed and nothing in the passages contradicts it.",
+  "reason": "Polybius 3.49 says Publius 'despatched his brother Gnaeus to conduct the campaign in Iberia', and Goldsworthy p162 agrees. The guessed year 218 is confirmed by Lazenby p52.",
   "by": "fact-verifier",
-  "date": "2026-12-07"
+  "date": "2026-12-31"
 }

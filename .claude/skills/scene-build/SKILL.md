@@ -20,6 +20,7 @@ The look is the one your series' start page names ([AGENTS.md](../../../AGENTS.m
 - The brief (`content/briefs/SCRIPT.json`): its header, and each beat's card (stage, camera, `happens`, `cast`, `time`, `effects`, `words`, `sources`). Check whether it is approved (`approved`). If it is not, build only as a draft, and say so.
 - The script's beats and times: `npm run scene -- times SCENE` for a sibling scene, or `npm run studio -- inspect SCENE`.
 - Where the cast stands: `npm run place -- BRIEF` turns each placement in words into stage metres on the built stage. Never invent a coordinate. A place you need goes into the scene's `places` with its `why`.
+- Where every army stops on the wide maps: `content/stops/SCRIPT.json` ([format](../../../docs/features/scenes/formats.md#stops)), with `npm run scene -- stops SCRIPT` for the table and the maps. The scene draws the armies there, and each group says in `for` whose it is. A board from before the rule has none until one of its wide cards changes; then write it first.
 - The facts behind each beat: `npm run uses -- FACT`, `npm run find`.
 
 ## 2. First pass: batch by batch

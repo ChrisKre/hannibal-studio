@@ -1,0 +1,14 @@
+{
+  "claim": "Walbank reports the view of Eucken that the Romans made the Ebro treaty with Hasdrubal personally and tried to renew it with Hannibal in 220 or 219",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "walbank-polybius-3-1979-p760"
+    }
+  ],
+  "status": "compared",
+  "hook": "Was the Ebro treaty only a promise by one man?",
+  "compared": {
+    "hash": "c189b686c4a1b2c5a3224208c70d1af0513e744b6478a27bcb9dd6339aa6b718"
+  }
+}

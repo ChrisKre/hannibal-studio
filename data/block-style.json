@@ -101,7 +101,12 @@
       "hasdrubal-barca": { "name": "Hasdrubal", "side": "carthage" },
       "hasdrubal-son-of-gisgo": { "name": "Hasdrubal Gisko", "side": "carthage" },
       "mago": { "name": "Mago", "side": "carthage" },
-      "hanno": { "name": "Hanno", "side": "carthage" }
+      "hanno": { "name": "Hanno", "side": "carthage" },
+      "hamilcar": { "name": "Hamilkar", "side": "carthage" },
+      "hasdrubal-the-fair": { "name": "Hasdrubal", "side": "carthage" },
+      "gesco": { "name": "Gesko", "side": "carthage" },
+      "lutatius": { "name": "Lutatius", "side": "rome" },
+      "mathos": { "name": "Mathos", "side": "rebels" }
     }
   },
   "signs": {

@@ -5,7 +5,8 @@ from mathutils.geometry import tessellate_polygon
 from shapely.geometry import Polygon, MultiPolygon, box, LineString, Point
 from shapely.ops import unary_union
 from shapely import affinity
-F='/tmp/w/f/'
+import os
+F='/tmp/w/f/'; MB=int(os.environ.get('MB','3'))
 def reset():
     bpy.ops.wm.read_factory_settings(use_empty=True)
     s=bpy.context.scene; s.render.engine='CYCLES'
@@ -136,7 +137,7 @@ def village(n=9,seed=3):
     return out
 def render(path,w=1920,h=1080,spp=48,exposure=0,look=None):
     s=bpy.context.scene; s.render.resolution_x=w; s.render.resolution_y=h; s.cycles.samples=spp; s.cycles.use_adaptive_sampling=True; s.cycles.adaptive_threshold=.03 if spp>20 else .12
-    s.cycles.use_denoising=True; s.cycles.max_bounces=6; s.cycles.diffuse_bounces=3; s.cycles.glossy_bounces=2; s.cycles.caustics_reflective=False; s.cycles.caustics_refractive=False; s.render.use_persistent_data=True
+    s.cycles.use_denoising=True; s.cycles.max_bounces=MB; s.cycles.diffuse_bounces=min(3,MB-1); s.cycles.glossy_bounces=2; s.cycles.caustics_reflective=False; s.cycles.caustics_refractive=False; s.render.use_persistent_data=True
     s.view_settings.exposure=exposure
     if look: s.view_settings.look=look
     s.render.filepath=path; s.render.image_settings.file_format='PNG' if path.endswith('png') else 'JPEG'; s.render.image_settings.quality=94

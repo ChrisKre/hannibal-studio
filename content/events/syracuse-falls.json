@@ -21,6 +21,12 @@
   },
   "there": [
     {
+      "who": "archimedes",
+      "from": [
+        "archimedes-killed"
+      ]
+    },
+    {
       "who": "marcellus",
       "from": [
         "livy-marcellus-honours-archimedes",

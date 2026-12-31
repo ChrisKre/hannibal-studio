@@ -1,8 +1,8 @@
 {
   "event": "camps-burned",
-  "hash": "ff84edbca780b914382aa822774154656c7fbd928371c2d4d5a9cce6a2b73104",
+  "hash": "5370c5b0e1e16657a427e5a0cb0641377f94e5c9221a3c0bf969b49b7b52eea2",
   "verdict": "supported",
-  "reason": "Polybius 14.4-5 has Scipio lead the night attack in person and Syphax caught in his camp before escaping; 14.1 puts it in Libya, and nothing contradicts the guessed year.",
+  "reason": "Polybius 14.4-5 tells the night attack and the burning of both camps, with Scipio leading half the army in person and Syphax in his camp and escaping. The guessed place fits 14.1 (Scipio in Libya), and the guessed year 203 fits Lazenby p207.",
   "by": "fact-verifier",
-  "date": "2026-12-28"
+  "date": "2026-12-31"
 }

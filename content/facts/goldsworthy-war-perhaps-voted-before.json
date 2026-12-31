@@ -10,5 +10,8 @@
   "status": "compared",
   "compared": {
     "hash": "6870299f30611cf6ad85d5660b28cf150ba6fd518ade62a0e0e871ca5952418d"
-  }
+  },
+  "disputed_by": [
+    "walbank-war-vote-after-the-embassy"
+  ]
 }

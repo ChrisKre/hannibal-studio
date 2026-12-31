@@ -2,6 +2,7 @@
   "format": 1,
   "script": "rhone-uebergang-d",
   "stage": "campaign",
+  "begins": "The films before the Rhône have no stops yet: their storyboards are older than the rule.",
   "covers": [
     "zu-spaet-scipio",
     "zu-spaet-brueder",

@@ -1,0 +1,18 @@
+{
+  "claim": "Polybius says the Roman envoys went on from Hannibal to Carthage; Walbank reports the view of Sumner that they went to New Carthage only, and that Polybius did not realize that the visit to Carthage was a fiction",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "walbank-polybius-3-1979-p765"
+    },
+    {
+      "source": "polybius-shuckburgh-3-15",
+      "words": "The Roman ambassadors, finding that there must undoubtedly be a war, sailed to Carthage to enter the same protest before the people there"
+    }
+  ],
+  "status": "compared",
+  "hook": "Did Rome's envoys ever go on to Carthage?",
+  "compared": {
+    "hash": "14f8d66d64d1403a65a8968a02d4c9c27f94fee27e95d6f6806728f140ac3926"
+  }
+}

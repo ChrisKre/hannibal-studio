@@ -1,0 +1,17 @@
+{
+  "claim": "Walbank reports the view of Sumner that the Roman assembly voted on the war only after the envoys had come back from Carthage: sent out around 5 March, back in Rome around 25 March, the vote around 12 or 13 April 218",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "walbank-polybius-3-1979-p766"
+    }
+  ],
+  "status": "compared",
+  "hook": "One historian counts the last weeks of peace almost to the day",
+  "disputed_by": [
+    "goldsworthy-war-perhaps-voted-before"
+  ],
+  "compared": {
+    "hash": "4a4bec14e3fc8e14d6df0661553da5d556eff9576295ccd8399c37502a1f7756"
+  }
+}

@@ -1,8 +1,8 @@
 {
   "event": "fabius-the-delayer",
-  "hash": "901e1c9c83c07d7e3d32a6c3b0d2363931ff7c5c7c96750d18f3b45c730dba12",
+  "hash": "6102ef0296fbb44fb092acec21a8cd720557d87d474e7bd70e4a3c6500f1ba88",
   "verdict": "supported",
-  "reason": "Livy 22.8.5-6 and Polybius 3.87 report Fabius made dictator, and Polybius 3.89 his refusal to risk battle. No place is given, and the guessed 217 BC is not contradicted.",
+  "reason": "Livy 22.8 and Polybius 3.87 report Fabius made dictator, and Polybius 3.89 says he resolved 'not to risk a battle', which carries the title as a statement of his policy. The guessed year 217 is confirmed by Lazenby p73.",
   "by": "fact-verifier",
-  "date": "2026-12-21"
+  "date": "2026-12-31"
 }

@@ -1,0 +1,26 @@
+{
+  "claim": "Polybius says the historian Philinus claimed that a treaty kept the Romans out of all Sicily and the Carthaginians out of Italy, so that Rome broke its oaths when it first crossed to Sicily; Polybius answers that no such written treaty ever existed",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-26",
+      "words": "the Romans were bound to keep away from the whole of Sicily, the Carthaginians from the whole of Italy; and that the Romans broke the treaty and their oath when they first crossed over to Sicily"
+    },
+    {
+      "source": "polybius-shuckburgh-3-26",
+      "words": "there does not exist, nor ever has existed, any such written compact at all"
+    },
+    {
+      "source": "polybius-greek-3-26",
+      "words": "μήτε γεγονότος μήθʼ ὑπάρχοντος παράπαν ἐγγράφου τοιούτου μηδενός"
+    }
+  ],
+  "status": "compared",
+  "hook": "Did Rome break its oath with its first step into Sicily? Two ancient writers contradict each other",
+  "disputed_by": [
+    "walbank-philinus-treaty-may-be-genuine"
+  ],
+  "compared": {
+    "hash": "4cd1f57bea3c574537a139f06492e3dd4908f83625db4c27ba01905c8dddae62"
+  }
+}

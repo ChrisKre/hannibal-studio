@@ -1,8 +1,8 @@
 {
   "event": "rome-refuses-the-ransom",
-  "hash": "abed5664725e97415f00bd6e543346fe5f33c40a8ee7f0d3d015cc361e5f1898",
+  "hash": "4d28d4ec4607e381a80b59bd0e5cc11d0fcb5c969e79efc4d420997264e241f9",
   "verdict": "supported",
-  "reason": "Livy 22.60-61 sets the senate's refusal in Rome, and the empty list is right because Hannibal acted only through the released prisoners and Carthalo (Livy 22.58, Polybius 6.58).",
+  "reason": "Livy 22.60-61 sets the debate and the refusal ('non redimi captivos') in the senate at Rome, and Polybius 6.58 agrees. No passage puts Hannibal there, so the empty list holds; the guessed year 216 fits Goldsworthy p217.",
   "by": "fact-verifier",
-  "date": "2026-12-28"
+  "date": "2026-12-31"
 }

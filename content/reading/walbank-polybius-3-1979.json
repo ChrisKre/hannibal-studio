@@ -160,6 +160,271 @@
       "facts": [],
       "covered": [],
       "note": "Read for episodes 29 and 30 (#552); the note is on Polybius 23.12-14 or on Hannibal, Scipio and Masinissa."
+    },
+    "p758": {
+      "date": "2026-12-31",
+      "hash": "eba1bf2a14c1c1b768f3a73c753a50b06641a5680bcd31ab0f5dad0b823fa88e",
+      "facts": [
+        "walbank-punic-successes-polybius-left-out",
+        "walbank-why-the-crow-disappears"
+      ],
+      "covered": [],
+      "note": "Walbank's additions on Polybius 1.14-58: sources for the First Punic War, quinqueremes, the crow, Panormus. Left out: Casson on five-man oars, Morgan's date 250 for Panormus, site notes."
+    },
+    "p759": {
+      "date": "2026-12-31",
+      "hash": "69c2b72806fc7124d177d7b8b10066e2b85033fff29daa679b805203ca3c4730",
+      "facts": [
+        "walbank-acra-leuce-on-the-upper-baetis",
+        "walbank-punic-successes-polybius-left-out"
+      ],
+      "covered": [],
+      "note": "Walbank's additions on Polybius 1.58-2.12: Fabius and Philinus, Hamilcar in Spain, Illyria."
+    },
+    "p760": {
+      "date": "2026-12-31",
+      "hash": "59db1695d3fcc8d3883b806c51739211e5c556f0f92af4b0837288062893cd48",
+      "facts": [
+        "walbank-ebro-treaty-with-hasdrubal-alone",
+        "walbank-ebro-treaty-pushed-by-massalia",
+        "walbank-treaty-river-is-not-the-jucar",
+        "walbank-denarius-born-in-the-war"
+      ],
+      "covered": [
+        "hoyos-hamilcar-embassy-a-tale"
+      ],
+      "note": "Walbank's additions on Polybius 2.13-19: the Ebro treaty, the denarius, the Gallic wars. Errington's doubt about Dio's embassy to Hamilcar agrees with Hoyos."
+    },
+    "p761": {
+      "date": "2026-12-31",
+      "hash": "52b4a00697b61e96e818ef165e22db8fefb7ac6b20b2ca5b9f9f8cf6c786f948",
+      "facts": [],
+      "covered": [],
+      "note": "Walbank's additions on Polybius 2.21-38: Telamon (Sommella puts the battle on the right bank of the Osa by the Poggio Ospedaletti; not written, no episode shows it), the Achaeans."
+    },
+    "p762": {
+      "date": "2026-12-31",
+      "hash": "b05ba4c2621b9b2c46bed3d3e4d368a173870e78f43d8844a36aa66a18b1c9da",
+      "facts": [],
+      "covered": [],
+      "note": "Walbank's additions and corrections on Greece, Macedon and the East, or misprints: nothing for this war. No endnotes."
+    },
+    "p763": {
+      "date": "2026-12-31",
+      "hash": "356ce6d3de0910baeabde85ffb16545dae5fc51f7d15f2d2f736038fb94accc0",
+      "facts": [],
+      "covered": [],
+      "note": "Walbank's additions and corrections on Greece, Macedon and the East, or misprints: nothing for this war. No endnotes."
+    },
+    "p764": {
+      "date": "2026-12-31",
+      "hash": "f303c5ccb116e8172e9be7dee3762743d17ad0255d1ad7d94ffe01c571eb4f46",
+      "facts": [
+        "walbank-oath-known-only-late",
+        "walbank-hamilcar-unbeaten-or-worn-out"
+      ],
+      "covered": [],
+      "note": "Walbank's additions on Polybius 3.1-11: composition, the Hannibal-historians, the wrath of Hamilcar, the oath. Musti also takes the dream in Silenus for a justification by the will of Zeus; not written."
+    },
+    "p765": {
+      "date": "2026-12-31",
+      "hash": "909c89eb8c83f0667f69830d7253261fddb05d50275c7fd335d8f4d42838ad10",
+      "facts": [
+        "walbank-saguntum-no-formal-alliance",
+        "walbank-saguntum-neither-side-wanted-war",
+        "walbank-envoys-never-sailed-to-carthage"
+      ],
+      "covered": [],
+      "note": "Walbank's additions on Polybius 3.11-18: the oath, Saguntum, the Second Illyrian War."
+    },
+    "p766": {
+      "date": "2026-12-31",
+      "hash": "74e03866121e3904ec133577da766ebb038793335f2307182f1b51a4417a590a",
+      "facts": [
+        "walbank-war-vote-after-the-embassy"
+      ],
+      "covered": [],
+      "note": "Walbank's additions on Polybius 3.20-25: the declaration of war, the treaties between Rome and Carthage. Sumner: at Carthage they quoted the Romans' own precedent; not written."
+    },
+    "p767": {
+      "date": "2026-12-31",
+      "hash": "7644c1c8bd56b3884a8fc5de4d7118421999c96d4c71c30c5b4d147ba655627b",
+      "facts": [
+        "walbank-saguntum-bond-older-than-223",
+        "walbank-philinus-treaty-may-be-genuine"
+      ],
+      "covered": [],
+      "note": "Walbank's additions on Polybius 3.25-30: Pyrrhus, the treaty of Philinus, the treaty of Catulus, Saguntum."
+    },
+    "p768": {
+      "date": "2026-12-31",
+      "hash": "8557bb547690751bb14b1e1904bac50252bc96e48928c7f5deb448d19fcb0a24",
+      "facts": [
+        "walbank-pyrenees-by-the-col-de-la-perche",
+        "walbank-silenus-and-the-will-of-the-gods"
+      ],
+      "covered": [],
+      "note": "Walbank's additions on Polybius 3.32-48: the Pyrenees, the Via Domitia, Silenus."
+    },
+    "p769": {
+      "date": "2026-12-31",
+      "hash": "008c09e3012595a76d9b823af3ca70f0a5c92b059ff9ab979a845a0de51dae61",
+      "facts": [
+        "walbank-sosylus-behind-the-alps",
+        "walbank-four-strong-legions-at-cannae"
+      ],
+      "covered": [
+        "lazenby-col-de-clapier"
+      ],
+      "note": "Walbank's additions on Polybius 3.49-4.28: the route over the Alps, the Ebro sea battle (Lehmann, critical of Sosylus), Cannae; then Greece. Proctor's choice of the Col du Clapier is the pass Lazenby defends too."
+    },
+    "p770": {
+      "date": "2026-12-31",
+      "hash": "0b5ce381c2369b8cf9805c1233dd72c6a4e2869476391ea5d58446c26f3af7de",
+      "facts": [],
+      "covered": [],
+      "note": "Walbank's additions and corrections on Greece, Macedon and the East, or misprints: nothing for this war. No endnotes."
+    },
+    "p771": {
+      "date": "2026-12-31",
+      "hash": "8a9c53bcee8e7a4cfaf94b75e5b636cdaa9fa2c366360a901cab9905e4ea1372",
+      "facts": [],
+      "covered": [],
+      "note": "Walbank's additions and corrections on Greece, Macedon and the East, or misprints: nothing for this war. No endnotes."
+    },
+    "p772": {
+      "date": "2026-12-31",
+      "hash": "dc6205f864b325b67afcb1a5fee455a35eee86b164e3dea3d977efbe4fbe28bb",
+      "facts": [],
+      "covered": [],
+      "note": "Walbank's additions and corrections on Greece, Macedon and the East, or misprints: nothing for this war. No endnotes."
+    },
+    "p773": {
+      "date": "2026-12-31",
+      "hash": "ecb452a01f2000427cf5cfdde5ed27c5dc5f11c2323f5dba03e9d05fbb7d9f01",
+      "facts": [],
+      "covered": [],
+      "note": "Walbank's additions and corrections on Greece, Macedon and the East, or misprints: nothing for this war. No endnotes."
+    },
+    "p774": {
+      "date": "2026-12-31",
+      "hash": "e57603e61bd7b4aab5fa81879634c957b8beb8b690f5c67378fefd9179d22c17",
+      "facts": [],
+      "covered": [],
+      "note": "Walbank's additions and corrections on Greece, Macedon and the East, or misprints: nothing for this war. No endnotes."
+    },
+    "p775": {
+      "date": "2026-12-31",
+      "hash": "9bdd010bcfe2ff76e3068217df0527a46bc1651939eac9b4a45beaea0b373833",
+      "facts": [],
+      "covered": [],
+      "note": "Walbank's additions on Polybius 6.5-23: the constitution and the army. Brunt: the levy as Polybius describes it could not have worked in the second century; not written, it tells no event."
+    },
+    "p776": {
+      "date": "2026-12-31",
+      "hash": "dacec088f6d599686f584649c9459883f1a67466b5be118abfd66ffdfed7fd2d",
+      "facts": [],
+      "covered": [
+        "livy-peoples-who-went-over"
+      ],
+      "note": "Walbank's additions on Polybius 6.23-58: the army; the Pentri stayed loyal."
+    },
+    "p777": {
+      "date": "2026-12-31",
+      "hash": "978cc0ece8af260b6228aa9f2f73d2c02d71e84e042f926fb53915171b4c6ace",
+      "facts": [],
+      "covered": [],
+      "note": "Walbank's additions on Polybius 7.3-9: Appius Claudius at Lilybaeum, the treaty between Philip and Hannibal (one correction)."
+    },
+    "p778": {
+      "date": "2026-12-31",
+      "hash": "5e0bdc071fe0984526b032f87fbe88f4d96969cce2b79d926b3a46175bf81707",
+      "facts": [],
+      "covered": [
+        "livy-legion-lands-at-panormus",
+        "polybius-harp-ships"
+      ],
+      "note": "Walbank's additions on Polybius 8.3-37: Sicily in 214; Walbank reckons with four legions there in the end. Appius Claudius perhaps legate, not propraetor; not written."
+    },
+    "p779": {
+      "date": "2026-12-31",
+      "hash": "e823903cce954276b2424afd1b7446f08d1a5e0d6632ef04b7dcf96ff1190ec6",
+      "facts": [
+        "walbank-aetolian-treaty-not-in-212",
+        "walbank-scipio-wintered-south-of-the-ebro"
+      ],
+      "covered": [],
+      "note": "Walbank's additions on Polybius 9.5-10.9: Hannibal's character (Christ, only named), the treaty with the Aetolians and its length (Dahlheim and Badian disagree; not written), New Carthage."
+    },
+    "p780": {
+      "date": "2026-12-31",
+      "hash": "c33f204e0d6628e0e365d0ba05e364694fcca859c0503626a762fc12e842859b",
+      "facts": [
+        "walbank-scipio-wintered-south-of-the-ebro",
+        "walbank-seven-days-were-the-fleets"
+      ],
+      "covered": [],
+      "note": "Walbank's additions on Polybius 10.9-28: the seven days to New Carthage, then Philopoemen and Antiochus."
+    },
+    "p781": {
+      "date": "2026-12-31",
+      "hash": "c37d636b72a2a0a6a7ab736bd18ab454fcf821b81560a2fb740a32a3a82a7d9a",
+      "facts": [],
+      "covered": [],
+      "note": "Walbank's additions on Polybius 10.32-12.4: Sumner on who took over Scipio's army in Spain (Marcius, Silanus, Lentulus, Manlius); not written."
+    },
+    "p782": {
+      "date": "2026-12-31",
+      "hash": "100e0ce81cffbec30f7a57b9d26ced4056f9664b628104812d777d75932d52a5",
+      "facts": [],
+      "covered": [],
+      "note": "Walbank's additions and corrections on Greece, Macedon and the East, or misprints: nothing for this war. No endnotes."
+    },
+    "p783": {
+      "date": "2026-12-31",
+      "hash": "dc094400efd4d85f5b9728ca7464f6b9b71783a23533c101053cc13916a4b4da",
+      "facts": [],
+      "covered": [],
+      "note": "Walbank's additions and corrections on Greece, Macedon and the East, or misprints: nothing for this war. No endnotes."
+    },
+    "p784": {
+      "date": "2026-12-31",
+      "hash": "df74ad5a1d05ea8c7b31dcb44c9cabe758a5207d1fbf027f003152079154ff8a",
+      "facts": [
+        "walbank-ships-sent-to-hannibal-not-to-rome"
+      ],
+      "covered": [],
+      "note": "Walbank's additions on Polybius 13.1-15.1 and 14.10: the men sent to Italy; the rest on Egypt and Antiochus."
+    },
+    "p785": {
+      "date": "2026-12-31",
+      "hash": "059aae4e2af2259aee9f84661a139a018eecbd01c1e91e462795d2eb1047fd6e",
+      "facts": [
+        "walbank-last-line-at-zama-perhaps-italians"
+      ],
+      "covered": [],
+      "note": "Walbank's additions on Polybius 15.1-22: the deserters from Italy at Zama, Scipio's terms, the pact of Philip and Antiochus."
+    },
+    "p786": {
+      "date": "2026-12-31",
+      "hash": "a9a95cd77fdaeb9f0820e7b046fa6924b586db6872fc504894281be3eb58636a",
+      "facts": [],
+      "covered": [],
+      "note": "Walbank's additions on Polybius 15.23-16.3: Philip and Egypt; the phrase on the elder Scipio in 15.35."
+    },
+    "p787": {
+      "date": "2026-12-31",
+      "hash": "3d05aabe1748e6e7e0f19bd86405709b5b0513ca602c1509b8e7bffbab0d5c34",
+      "facts": [],
+      "covered": [],
+      "note": "Walbank's additions and corrections on Greece, Macedon and the East, or misprints: nothing for this war. No endnotes."
+    },
+    "p788": {
+      "date": "2026-12-31",
+      "hash": "9d2da0da8fa2a56101b087e10ecbef1c55ce69fffa9ebc105178db89003c6dec",
+      "facts": [],
+      "covered": [],
+      "note": "Walbank's additions and corrections on Greece, Macedon and the East, or misprints: nothing for this war. No endnotes."
     }
   }
 }

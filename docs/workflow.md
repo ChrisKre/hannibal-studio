@@ -54,7 +54,7 @@ For making an episode, these four are all. Everything else is checked by agents 
 | # | Your yes | What you look at | Where | What it unlocks |
 |---|---|---|---|---|
 | 1 | **Story** | The script, which you hear in the studio's voice, together with the beat sheet it was written from. The fact check is done before you hear it | The recording in the thread; the pull request | The storyboard is drawn |
-| 2 | **Storyboard** | The visual brief: one card per beat with its still, cast and words on screen | Episode pages, Storyboard tab | The scene is built |
+| 2 | **Storyboard** | The visual brief: one card per beat with its still, cast and words on screen; and the [map of where every army stops](features/scenes/formats.md#stops), guesses marked | Episode pages, Storyboard tab | The scene is built |
 | 3 | **Film** | The draft film with voice, sound and music, marked DRAFT; the scene in the preview or the editor | The film file; `npm run studio` | The episode goes from `draft` to `review`. Nothing new is built; corrections go round again |
 | 4 | **Release** | The questionable facts and a sample of about ten, which you sign; then the upload | `npm run sign` in your own terminal; the pull request that sets `locked`, later `published` | The final render, the release |
 

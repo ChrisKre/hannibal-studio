@@ -272,6 +272,35 @@ Scene list `volleys`, on close ground only ([#804](https://github.com/ChrisKre/h
 
 ![Pinned, thrown away, lying before the line, fought over: a test](evidence/volley-shields.jpg)
 
+### An army makes camp
+
+Scene list `halts`, on close ground and in the look `men` only. **A trial: no finished scene uses it before the owner has chosen.**
+
+`{ groups, patrol?, on, from, done, sleep, wake, to, wood, gates, palisade, reach?, facts | assume }`
+
+| Field | What it says |
+|---|---|
+| `groups` | Whose men make the camp. They have arrived on its ground before `from` and stand still until `to` |
+| `patrol` | Horse who ride to and fro before the camp meanwhile |
+| `on`, `reach` | The camp's middle, and how far its line lies from it, in heights of a man (24 unless said) |
+| `from`, `done` | The men leave their ranks; the camp stands. At least 18 seconds |
+| `sleep`, `wake` | They go to their tents (3 seconds after `done` or later) and get up (3 seconds after that or later) |
+| `to` | Everybody stands in his ranks again, at least 14 seconds after `wake`. From then on the groups march as their keys say |
+| `wood` | Places where wood is fetched |
+| `gates` | Compass directions of the gaps in the line. A key of the groups must lead them out through one |
+| `palisade` | `true`: ditch, bank and stakes. `false`: tents and fires only |
+
+- **What each man does:** he lays down shield and weapon, then digs, sets stakes, fetches wood or raises a tent. A few keep their arms and stand guard. In the evening they sit by the fires, most sleep in the tents. In the morning they strike the tents, take up their own shields and go back to their own places.
+- **They are the same men** before, during and after. The list only says who does what, where and when (`plan.ts`); how a man walks stays with the troops, so soldiers who move differently one day can do the same work.
+- **What stays:** ditch, bank, stakes and ashes stay to the end of the scene, the empty camp too.
+- **Refused:** too short a halt (men would have to run), no wood or gate, neither facts nor `assume`.
+- **Not checked:** whether water or a steep slope lies under the camp, and whether the groups march out through a gate.
+- **Invented:** who does which work, how many tents and fires there are, the shape of the line. That there was a camp and a palisade is the scene's claim and needs its facts.
+
+![Digging, evening, morning, marching out: the trial](evidence/halt.jpg)
+
+The trial is made with `scratch/halt/clip.ts`.
+
 ### What the sources give for structures
 
 Every structure names a fact or says that it is a guess.

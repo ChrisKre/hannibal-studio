@@ -1,8 +1,8 @@
 {
   "event": "the-war-turns-to-towns",
-  "hash": "051d51f1d3c9f7c6d3932633f50910f07c8fbd920b08abe1ba3fb366e3a9c6c4",
+  "hash": "06bdc5422036534f817de3207c5893fd2dee44db41ae42e81deab717b15fb2f0",
   "verdict": "supported",
-  "reason": "Page 220 says that by the end of the 216 season fortified towns dominated the Italian campaigns, and Hoyos 10.6 shows the same from 215, which fits the guessed date.",
+  "reason": "Goldsworthy p220 says that by the close of the 216 season the Italian war had changed and centred on fortified places; Hoyos 2003 c10.6 describes the same from 215. The guessed span fits both.",
   "by": "fact-verifier",
-  "date": "2026-12-28"
+  "date": "2026-12-31"
 }

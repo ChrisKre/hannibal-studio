@@ -1,8 +1,8 @@
 {
   "event": "marcellus-fights-hannibal-near-canusium",
-  "hash": "bea1118cc21171cf9c91c2c870d5b24c3d1ecea6936171403486ceb7fd3eda4f",
+  "hash": "dc5536b7cbcf9b7284c4ad6d1603319004c93a01e36d0d1a4c055f60966f820f",
   "verdict": "supported",
-  "reason": "Livy 27.12-14 has the meeting at Canusium, the pursuit and fighting on three successive days; no passage given states the year, but none contradicts the guessed 209.",
+  "reason": "Livy 27.12.7-10 has Marcellus meet Hannibal at Canusium and follow him; the fighting runs over three successive days (27.12.10, 27.12.11 'postero die', 27.13.11-27.14). The guessed year 209 fits Lazenby p175.",
   "by": "fact-verifier",
-  "date": "2026-12-28"
+  "date": "2026-12-31"
 }
