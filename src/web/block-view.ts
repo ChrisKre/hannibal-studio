@@ -13,7 +13,8 @@ import type { Projection } from "../geo/projection.ts";
 import type { Stage } from "./ground.ts";
 import { type LeaderStand, leaderWide } from "../kits/banner/index.ts";
 import { burnAt } from "../kits/fire/index.ts";
-import type { Moment, Scene, View } from "../scene/model.ts";
+import { countryOf } from "../scene/country.ts";
+import { type Moment, place, type Scene, type View } from "../scene/model.ts";
 import { BlockRenderer } from "./blocks.ts";
 import type { CutNow } from "../kits/cuts/index.ts";
 import { drawCut, drawLine, drawNames, heightsSaid, type Room, roomFor, sideOf as cutSide, slid } from "./block-cut.ts";
@@ -208,6 +209,7 @@ export class BlockView {
       const key = clear.map((p) => p.map((q) => Math.round(q / 60)).join()).sort().join(" ");
       if (key !== this.planted) this.r.plant(clear);
       this.planted = key;
+      this.r.country(countryOf(scene, (p) => place(scene.route, p, scene.named)));
     }
     // Whoever is on a page is drawn alone, and on the land only as far as the page has not taken him yet.
     const onLand = m.marks.some((q) => q.page) ? { ...m, marks: m.marks.flatMap((q) => (!q.page ? [q] : q.page.land > 0.001 ? [{ ...q, alpha: q.alpha * q.page.land }] : [])) } : m;
