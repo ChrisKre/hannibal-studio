@@ -1,6 +1,6 @@
 # Workshop on the battle map: the cut, the sundial, the trumpet
 
-**Answered on 31 December 2026:** the cut and the sundial are to be built ([decision](../decisions/2026-12-31-the-land-may-be-cut-open.md)), the trumpet is kept for Caesar episode 10 and waits for its script (issue #953). None of it is built yet. The owner asked on 30 December 2026 for new ideas for the map that is shown while a battle is fought, for the Hannibal and the Caesar series (issue [#923](https://github.com/ChrisKre/hannibal-studio/issues/923)). Left out because decided or in work: how troops move and form up, what the general could see, rain, the look of blocks.
+**Answered on 31 December 2026:** the cut and the sundial are to be built ([decision](../decisions/2026-12-31-the-land-may-be-cut-open.md)), the trumpet is kept for Caesar episode 10 and waits for its script (issue #953). The cut is built ([the land cut open](../features/effects/README.md#the-land-cut-open)), the sundial not yet. The owner asked on 30 December 2026 for new ideas for the map that is shown while a battle is fought, for the Hannibal and the Caesar series (issue [#923](https://github.com/ChrisKre/hannibal-studio/issues/923)). Left out because decided or in work: how troops move and form up, what the general could see, rain, the look of blocks.
 
 The three ideas give the battle map what it lacks: **height, time and hearing.** All pictures come from the film's own code, with small men, on measured ground.
 
