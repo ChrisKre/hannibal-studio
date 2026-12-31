@@ -4,11 +4,13 @@ import { drawFog } from "./fog/draw.ts";
 import { drawHighlight } from "./highlight/draw.ts";
 import { KITS } from "./index.ts";
 import type { Draw, Pen } from "./kit.ts";
+import { drawPlan } from "./plan/draw.ts";
 import { drawStrike } from "./strike/draw.ts";
 
 const DRAW: Record<string, Draw<any>> = {
   fog: drawFog,
   flashes: drawStrike,
+  plans: drawPlan,
   arrows: drawArrow,
   highlights: drawHighlight,
 };

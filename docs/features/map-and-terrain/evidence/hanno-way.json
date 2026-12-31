@@ -1,0 +1,225 @@
+{
+  "about": "Hanno's way in the trial scene of #975, twice (#976): `arrow` for the 24 km view, `page` for the 50 km view. Take one. Trial, not judged by the owner.",
+  "arrow": {
+    "plans": [
+      {
+        "at": "falle-hanno +4.5",
+        "until": "falle-hanno.end -0.2",
+        "side": "carthage",
+        "grow": 6,
+        "points": [
+          [
+            -7500,
+            -11050
+          ],
+          [
+            -8500,
+            -9500
+          ],
+          [
+            -8950,
+            -7000
+          ],
+          [
+            -9000,
+            -4600
+          ],
+          [
+            -8900,
+            -1800
+          ]
+        ],
+        "why": "Hannibal's plan: Hanno goes up the river at night and crosses far above.",
+        "facts": [
+          "hanno-sent-on-the-third-night",
+          "livy-hanno-orders",
+          "hanno-crosses-at-an-island"
+        ],
+        "assume": "The exact line is a guess of the studio (#976). The sources give the direction, about 200 stades up the river, and the attack from behind; the place of the crossing is reckoned."
+      },
+      {
+        "at": "falle-hanno +12.5",
+        "until": "falle-hanno.end -0.2",
+        "side": "carthage",
+        "grow": 5.5,
+        "points": [
+          [
+            2600,
+            -1000
+          ],
+          [
+            -300,
+            -5600
+          ],
+          [
+            -1300,
+            -9500
+          ],
+          [
+            -1500,
+            -12600
+          ],
+          [
+            -2600,
+            -14100
+          ],
+          [
+            -4700,
+            -13950
+          ]
+        ],
+        "why": "Hannibal's plan: he comes back on the far bank and falls on the Volcae from behind.",
+        "facts": [
+          "hanno-sent-on-the-third-night",
+          "livy-hanno-orders",
+          "hanno-crosses-at-an-island"
+        ],
+        "assume": "The exact line is a guess of the studio (#976). The sources give the direction, about 200 stades up the river, and the attack from behind; the place of the crossing is reckoned."
+      }
+    ],
+    "texts": [
+      {
+        "text": "Hanno",
+        "kind": "label",
+        "from": "falle-hanno +6",
+        "to": "falle-hanno.end -1",
+        "on": [
+          -10350,
+          -8300
+        ],
+        "facts": [
+          "hanno-sent-on-the-third-night"
+        ]
+      }
+    ]
+  },
+  "page": {
+    "pages": [
+      {
+        "from": "falle-hanno +5.5",
+        "to": "falle-hanno.end -0.2",
+        "on": [
+          [
+            -8900,
+            -8600
+          ],
+          [
+            -9900,
+            -2600
+          ],
+          [
+            -4200,
+            2700
+          ],
+          [
+            4000,
+            10600
+          ],
+          [
+            10000,
+            11400
+          ],
+          [
+            8800,
+            6000
+          ],
+          [
+            2200,
+            -1500
+          ],
+          [
+            -1200,
+            -10700
+          ]
+        ],
+        "km": 1.35,
+        "groups": [
+          "plan-hinauf",
+          "plan-insel",
+          "plan-ruecken"
+        ],
+        "opens": 9,
+        "closes": 1.5,
+        "why": "Hannibal's plan: Hanno goes up the river, crosses far above and comes back behind the Volcae. It has not happened yet. The page runs beside the river and lies on it only at the crossing.",
+        "facts": [
+          "hanno-sent-on-the-third-night",
+          "livy-hanno-orders"
+        ]
+      }
+    ],
+    "texts": [
+      {
+        "text": "Hanno",
+        "kind": "label",
+        "from": "falle-hanno +6",
+        "to": "falle-hanno.end -1",
+        "on": [
+          -11600,
+          900
+        ],
+        "facts": [
+          "hanno-sent-on-the-third-night"
+        ]
+      }
+    ],
+    "intents": [
+      {
+        "id": "plan-eins",
+        "do": "hold",
+        "group": "plan-hinauf",
+        "from": "falle-hanno +8",
+        "at": [
+          -6000,
+          1050
+        ],
+        "fade": 1,
+        "vanish": {
+          "at": "falle-hanno.end",
+          "seconds": 0
+        },
+        "facts": [
+          "hanno-sent-on-the-third-night",
+          "livy-hanno-orders"
+        ]
+      },
+      {
+        "id": "plan-zwei",
+        "do": "hold",
+        "group": "plan-insel",
+        "from": "falle-hanno +11.5",
+        "at": [
+          9700,
+          9700
+        ],
+        "fade": 1,
+        "vanish": {
+          "at": "falle-hanno.end",
+          "seconds": 0
+        },
+        "facts": [
+          "livy-hanno-orders",
+          "hanno-crosses-at-an-island"
+        ]
+      },
+      {
+        "id": "plan-drei",
+        "do": "hold",
+        "group": "plan-ruecken",
+        "from": "falle-hanno +15",
+        "at": [
+          -700,
+          -9300
+        ],
+        "fade": 1,
+        "vanish": {
+          "at": "falle-hanno.end",
+          "seconds": 0
+        },
+        "facts": [
+          "hanno-sent-on-the-third-night",
+          "livy-hanno-orders"
+        ]
+      }
+    ]
+  }
+}

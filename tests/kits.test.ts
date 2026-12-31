@@ -25,6 +25,7 @@ const ENTRY: Record<string, object> = {
   growth: { from: "1", to: "9", data: "example", on: [0, 0], years: [{ at: "1", year: 1 }, { at: "2", seconds: 2, year: 1960 }], assume: "test" },
   fog: { side: "rome", points: [[0, 0], [0, 90], [90, 90], [90, 0]], from: "1", to: "9", opens: [0, 0], assume: "test" },
   flashes: { at: "1", on: [10, 20] },
+  plans: { at: "1", until: "9", points: [[0, 0], [900, 90], [900, 900]], grow: 2, side: "carthage", why: "test", assume: "test" },
   arrows: { at: "1", from: [0, 0], to: [10, 20], grow: 2 },
   ramparts: { side: "rome", points: [[0, 0], [0, 900]], from: "1", to: "9", assume: "test" },
   smoke: { at: "1", on: [10, 20], seconds: 2 },

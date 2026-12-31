@@ -59,6 +59,8 @@ export interface Pen {
   /** The look's own ink over the map: light, and the dark edge that lets it read on light ground. */
   ink: string;
   halo: string;
+  /** How much it is night, 0 to 1. */
+  night?: number;
 }
 /** An effect's picture at one second, over the map. The engine puts the canvas back as it was afterwards. */
 export type Draw<Now> = (ctx: CanvasRenderingContext2D, now: Now, pen: Pen) => void;
