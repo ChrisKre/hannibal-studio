@@ -59,6 +59,8 @@ export type BattleStep = StepOf &
         column?: true;
         /** How several units take the bends: as one line (wheel, the usual), one behind the other (file), without turning (front), each for itself (each). */
         bends?: Bends;
+        /** They run up without order, each for himself, and stand crowded there, the rear ranks pressing to the front, until their next step. */
+        crowd?: true;
       }
     | { /** Goes at its foes and stays on them: the first unit at the first of `on`, and so on; one foe may have several. */ do: "attack"; on: string[]; pace?: "walk" | "charge"; /** From which side of its foe, seen from him; else his front. */ side?: Side }
     | { /** The last ranks turn round and become a unit of their own, to fight behind the first. */ do: "split"; ranks: number; as: string[] }
@@ -148,7 +150,7 @@ export function checkBattles(list: readonly Battle[], groups: readonly Group[], 
         at({ route: s.route });
         if (s.units.length > 1) throw new Error(`${what}: along the route one unit marches at a time; give each a step of its own`);
       }
-      const chosen = ["side", "spot", "bends"].find((k) => k in s);
+      const chosen = ["side", "spot", "bends", "crowd"].find((k) => k in s);
       if (chosen && b.version === undefined) throw new Error(`${what}: "${chosen}" needs a battle with a version`);
       if (s.do === "march" && s.bends !== undefined && (!BENDS.includes(s.bends) || !s.to || s.column)) throw new Error(`${what}: units that march to places (to), not in a column, take the bends in one of these ways: ${BENDS.join(", ")}`);
       if (s.do === "attack" && s.side !== undefined && !["left", "right", "rear"].includes(s.side)) throw new Error(`${what}: a side is left, right or rear; without one it goes at the front`);
@@ -257,6 +259,8 @@ interface Unit {
   lead?: Follow | undefined;
   /** Its ranks still lie on a bent way: from then on they straighten. */
   settle?: (Follow & { t: number }) | undefined;
+  /** Since when it stands crowded, without rows. */
+  crowd?: number | undefined;
   /** It keeps its front whatever way it goes. */
   keeps?: boolean;
   id: string;
@@ -419,6 +423,8 @@ export function part(s: Square, z: Square, heavy = false): boolean {
 /** How fast blocks part at most that stand in one another, in block lengths a second. */
 const PUSHED = 1.6;
 const COLUMN_FILES = 2;
+/** Men who run up without order: the last starts so many seconds after the first; how far one stands ahead of his place and aside of it, in lengths; what share of the way from rank to rank the rear press forward. */
+const CROWD = { late: 1.6, ahead: 0.8, aside: 1.7, press: 0.35 };
 /** Everything a battle carries from one frame to the next. */
 interface State {
   units: Map<string, Unit>;
@@ -736,6 +742,7 @@ export function workOut(s: Scene, b: Battle, stop = Infinity, runs: Runs = []): 
 
   const begin = (q: BattleStep, t: number) => {
     const us = each(q.units);
+    if (q.do === "march" || q.do === "attack") for (const u of us) u.crowd = q.do === "march" && q.crowd ? t : undefined;
     if (q.do === "march") {
       // Several units keep their places to each other: the way is their middle's.
       const mid = us.reduce((a, v) => [a[0] + v.x / us.length, a[1] + v.y / us.length] as Pair, [0, 0] as Pair);
@@ -1063,6 +1070,11 @@ export function workOut(s: Scene, b: Battle, stop = Infinity, runs: Runs = []): 
           const [mill, beat] = rides(u.piece) && u.met < Infinity && u.on ? [pace.mill, 2.6] : [(free ? 0.03 : 0.1) * calm, 1];
           tx += L * (mill * Math.sin(t * 0.55 * beat + 6 * R(m.id, 1)) + (R(m.id, 2) - 0.5) * 0.34 * wild);
           ty += L * (mill * Math.sin(t * 0.47 * beat + 6 * R(m.id, 6)) + (R(m.id, 3) - 0.5) * 0.34 * wild);
+          if (u.crowd !== undefined && t > u.crowd + CROWD.late * R(m.id, 41)) {
+            const [d, r] = [dir(u.h), right(u.h)];
+            const [ahead, aside] = [CROWD.ahead * L * R(m.id, 42) + CROWD.press * i * u.gap[0], CROWD.aside * L * (R(m.id, 43) - 0.5)];
+            [tx, ty] = [tx + d[0] * ahead + r[0] * aside, ty + d[1] * ahead + r[1] * aside];
+          }
           let most = Math.max(pace.walk, u.on || u.path.length ? u.pace : 0, u.lead?.l.pace ?? 0) * (u.lead || u.settle ? 1.7 : 1.18);
           let hd = u.trail ? inColumn(u, i * u.gap[0]).h : u.lead ? beside(u.lead.l, u.lead.off, u.lead.back + i * u.gap[0], now, L).h : u.h;
           // In a column whoever has a foe beside him turns to him.

@@ -8,7 +8,7 @@ import { join } from "node:path";
 
 const root = join(import.meta.dirname, "..", "..");
 const probe = JSON.parse(readFileSync(process.argv[2] ?? join(root, "content", "sketches", "rhone-probestueck.json"), "utf8"));
-type P = [number, number];
+export type P = [number, number];
 interface Unit { id: string; el: "foot" | "horse" | "column"; men?: number; blocks?: number; ranks?: number; size?: number; at: P; face: number }
 /** Two closed fronts on both banks. The lines place their units; `at` only counts where a scene has no line. */
 export const HANNIBAL: Unit[] = [
@@ -33,20 +33,20 @@ const group = (u: Unit, side: string) => ({
   ...(u.men ? { men: [{ at: "eins", [u.el === "horse" ? "horse" : "foot"]: u.men, facts: ["army-at-the-rhone"] }] } : {}),
   keys: [{ at: "eins", seconds: 0, points: [u.at], facing: u.face, alpha: 1 }],
 });
-const units = [...HANNIBAL.map((u) => group(u, "carthage")), ...VOLCAE.map((u) => group(u, "gauls"))];
+export const units = [...HANNIBAL.map((u) => group(u, "carthage")), ...VOLCAE.map((u) => group(u, "gauls"))];
 Object.assign(units[2]!, { leader: { person: "hannibal" } });
 const assume = "Round 1 of the reference piece: two closed fronts are the studio's guess (#977).";
 /** Each front follows its own bank. From left to right, as each side looks. */
-const lines = [
+export const lines = [
   { groups: HANNIBAL.map((u) => u.id), front: [[-5850, -9500], [-5900, -10500], [-6100, -11500], [-6480, -12500], [-7180, -13500], [-7750, -14700], [-7900, -15600]], middle: [-6530, -12600], faces: [-4700, -12700], assume },
   { groups: VOLCAE.map((u) => u.id), front: [[-7550, -15300], [-7440, -14500], [-6800, -13500], [-5950, -12500], [-5460, -11500], [-5300, -10000]], middle: [-6200, -12830], faces: [-8000, -11900], assume },
 ];
 // While horse turn from blocks into men, the check reckons a horse as wide as it is long.
 for (const u of units) if (u.element === "counter.horse") Object.assign(u, { stands: [{ from: "eins", to: "eins +12", in: "others", why: "It stands side by side with the next unit, a closed front." }] });
 /** Three small bodies of the Volcae between the tents: on the paths to the gates and beside the middle, where no tent stands. */
-const inside = ([[-0.4, 0.34], [-0.27, -0.53], [0.33, -0.5]] as P[]).map((at, i) => ({ ...group({ id: `v-lager-${i + 1}`, el: "foot", blocks: 1, at: [-4700, -12700], face: 309 }, "gauls"), inside: { camp: "lager-volcae", at } }));
+export const inside = ([[-0.4, 0.34], [-0.27, -0.53], [0.33, -0.5]] as P[]).map((at, i) => ({ ...group({ id: `v-lager-${i + 1}`, el: "foot", blocks: 1, at: [-4700, -12700], face: 309 }, "gauls"), inside: { camp: "lager-volcae", at } }));
 /** The last of Hannibal's foot come in by the western track. */
-const chain = { ...group({ id: "h-nachzug", el: "column", men: 11000, at: [-16600, -14850], face: 60 }, "carthage"), chain: { track: 0, wagon_after: 4 }, keys: [{ at: "eins", seconds: 0, points: [[-14900, -13900]], facing: 60, alpha: 1 }, { at: "eins", seconds: 12, points: [[-13600, -12500]], ease: "linear" }] };
+export const chain = { ...group({ id: "h-nachzug", el: "column", men: 11000, at: [-16600, -14850], face: 60 }, "carthage"), chain: { track: 0, wagon_after: 4 }, keys: [{ at: "eins", seconds: 0, points: [[-14900, -13900]], facing: 60, alpha: 1 }, { at: "eins", seconds: 12, points: [[-13600, -12500]], ease: "linear" }] };
 const camp = (id: string, side: string, at: string) => ({ id, element: "camp", side, count: 1, basis: "invented", note: guess, facts: [], banks: [{ at: "eins", river: "rhone", bank: side === "gauls" ? "left" : "right", facts: [side === "gauls" ? "volcae-hold-the-far-bank" : "hanno-sent-on-the-third-night"] }], keys: [{ at: "eins", seconds: 0, points: [probe.places[at].at], alpha: 1 }] });
 
 /** One beat of so many words at a word a second: the scene lasts as long. */
@@ -58,7 +58,7 @@ const scene = (name: string, more: object) => writeFileSync(join(root, "content"
   timing: { words_per_minute: 60, pause: 0, tail: 0, how: "a trial" }, places: probe.places, rivers: probe.rivers, land: probe.land, texts: [], time: light, views: "trial", troops: [{ at: 0, look: "blocks" }], ...more,
 }, null, 1));
 const view = (look: P, width_km: number, at = "eins", seconds = 0) => ({ at, seconds, look, width_km });
-const camps = [camp("lager-hannibal", "carthage", "near-camp"), camp("lager-volcae", "gauls", "volcae-camp")];
+export const camps = [camp("lager-hannibal", "carthage", "near-camp"), camp("lager-volcae", "gauls", "volcae-camp")];
 const CLOSE = view([-4600, -12000], 24);
 const standoff = { lines, groups: [...units, ...inside, chain, ...camps], camera: [CLOSE] };
 
