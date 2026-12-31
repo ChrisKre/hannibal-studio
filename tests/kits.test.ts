@@ -18,7 +18,7 @@ import { hangsOn } from "../src/studio/thing-ops.ts";
 const DIR = join(import.meta.dirname, "..", "src", "kits");
 const told = { at: (w: string) => Number(w), place: (p: unknown) => p as [number, number] };
 /** Folders the engine calls by name, and those of what a scene places as a group. */
-const BY_NAME = ["book", "signs", "cities", "banner", "trail", "wake"];
+const BY_NAME = ["signs", "cities", "banner", "trail", "wake"];
 const GROUPS = ["camp", "fire", "paddock", "trek", "wagon-ring"];
 /** One entry of each, from second 1; whoever adds an effect adds its entry here. */
 const ENTRY: Record<string, object> = {
@@ -32,6 +32,9 @@ const ENTRY: Record<string, object> = {
   highlights: { from: "1", to: "5", points: [[0, 0], [10, 20]], why: "test" },
   halts: { groups: ["a"], on: [0, 0], from: "1", done: "20", sleep: "24", wake: "28", to: "43", wood: [[90, 0]], gates: [50], palisade: true, assume: "test" },
   weather: { kind: "rain", from: "1", to: "10", assume: "test" },
+  pages: { from: "1", to: "9", on: [[0, 0], [10, 20]], km: 1, groups: ["a"], why: "test" },
+  cuts: { from: "1", to: "9", on: [10, 20], opens: 2, why: "test" },
+  leaves: { id: "a", page: "question", from: "1", to: "10", words: "Wohin?" },
 };
 
 test("Collection: every folder is in the list, with a picture, and no two share a list", () => {

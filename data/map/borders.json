@@ -20,10 +20,22 @@
       "why": "The eastern Pyrenees' main ridge to the sea: the mountains Hannibal crossed after leaving Hanno north of the Ebro; the ridge as a border is a reading."
     },
     {
-      "id": "barcid-inland",
+      "id": "barcid-inland-east",
       "follows": "line",
-      "points": [[0.27, 41.37], [-0.9, 41.1], [-1.9, 40.6], [-3.0, 40.2], [-4.02, 39.86]],
-      "why": "Our line for how far Carthage's Spain reached inland, from the Ebro to the Tagus at Toledo, over the Iberian range; Livy has the Olcades and Carpetani within reach but not clearly ruled. A reading."
+      "points": [[0.27, 41.37], [-0.9, 41.1], [-1.9, 40.6], [-3.0, 40.2]],
+      "why": "Our line for how far Carthage's Spain reached inland, from the Ebro over the Iberian range to where the east of Spain ends on our map; Livy has the Olcades and Carpetani within reach but not clearly ruled. A reading."
+    },
+    {
+      "id": "barcid-inland-west",
+      "follows": "line",
+      "points": [[-3.0, 40.2], [-4.02, 39.86]],
+      "why": "The same line further on, from there to the Tagus at Toledo. A reading."
+    },
+    {
+      "id": "spain-east-west",
+      "follows": "line",
+      "points": [[-5.35, 36.0], [-5.2, 36.5], [-4.4, 37.0], [-3.6, 37.25], [-3.1, 37.7], [-3.0, 38.5], [-2.9, 39.4], [-3.0, 40.2]],
+      "why": "Our line between the Mediterranean coast with nearly all of Spain that faces east, Roman after Hasdrubal had left for Italy, and the south and west behind it, where Carthage's last general stood at the Ocean and Gades (fact livy-spain-divided-207). From the strait along the coastal mountains, then east of Castulo and Baecula to the north. Livy names no border: a reading."
     },
     {
       "id": "tagus",

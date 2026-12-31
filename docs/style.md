@@ -118,6 +118,8 @@ One colour per empire, on troops, realms and names alike. The canvas "Blocks in 
 | Rome | `#8f2a22` | `#45130f` | `#ecd9b4` |
 | Saguntum | `#5d3f74`, violet (decided 26 Dec 2026) | `#2c1d3a` | `#eadfc4` |
 | Rebels | `#a8641c`, ochre: the mercenaries and Libyans of 241 to 238 BC (decided with the storyboard of episode 1, 30 Dec 2026) | `#4f2c0c` | `#f0dfb6` |
+| Greeks | `#a89670`, limestone: the Greek cities of Sicily and southern Italy while they stand for themselves, first Syracuse in episode 13 (proposed with its storyboard, 31 Dec 2026) | `#5a4c33` | `#3a2616` |
+| Macedon | `#74489a`, violet: King Philip and his men, from episode 12 on (proposed with its storyboard, 31 Dec 2026) | `#351f49` | `#eadfc4` |
 
 Captions in the trial stand on a dark plate (`rgba(8, 8, 13, 0.78)`) with a bronze line on top (`#8a6a3a`) and light text (`#e6d6ac`): a proposal, instead of the parchment sheets.
 
@@ -167,6 +169,21 @@ Decided: there is a **ladder of four lights**, and a scene's time track picks th
 **The sides keep their colours in every light:** men, border blocks and cities stand in whiter light than the land, because a yellow sun turns blue grey.
 
 The numbers are in `data/block-style.json`, under `lights` and `air`, once for all series. The kit for sketches takes the sun from there too, but has no shade of clouds, no weather and no lamps.
+
+## What is not really happening
+
+**A plan, a fear, a memory, a doubtful or a rival story and men who are missing stand on a page:** the land turns into scorched parchment, woods and towns into ink, and the figures on it keep the colour of their side ([decided](decisions/2026-12-30-a-page-for-what-does-not-happen.md); [how](features/effects/README.md#a-page)).
+
+![Hannibal fears a landing in Africa: a page lies round Carthage](features/effects/evidence/page.jpg)
+
+| Sign | Says |
+|---|---|
+| A page on the map | This is not happening now. The real land stays visible round it |
+| A dark veil with words | Somebody thinks this. It may stand beside a page: the thought in words, the fear as a picture |
+| A card | The film speaks to the viewer. It fills the picture |
+| A dashed line | A way somebody means to go. It needs no page |
+
+**Rules:** one page at a time; never over a whole battle; real land on at least three sides; no frame and no heading; the voice says whose plan or memory it is.
 
 ## Lettering
 

@@ -12,6 +12,8 @@ import style from "../../data/block-style.json" with { type: "json" };
 import { elementOf } from "./elements.ts";
 import { groupKit, type KitLists, KITS } from "../kits/index.ts";
 import { ease, type Kit, type Told } from "../kits/kit.ts";
+import { checkCuts } from "../kits/cuts/index.ts";
+import { checkPages, onPage, page as pageKit } from "../kits/pages/index.ts";
 import { type Battle, checkBattles, inBattle } from "./battle.ts";
 import { checkMen, type Men } from "./counts.ts";
 import type { LeaderStand } from "../kits/banner/index.ts";
@@ -613,6 +615,7 @@ export function resolve(given: SceneFile, script: Script, route: RouteFile | nul
   checkHosts(file.groups, beats);
   checkBanks(file, beats);
   checkSigns(scene);
+  checkPages(file.pages, (w) => timeOf(w, beats), { groups: file.groups, fighting: [...file.falls.map((x) => x.group), ...file.fights.flatMap((x) => [x.a, x.b]), ...file.battles.flatMap((b) => b.units.map((u) => u.group)), ...(file.halts ?? []).flatMap((x) => x.groups)] });
   for (const { list, x, told, kit } of kitEntries(scene)) {
     const [from, to] = kit.times.map((k) => told.at(x[k]));
     if (to !== undefined && to <= from!) throw new Error(`${list} "${x[kit.times[0]]}": "${kit.times[1]}" comes before "${kit.times[0]}"`);
@@ -643,6 +646,7 @@ export function resolve(given: SceneFile, script: Script, route: RouteFile | nul
   for (const x of file.texts) if (x.on) at(x.on);
   for (const x of file.moods) if (x.on) at(x.on);
   for (const p of file.near) at(p);
+  if (file.cuts.length) checkCuts(file.cuts, { at: (w) => timeOf(w, beats), y: (p) => at(p)[1], view: (t) => momentOf(scene, t).view, pages: file.pages });
   return scene;
 }
 
@@ -658,6 +662,8 @@ export interface Mark {
   element: string;
   side: Side;
   index: number;
+  /** Not really there: how much of it is on a page of the book, 0 to 1, and how much still on the land (src/kits/pages/index.ts). */
+  page?: { page: number; land: number };
   x: number;
   y: number;
   alpha: number;
@@ -856,14 +862,17 @@ export function momentOf(s: Scene, t: number): Moment {
   }
 
   const marks: Mark[] = [];
+  const told: Told = { at, place: (p) => place(s.route, p, s.named) };
   for (const g of f.groups) {
     // In a battle its blocks stand in for its marks (src/scene/battle.ts).
     if (f.battles.length && inBattle(s, g.id, t)) continue;
     const now = groupAt(s, g, t);
+    const page = f.pages.length ? onPage(f.pages, g.id, t, at, (x) => pageKit.now(x, t, told, 0)?.open ?? 0) : null;
+    if (page && page.page + page.land < 0.001) continue;
     now.forEach((m, i) => {
       const fall = f.falls.find((x) => x.group === g.id && x.mark === i);
       if (!fall || t < at(fall.at)) {
-        if (m.alpha > 0.001) marks.push({ group: g.id, element: g.element!, side: g.side!, index: i, x: m.x, y: m.y, alpha: m.alpha, falling: 0, facing: m.facing, ...(g.size ? { size: g.size } : {}), ...(g.element === "counter.hero" ? { person: g.for! } : {}) });
+        if (m.alpha > 0.001) marks.push({ ...(page?.page ? { page } : {}), group: g.id, element: g.element!, side: g.side!, index: i, x: m.x, y: m.y, alpha: m.alpha, falling: 0, facing: m.facing, ...(g.size ? { size: g.size } : {}), ...(g.element === "counter.hero" ? { person: g.for! } : {}) });
         return;
       }
       // Over the edge: from where it stood when it fell, down the lower side of the route, and gone.

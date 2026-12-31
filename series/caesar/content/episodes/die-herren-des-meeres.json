@@ -7,7 +7,16 @@
     "to": "56"
   },
   "question": "Wie besiegt man Schiffe, denen kein Rammsporn etwas tut?",
-  "events": [],
+  "events": [
+    "veneti-rise",
+    "allies-meet-at-luca",
+    "army-splits-up",
+    "sabinus-beats-viridovix",
+    "town-of-the-sotiates-falls",
+    "aquitania-gives-in",
+    "sea-battle-against-the-veneti",
+    "morini-escape"
+  ],
   "threads": [
     "decimus-brutus",
     "pompeius-und-julia"
@@ -24,7 +33,27 @@
   ],
   "pays_off": [],
   "gaps": [
-    "No facts yet. Main passages: Gallic War 3.7 to 3.16; Plutarch, Caesar 21; Suetonius 24"
+    "No facts yet from Suetonius 24. The facts rest on Gallic War 3 and Plutarch, Caesar 21"
   ],
-  "note": "Season 1, Gallien. Turning point: hooks on poles cut the ropes of the Veneti's sails; then the wind drops. Main battle or decision: sea battle against the Veneti; in Rome's politics the deal at Luca, five more years for Caesar. Shape, a first idea: siege. The episode is approved (30 December 2026), the title is a working title. All this points to passages and is not a fact yet."
+  "note": "Season 1, Gallien. Turning point: hooks on poles cut the ropes of the Veneti's sails; then the wind drops. Main battle or decision: sea battle against the Veneti; in Rome's politics the deal at Luca, five more years for Caesar. Shape, a first idea: siege. The episode is approved (30 December 2026), the title is a working title. All this points to passages and is not a fact yet.",
+  "seen": {
+    "outline": [
+      "army-sent-four-ways",
+      "army-watches-the-sea-battle",
+      "crassus-takes-the-town-of-the-sotiates",
+      "false-deserter-fools-viridovix",
+      "goldsworthy-crassus-perhaps-not-at-luca",
+      "goldsworthy-not-all-veneti-sold",
+      "hooks-cut-the-ropes",
+      "landmark-officers-were-no-envoys",
+      "landmark-sotiates-town-is-sos",
+      "luca-five-more-years",
+      "morini-hide-in-the-woods",
+      "most-of-aquitania-submits",
+      "ships-built-on-the-loire",
+      "veneti-council-killed",
+      "veneti-hold-the-officers",
+      "wind-drops-on-the-veneti"
+    ]
+  }
 }

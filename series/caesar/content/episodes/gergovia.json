@@ -7,15 +7,33 @@
     "to": "52"
   },
   "question": "Kann man Caesar schlagen?",
-  "events": [],
+  "events": [
+    "crossing-the-allier",
+    "litaviccus-revolt",
+    "battle-of-gergovia",
+    "aedui-leave-rome",
+    "wading-the-loire",
+    "battle-of-lutetia"
+  ],
   "threads": [
     "labienus",
     "die-zehnte"
   ],
   "sets_up": [],
   "pays_off": [],
-  "gaps": [
-    "No facts yet. Main passages: Gallic War 7.32 to 7.62"
-  ],
-  "note": "Season 1, Gallien. Turning point: the signal to retreat sounds, and the legions climb on. Main battle or decision: Caesar's defeat at Gergovia; then his oldest allies, the Aedui, change sides. Shape, a first idea: duel. The episode is approved (30 December 2026), the title is a working title. All this points to passages and is not a fact yet."
+  "gaps": [],
+  "note": "Season 1, Gallien. Turning point: the signal to retreat sounds, and the legions climb on. Main battle or decision: Caesar's defeat at Gergovia; then his oldest allies, the Aedui, change sides. Shape, a first idea: duel. The episode is approved (30 December 2026), the title is a working title. All this points to passages and is not a fact yet.",
+  "seen": {
+    "outline": [
+      "aedui-burn-noviodunum",
+      "attack-on-gergovia-fails",
+      "bridge-behind-vercingetorix",
+      "caesar-divides-the-army",
+      "goldsworthy-gergovia-near-clermont",
+      "labienus-wins-at-lutetia",
+      "litaviccus-lies-to-his-men",
+      "petronius-saves-his-men",
+      "wading-through-the-loire"
+    ]
+  }
 }

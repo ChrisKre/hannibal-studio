@@ -5,9 +5,10 @@
  *
  * Layout is 720 units on the short side; `scale` is pixels per unit.
  */
-import type { Moment, Scene, Troops, View } from "../scene/model.ts";
+import { type Moment, momentOf, type Scene, type Troops, type View } from "../scene/model.ts";
 import type { BlockView } from "./block-view.ts";
 import type { Stage } from "./ground.ts";
+import { before, drawLeaf, leafNow } from "./leaves.ts";
 
 export interface Assets {
   stage: Stage;
@@ -23,5 +24,9 @@ export interface Assets {
 export function drawFrame(ctx: CanvasRenderingContext2D, a: Assets, scene: Scene, m: Moment, scale: number, view: View = m.view): void {
   const light = a.light ? { ...m.light, rung: a.light, next: a.light, mix: 0 } : m.light;
   const troops = a.troops && !(a.blocks.map && a.troops === "mass") ? a.troops : m.troops;
+  const leaf = leafNow(m);
+  const more = ` ${a.light ?? ""} ${a.troops ?? ""}`;
+  if (leaf?.leaf.page === "turn") before(a.blocks, scene, leaf, ctx.canvas.width, ctx.canvas.height, more, (c) => drawFrame(c, a, scene, momentOf(scene, leaf.from - 0.001), scale));
   a.blocks.draw(ctx, scene, { ...m, light, troops }, scale, view);
+  if (leaf) drawLeaf(ctx, a.blocks, scene, leaf, more);
 }

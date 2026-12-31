@@ -1,0 +1,232 @@
+{
+ "format": 1,
+ "script": "syrakus-b",
+ "stage": "adria",
+ "after": "philipp-b",
+ "covers": [
+  "koenig-erbe",
+  "koenig-brueder",
+  "koenig-cannae",
+  "hunger-karthago",
+  "henna-folge",
+  "bilanz"
+ ],
+ "rivers": [],
+ "stops": [
+  {
+   "id": "koenig-erbe-hieronymus",
+   "army": "hieronymus",
+   "on": {
+    "card": "koenig-erbe",
+    "cast": "hieronymus"
+   },
+   "event": "syracuse-joins-hannibal",
+   "place": {
+    "near": "syracuse",
+    "east_km": -14,
+    "north_km": 14
+   },
+   "ground": "hills",
+   "doing": "halt",
+   "facts": [
+    "livy-hieronymus-dressed-as-a-king"
+   ],
+   "assume": "The king lives in the city; the banner stands beside it."
+  },
+  {
+   "id": "koenig-brueder-hannibal",
+   "army": "carthaginian-army",
+   "on": {
+    "card": "koenig-brueder",
+    "cast": "hannibal"
+   },
+   "event": "alliance-with-philip",
+   "place": {
+    "near": "capua",
+    "east_km": 10,
+    "north_km": 0
+   },
+   "ground": "hills",
+   "doing": "camp",
+   "facts": [
+    "polybius-hippocrates-and-epicydes"
+   ],
+   "assume": "Near Capua; the exact place is ours."
+  },
+  {
+   "id": "koenig-brueder-hieronymus",
+   "army": "hieronymus",
+   "on": {
+    "card": "koenig-brueder",
+    "cast": "hieronymus"
+   },
+   "event": "syracuse-joins-hannibal",
+   "place": {
+    "near": "syracuse",
+    "east_km": -14,
+    "north_km": 14
+   },
+   "ground": "hills",
+   "doing": "halt",
+   "facts": [
+    "polybius-hippocrates-and-epicydes"
+   ],
+   "assume": "The king lives in the city; the banner stands beside it."
+  },
+  {
+   "id": "koenig-cannae-hieronymus",
+   "army": "hieronymus",
+   "on": {
+    "card": "koenig-cannae",
+    "cast": "hieronymus"
+   },
+   "event": "syracuse-joins-hannibal",
+   "place": {
+    "near": "syracuse",
+    "east_km": -14,
+    "north_km": 14
+   },
+   "ground": "hills",
+   "doing": "halt",
+   "facts": [
+    "livy-hieronymus-asks-about-cannae"
+   ],
+   "assume": "The king lives in the city; the banner stands beside it."
+  },
+  {
+   "id": "hunger-karthago-himilco",
+   "army": "himilco",
+   "on": {
+    "card": "hunger-karthago",
+    "cast": "himilco"
+   },
+   "event": "himilco-takes-agrigentum",
+   "place": {
+    "near": "syracuse",
+    "east_km": -154,
+    "north_km": 44
+   },
+   "ground": "hills",
+   "doing": "camp",
+   "facts": [
+    "livy-himilco-takes-agrigentum"
+   ],
+   "assume": "Behind Agrigentum, which he has just taken; the exact place is ours."
+  },
+  {
+   "id": "hunger-karthago-marcellus",
+   "army": "marcellus",
+   "on": {
+    "card": "hunger-karthago",
+    "cast": "marcellus"
+   },
+   "event": "himilco-takes-agrigentum",
+   "place": {
+    "near": "syracuse",
+    "east_km": -22,
+    "north_km": 20
+   },
+   "ground": "hills",
+   "doing": "camp",
+   "facts": [
+    "livy-marcellus-catches-hippocrates-at-acrillae"
+   ],
+   "assume": "He besieges the city; the banner stands beside it."
+  },
+  {
+   "id": "henna-folge-himilco",
+   "army": "himilco",
+   "on": {
+    "card": "henna-folge",
+    "cast": "himilco"
+   },
+   "event": "himilco-takes-agrigentum",
+   "place": {
+    "near": "syracuse",
+    "east_km": -154,
+    "north_km": 44
+   },
+   "ground": "hills",
+   "doing": "camp",
+   "facts": [
+    "livy-himilco-takes-agrigentum"
+   ],
+   "assume": "Behind Agrigentum, which he has just taken; the exact place is ours."
+  },
+  {
+   "id": "bilanz-marcellus",
+   "army": "marcellus",
+   "on": {
+    "card": "bilanz",
+    "cast": "marcellus"
+   },
+   "event": "syracuse-falls",
+   "place": {
+    "near": "syracuse",
+    "east_km": -22,
+    "north_km": 20
+   },
+   "ground": "hills",
+   "doing": "camp",
+   "facts": [
+    "livy-moericus-opens-the-gate"
+   ],
+   "assume": "He besieges the city; the banner stands beside it."
+  },
+  {
+   "id": "bilanz-hannibal",
+   "army": "carthaginian-army",
+   "on": {
+    "card": "bilanz",
+    "cast": "hannibal"
+   },
+   "event": "syracuse-falls",
+   "place": {
+    "near": "tarentum",
+    "east_km": -20,
+    "north_km": 18
+   },
+   "ground": "plain",
+   "doing": "camp",
+   "facts": [
+    "livy-tarentum-a-port-for-philip"
+   ],
+   "assume": "Near Tarentum; the exact place is ours.",
+   "came": {
+    "how": "time",
+    "assume": "More than a year lies between; episode 14 tells it."
+   }
+  }
+ ],
+ "passing": [
+  {
+   "card": "koenig-cannae",
+   "cast": "gesandte",
+   "why": "Roman envoys are travellers and no army."
+  },
+  {
+   "card": "hunger-karthago",
+   "cast": "schiffe",
+   "why": "The fleet lies off the coast; the army it brought has its own stop."
+  },
+  {
+   "card": "henna-folge",
+   "cast": "staedte",
+   "why": "The people of towns that change sides, each in their own town; no field army."
+  }
+ ],
+ "leaves": [
+  {
+   "army": "valerius-laevinus",
+   "why": "He guards the strait against Philip; this episode plays on Sicily."
+  },
+  {
+   "army": "philip-v",
+   "why": "He sits in Macedonia; this episode plays on Sicily."
+  },
+  {
+   "army": "mago",
+   "why": "His army has gone to Spain; episode 15 meets it there."
+  }
+ ]
+}

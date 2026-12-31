@@ -184,6 +184,15 @@
         46000
       ],
       "either": "Inside or at the edge of the land of the Helvetii; no sentence says who stands on which bank here, and the roads are invented."
+    },
+    {
+      "id": "rhone-unten",
+      "name": "Rhône",
+      "through": [
+        -34837,
+        -92445
+      ],
+      "either": "Only a thought on a page comes near it."
     }
   ],
   "groups": [
@@ -392,6 +401,108 @@
       "note": "Two years earlier: wagons and draught animals gather in the middle of their land. Where is invented.",
       "size": 0.4,
       "for": "helvetii"
+    },
+    {
+      "banks": [
+        {
+          "at": "bruecke-weg +3.62",
+          "river": "rhone",
+          "bank": "right",
+          "facts": [
+            "two-ways-out"
+          ]
+        }
+      ],
+      "id": "gedacht-schmal",
+      "element": "people",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "invented",
+      "facts": [
+        "two-ways-out"
+      ],
+      "keys": [],
+      "size": 0.4,
+      "note": "The Helvetii on the narrow way: a possibility they weigh.",
+      "for": "plan gedacht-schmal",
+      "stands": [
+        {
+          "from": "bruecke-weg",
+          "to": "bruecke-weg.end",
+          "in": "river",
+          "why": "A thought on a page, not people on the ground."
+        },
+        {
+          "from": "bruecke-weg",
+          "to": "bruecke-weg.end",
+          "in": "mountains",
+          "why": "A thought on a page, not people on the ground."
+        },
+        {
+          "from": "bruecke-weg",
+          "to": "bruecke-weg.end",
+          "in": "others",
+          "why": "A thought on a page, not people on the ground."
+        }
+      ],
+      "afloat": [
+        {
+          "from": "bruecke-weg",
+          "to": "bruecke-weg.end",
+          "why": "A thought on a page, not people on the ground."
+        }
+      ]
+    },
+    {
+      "banks": [
+        {
+          "at": "bruecke-weg +10.87",
+          "river": "rhone",
+          "bank": "crossing",
+          "facts": [
+            "two-ways-out"
+          ]
+        }
+      ],
+      "id": "gedacht-leicht",
+      "element": "trek",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "invented",
+      "facts": [
+        "two-ways-out"
+      ],
+      "keys": [],
+      "size": 0.3,
+      "note": "The Helvetii on the easy way: a possibility they weigh.",
+      "for": "plan gedacht-leicht",
+      "stands": [
+        {
+          "from": "bruecke-weg",
+          "to": "bruecke-weg.end",
+          "in": "river",
+          "why": "A thought on a page, not people on the ground."
+        },
+        {
+          "from": "bruecke-weg",
+          "to": "bruecke-weg.end",
+          "in": "mountains",
+          "why": "A thought on a page, not people on the ground."
+        },
+        {
+          "from": "bruecke-weg",
+          "to": "bruecke-weg.end",
+          "in": "others",
+          "why": "A thought on a page, not people on the ground."
+        }
+      ],
+      "afloat": [
+        {
+          "from": "bruecke-weg",
+          "to": "bruecke-weg.end",
+          "why": "A thought on a page, not people on the ground."
+        }
+      ]
     }
   ],
   "intents": [
@@ -794,6 +905,58 @@
         "at": "bruecke-weg",
         "seconds": 1.5
       }
+    },
+    {
+      "id": "gedacht-schmal-zieht",
+      "do": "march",
+      "group": "gedacht-schmal",
+      "from": "bruecke-weg +3.62",
+      "to": "bruecke-weg +19.77",
+      "start": [
+        -20000,
+        -37500
+      ],
+      "via": [
+        [
+          -28000,
+          -39000
+        ],
+        [
+          -36000,
+          -39500
+        ]
+      ],
+      "fade": 0.3,
+      "facts": [
+        "two-ways-out"
+      ],
+      "assume": "The way is only a direction."
+    },
+    {
+      "id": "gedacht-leicht-zieht",
+      "do": "march",
+      "group": "gedacht-leicht",
+      "from": "bruecke-weg +10.87",
+      "to": "bruecke-weg.end",
+      "start": [
+        -17000,
+        -44000
+      ],
+      "via": [
+        [
+          -22000,
+          -58000
+        ],
+        [
+          -27000,
+          -70000
+        ]
+      ],
+      "fade": 0.3,
+      "facts": [
+        "two-ways-out"
+      ],
+      "assume": "The way is only a direction."
     }
   ],
   "texts": [
@@ -835,17 +998,6 @@
       "facts": [
         "two-ways-out"
       ]
-    },
-    {
-      "text": "Caesar · Folge 1: Die Auswanderer",
-      "kind": "caption",
-      "from": "titel +0.17",
-      "to": "titel.end",
-      "screen": [
-        0.5,
-        0.5
-      ],
-      "without_fact": "label"
     },
     {
       "text": "Helvetier",
@@ -1098,6 +1250,34 @@
         "two-ways-out"
       ],
       "assume": "Only a direction: no source gives the road."
+    }
+  ],
+  "pages": [
+    {
+      "id": "zwei-wege",
+      "from": "bruecke-weg +1.98",
+      "to": "bruecke-weg.end -0.16",
+      "on": [
+        [
+          -15000,
+          -38000
+        ],
+        [
+          -42000,
+          -54000
+        ]
+      ],
+      "km": 32,
+      "groups": [
+        "gedacht-schmal",
+        "gedacht-leicht"
+      ],
+      "opens": 1.5,
+      "closes": 1.2,
+      "why": "The plan of the Helvetii: the two ways out as they weigh them. Nobody walks there yet.",
+      "facts": [
+        "two-ways-out"
+      ]
     }
   ]
 }

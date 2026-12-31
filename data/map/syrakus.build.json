@@ -1,0 +1,178 @@
+{
+  "stage": {
+    "width": 5568,
+    "height": 3132,
+    "cell": 24,
+    "heights": {
+      "min": -4.7,
+      "max": 992.1
+    }
+  },
+  "config": "8a6bd3960e1c4e1c58567805ee48d6375bcd181bd5cf3df015337b1df425c3ed",
+  "inputs": {
+    "dem/N36_00_E014_00": "9e5231336ef818d73cc33c152ac39f4489c9e5a3046bc1933da6e612f6f283d5",
+    "wbm/N36_00_E014_00": "26b881f4888725b873cc7e4a337011e42f694b8dc2051355b178deb31649c242",
+    "dem/N36_00_E015_00": "63e5a9665f5f09c47a0d8cc0856e1832178ea160d26d3bf7e7ed2e1ea145ddea",
+    "wbm/N36_00_E015_00": "8596e6c55a556be47e77cc2c509db7b4fdde622f96af1fdd21c134e762091de5",
+    "dem/N37_00_E014_00": "ef031472f130b02aa46a2f3a93b6295e2700e13fc395d36c3234b340bb90215c",
+    "wbm/N37_00_E014_00": "d71703dd71ccdf7cd76c59f52c483dfa0ba09ff96757d9861c8cbc387a4c4b42",
+    "dem/N37_00_E015_00": "76bd0a0140382980d3ec0cdff7187cea3f597f00d875abb62d6c8f1b41000095",
+    "wbm/N37_00_E015_00": "10758886b399f885988bfb7b9436ce1e17c1ea306e7d23e890ee571b4565926e"
+  },
+  "code": {
+    "build.ts": "291884fc956fc28783c4f9f4ce3a53941ace745a324d5fa1356d4cbae8adad42",
+    "hydrology.ts": "bc4bbdf39acfad87295be7027876a5d2f63c3a3ff0fff5fc93a0518c52eed2a6",
+    "projection.ts": "56c2b93c2b990a42efe38fe4b7792fac3eba9f96f2fbd7d6bcd444a26e693e89",
+    "tiff.ts": "af21d1d985f0b12da3f536409637622c5e46e5a1d47287b363693658043ab55e"
+  },
+  "outputs": {
+    "relief.bin": "6b991f7b2af2bb5b4374a39a8445ec65f2916384deeb94d8436e39153d91066b",
+    "rivers.json": "419aab968209563dc32824dba042877dbc88d7e1365b91ea69759b8aa7604504",
+    "stage.json": "94a279b1cc00d811a127cf44deef8cbe57e8400e9bbf9346ac1520ddc53b034b"
+  },
+  "lakes": {
+    "note": "Water body mask value 2 (lake), connected, at least 0.05 km². The heights hold their surface; no river is drawn across them.",
+    "list": [
+      {
+        "lon": 14.9492,
+        "lat": 37.3251,
+        "km2": 9.33,
+        "surface": 25
+      },
+      {
+        "lon": 14.7769,
+        "lat": 36.9775,
+        "km2": 1.16,
+        "surface": 376
+      },
+      {
+        "lon": 15.0899,
+        "lat": 36.791,
+        "km2": 1,
+        "surface": 0
+      },
+      {
+        "lon": 14.696,
+        "lat": 37.1275,
+        "km2": 0.95,
+        "surface": 320
+      },
+      {
+        "lon": 15.0104,
+        "lat": 36.7125,
+        "km2": 0.54,
+        "surface": -1
+      },
+      {
+        "lon": 15.1002,
+        "lat": 36.8086,
+        "km2": 0.46,
+        "surface": 0
+      },
+      {
+        "lon": 15.0272,
+        "lat": 36.7075,
+        "km2": 0.44,
+        "surface": -1
+      },
+      {
+        "lon": 15.1423,
+        "lat": 37.1116,
+        "km2": 0.42,
+        "surface": 89
+      },
+      {
+        "lon": 15.1273,
+        "lat": 37.2436,
+        "km2": 0.36,
+        "surface": 131
+      },
+      {
+        "lon": 15,
+        "lat": 36.7107,
+        "km2": 0.34,
+        "surface": -1
+      },
+      {
+        "lon": 15.1393,
+        "lat": 37.1287,
+        "km2": 0.32,
+        "surface": 401
+      },
+      {
+        "lon": 15.1151,
+        "lat": 36.703,
+        "km2": 0.27,
+        "surface": -1
+      },
+      {
+        "lon": 15.2171,
+        "lat": 37.147,
+        "km2": 0.24,
+        "surface": -1
+      },
+      {
+        "lon": 15.23,
+        "lat": 37.2444,
+        "km2": 0.21,
+        "surface": -1
+      },
+      {
+        "lon": 14.9826,
+        "lat": 36.6992,
+        "km2": 0.12,
+        "surface": -1
+      },
+      {
+        "lon": 15.2701,
+        "lat": 37.0493,
+        "km2": 0.07,
+        "surface": -1
+      },
+      {
+        "lon": 15.0836,
+        "lat": 37.3311,
+        "km2": 0.06,
+        "surface": 0
+      },
+      {
+        "lon": 15.2156,
+        "lat": 37.2479,
+        "km2": 0.05,
+        "surface": -3
+      },
+      {
+        "lon": 15.1923,
+        "lat": 37.2391,
+        "km2": 0.05,
+        "surface": -1
+      }
+    ]
+  },
+  "rivers": {
+    "km2Min": 120,
+    "lines": 12,
+    "vertices": 3404,
+    "maskRiverPixelsOnStage": 286,
+    "withinAbout100mOfADrawnRiver": 0.392
+  },
+  "measured": {
+    "milliseconds": {
+      "read inputs": 128,
+      "decode tiles": 4469,
+      "resample water grid": 569,
+      "flood, directions, upstream area": 219,
+      "local relief": 121,
+      "river lines": 30,
+      "resample stage": 9581,
+      "relief": 1885,
+      "lakes": 107,
+      "saddle": 0,
+      "comparison with the mask": 35,
+      "hashes": 269,
+      "total": 26853
+    },
+    "waterCells": 1018400,
+    "stageCells": 17438976
+  }
+}

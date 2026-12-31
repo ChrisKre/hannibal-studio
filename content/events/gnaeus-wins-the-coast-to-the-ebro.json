@@ -1,0 +1,40 @@
+{
+  "title": "Gnaeus Scipio wins the coast of Spain as far as the Ebro",
+  "facts": [
+    "gnaeus-lands-at-emporion",
+    "livy-atanagrum-of-the-ilergetes",
+    "hoyos-ilerda-of-the-ilergetes"
+  ],
+  "who": [
+    "gnaeus-scipio",
+    "romans"
+  ],
+  "when": {
+    "date": {
+      "from": "218",
+      "to": "218",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "gnaeus-goes-to-spain"
+  ],
+  "before": [
+    "ebro-sea-battle"
+  ],
+  "topics": [
+    "spain",
+    "allegiance"
+  ],
+  "changes": [
+    {
+      "area": "beyond-the-ebro",
+      "holder": "rome",
+      "kind": "allied",
+      "facts": [
+        "gnaeus-lands-at-emporion",
+        "livy-atanagrum-of-the-ilergetes"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+ "about": "Henna, the town on the rock in the middle of Sicily, for episode 13. Made for the storyboard.",
+ "projection": {
+  "kind": "transverse mercator, WGS 84",
+  "lon0": 14.28,
+  "lat0": 37.565,
+  "k0": 1,
+  "why": "Conformal, centred on the stage."
+ },
+ "stage": {
+  "west": -12000,
+  "east": 12000,
+  "south": -6750,
+  "north": 6750,
+  "cell": 12,
+  "why": "24 by 13.5 km, 16:9"
+ },
+ "water": {
+  "west": -12000,
+  "east": 12000,
+  "south": -12000,
+  "north": 12000,
+  "cell": 100,
+  "riverKm2": 120,
+  "plain": {
+   "radius": 1200,
+   "relief": 60,
+   "km2": 120
+  },
+  "thin": 3,
+  "why": "Small streams only",
+  "tiles": [
+   "N37_00_E014_00"
+  ]
+ },
+ "tiles": [
+  "N37_00_E014_00"
+ ],
+ "relief": {
+  "azimuth": 315,
+  "altitude": 45,
+  "flat": 160,
+  "top": 1200,
+  "why": "Light from the north-west, as on the other stages."
+ },
+ "shots": {
+  "a": {
+   "x": 0,
+   "y": 0,
+   "width": 16000
+  }
+ }
+}

@@ -1,0 +1,1766 @@
+{
+  "format": 1,
+  "title": "An der Saône: Überfahrt, Überfall, die alte Rechnung, die Brücke",
+  "script": "die-auswanderer-a",
+  "stage": "saone",
+  "status": "draft",
+  "timing": {
+    "words_per_minute": 130,
+    "pause": 0.6,
+    "tail": 1.5,
+    "voice": true,
+    "how": "Each beat lasts its speech (content/voice/die-auswanderer-a.json) plus a pause of 0.6 s."
+  },
+  "places": {
+    "uebergang": {
+      "at": [
+        -700,
+        -1600
+      ],
+      "why": "An example: no fact names the place of the crossing (mark saone-crossing of the stage)."
+    }
+  },
+  "camera": [
+    {
+      "at": "fluss-saone",
+      "look": [
+        900,
+        -950
+      ],
+      "width_km": 7
+    }
+  ],
+  "time": [
+    {
+      "at": "fluss-saone",
+      "light": "day",
+      "hour": "Tag",
+      "assume": "No source gives the hour; the light goes with the mood."
+    },
+    {
+      "at": "fluss-ueberfall",
+      "light": "night",
+      "hour": "Nacht",
+      "seconds": 3,
+      "facts": [
+        "saone-attack-on-the-last-quarter"
+      ]
+    },
+    {
+      "at": "fluss-rache +3.78",
+      "light": "golden",
+      "hour": "Tiefe Sonne",
+      "seconds": 0.5,
+      "assume": "A memory: warm light for what is long ago."
+    },
+    {
+      "at": "fluss-labienus +2.77",
+      "light": "day",
+      "hour": "Tag",
+      "seconds": 1,
+      "assume": "No source gives the hour; the light goes with the mood."
+    }
+  ],
+  "rivers": [
+    {
+      "id": "saone",
+      "name": "Saône",
+      "through": [
+        -862,
+        -1526
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "drueben-1",
+      "element": "trek",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "saone-attack-on-the-last-quarter"
+      ],
+      "keys": [],
+      "note": "Three quarters of the people are already across. How many stand here is invented.",
+      "for": "helvetii",
+      "size": 1,
+      "banks": [
+        {
+          "at": "fluss-saone",
+          "river": "saone",
+          "bank": "right",
+          "facts": [
+            "saone-attack-on-the-last-quarter"
+          ]
+        }
+      ],
+      "stands": [
+        {
+          "from": "fluss-saone",
+          "to": "fluss-bruecke.end",
+          "in": "others",
+          "why": "The people stand close together in the picture."
+        }
+      ]
+    },
+    {
+      "id": "drueben-2",
+      "element": "people",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "saone-attack-on-the-last-quarter"
+      ],
+      "keys": [],
+      "note": "Three quarters of the people are already across. How many stand here is invented.",
+      "for": "helvetii",
+      "size": 1,
+      "banks": [
+        {
+          "at": "fluss-saone",
+          "river": "saone",
+          "bank": "right",
+          "facts": [
+            "saone-attack-on-the-last-quarter"
+          ]
+        }
+      ],
+      "stands": [
+        {
+          "from": "fluss-saone",
+          "to": "fluss-bruecke.end",
+          "in": "others",
+          "why": "The people stand close together in the picture."
+        }
+      ]
+    },
+    {
+      "id": "drueben-3",
+      "element": "trek",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "saone-attack-on-the-last-quarter"
+      ],
+      "keys": [],
+      "note": "Three quarters of the people are already across. How many stand here is invented.",
+      "for": "helvetii",
+      "size": 1,
+      "banks": [
+        {
+          "at": "fluss-saone",
+          "river": "saone",
+          "bank": "right",
+          "facts": [
+            "saone-attack-on-the-last-quarter"
+          ]
+        }
+      ],
+      "stands": [
+        {
+          "from": "fluss-saone",
+          "to": "fluss-bruecke.end",
+          "in": "others",
+          "why": "The people stand close together in the picture."
+        }
+      ]
+    },
+    {
+      "id": "wartende",
+      "element": "trek",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "saone-attack-on-the-last-quarter"
+      ],
+      "keys": [],
+      "note": "The last quarter, still on the near bank. Where they stood is invented.",
+      "for": "tigurini",
+      "size": 1,
+      "banks": [
+        {
+          "at": "fluss-saone",
+          "river": "saone",
+          "bank": "left",
+          "facts": [
+            "saone-attack-on-the-last-quarter"
+          ]
+        }
+      ],
+      "stands": [
+        {
+          "from": "fluss-saone",
+          "to": "fluss-bruecke.end",
+          "in": "others",
+          "why": "The people stand close together in the picture."
+        }
+      ]
+    },
+    {
+      "id": "wartende-zu-fuss",
+      "element": "people",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "saone-attack-on-the-last-quarter"
+      ],
+      "keys": [],
+      "note": "The last quarter, on foot.",
+      "for": "tigurini",
+      "size": 1,
+      "banks": [
+        {
+          "at": "fluss-saone",
+          "river": "saone",
+          "bank": "left",
+          "facts": [
+            "saone-attack-on-the-last-quarter"
+          ]
+        }
+      ],
+      "stands": [
+        {
+          "from": "fluss-saone",
+          "to": "fluss-bruecke.end",
+          "in": "others",
+          "why": "The people stand close together in the picture."
+        }
+      ]
+    },
+    {
+      "id": "kahn-1",
+      "element": "raft",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "saone-bridged-in-a-day"
+      ],
+      "keys": [],
+      "note": "Rafts and boats tied together. How many, and where, is invented.",
+      "size": 0.35
+    },
+    {
+      "id": "kahn-2",
+      "element": "boat",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "saone-bridged-in-a-day"
+      ],
+      "keys": [],
+      "note": "Rafts and boats tied together. How many, and where, is invented.",
+      "size": 1
+    },
+    {
+      "id": "kahn-3",
+      "element": "raft",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "saone-bridged-in-a-day"
+      ],
+      "keys": [],
+      "note": "Rafts and boats tied together. How many, and where, is invented.",
+      "size": 0.35
+    },
+    {
+      "id": "kahn-4",
+      "element": "boat",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "saone-bridged-in-a-day"
+      ],
+      "keys": [],
+      "note": "Rafts and boats tied together. How many, and where, is invented.",
+      "size": 1
+    },
+    {
+      "id": "lagerfeuer-1",
+      "element": "fire",
+      "side": "neutral",
+      "count": 1,
+      "basis": "invented",
+      "keys": [],
+      "note": "A camp fire in the night: for the picture only."
+    },
+    {
+      "id": "lagerfeuer-2",
+      "element": "fire",
+      "side": "neutral",
+      "count": 1,
+      "basis": "invented",
+      "keys": [],
+      "note": "A camp fire in the night: for the picture only."
+    },
+    {
+      "id": "lagerfeuer-3",
+      "element": "fire",
+      "side": "neutral",
+      "count": 1,
+      "basis": "invented",
+      "keys": [],
+      "note": "A camp fire in the night: for the picture only."
+    },
+    {
+      "id": "legion-1",
+      "element": "counter.foot",
+      "side": "rome",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "saone-attack-on-the-last-quarter"
+      ],
+      "keys": [],
+      "note": "One of the three legions Caesar took along at night.",
+      "for": "caesar",
+      "banks": [
+        {
+          "at": "fluss-ueberfall",
+          "river": "saone",
+          "bank": "left",
+          "facts": [
+            "saone-attack-on-the-last-quarter"
+          ]
+        },
+        {
+          "at": "fluss-bruecke",
+          "river": "saone",
+          "bank": "crossing",
+          "facts": [
+            "saone-bridged-in-a-day"
+          ]
+        }
+      ],
+      "stands": [
+        {
+          "from": "fluss-saone",
+          "to": "fluss-bruecke.end",
+          "in": "others",
+          "why": "The people stand close together in the picture."
+        }
+      ],
+      "afloat": [
+        {
+          "from": "fluss-bruecke",
+          "to": "fluss-bruecke.end",
+          "why": "They cross on the bridge."
+        }
+      ]
+    },
+    {
+      "id": "legion-2",
+      "element": "counter.foot",
+      "side": "rome",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "saone-attack-on-the-last-quarter"
+      ],
+      "keys": [],
+      "note": "One of the three legions Caesar took along at night.",
+      "for": "caesar",
+      "banks": [
+        {
+          "at": "fluss-ueberfall",
+          "river": "saone",
+          "bank": "left",
+          "facts": [
+            "saone-attack-on-the-last-quarter"
+          ]
+        },
+        {
+          "at": "fluss-bruecke",
+          "river": "saone",
+          "bank": "crossing",
+          "facts": [
+            "saone-bridged-in-a-day"
+          ]
+        }
+      ],
+      "stands": [
+        {
+          "from": "fluss-saone",
+          "to": "fluss-bruecke.end",
+          "in": "others",
+          "why": "The people stand close together in the picture."
+        }
+      ],
+      "afloat": [
+        {
+          "from": "fluss-bruecke",
+          "to": "fluss-bruecke.end",
+          "why": "They cross on the bridge."
+        }
+      ]
+    },
+    {
+      "id": "legion-3",
+      "element": "counter.foot",
+      "side": "rome",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "saone-attack-on-the-last-quarter"
+      ],
+      "keys": [],
+      "note": "One of the three legions Caesar took along at night.",
+      "for": "caesar",
+      "banks": [
+        {
+          "at": "fluss-ueberfall",
+          "river": "saone",
+          "bank": "left",
+          "facts": [
+            "saone-attack-on-the-last-quarter"
+          ]
+        },
+        {
+          "at": "fluss-bruecke",
+          "river": "saone",
+          "bank": "crossing",
+          "facts": [
+            "saone-bridged-in-a-day"
+          ]
+        }
+      ],
+      "stands": [
+        {
+          "from": "fluss-saone",
+          "to": "fluss-bruecke.end",
+          "in": "others",
+          "why": "The people stand close together in the picture."
+        }
+      ],
+      "afloat": [
+        {
+          "from": "fluss-bruecke",
+          "to": "fluss-bruecke.end",
+          "why": "They cross on the bridge."
+        }
+      ]
+    },
+    {
+      "id": "wache-1",
+      "element": "counter.foot",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "saone-attack-on-the-last-quarter"
+      ],
+      "keys": [],
+      "note": "Armed men of the last quarter, not ready to fight. Their line is invented; the sources name none.",
+      "for": "tigurini",
+      "banks": [
+        {
+          "at": "fluss-ueberfall",
+          "river": "saone",
+          "bank": "left",
+          "facts": [
+            "saone-attack-on-the-last-quarter"
+          ]
+        }
+      ],
+      "stands": [
+        {
+          "from": "fluss-saone",
+          "to": "fluss-bruecke.end",
+          "in": "others",
+          "why": "The people stand close together in the picture."
+        }
+      ]
+    },
+    {
+      "id": "wache-2",
+      "element": "counter.foot",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "saone-attack-on-the-last-quarter"
+      ],
+      "keys": [],
+      "note": "Armed men of the last quarter, not ready to fight. Their line is invented; the sources name none.",
+      "for": "tigurini",
+      "banks": [
+        {
+          "at": "fluss-ueberfall",
+          "river": "saone",
+          "bank": "left",
+          "facts": [
+            "saone-attack-on-the-last-quarter"
+          ]
+        }
+      ],
+      "stands": [
+        {
+          "from": "fluss-saone",
+          "to": "fluss-bruecke.end",
+          "in": "others",
+          "why": "The people stand close together in the picture."
+        }
+      ]
+    },
+    {
+      "id": "wache-3",
+      "element": "counter.foot",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "saone-attack-on-the-last-quarter"
+      ],
+      "keys": [],
+      "note": "Armed men of the last quarter, not ready to fight. Their line is invented; the sources name none.",
+      "for": "tigurini",
+      "banks": [
+        {
+          "at": "fluss-ueberfall",
+          "river": "saone",
+          "bank": "left",
+          "facts": [
+            "saone-attack-on-the-last-quarter"
+          ]
+        }
+      ],
+      "stands": [
+        {
+          "from": "fluss-saone",
+          "to": "fluss-bruecke.end",
+          "in": "others",
+          "why": "The people stand close together in the picture."
+        }
+      ]
+    },
+    {
+      "id": "altes-heer",
+      "element": "counter.foot",
+      "side": "rome",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "tigurini-and-the-old-defeat"
+      ],
+      "keys": [],
+      "note": "The army of Lucius Cassius, sent under the yoke. The place is not shown: it stands on a page of memory.",
+      "for": "army of cassius",
+      "banks": [
+        {
+          "at": "fluss-rache",
+          "river": "saone",
+          "bank": "left",
+          "facts": [
+            "tigurini-and-the-old-defeat"
+          ]
+        }
+      ],
+      "stands": [
+        {
+          "from": "fluss-saone",
+          "to": "fluss-bruecke.end",
+          "in": "others",
+          "why": "The people stand close together in the picture."
+        }
+      ]
+    },
+    {
+      "id": "tiguriner-1",
+      "element": "counter.foot",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "tigurini-and-the-old-defeat"
+      ],
+      "keys": [],
+      "note": "The Tigurini who watch the beaten army go by.",
+      "for": "tigurini long ago",
+      "banks": [
+        {
+          "at": "fluss-rache",
+          "river": "saone",
+          "bank": "left",
+          "facts": [
+            "tigurini-and-the-old-defeat"
+          ]
+        }
+      ],
+      "stands": [
+        {
+          "from": "fluss-saone",
+          "to": "fluss-bruecke.end",
+          "in": "others",
+          "why": "The people stand close together in the picture."
+        }
+      ]
+    },
+    {
+      "id": "tiguriner-2",
+      "element": "counter.foot",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "tigurini-and-the-old-defeat"
+      ],
+      "keys": [],
+      "note": "The Tigurini who watch the beaten army go by.",
+      "for": "tigurini long ago",
+      "banks": [
+        {
+          "at": "fluss-rache",
+          "river": "saone",
+          "bank": "left",
+          "facts": [
+            "tigurini-and-the-old-defeat"
+          ]
+        }
+      ],
+      "stands": [
+        {
+          "from": "fluss-saone",
+          "to": "fluss-bruecke.end",
+          "in": "others",
+          "why": "The people stand close together in the picture."
+        }
+      ]
+    },
+    {
+      "id": "tiguriner-3",
+      "element": "counter.foot",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "tigurini-and-the-old-defeat"
+      ],
+      "keys": [],
+      "note": "The Tigurini who watch the beaten army go by.",
+      "for": "tigurini long ago",
+      "banks": [
+        {
+          "at": "fluss-rache",
+          "river": "saone",
+          "bank": "left",
+          "facts": [
+            "tigurini-and-the-old-defeat"
+          ]
+        }
+      ],
+      "stands": [
+        {
+          "from": "fluss-saone",
+          "to": "fluss-bruecke.end",
+          "in": "others",
+          "why": "The people stand close together in the picture."
+        }
+      ]
+    },
+    {
+      "id": "tiguriner-4",
+      "element": "counter.foot",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "tigurini-and-the-old-defeat"
+      ],
+      "keys": [],
+      "note": "The Tigurini who watch the beaten army go by.",
+      "for": "tigurini long ago",
+      "banks": [
+        {
+          "at": "fluss-rache",
+          "river": "saone",
+          "bank": "left",
+          "facts": [
+            "tigurini-and-the-old-defeat"
+          ]
+        }
+      ],
+      "stands": [
+        {
+          "from": "fluss-saone",
+          "to": "fluss-bruecke.end",
+          "in": "others",
+          "why": "The people stand close together in the picture."
+        }
+      ]
+    },
+    {
+      "id": "bruecke",
+      "element": "raft",
+      "side": "rome",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "saone-bridged-in-a-day"
+      ],
+      "keys": [],
+      "note": "The bridge: the studio has none for close ground, so a raft from bank to bank stands for it. Caesar does not describe it.",
+      "size": 0.6
+    },
+    {
+      "id": "divico",
+      "element": "people",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "divico-offers-peace"
+      ],
+      "keys": [],
+      "note": "Divico and the envoys: the smallest group the studio draws.",
+      "for": "divico",
+      "size": 0.4,
+      "banks": [
+        {
+          "at": "fluss-bruecke",
+          "river": "saone",
+          "bank": "right",
+          "facts": [
+            "divico-offers-peace"
+          ]
+        }
+      ],
+      "stands": [
+        {
+          "from": "fluss-saone",
+          "to": "fluss-bruecke.end",
+          "in": "others",
+          "why": "The people stand close together in the picture."
+        }
+      ]
+    }
+  ],
+  "intents": [
+    {
+      "id": "drueben-1-zieht-0",
+      "do": "march",
+      "group": "drueben-1",
+      "from": "fluss-saone -20.79",
+      "to": "fluss-saone -1.49",
+      "start": [
+        600,
+        -2350
+      ],
+      "via": [
+        [
+          -300,
+          -2400
+        ],
+        [
+          -1500,
+          -2550
+        ]
+      ],
+      "assume": "Where the people stood is invented.",
+      "facts": [
+        "saone-attack-on-the-last-quarter"
+      ]
+    },
+    {
+      "id": "drueben-2-zieht-1",
+      "do": "march",
+      "group": "drueben-2",
+      "from": "fluss-saone -20.79",
+      "to": "fluss-saone -1.49",
+      "start": [
+        1300,
+        -2150
+      ],
+      "via": [
+        [
+          500,
+          -2250
+        ],
+        [
+          -100,
+          -2100
+        ]
+      ],
+      "assume": "Where the people stood is invented.",
+      "facts": [
+        "saone-attack-on-the-last-quarter"
+      ]
+    },
+    {
+      "id": "drueben-3-zieht-2",
+      "do": "march",
+      "group": "drueben-3",
+      "from": "fluss-saone -20.79",
+      "to": "fluss-saone -1.49",
+      "start": [
+        1500,
+        -2750
+      ],
+      "via": [
+        [
+          600,
+          -2850
+        ],
+        [
+          -300,
+          -3000
+        ]
+      ],
+      "assume": "Where the people stood is invented.",
+      "facts": [
+        "saone-attack-on-the-last-quarter"
+      ]
+    },
+    {
+      "id": "wartende-zieht-3",
+      "do": "march",
+      "group": "wartende",
+      "from": "fluss-saone -20.79",
+      "to": "fluss-saone -1.49",
+      "start": [
+        2300,
+        500
+      ],
+      "via": [
+        [
+          1500,
+          250
+        ],
+        [
+          700,
+          100
+        ]
+      ],
+      "assume": "Where the people stood is invented.",
+      "facts": [
+        "saone-attack-on-the-last-quarter"
+      ]
+    },
+    {
+      "id": "wartende-zu-fuss-zieht-4",
+      "do": "march",
+      "group": "wartende-zu-fuss",
+      "from": "fluss-saone -20.79",
+      "to": "fluss-saone -1.49",
+      "start": [
+        500,
+        300
+      ],
+      "via": [
+        [
+          -200,
+          -300
+        ],
+        [
+          -700,
+          -700
+        ]
+      ],
+      "assume": "Where the people stood is invented.",
+      "facts": [
+        "saone-attack-on-the-last-quarter"
+      ]
+    },
+    {
+      "id": "kahn-1-pendelt",
+      "do": "cross",
+      "group": "kahn-1",
+      "from": "fluss-saone +0.15",
+      "to": "fluss-saone.end",
+      "via": [
+        [
+          -1642,
+          -1306
+        ],
+        [
+          -1631,
+          -1385
+        ]
+      ],
+      "trips": 3,
+      "facts": [
+        "saone-bridged-in-a-day"
+      ],
+      "vanish": {
+        "at": "fluss-ueberfall +2.99",
+        "seconds": 1.5
+      }
+    },
+    {
+      "id": "kahn-2-pendelt",
+      "do": "cross",
+      "group": "kahn-2",
+      "from": "fluss-saone +0.89",
+      "to": "fluss-saone.end",
+      "via": [
+        [
+          -923,
+          -1423
+        ],
+        [
+          -939,
+          -1449
+        ]
+      ],
+      "trips": 3,
+      "facts": [
+        "saone-bridged-in-a-day"
+      ],
+      "vanish": {
+        "at": "fluss-ueberfall +2.99",
+        "seconds": 1.5
+      }
+    },
+    {
+      "id": "kahn-3-pendelt",
+      "do": "cross",
+      "group": "kahn-3",
+      "from": "fluss-saone +1.63",
+      "to": "fluss-saone.end",
+      "via": [
+        [
+          -686,
+          -1571
+        ],
+        [
+          -700,
+          -1598
+        ]
+      ],
+      "trips": 3,
+      "facts": [
+        "saone-bridged-in-a-day"
+      ],
+      "vanish": {
+        "at": "fluss-ueberfall +2.99",
+        "seconds": 1.5
+      }
+    },
+    {
+      "id": "kahn-4-pendelt",
+      "do": "cross",
+      "group": "kahn-4",
+      "from": "fluss-saone +2.38",
+      "to": "fluss-saone.end",
+      "via": [
+        [
+          1104,
+          -1187
+        ],
+        [
+          1119,
+          -1223
+        ]
+      ],
+      "trips": 3,
+      "facts": [
+        "saone-bridged-in-a-day"
+      ],
+      "vanish": {
+        "at": "fluss-ueberfall +2.99",
+        "seconds": 1.5
+      }
+    },
+    {
+      "id": "wache-1-steht-15",
+      "do": "hold",
+      "group": "wache-1",
+      "from": "fluss-ueberfall +0.75",
+      "at": [
+        1800,
+        420
+      ],
+      "fade": 1.5,
+      "facts": [
+        "saone-attack-on-the-last-quarter"
+      ],
+      "vanish": {
+        "at": "fluss-rache +2.42",
+        "seconds": 0.5
+      }
+    },
+    {
+      "id": "wache-2-steht-16",
+      "do": "hold",
+      "group": "wache-2",
+      "from": "fluss-ueberfall +0.75",
+      "at": [
+        1800,
+        0
+      ],
+      "fade": 1.5,
+      "facts": [
+        "saone-attack-on-the-last-quarter"
+      ],
+      "vanish": {
+        "at": "fluss-rache +2.42",
+        "seconds": 0.5
+      }
+    },
+    {
+      "id": "wache-3-steht-17",
+      "do": "hold",
+      "group": "wache-3",
+      "from": "fluss-ueberfall +0.75",
+      "at": [
+        1800,
+        -420
+      ],
+      "fade": 1.5,
+      "facts": [
+        "saone-attack-on-the-last-quarter"
+      ],
+      "vanish": {
+        "at": "fluss-rache +2.42",
+        "seconds": 0.5
+      }
+    },
+    {
+      "id": "legion-1-zieht-12",
+      "do": "march",
+      "group": "legion-1",
+      "from": "fluss-ueberfall +1.19",
+      "to": "fluss-ueberfall +9.7",
+      "start": [
+        2730,
+        480
+      ],
+      "via": [
+        [
+          2130,
+          420
+        ]
+      ],
+      "fade": 1.5,
+      "facts": [
+        "saone-attack-on-the-last-quarter"
+      ],
+      "vanish": {
+        "at": "fluss-rache +2.42",
+        "seconds": 0.5
+      }
+    },
+    {
+      "id": "legion-2-zieht-13",
+      "do": "march",
+      "group": "legion-2",
+      "from": "fluss-ueberfall +1.19",
+      "to": "fluss-ueberfall +9.7",
+      "start": [
+        2750,
+        0
+      ],
+      "via": [
+        [
+          2150,
+          0
+        ]
+      ],
+      "fade": 1.5,
+      "facts": [
+        "saone-attack-on-the-last-quarter"
+      ],
+      "vanish": {
+        "at": "fluss-rache +2.42",
+        "seconds": 0.5
+      }
+    },
+    {
+      "id": "legion-3-zieht-14",
+      "do": "march",
+      "group": "legion-3",
+      "from": "fluss-ueberfall +1.19",
+      "to": "fluss-ueberfall +9.7",
+      "start": [
+        2730,
+        -480
+      ],
+      "via": [
+        [
+          2130,
+          -420
+        ]
+      ],
+      "fade": 1.5,
+      "facts": [
+        "saone-attack-on-the-last-quarter"
+      ],
+      "vanish": {
+        "at": "fluss-rache +2.42",
+        "seconds": 0.5
+      }
+    },
+    {
+      "id": "lagerfeuer-1-steht-9",
+      "do": "hold",
+      "group": "lagerfeuer-1",
+      "from": "fluss-ueberfall +1.49",
+      "at": [
+        1300,
+        650
+      ],
+      "fade": 1,
+      "vanish": {
+        "at": "fluss-rache +2.42",
+        "seconds": 0.6
+      }
+    },
+    {
+      "id": "lagerfeuer-2-steht-10",
+      "do": "hold",
+      "group": "lagerfeuer-2",
+      "from": "fluss-ueberfall +2.24",
+      "at": [
+        500,
+        450
+      ],
+      "fade": 1,
+      "vanish": {
+        "at": "fluss-rache +2.42",
+        "seconds": 0.6
+      }
+    },
+    {
+      "id": "lagerfeuer-3-steht-11",
+      "do": "hold",
+      "group": "lagerfeuer-3",
+      "from": "fluss-ueberfall +2.99",
+      "at": [
+        -300,
+        150
+      ],
+      "fade": 1,
+      "vanish": {
+        "at": "fluss-rache +2.42",
+        "seconds": 0.6
+      }
+    },
+    {
+      "id": "wartende-zu-fuss-zieht-18",
+      "do": "march",
+      "group": "wartende-zu-fuss",
+      "from": "fluss-ueberfall +13.43",
+      "to": "fluss-ueberfall +28.36",
+      "via": [
+        [
+          -900,
+          -500
+        ],
+        [
+          -1300,
+          -350
+        ]
+      ],
+      "facts": [
+        "saone-attack-on-the-last-quarter"
+      ],
+      "vanish": 2
+    },
+    {
+      "id": "wartende-zieht-19",
+      "do": "march",
+      "group": "wartende",
+      "from": "fluss-ueberfall +15.67",
+      "to": "fluss-ueberfall +30.6",
+      "via": [
+        [
+          450,
+          50
+        ],
+        [
+          150,
+          -50
+        ]
+      ],
+      "facts": [
+        "saone-attack-on-the-last-quarter"
+      ],
+      "vanish": 1
+    },
+    {
+      "id": "altes-heer-zieht-20",
+      "do": "march",
+      "group": "altes-heer",
+      "from": "fluss-rache +3.78",
+      "to": "fluss-rache.end",
+      "start": [
+        1650,
+        150
+      ],
+      "via": [
+        [
+          1200,
+          150
+        ],
+        [
+          900,
+          150
+        ]
+      ],
+      "facts": [
+        "tigurini-and-the-old-defeat"
+      ],
+      "assume": "The ground is not the place where it happened.",
+      "fade": 0.2
+    },
+    {
+      "id": "drueben-1-zieht-29",
+      "do": "march",
+      "group": "drueben-1",
+      "from": "fluss-rache +4.53",
+      "to": "fluss-labienus.end",
+      "via": [
+        [
+          -2200,
+          -2700
+        ],
+        [
+          -3000,
+          -2850
+        ]
+      ],
+      "facts": [
+        "saone-bridged-in-a-day"
+      ]
+    },
+    {
+      "id": "drueben-2-zieht-30",
+      "do": "march",
+      "group": "drueben-2",
+      "from": "fluss-rache +4.53",
+      "to": "fluss-labienus.end",
+      "via": [
+        [
+          -1000,
+          -2500
+        ],
+        [
+          -1750,
+          -2580
+        ]
+      ],
+      "facts": [
+        "saone-bridged-in-a-day"
+      ]
+    },
+    {
+      "id": "drueben-3-zieht-31",
+      "do": "march",
+      "group": "drueben-3",
+      "from": "fluss-rache +4.53",
+      "to": "fluss-labienus.end",
+      "via": [
+        [
+          -1300,
+          -3200
+        ],
+        [
+          -2150,
+          -3350
+        ]
+      ],
+      "facts": [
+        "saone-bridged-in-a-day"
+      ]
+    },
+    {
+      "id": "tiguriner-1-steht-21",
+      "do": "hold",
+      "group": "tiguriner-1",
+      "from": "fluss-rache +5.14",
+      "at": [
+        1100,
+        720
+      ],
+      "fade": 0.2,
+      "facts": [
+        "tigurini-and-the-old-defeat"
+      ]
+    },
+    {
+      "id": "tiguriner-2-steht-22",
+      "do": "hold",
+      "group": "tiguriner-2",
+      "from": "fluss-rache +5.14",
+      "at": [
+        1100,
+        -420
+      ],
+      "fade": 0.2,
+      "facts": [
+        "tigurini-and-the-old-defeat"
+      ]
+    },
+    {
+      "id": "tiguriner-3-steht-23",
+      "do": "hold",
+      "group": "tiguriner-3",
+      "from": "fluss-rache +5.14",
+      "at": [
+        300,
+        720
+      ],
+      "fade": 0.2,
+      "facts": [
+        "tigurini-and-the-old-defeat"
+      ]
+    },
+    {
+      "id": "tiguriner-4-steht-24",
+      "do": "hold",
+      "group": "tiguriner-4",
+      "from": "fluss-rache +5.14",
+      "at": [
+        300,
+        -420
+      ],
+      "fade": 0.2,
+      "facts": [
+        "tigurini-and-the-old-defeat"
+      ]
+    },
+    {
+      "id": "bruecke-steht-25",
+      "do": "hold",
+      "group": "bruecke",
+      "from": "fluss-bruecke +0.48",
+      "at": [
+        -480,
+        -1666
+      ],
+      "fade": 1.5,
+      "facts": [
+        "saone-bridged-in-a-day"
+      ],
+      "facing": 189
+    },
+    {
+      "id": "legion-1-zieht-26",
+      "do": "march",
+      "group": "legion-1",
+      "from": "fluss-bruecke +4.84",
+      "to": "fluss-bruecke +27.93",
+      "start": [
+        -444,
+        -1324
+      ],
+      "via": [
+        [
+          -444,
+          -1444
+        ],
+        [
+          -516,
+          -1888
+        ],
+        [
+          -966,
+          -2268
+        ]
+      ],
+      "facts": [
+        "saone-bridged-in-a-day"
+      ],
+      "assume": "The place of the bridge is an example.",
+      "fade": 0.6
+    },
+    {
+      "id": "legion-2-zieht-27",
+      "do": "march",
+      "group": "legion-2",
+      "from": "fluss-bruecke +4.84",
+      "to": "fluss-bruecke +27.93",
+      "start": [
+        -294,
+        -1004
+      ],
+      "via": [
+        [
+          -444,
+          -1444
+        ],
+        [
+          -516,
+          -1888
+        ],
+        [
+          -666,
+          -2138
+        ]
+      ],
+      "facts": [
+        "saone-bridged-in-a-day"
+      ],
+      "assume": "The place of the bridge is an example.",
+      "fade": 0.6
+    },
+    {
+      "id": "legion-3-zieht-28",
+      "do": "march",
+      "group": "legion-3",
+      "from": "fluss-bruecke +4.84",
+      "to": "fluss-bruecke +27.93",
+      "start": [
+        -144,
+        -704
+      ],
+      "via": [
+        [
+          -444,
+          -1444
+        ],
+        [
+          -516,
+          -1888
+        ],
+        [
+          -456,
+          -1928
+        ]
+      ],
+      "facts": [
+        "saone-bridged-in-a-day"
+      ],
+      "assume": "The place of the bridge is an example.",
+      "fade": 0.6
+    },
+    {
+      "id": "divico-zieht-32",
+      "do": "march",
+      "group": "divico",
+      "from": "fluss-bruecke +13.72",
+      "to": "fluss-bruecke +27.45",
+      "start": [
+        -2416,
+        -2888
+      ],
+      "via": [
+        [
+          -1616,
+          -2788
+        ]
+      ],
+      "facts": [
+        "divico-offers-peace"
+      ],
+      "fade": 0.8
+    }
+  ],
+  "texts": [
+    {
+      "text": "Saône",
+      "kind": "label",
+      "from": "fluss-saone +1.49",
+      "to": "fluss-saone.end",
+      "on": [
+        1900,
+        -2050
+      ],
+      "without_fact": "label"
+    },
+    {
+      "text": "Zwanzig Tage",
+      "kind": "counter",
+      "from": "fluss-saone +6.83",
+      "to": "fluss-saone +14.85",
+      "screen": [
+        0.07,
+        0.1
+      ],
+      "facts": [
+        "saone-bridged-in-a-day"
+      ]
+    },
+    {
+      "text": "Wo sie übersetzten, ist nicht überliefert",
+      "kind": "caption",
+      "from": "fluss-saone +15.59",
+      "to": "fluss-saone.end",
+      "facts": [
+        "saone-attack-on-the-last-quarter"
+      ]
+    },
+    {
+      "text": "Drei Legionen gegen das letzte Viertel",
+      "kind": "counter",
+      "from": "fluss-ueberfall +6.72",
+      "to": "fluss-ueberfall +14.93",
+      "screen": [
+        0.07,
+        0.1
+      ],
+      "facts": [
+        "saone-attack-on-the-last-quarter"
+      ]
+    },
+    {
+      "text": "Unter dem Joch",
+      "kind": "label",
+      "from": "fluss-rache +8.31",
+      "to": "fluss-rache +19.64",
+      "on": [
+        1200,
+        500
+      ],
+      "facts": [
+        "tigurini-and-the-old-defeat"
+      ]
+    },
+    {
+      "text": "Ein Tag statt zwanzig",
+      "kind": "counter",
+      "from": "fluss-bruecke +3.23",
+      "to": "fluss-bruecke +12.92",
+      "screen": [
+        0.07,
+        0.1
+      ],
+      "facts": [
+        "saone-bridged-in-a-day"
+      ]
+    }
+  ],
+  "signs": [
+    {
+      "id": "divico-kommt",
+      "sign": "word",
+      "from": "fluss-bruecke +18.57",
+      "to": "fluss-bruecke.end",
+      "words": "Divico",
+      "on": {
+        "group": "divico"
+      },
+      "beside": "above",
+      "note": "führte schon den alten Krieg",
+      "facts": [
+        "divico-offers-peace"
+      ]
+    }
+  ],
+  "falls": [],
+  "flashes": [],
+  "arrows": [],
+  "moods": [],
+  "on_screen": [
+    {
+      "from": "fluss-saone",
+      "to": "fluss-angebot",
+      "why": "View 6 of the storyboard: crossing, attack, memory and bridge at one place."
+    }
+  ],
+  "battles": [
+    {
+      "id": "ueberfall",
+      "from": "fluss-ueberfall +10",
+      "until": "fluss-rache +2.72",
+      "at": [
+        1750,
+        0
+      ],
+      "ahead": 270,
+      "version": 1,
+      "facts": [
+        "saone-attack-on-the-last-quarter"
+      ],
+      "assume": "How many units, where they stood and who falls is invented.",
+      "units": [
+        {
+          "id": "r1",
+          "group": "legion-1",
+          "blocks": 25,
+          "files": 5,
+          "at": [
+            400,
+            -330
+          ],
+          "facing": 0
+        },
+        {
+          "id": "r2",
+          "group": "legion-2",
+          "blocks": 25,
+          "files": 5,
+          "at": [
+            0,
+            -330
+          ],
+          "facing": 0
+        },
+        {
+          "id": "r3",
+          "group": "legion-3",
+          "blocks": 25,
+          "files": 5,
+          "at": [
+            -400,
+            -330
+          ],
+          "facing": 0
+        },
+        {
+          "id": "h1",
+          "group": "wache-1",
+          "blocks": 16,
+          "files": 4,
+          "at": [
+            400,
+            0
+          ],
+          "facing": 180
+        },
+        {
+          "id": "h2",
+          "group": "wache-2",
+          "blocks": 16,
+          "files": 4,
+          "at": [
+            0,
+            0
+          ],
+          "facing": 180
+        },
+        {
+          "id": "h3",
+          "group": "wache-3",
+          "blocks": 16,
+          "files": 4,
+          "at": [
+            -400,
+            0
+          ],
+          "facing": 180
+        }
+      ],
+      "steps": [],
+      "meet": [
+        {
+          "units": [
+            "r1",
+            "r2",
+            "r3"
+          ],
+          "on": [
+            "h1",
+            "h2",
+            "h3"
+          ],
+          "pace": "charge",
+          "contact": "fluss-ueberfall +17.17"
+        }
+      ],
+      "ends": [
+        {
+          "units": [
+            "h1",
+            "h2",
+            "h3"
+          ],
+          "at": "fluss-ueberfall.end -0.9",
+          "how": "flee",
+          "ways": [
+            [
+              [
+                -600,
+                1500
+              ],
+              [
+                -900,
+                2500
+              ]
+            ],
+            [
+              [
+                300,
+                1700
+              ],
+              [
+                600,
+                2600
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "leaves": [
+    {
+      "id": "damals",
+      "page": "year",
+      "from": "fluss-rache +0.91",
+      "to": "fluss-rache +6.35",
+      "number": 107,
+      "words": "Die Tiguriner",
+      "of": "helvetii",
+      "facts": [
+        "tigurini-and-the-old-defeat"
+      ]
+    },
+    {
+      "id": "wer-siegte",
+      "page": "tellings",
+      "from": "fluss-labienus +0.28",
+      "to": "fluss-labienus.end",
+      "words": "Wer siegte an der Saône?",
+      "of": "rome",
+      "lines": [
+        {
+          "words": "Labienus, der Offizier vom Wall",
+          "source": "Plutarch und Appian",
+          "facts": [
+            "plutarch-labienus-at-the-saone",
+            "appian-labienus-at-the-saone"
+          ],
+          "note": "zwei spätere Schriftsteller"
+        },
+        {
+          "words": "Caesar selbst; Labienus erwähnt er nicht",
+          "source": "Caesar",
+          "facts": [
+            "saone-attack-on-the-last-quarter"
+          ],
+          "note": "sein eigenes Buch"
+        }
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "id": "unter-dem-joch",
+      "from": "fluss-rache +3.93",
+      "to": "fluss-rache.end",
+      "on": [
+        [
+          2100,
+          150
+        ],
+        [
+          200,
+          150
+        ]
+      ],
+      "km": 1.15,
+      "groups": [
+        "altes-heer",
+        "tiguriner-1",
+        "tiguriner-2",
+        "tiguriner-3",
+        "tiguriner-4"
+      ],
+      "opens": 0.8,
+      "closes": 1.2,
+      "why": "A memory: the Tigurini once killed a Roman consul and sent his army under the yoke.",
+      "facts": [
+        "tigurini-and-the-old-defeat"
+      ]
+    }
+  ]
+}

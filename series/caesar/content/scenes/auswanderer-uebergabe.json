@@ -1,0 +1,407 @@
+{
+  "format": 1,
+  "title": "Die Übergabe",
+  "script": "die-auswanderer-a",
+  "stage": "lost-hill",
+  "status": "draft",
+  "timing": {
+    "words_per_minute": 130,
+    "pause": 0.6,
+    "tail": 1.5,
+    "voice": true,
+    "how": "Each beat lasts its speech (content/voice/die-auswanderer-a.json) plus a pause of 0.6 s."
+  },
+  "places": {
+    "uebergabe": {
+      "at": [
+        -3000,
+        -1500
+      ],
+      "why": "Example ground: nobody knows where the Helvetii gave up."
+    }
+  },
+  "camera": [
+    {
+      "at": "liste-ergeben",
+      "look": [
+        -3000,
+        -1500
+      ],
+      "width_km": 4
+    }
+  ],
+  "time": [
+    {
+      "at": "liste-ergeben",
+      "light": "day",
+      "hour": "Tag",
+      "assume": "No source gives the hour; the light goes with the mood."
+    }
+  ],
+  "groups": [
+    {
+      "id": "legion-1",
+      "element": "counter.foot",
+      "side": "rome",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "helvetii-surrender"
+      ],
+      "keys": [],
+      "note": "Caesar's men.",
+      "for": "caesar's legion 1",
+      "stands": [
+        {
+          "from": "liste-ergeben",
+          "to": "liste-ergeben.end",
+          "in": "others",
+          "why": "They stand close together."
+        }
+      ]
+    },
+    {
+      "id": "legion-2",
+      "element": "counter.foot",
+      "side": "rome",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "helvetii-surrender"
+      ],
+      "keys": [],
+      "note": "Caesar's men.",
+      "for": "caesar's legion 2",
+      "stands": [
+        {
+          "from": "liste-ergeben",
+          "to": "liste-ergeben.end",
+          "in": "others",
+          "why": "They stand close together."
+        }
+      ]
+    },
+    {
+      "id": "legion-3",
+      "element": "counter.foot",
+      "side": "rome",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "helvetii-surrender"
+      ],
+      "keys": [],
+      "note": "Caesar's men.",
+      "for": "caesar's legion 3",
+      "stands": [
+        {
+          "from": "liste-ergeben",
+          "to": "liste-ergeben.end",
+          "in": "others",
+          "why": "They stand close together."
+        }
+      ]
+    },
+    {
+      "id": "wagen",
+      "element": "trek",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "helvetii-surrender"
+      ],
+      "keys": [],
+      "note": "The Helvetii, who lack everything.",
+      "for": "helvetii",
+      "stands": [
+        {
+          "from": "liste-ergeben",
+          "to": "liste-ergeben.end",
+          "in": "others",
+          "why": "They stand close together."
+        }
+      ]
+    },
+    {
+      "id": "volk",
+      "element": "people",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "helvetii-surrender"
+      ],
+      "keys": [],
+      "note": "The Helvetii on foot.",
+      "for": "helvetii on foot",
+      "stands": [
+        {
+          "from": "liste-ergeben",
+          "to": "liste-ergeben.end",
+          "in": "others",
+          "why": "They stand close together."
+        }
+      ]
+    },
+    {
+      "id": "gesandte",
+      "element": "people",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "helvetii-surrender"
+      ],
+      "keys": [],
+      "note": "The envoys. The studio cannot let them kneel.",
+      "for": "envoys",
+      "size": 0.4,
+      "stands": [
+        {
+          "from": "liste-ergeben",
+          "to": "liste-ergeben.end",
+          "in": "others",
+          "why": "They stand close together."
+        }
+      ]
+    },
+    {
+      "id": "geiseln",
+      "element": "people",
+      "side": "helvetii",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "helvetii-surrender",
+        "divico-gives-no-hostages"
+      ],
+      "keys": [],
+      "note": "The hostages Divico had refused.",
+      "for": "hostages",
+      "size": 0.35,
+      "stands": [
+        {
+          "from": "liste-ergeben",
+          "to": "liste-ergeben.end",
+          "in": "others",
+          "why": "They stand close together."
+        }
+      ]
+    }
+  ],
+  "intents": [
+    {
+      "id": "wagen-zieht-3",
+      "do": "march",
+      "group": "wagen",
+      "from": "liste-ergeben -14.46",
+      "to": "liste-ergeben -1.45",
+      "start": [
+        -1300,
+        -1200
+      ],
+      "via": [
+        [
+          -2100,
+          -1450
+        ]
+      ],
+      "facts": [
+        "helvetii-surrender"
+      ]
+    },
+    {
+      "id": "volk-zieht-4",
+      "do": "march",
+      "group": "volk",
+      "from": "liste-ergeben -14.46",
+      "to": "liste-ergeben -1.45",
+      "start": [
+        -1500,
+        -2050
+      ],
+      "via": [
+        [
+          -2300,
+          -2050
+        ]
+      ],
+      "facts": [
+        "helvetii-surrender"
+      ]
+    },
+    {
+      "id": "legion-1-zieht-0",
+      "do": "march",
+      "group": "legion-1",
+      "from": "liste-ergeben -11.57",
+      "to": "liste-ergeben -1.45",
+      "start": [
+        -4200,
+        -1000
+      ],
+      "via": [
+        [
+          -3900,
+          -1000
+        ]
+      ],
+      "facts": [
+        "helvetii-surrender"
+      ]
+    },
+    {
+      "id": "legion-2-zieht-1",
+      "do": "march",
+      "group": "legion-2",
+      "from": "liste-ergeben -11.57",
+      "to": "liste-ergeben -1.45",
+      "start": [
+        -4200,
+        -1500
+      ],
+      "via": [
+        [
+          -3900,
+          -1500
+        ]
+      ],
+      "facts": [
+        "helvetii-surrender"
+      ]
+    },
+    {
+      "id": "legion-3-zieht-2",
+      "do": "march",
+      "group": "legion-3",
+      "from": "liste-ergeben -11.57",
+      "to": "liste-ergeben -1.45",
+      "start": [
+        -4200,
+        -2000
+      ],
+      "via": [
+        [
+          -3900,
+          -2000
+        ]
+      ],
+      "facts": [
+        "helvetii-surrender"
+      ]
+    },
+    {
+      "id": "gesandte-zieht-5",
+      "do": "march",
+      "group": "gesandte",
+      "from": "liste-ergeben +0.43",
+      "to": "liste-ergeben +7.23",
+      "start": [
+        -3170,
+        -1500
+      ],
+      "via": [
+        [
+          -3430,
+          -1500
+        ]
+      ],
+      "facts": [
+        "helvetii-surrender"
+      ],
+      "fade": 0.5
+    },
+    {
+      "id": "geiseln-zieht-6",
+      "do": "march",
+      "group": "geiseln",
+      "from": "liste-ergeben +9.83",
+      "to": "liste-ergeben.end",
+      "start": [
+        -3230,
+        -1780
+      ],
+      "via": [
+        [
+          -3560,
+          -1765
+        ]
+      ],
+      "facts": [
+        "helvetii-surrender",
+        "divico-gives-no-hostages"
+      ],
+      "fade": 0.5
+    }
+  ],
+  "texts": [
+    {
+      "text": "Beispielgelände",
+      "kind": "caption",
+      "from": "liste-ergeben +0.58",
+      "to": "liste-ergeben +5.78",
+      "facts": [
+        "helvetii-surrender"
+      ]
+    }
+  ],
+  "signs": [
+    {
+      "id": "s-caesar",
+      "sign": "word",
+      "from": "liste-ergeben +0.87",
+      "to": "liste-ergeben +6.51",
+      "words": "Caesar",
+      "on": {
+        "group": "legion-2"
+      },
+      "beside": "right",
+      "facts": [
+        "helvetii-surrender"
+      ]
+    },
+    {
+      "id": "s-waffen",
+      "sign": "word",
+      "from": "liste-ergeben +7.81",
+      "to": "liste-ergeben +11.57",
+      "words": "Waffen",
+      "on": [
+        -3000,
+        -1250
+      ],
+      "beside": "above",
+      "facts": [
+        "helvetii-surrender"
+      ]
+    },
+    {
+      "id": "s-geiseln",
+      "sign": "word",
+      "from": "liste-ergeben +12",
+      "to": "liste-ergeben.end",
+      "words": "Geiseln",
+      "on": {
+        "group": "geiseln"
+      },
+      "beside": "below",
+      "note": "die Divico verweigert hat",
+      "facts": [
+        "helvetii-surrender",
+        "divico-gives-no-hostages"
+      ]
+    }
+  ],
+  "falls": [],
+  "flashes": [],
+  "arrows": [],
+  "moods": [],
+  "on_screen": [
+    {
+      "from": "liste-ergeben",
+      "to": "liste-namen",
+      "why": "View 14 of the storyboard: the surrender."
+    }
+  ]
+}

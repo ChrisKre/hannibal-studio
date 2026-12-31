@@ -1,0 +1,5354 @@
+{
+  "format": 1,
+  "script": "philipp-b",
+  "episode": "philipp",
+  "version": 1,
+  "fidelity": "board",
+  "changes": [
+    {
+      "version": 1,
+      "what": "First storyboard of episode 12: seven scenes, six cuts, four maps, nothing drawn. The map reaches Macedonia for the first time.",
+      "answers": []
+    }
+  ],
+  "approved": { "version": 1, "at": "2026-12-31T08:38:02Z" },
+  "ideas": [],
+  "header": {
+    "stages": [
+      {
+        "stage": "adria",
+        "beats": "Scene 1, auftakt-zelt to meer-rom",
+        "why": "A lie, a treaty and a chase, on one map from Rome to Macedonia."
+      },
+      {
+        "stage": "kampanien",
+        "beats": "Scene 2, cumae-plan to brief-schiffe",
+        "why": "Meanwhile Gracchus and his slave soldiers at Cumae, until the letters sail past."
+      },
+      {
+        "stage": "adria",
+        "beats": "Scene 3, brief-senat to brief-koenig",
+        "why": "Rome answers across the sea."
+      },
+      {
+        "stage": "campaign",
+        "beats": "Scene 4, hilfe-mago to hilfe-spanien",
+        "why": "The help from Carthage goes the other way."
+      },
+      {
+        "stage": "kampanien",
+        "beats": "Scene 5, hilfe-samniten to hilfe-nola",
+        "why": "Hannibal's second year at Nola, on the ground of episode 11."
+      },
+      {
+        "stage": "apollonia",
+        "beats": "Scene 6, fluss-angriff to fluss-feuer",
+        "why": "The king's only attack, and his run to the ships."
+      },
+      {
+        "stage": "adria",
+        "beats": "Scene 7, fluss-bilanz to hieron-enkel",
+        "why": "What the treaty was worth, and the next door that opens: Syracuse."
+      }
+    ],
+    "theme": "Block style, signs in the medieval book. No drawn scene; the tent, the deck and the king in his shirt could be shown in real men, if the owner wants them.",
+    "light": "Given by sources: the night march to Hamae, midnight, and the nights of Apollonia. Everything else is assumed and marked on its card.",
+    "counters": "Small men everywhere. Violet men are Philip's; his envoys are violet too.",
+    "standards": "Hannibal, Philip, Laevinus, Gracchus, Fabius, Marcellus and Mago. Philip's stands far in the east and moves only once, at night, the wrong way.",
+    "effects": "Three short fights: the camp at Hamae (25 seconds), the tower of Cumae (20), the camp at Apollonia (20). None decides the war.",
+    "needs": [
+      "Macedonia in its own colour on the map, and Illyria's towns",
+      "A siege tower that burns, a tower on a wall",
+      "Towns close up: Cumae, Nola, Apollonia, Syracuse",
+      "Small groups without shields: envoys, guests",
+      "Ships drawn up on a bank that burn",
+      "Portraits of Philip, Laevinus, Gracchus and Hieron"
+    ],
+    "open": [
+      "Violet for Macedonia is a proposal; it has to differ from Rome, Carthage, the Gauls and the rebels",
+      "The map from Rome to Macedonia is new, with this pull request: the campaign map ends in the Strait of Otranto. One wide map for all episodes would be better before the film",
+      "The ground at Apollonia is new; coast and river are today's",
+      "Where the king's camp lay; ours stands between the town and the river"
+    ]
+  },
+  "beats": [
+    {
+      "id": "auftakt-zelt",
+      "made_from": "b323923ea00d",
+      "stage": "adria",
+      "camera": {
+        "start": "Scene 1. From Rome to Macedonia, 1,230 km wide; or southern Italy, 620 km; or the coast of Illyria, 610 km; or the open sea off Croton, 300 km",
+        "end": "The same: the camera stands still",
+        "why": "Episode 11 ended with the lamp in this camp; the story goes on at the same spot"
+      },
+      "happens": "Evening over Apulia. A Roman camp near Luceria, its banner lit from below. Between two red squares stands a small violet group that does not belong there. Nobody moves.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "valerius-laevinus",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "valerius-laevinus",
+          "do": [],
+          "where": "At his camp near Luceria",
+          "facts": [
+            "livy-xenophanes-fools-the-praetor"
+          ]
+        },
+        {
+          "id": "gesandte",
+          "element": "counter.foot",
+          "side": "macedon",
+          "do": [
+            "appear"
+          ],
+          "where": "Before the camp",
+          "facts": [
+            "livy-xenophanes-fools-the-praetor"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside the strangers",
+          "facts": [
+            "livy-xenophanes-fools-the-praetor"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Above Capua, small",
+          "facts": [
+            "livy-xenophanes-fools-the-praetor"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "Violet is new: the colour of Macedonia, from here on",
+        "Cannot be drawn yet: men of Greece: a small group without shields, five or six",
+        "Cannot be drawn yet: a tent with one lamp"
+      ],
+      "words": [
+        "Word on the map: 'Ein Fremder im Lager'",
+        "Name on the banner: 'Laevinus'"
+      ],
+      "sound": "A lamp, steps on gravel",
+      "sources": [
+        {
+          "element": "valerius-laevinus: At his camp near Luceria",
+          "tag": "fact",
+          "facts": [
+            "livy-xenophanes-fools-the-praetor"
+          ]
+        },
+        {
+          "element": "gesandte: Before the camp",
+          "tag": "fact",
+          "facts": [
+            "livy-xenophanes-fools-the-praetor"
+          ]
+        },
+        {
+          "element": "wort: Beside the strangers",
+          "tag": "fact",
+          "facts": [
+            "livy-xenophanes-fools-the-praetor"
+          ]
+        },
+        {
+          "element": "hannibal: Above Capua, small",
+          "tag": "fact",
+          "facts": [
+            "livy-xenophanes-fools-the-praetor"
+          ]
+        },
+        {
+          "element": "Where the Roman camp stood",
+          "tag": "invented",
+          "why": "Livy says Apulia, round Luceria"
+        },
+        {
+          "element": "Hannibal's quarters above Capua",
+          "tag": "assumed",
+          "why": "The hill is Tifata, east of the town; the banner stands beside it"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "auftakt-luege",
+      "made_from": "191046fdbd81",
+      "stage": "adria",
+      "camera": {
+        "start": "Scene 1. From Rome to Macedonia, 1,230 km wide; or southern Italy, 620 km; or the coast of Illyria, 610 km; or the open sea off Croton, 300 km",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "One sentence, and the two red squares step back. The banner leans towards the stranger. In the west, small and green, Hannibal's banner waits; the stranger does not look there.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "valerius-laevinus",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "valerius-laevinus",
+          "do": [],
+          "where": "At his camp",
+          "facts": [
+            "livy-xenophanes-fools-the-praetor"
+          ]
+        },
+        {
+          "id": "gesandte",
+          "element": "counter.foot",
+          "side": "macedon",
+          "do": [
+            "move"
+          ],
+          "where": "Closer to the banner",
+          "facts": [
+            "livy-xenophanes-fools-the-praetor"
+          ]
+        },
+        {
+          "id": "worte",
+          "element": "sign.speech",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside the speaker",
+          "facts": [
+            "livy-xenophanes-fools-the-praetor"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Above Capua, small",
+          "facts": [
+            "livy-xenophanes-fools-the-praetor"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "The viewer sees the green banner, the praetor does not: that is the joke"
+      ],
+      "words": [
+        "Speech bubble: 'Mein König sucht eure Freundschaft!' Xenophanes, nach Livius 23.33"
+      ],
+      "sources": [
+        {
+          "element": "valerius-laevinus: At his camp",
+          "tag": "fact",
+          "facts": [
+            "livy-xenophanes-fools-the-praetor"
+          ]
+        },
+        {
+          "element": "gesandte: Closer to the banner",
+          "tag": "fact",
+          "facts": [
+            "livy-xenophanes-fools-the-praetor"
+          ]
+        },
+        {
+          "element": "worte: Beside the speaker",
+          "tag": "fact",
+          "facts": [
+            "livy-xenophanes-fools-the-praetor"
+          ]
+        },
+        {
+          "element": "hannibal: Above Capua, small",
+          "tag": "fact",
+          "facts": [
+            "livy-xenophanes-fools-the-praetor"
+          ]
+        },
+        {
+          "element": "Where the Roman camp stood",
+          "tag": "invented",
+          "why": "Livy says Apulia, round Luceria"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "auftakt-weg",
+      "made_from": "6565835caaf7",
+      "stage": "adria",
+      "camera": {
+        "start": "Scene 1. From Rome to Macedonia, 1,230 km wide; or southern Italy, 620 km; or the coast of Illyria, 610 km; or the open sea off Croton, 300 km",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Morning. A line runs south-west through red country, and a red group walks ahead of the violet one and shows the way. At the last hill the red group turns back. The violet one turns too: up to the green banner.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "gesandte",
+          "element": "counter.foot",
+          "side": "macedon",
+          "do": [
+            "move"
+          ],
+          "where": "From Luceria towards Capua",
+          "facts": [
+            "livy-xenophanes-fools-the-praetor"
+          ]
+        },
+        {
+          "id": "begleiter",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "Ahead of them, then back",
+          "facts": [
+            "livy-xenophanes-fools-the-praetor"
+          ]
+        },
+        {
+          "id": "weg",
+          "element": "arrow.move",
+          "do": [
+            "grow"
+          ],
+          "where": "From Luceria to Capua",
+          "facts": [
+            "livy-xenophanes-fools-the-praetor"
+          ]
+        },
+        {
+          "id": "valerius-laevinus",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "valerius-laevinus",
+          "do": [],
+          "where": "At his camp, small",
+          "facts": [
+            "livy-xenophanes-fools-the-praetor"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Above Capua, small",
+          "facts": [
+            "livy-xenophanes-fools-the-praetor"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "morning",
+        "sure": "assumed",
+        "why": "The day after the evening before."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Word at the way: 'Mit römischem Geleit'"
+      ],
+      "sources": [
+        {
+          "element": "gesandte: From Luceria towards Capua",
+          "tag": "fact",
+          "facts": [
+            "livy-xenophanes-fools-the-praetor"
+          ]
+        },
+        {
+          "element": "begleiter: Ahead of them, then back",
+          "tag": "fact",
+          "facts": [
+            "livy-xenophanes-fools-the-praetor"
+          ]
+        },
+        {
+          "element": "weg: From Luceria to Capua",
+          "tag": "fact",
+          "facts": [
+            "livy-xenophanes-fools-the-praetor"
+          ]
+        },
+        {
+          "element": "valerius-laevinus: At his camp, small",
+          "tag": "fact",
+          "facts": [
+            "livy-xenophanes-fools-the-praetor"
+          ]
+        },
+        {
+          "element": "hannibal: Above Capua, small",
+          "tag": "fact",
+          "facts": [
+            "livy-xenophanes-fools-the-praetor"
+          ]
+        },
+        {
+          "element": "The course of the way",
+          "tag": "invented",
+          "why": "Livy says through the Roman posts into Campania"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "titel",
+      "made_from": "d8e4abea47b4",
+      "stage": "adria",
+      "camera": {
+        "start": "Scene 1. From Rome to Macedonia, 1,230 km wide; or southern Italy, 620 km; or the coast of Illyria, 610 km; or the open sea off Croton, 300 km",
+        "end": "The same: the camera stands still",
+        "why": "The title page of the series, 8 seconds"
+      },
+      "happens": "The scorched page of the chronicle. In its window: the narrow sea between Italy and Macedonia.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "titel",
+          "element": "sign.question",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "On the page",
+          "tag": "assumed",
+          "why": "The episode's title, no claim"
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "no hour",
+        "sure": "assumed",
+        "why": "A title, not a moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "Drawn by the studio's own title card; the fire opens over the view of this scene"
+      ],
+      "words": [
+        "Title: 'Folge 12: Ein König im Osten'"
+      ],
+      "sources": [
+        {
+          "element": "titel: On the page",
+          "tag": "assumed",
+          "why": "The episode's title, no claim"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "koenig-warten",
+      "made_from": "0193cce9b64b",
+      "stage": "adria",
+      "camera": {
+        "start": "Scene 1. From Rome to Macedonia, 1,230 km wide; or southern Italy, 620 km; or the coast of Illyria, 610 km; or the open sea off Croton, 300 km",
+        "end": "Opens once from 620 to 1,230 km",
+        "why": "The first time the series shows the east: the map grows with the war"
+      },
+      "happens": "The camera opens to the east, and there is a second world: behind the sea, behind mountains, a violet banner. In Italy three marks light up, one after another. At the third the violet banner turns to the west.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "philip-v",
+          "element": "counter.hero",
+          "side": "macedon",
+          "for": "philip-v",
+          "do": [
+            "appear"
+          ],
+          "where": "At Pella",
+          "facts": [
+            "livy-philip-waited-for-a-winner"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside Cannae",
+          "facts": [
+            "livy-philip-waited-for-a-winner"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Above Capua, small",
+          "facts": [
+            "livy-philip-waited-for-a-winner"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: Macedonia in its own colour on the map",
+        "Cannot be drawn yet: three marks that light up"
+      ],
+      "words": [
+        "Word on the map: 'Drei Siege warten lassen'",
+        "Name on the banner: 'Philipp'"
+      ],
+      "sources": [
+        {
+          "element": "philip-v: At Pella",
+          "tag": "fact",
+          "facts": [
+            "livy-philip-waited-for-a-winner"
+          ]
+        },
+        {
+          "element": "wort: Beside Cannae",
+          "tag": "fact",
+          "facts": [
+            "livy-philip-waited-for-a-winner"
+          ]
+        },
+        {
+          "element": "hannibal: Above Capua, small",
+          "tag": "fact",
+          "facts": [
+            "livy-philip-waited-for-a-winner"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "koenig-ziel",
+      "made_from": "889690d1aceb",
+      "stage": "adria",
+      "camera": {
+        "start": "Scene 1. From Rome to Macedonia, 1,230 km wide; or southern Italy, 620 km; or the coast of Illyria, 610 km; or the open sea off Croton, 300 km",
+        "end": "Closes once to 610 km",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Closer to the eastern coast. A row of small red towns lies along the sea like beads. The violet banner stands behind the mountains and has no harbour here.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "philip-v",
+          "element": "counter.hero",
+          "side": "macedon",
+          "for": "philip-v",
+          "do": [],
+          "where": "Behind the mountains",
+          "facts": [
+            "goldsworthy-philip-limited-war"
+          ]
+        },
+        {
+          "id": "staedte",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "appear"
+          ],
+          "where": "At Dyrrhachium, Apollonia and Orikon",
+          "facts": [
+            "goldsworthy-philip-limited-war"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Off Apollonia",
+          "facts": [
+            "goldsworthy-philip-limited-war"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: Macedonia in its own colour on the map"
+      ],
+      "words": [
+        "Word on the map: 'Städte auf Roms Seite'",
+        "Labels: 'Dyrrhachion', 'Apollonia', 'Orikon'"
+      ],
+      "sources": [
+        {
+          "element": "philip-v: Behind the mountains",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-philip-limited-war"
+          ]
+        },
+        {
+          "element": "staedte: At Dyrrhachium, Apollonia and Orikon",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-philip-limited-war"
+          ]
+        },
+        {
+          "element": "wort: Off Apollonia",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-philip-limited-war"
+          ]
+        },
+        {
+          "element": "Which towns are red",
+          "tag": "assumed",
+          "why": "The sources say towns on the coast; Apollonia and Orikon are named, Dyrrhachium is our addition"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "koenig-umkehr",
+      "made_from": "f770f2d37983",
+      "stage": "adria",
+      "camera": {
+        "start": "Scene 1. From Rome to Macedonia, 1,230 km wide; or southern Italy, 620 km; or the coast of Illyria, 610 km; or the open sea off Croton, 300 km",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "A crowd of small boats, close to Apollonia. Far off, on the Italian side, a few red sails. All at once every bow turns round, and the boats run home. Then the picture counts the red sails: ten.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "boote",
+          "element": "boat",
+          "side": "neutral",
+          "do": [
+            "move"
+          ],
+          "where": "Off Apollonia, then south",
+          "facts": [
+            "lazenby-ten-ships-turned-philip-back"
+          ]
+        },
+        {
+          "id": "schiffe",
+          "element": "ship",
+          "side": "rome",
+          "do": [
+            "appear"
+          ],
+          "where": "Off Brundisium",
+          "facts": [
+            "lazenby-ten-ships-turned-philip-back"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside the Roman ships",
+          "facts": [
+            "lazenby-ten-ships-turned-philip-back"
+          ]
+        },
+        {
+          "id": "staedte",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [],
+          "where": "At Dyrrhachium, Apollonia and Orikon",
+          "facts": [
+            "goldsworthy-philip-limited-war"
+          ]
+        },
+        {
+          "id": "philip-v",
+          "element": "counter.hero",
+          "side": "macedon",
+          "for": "philip-v",
+          "do": [],
+          "where": "At Pella, small",
+          "facts": [
+            "lazenby-ten-ships-turned-philip-back"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "The turn is the laugh of the scene: all boats at the same moment"
+      ],
+      "words": [
+        "Word on the map: 'Nur zehn Schiffe'"
+      ],
+      "sound": "Many oars, in a hurry",
+      "sources": [
+        {
+          "element": "boote: Off Apollonia, then south",
+          "tag": "fact",
+          "facts": [
+            "lazenby-ten-ships-turned-philip-back"
+          ]
+        },
+        {
+          "element": "schiffe: Off Brundisium",
+          "tag": "fact",
+          "facts": [
+            "lazenby-ten-ships-turned-philip-back"
+          ]
+        },
+        {
+          "element": "wort: Beside the Roman ships",
+          "tag": "fact",
+          "facts": [
+            "lazenby-ten-ships-turned-philip-back"
+          ]
+        },
+        {
+          "element": "staedte: At Dyrrhachium, Apollonia and Orikon",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-philip-limited-war"
+          ]
+        },
+        {
+          "element": "philip-v: At Pella, small",
+          "tag": "fact",
+          "facts": [
+            "lazenby-ten-ships-turned-philip-back"
+          ]
+        },
+        {
+          "element": "Number of men and ships and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        },
+        {
+          "element": "Two ships stand for ten",
+          "tag": "assumed",
+          "why": "The word gives the number"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "koenig-hannibal",
+      "made_from": "4bb7721cec33",
+      "stage": "adria",
+      "camera": {
+        "start": "Scene 1. From Rome to Macedonia, 1,230 km wide; or southern Italy, 620 km; or the coast of Illyria, 610 km; or the open sea off Croton, 300 km",
+        "end": "Opens once to 1,230 km",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Open again. From the violet banner an arrow grows over the mountains to the red towns. In Italy the green banner stands. Rome lies between the two for the first time.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "philip-v",
+          "element": "counter.hero",
+          "side": "macedon",
+          "for": "philip-v",
+          "do": [],
+          "where": "At Pella",
+          "facts": [
+            "goldsworthy-philip-limited-war"
+          ]
+        },
+        {
+          "id": "weg",
+          "element": "arrow.move",
+          "do": [
+            "grow"
+          ],
+          "where": "From Pella over the mountains to the coast",
+          "facts": [
+            "goldsworthy-philip-limited-war"
+          ]
+        },
+        {
+          "id": "staedte",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [],
+          "where": "On the coast",
+          "facts": [
+            "goldsworthy-philip-limited-war"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Above Capua, small",
+          "facts": [
+            "goldsworthy-philip-limited-war"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Word at the way: 'Eine zweite Front'"
+      ],
+      "sources": [
+        {
+          "element": "philip-v: At Pella",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-philip-limited-war"
+          ]
+        },
+        {
+          "element": "weg: From Pella over the mountains to the coast",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-philip-limited-war"
+          ]
+        },
+        {
+          "element": "staedte: On the coast",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-philip-limited-war"
+          ]
+        },
+        {
+          "element": "hannibal: Above Capua, small",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-philip-limited-war"
+          ]
+        },
+        {
+          "element": "The arrow",
+          "tag": "assumed",
+          "why": "A plan, not a march"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "eid-schwur",
+      "made_from": "7de87c6d8986",
+      "stage": "adria",
+      "camera": {
+        "start": "Scene 1. From Rome to Macedonia, 1,230 km wide; or southern Italy, 620 km; or the coast of Illyria, 610 km; or the open sea off Croton, 300 km",
+        "end": "Closes once to southern Italy, 620 km",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The camp above Capua, golden light. The green banner and the small violet group stand opposite each other, a fire between them. Hands go up on both sides, and behind the men of Carthage raise theirs too.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Before his camp",
+          "facts": [
+            "treaty-with-philip"
+          ]
+        },
+        {
+          "id": "gesandte",
+          "element": "counter.foot",
+          "side": "macedon",
+          "do": [
+            "move"
+          ],
+          "where": "Opposite him",
+          "facts": [
+            "treaty-with-philip"
+          ]
+        },
+        {
+          "id": "feuer",
+          "element": "fire",
+          "side": "neutral",
+          "do": [],
+          "where": "Between them",
+          "facts": [
+            "treaty-with-philip"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside the fire",
+          "facts": [
+            "treaty-with-philip"
+          ]
+        }
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits an oath."
+      },
+      "effects": [
+        "Weather: clear",
+        "The fire is the one of episode 1, where a boy swore: same colour, same size",
+        "Cannot be drawn yet: a crowd with raised hands"
+      ],
+      "words": [
+        "Word on the map: 'Bei allen Göttern'"
+      ],
+      "sound": "Two languages, one after the other",
+      "sources": [
+        {
+          "element": "hannibal: Before his camp",
+          "tag": "fact",
+          "facts": [
+            "treaty-with-philip"
+          ]
+        },
+        {
+          "element": "gesandte: Opposite him",
+          "tag": "fact",
+          "facts": [
+            "treaty-with-philip"
+          ]
+        },
+        {
+          "element": "feuer: Between them",
+          "tag": "fact",
+          "facts": [
+            "treaty-with-philip"
+          ]
+        },
+        {
+          "element": "wort: Beside the fire",
+          "tag": "fact",
+          "facts": [
+            "treaty-with-philip"
+          ]
+        },
+        {
+          "element": "The fire",
+          "tag": "invented",
+          "why": "An altar is likely, no source names it here"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "eid-livius",
+      "made_from": "41b55351a20e",
+      "stage": "adria",
+      "camera": {
+        "start": "Scene 1. From Rome to Macedonia, 1,230 km wide; or southern Italy, 620 km; or the coast of Illyria, 610 km; or the open sea off Croton, 300 km",
+        "end": "Opens once to 1,230 km",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Livy's version, drawn as a plan: pale sails set out from the east and cover the sea. They land in Italy, and Rome's red goes out. Nothing of it casts a shadow.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "boote",
+          "element": "boat",
+          "side": "neutral",
+          "do": [
+            "move"
+          ],
+          "where": "Between Illyria and Italy, pale",
+          "facts": [
+            "livy-philip-treaty-terms"
+          ]
+        },
+        {
+          "id": "weg",
+          "element": "arrow.move",
+          "do": [
+            "grow"
+          ],
+          "where": "From Illyria to Brundisium",
+          "facts": [
+            "livy-philip-treaty-terms"
+          ]
+        },
+        {
+          "id": "philip-v",
+          "element": "counter.hero",
+          "side": "macedon",
+          "for": "philip-v",
+          "do": [],
+          "where": "At Pella, small",
+          "facts": [
+            "livy-philip-treaty-terms"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Above Capua, small",
+          "facts": [
+            "livy-philip-treaty-terms"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "The question mark stands in the sign itself",
+        "On a scorched page: a plan and a doubted telling (#928). The picture of the card does not show the page yet"
+      ],
+      "words": [
+        "Word at the way: 'Zweihundert Schiffe?'"
+      ],
+      "sources": [
+        {
+          "element": "boote: Between Illyria and Italy, pale",
+          "tag": "fact",
+          "facts": [
+            "livy-philip-treaty-terms"
+          ]
+        },
+        {
+          "element": "weg: From Illyria to Brundisium",
+          "tag": "fact",
+          "facts": [
+            "livy-philip-treaty-terms"
+          ]
+        },
+        {
+          "element": "philip-v: At Pella, small",
+          "tag": "fact",
+          "facts": [
+            "livy-philip-treaty-terms"
+          ]
+        },
+        {
+          "element": "hannibal: Above Capua, small",
+          "tag": "fact",
+          "facts": [
+            "livy-philip-treaty-terms"
+          ]
+        },
+        {
+          "element": "Probably sharpened by Roman writers",
+          "tag": "fact",
+          "facts": [
+            "hoyos-livy-changes-the-treaty"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "eid-polybius",
+      "made_from": "117b02b66131",
+      "stage": "adria",
+      "camera": {
+        "start": "Scene 1. From Rome to Macedonia, 1,230 km wide; or southern Italy, 620 km; or the coast of Illyria, 610 km; or the open sea off Croton, 300 km",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The pale sails vanish. The same map, drawn anew and firm: Rome keeps its red, but the towns in the east turn violet. The red is smaller than before, and it is still there.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "staedte",
+          "element": "counter.foot",
+          "side": "macedon",
+          "do": [
+            "appear"
+          ],
+          "where": "On the coast, now violet",
+          "facts": [
+            "polybius-philip-treaty-after-victory"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside Rome",
+          "facts": [
+            "polybius-philip-treaty-after-victory"
+          ]
+        },
+        {
+          "id": "philip-v",
+          "element": "counter.hero",
+          "side": "macedon",
+          "for": "philip-v",
+          "do": [],
+          "where": "At Pella, small",
+          "facts": [
+            "polybius-philip-treaty-after-victory"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Above Capua, small",
+          "facts": [
+            "polybius-philip-treaty-after-victory"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: land that changes colour as a plan only"
+      ],
+      "words": [
+        "Word on the map: 'Rom bleibt, aber kleiner'"
+      ],
+      "sources": [
+        {
+          "element": "staedte: On the coast, now violet",
+          "tag": "fact",
+          "facts": [
+            "polybius-philip-treaty-after-victory"
+          ]
+        },
+        {
+          "element": "wort: Beside Rome",
+          "tag": "fact",
+          "facts": [
+            "polybius-philip-treaty-after-victory"
+          ]
+        },
+        {
+          "element": "philip-v: At Pella, small",
+          "tag": "fact",
+          "facts": [
+            "polybius-philip-treaty-after-victory"
+          ]
+        },
+        {
+          "element": "hannibal: Above Capua, small",
+          "tag": "fact",
+          "facts": [
+            "polybius-philip-treaty-after-victory"
+          ]
+        },
+        {
+          "element": "Polybius gives the text of the treaty",
+          "tag": "fact",
+          "facts": [
+            "treaty-with-philip"
+          ]
+        },
+        {
+          "element": "Which towns change",
+          "tag": "assumed",
+          "why": "The treaty names several; three stand for them"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "eid-spur",
+      "made_from": "64144158a96a",
+      "stage": "adria",
+      "camera": {
+        "start": "Scene 1. From Rome to Macedonia, 1,230 km wide; or southern Italy, 620 km; or the coast of Illyria, 610 km; or the open sea off Croton, 300 km",
+        "end": "Closes once to 620 km",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Closer. Rome, small and lit, and around it green groups that do not attack. They only stand there, on every road.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "ring",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "appear"
+          ],
+          "where": "Round Rome, on the roads",
+          "facts": [
+            "hoyos-treaty-shows-rome-surviving"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside the ring",
+          "facts": [
+            "hoyos-treaty-shows-rome-surviving"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Above Capua, small",
+          "facts": [
+            "hoyos-treaty-shows-rome-surviving"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "On a scorched page: a plan (#928). The picture of the card does not show the page yet"
+      ],
+      "words": [
+        "Word on the map: 'Ringsum Verbündete'"
+      ],
+      "sources": [
+        {
+          "element": "ring: Round Rome, on the roads",
+          "tag": "fact",
+          "facts": [
+            "hoyos-treaty-shows-rome-surviving"
+          ]
+        },
+        {
+          "element": "wort: Beside the ring",
+          "tag": "fact",
+          "facts": [
+            "hoyos-treaty-shows-rome-surviving"
+          ]
+        },
+        {
+          "element": "hannibal: Above Capua, small",
+          "tag": "fact",
+          "facts": [
+            "hoyos-treaty-shows-rome-surviving"
+          ]
+        },
+        {
+          "element": "The ring",
+          "tag": "assumed",
+          "why": "A reading of Hoyos, not an event; it never stood there"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "meer-abfahrt",
+      "made_from": "aef2bd541806",
+      "stage": "adria",
+      "camera": {
+        "start": "Scene 1. From Rome to Macedonia, 1,230 km wide; or southern Italy, 620 km; or the coast of Illyria, 610 km; or the open sea off Croton, 300 km",
+        "end": "Cut inside the same map to the sea off Croton, 300 km",
+        "why": "The chase needs one sea and nothing else; four beats stay in this picture"
+      },
+      "happens": "The south of Italy, a temple on a cape. One small ship slips out from under it. At the right edge a row of red sails stands still, then turns.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "schiff",
+          "element": "boat",
+          "side": "neutral",
+          "do": [
+            "move"
+          ],
+          "where": "From the cape eastwards",
+          "facts": [
+            "livy-philips-envoys-caught-at-sea"
+          ]
+        },
+        {
+          "id": "schiffe",
+          "element": "ship",
+          "side": "rome",
+          "do": [
+            "appear",
+            "move"
+          ],
+          "where": "Far out, then turning",
+          "facts": [
+            "livy-philips-envoys-caught-at-sea"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Below the ship",
+          "facts": [
+            "livy-philips-envoys-caught-at-sea"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: a temple on the cape"
+      ],
+      "words": [
+        "Label: 'Tempel der Juno'",
+        "Word on the map: 'Mit drei Männern Hannibals'"
+      ],
+      "sources": [
+        {
+          "element": "schiff: From the cape eastwards",
+          "tag": "fact",
+          "facts": [
+            "livy-philips-envoys-caught-at-sea"
+          ]
+        },
+        {
+          "element": "schiffe: Far out, then turning",
+          "tag": "fact",
+          "facts": [
+            "livy-philips-envoys-caught-at-sea"
+          ]
+        },
+        {
+          "element": "wort: Below the ship",
+          "tag": "fact",
+          "facts": [
+            "livy-philips-envoys-caught-at-sea"
+          ]
+        },
+        {
+          "element": "Where the ships met",
+          "tag": "invented",
+          "why": "Livy says the ships met on the open sea, no more"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "meer-jagd",
+      "made_from": "ea7d689ecdfe",
+      "stage": "adria",
+      "camera": {
+        "start": "Scene 1. From Rome to Macedonia, 1,230 km wide; or southern Italy, 620 km; or the coast of Illyria, 610 km; or the open sea off Croton, 300 km",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Open water. Three red ships come up, one on each side and one ahead. The small ship runs, then its sail comes down.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "schiff",
+          "element": "boat",
+          "side": "neutral",
+          "do": [
+            "move"
+          ],
+          "where": "In the middle",
+          "facts": [
+            "livy-philips-envoys-caught-at-sea"
+          ]
+        },
+        {
+          "id": "schiffe",
+          "element": "ship",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "On three sides of it",
+          "facts": [
+            "livy-philips-envoys-caught-at-sea"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside the hunters",
+          "facts": [
+            "livy-philips-envoys-caught-at-sea"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "The chase takes as long as the sentence: 12 seconds, then stillness"
+      ],
+      "words": [
+        "Word on the map: 'Schneller als sie'"
+      ],
+      "sound": "Oars, faster; then none",
+      "sources": [
+        {
+          "element": "schiff: In the middle",
+          "tag": "fact",
+          "facts": [
+            "livy-philips-envoys-caught-at-sea"
+          ]
+        },
+        {
+          "element": "schiffe: On three sides of it",
+          "tag": "fact",
+          "facts": [
+            "livy-philips-envoys-caught-at-sea"
+          ]
+        },
+        {
+          "element": "wort: Beside the hunters",
+          "tag": "fact",
+          "facts": [
+            "livy-philips-envoys-caught-at-sea"
+          ]
+        },
+        {
+          "element": "Number of men and ships and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        },
+        {
+          "element": "Where the ships met",
+          "tag": "invented",
+          "why": "Livy says the ships met on the open sea, no more"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "meer-luege",
+      "made_from": "b7184b984258",
+      "stage": "adria",
+      "camera": {
+        "start": "Scene 1. From Rome to Macedonia, 1,230 km wide; or southern Italy, 620 km; or the coast of Illyria, 610 km; or the open sea off Croton, 300 km",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The ships lie side by side and rock. The same man says the same sentence for the second time.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "schiff",
+          "element": "boat",
+          "side": "neutral",
+          "do": [
+            "move"
+          ],
+          "where": "Between the Roman ships",
+          "facts": [
+            "livy-philips-envoys-caught-at-sea"
+          ]
+        },
+        {
+          "id": "schiffe",
+          "element": "ship",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "Round it",
+          "facts": [
+            "livy-philips-envoys-caught-at-sea"
+          ]
+        },
+        {
+          "id": "worte",
+          "element": "sign.speech",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside the speaker",
+          "facts": [
+            "livy-philips-envoys-caught-at-sea"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "The bubble has the place and shape it had at auftakt-luege"
+      ],
+      "words": [
+        "Speech bubble: 'Philipp hat mich zu euch gesandt!' Xenophanes, nach Livius 23.34"
+      ],
+      "sources": [
+        {
+          "element": "schiff: Between the Roman ships",
+          "tag": "fact",
+          "facts": [
+            "livy-philips-envoys-caught-at-sea"
+          ]
+        },
+        {
+          "element": "schiffe: Round it",
+          "tag": "fact",
+          "facts": [
+            "livy-philips-envoys-caught-at-sea"
+          ]
+        },
+        {
+          "element": "worte: Beside the speaker",
+          "tag": "fact",
+          "facts": [
+            "livy-philips-envoys-caught-at-sea"
+          ]
+        },
+        {
+          "element": "Where the ships met",
+          "tag": "invented",
+          "why": "Livy says the ships met on the open sea, no more"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "meer-kleider",
+      "made_from": "cd3a312967fb",
+      "stage": "adria",
+      "camera": {
+        "start": "Scene 1. From Rome to Macedonia, 1,230 km wide; or southern Italy, 620 km; or the coast of Illyria, 610 km; or the open sea off Croton, 300 km",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Golden light, no bubble any more. One word appears, and the small ship is suddenly alone in the middle of the picture.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "schiff",
+          "element": "boat",
+          "side": "neutral",
+          "do": [
+            "move"
+          ],
+          "where": "Between the Roman ships",
+          "facts": [
+            "livy-philips-envoys-caught-at-sea"
+          ]
+        },
+        {
+          "id": "schiffe",
+          "element": "ship",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "Round it, closer",
+          "facts": [
+            "livy-philips-envoys-caught-at-sea"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside the ship",
+          "facts": [
+            "livy-philips-envoys-caught-at-sea"
+          ]
+        }
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "later that day",
+        "sure": "assumed",
+        "why": "The questions take their time; no source gives the hour."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: a sealed roll, close"
+      ],
+      "words": [
+        "Word on the map: 'Hannibals Brief'"
+      ],
+      "sound": "One voice in a foreign language, then silence",
+      "sources": [
+        {
+          "element": "schiff: Between the Roman ships",
+          "tag": "fact",
+          "facts": [
+            "livy-philips-envoys-caught-at-sea"
+          ]
+        },
+        {
+          "element": "schiffe: Round it, closer",
+          "tag": "fact",
+          "facts": [
+            "livy-philips-envoys-caught-at-sea"
+          ]
+        },
+        {
+          "element": "wort: Beside the ship",
+          "tag": "fact",
+          "facts": [
+            "livy-philips-envoys-caught-at-sea"
+          ]
+        },
+        {
+          "element": "Where the ships met",
+          "tag": "invented",
+          "why": "Livy says the ships met on the open sea, no more"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "meer-rom",
+      "made_from": "3f96778cebe1",
+      "stage": "adria",
+      "camera": {
+        "start": "Scene 1. From Rome to Macedonia, 1,230 km wide; or southern Italy, 620 km; or the coast of Illyria, 610 km; or the open sea off Croton, 300 km",
+        "end": "Opens once to 1,230 km",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The whole map. Five red ships round the toe of Italy in a line, well apart. In the east the violet banner stands and waits for news.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "schiffe",
+          "element": "ship",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "Round the toe of Italy, one behind the other",
+          "facts": [
+            "livy-philips-envoys-caught-at-sea"
+          ]
+        },
+        {
+          "id": "weg",
+          "element": "arrow.move",
+          "do": [
+            "grow"
+          ],
+          "where": "From Croton round the south to Rome",
+          "facts": [
+            "livy-philips-envoys-caught-at-sea"
+          ]
+        },
+        {
+          "id": "philip-v",
+          "element": "counter.hero",
+          "side": "macedon",
+          "for": "philip-v",
+          "do": [],
+          "where": "At Pella, small",
+          "facts": [
+            "livy-philip-loses-a-summer"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Word at the way: 'Fünf Schiffe nach Rom'"
+      ],
+      "sources": [
+        {
+          "element": "schiffe: Round the toe of Italy, one behind the other",
+          "tag": "fact",
+          "facts": [
+            "livy-philips-envoys-caught-at-sea"
+          ]
+        },
+        {
+          "element": "weg: From Croton round the south to Rome",
+          "tag": "fact",
+          "facts": [
+            "livy-philips-envoys-caught-at-sea"
+          ]
+        },
+        {
+          "element": "philip-v: At Pella, small",
+          "tag": "fact",
+          "facts": [
+            "livy-philip-loses-a-summer"
+          ]
+        },
+        {
+          "element": "The strait",
+          "tag": "assumed",
+          "why": "The shortest way round Italy leads through the strait of Messana"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "cumae-plan",
+      "made_from": "900471a3a65a",
+      "stage": "kampanien",
+      "camera": {
+        "start": "Scene 2. Campania, 60 km wide; then Cumae and the ground before it, 15 km; the walls, 5 km",
+        "end": "The same: the camera stands still",
+        "why": "Cut to Campania: everything until the letters arrive happens between Capua and Cumae, 20 km apart"
+      },
+      "happens": "Campania from above. The green camp on its hill behind Capua. Four rings of wall; one is green. The light finds the smallest one, at the sea: Cumae.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "On the hill above Capua",
+          "facts": [
+            "livy-gracchus-strikes-at-hamae"
+          ]
+        },
+        {
+          "id": "lager",
+          "element": "camp",
+          "side": "carthage",
+          "do": [],
+          "where": "On the hill",
+          "facts": [
+            "livy-gracchus-strikes-at-hamae"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Above Cumae",
+          "facts": [
+            "livy-gracchus-strikes-at-hamae"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: towns close up"
+      ],
+      "words": [
+        "Labels: 'Capua', 'Cumae', 'Neapel', 'Nola'",
+        "Word on the map: 'Cumae hält zu Rom'"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: On the hill above Capua",
+          "tag": "fact",
+          "facts": [
+            "livy-gracchus-strikes-at-hamae"
+          ]
+        },
+        {
+          "element": "lager: On the hill",
+          "tag": "fact",
+          "facts": [
+            "livy-gracchus-strikes-at-hamae"
+          ]
+        },
+        {
+          "element": "wort: Above Cumae",
+          "tag": "fact",
+          "facts": [
+            "livy-gracchus-strikes-at-hamae"
+          ]
+        },
+        {
+          "element": "Hannibal's quarters above Capua",
+          "tag": "assumed",
+          "why": "The hill is Tifata, east of the town; the banner stands beside it"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "cumae-einladung",
+      "made_from": "b669baf01bec",
+      "stage": "kampanien",
+      "camera": {
+        "start": "Scene 2. Campania, 60 km wide; then Cumae and the ground before it, 15 km; the walls, 5 km",
+        "end": "Closes once to 15 km",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Closer. Between Cumae and Capua a sanctuary with a fire. People come. Behind a rise, where the guests cannot look, stand green squares, and more of them, and more.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "feuer",
+          "element": "fire",
+          "side": "neutral",
+          "do": [],
+          "where": "At the sanctuary",
+          "facts": [
+            "livy-gracchus-strikes-at-hamae"
+          ]
+        },
+        {
+          "id": "versteckt",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "appear"
+          ],
+          "where": "Behind the rise",
+          "facts": [
+            "livy-gracchus-strikes-at-hamae"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside the hidden men",
+          "facts": [
+            "livy-gracchus-strikes-at-hamae"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "The camera sees more than the guests: it stands high enough",
+        "Cannot be drawn yet: guests in festive clothes"
+      ],
+      "words": [
+        "Labels: 'Hamae', 'Cumae'",
+        "Word on the map: '14.000 Mann, gut versteckt'"
+      ],
+      "sources": [
+        {
+          "element": "feuer: At the sanctuary",
+          "tag": "fact",
+          "facts": [
+            "livy-gracchus-strikes-at-hamae"
+          ]
+        },
+        {
+          "element": "versteckt: Behind the rise",
+          "tag": "fact",
+          "facts": [
+            "livy-gracchus-strikes-at-hamae"
+          ]
+        },
+        {
+          "element": "wort: Beside the hidden men",
+          "tag": "fact",
+          "facts": [
+            "livy-gracchus-strikes-at-hamae"
+          ]
+        },
+        {
+          "element": "Where Hamae lay",
+          "tag": "invented",
+          "why": "Livy: three miles from Cumae; the direction is ours"
+        },
+        {
+          "element": "Number of men and ships and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "cumae-verrat",
+      "made_from": "f5633c58bd09",
+      "stage": "kampanien",
+      "camera": {
+        "start": "Scene 2. Campania, 60 km wide; then Cumae and the ground before it, 15 km; the walls, 5 km",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Evening. A line leaves Cumae on the far side, away from the fire, and runs along the coast to a red camp. The green squares have not moved.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "weg",
+          "element": "arrow.move",
+          "do": [
+            "grow"
+          ],
+          "where": "From Cumae to Liternum",
+          "facts": [
+            "livy-gracchus-strikes-at-hamae"
+          ]
+        },
+        {
+          "id": "tiberius-gracchus",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "tiberius-gracchus",
+          "do": [
+            "appear"
+          ],
+          "where": "At his camp near Liternum",
+          "facts": [
+            "livy-gracchus-strikes-at-hamae"
+          ]
+        },
+        {
+          "id": "lager",
+          "element": "camp",
+          "side": "rome",
+          "do": [],
+          "where": "At Liternum",
+          "facts": [
+            "livy-gracchus-strikes-at-hamae"
+          ]
+        },
+        {
+          "id": "versteckt",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [],
+          "where": "Behind the rise",
+          "facts": [
+            "livy-gracchus-strikes-at-hamae"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Word at the way: 'Alles verraten'",
+        "Label: 'Liternum'",
+        "Name: 'Gracchus'"
+      ],
+      "sources": [
+        {
+          "element": "weg: From Cumae to Liternum",
+          "tag": "fact",
+          "facts": [
+            "livy-gracchus-strikes-at-hamae"
+          ]
+        },
+        {
+          "element": "tiberius-gracchus: At his camp near Liternum",
+          "tag": "fact",
+          "facts": [
+            "livy-gracchus-strikes-at-hamae"
+          ]
+        },
+        {
+          "element": "lager: At Liternum",
+          "tag": "fact",
+          "facts": [
+            "livy-gracchus-strikes-at-hamae"
+          ]
+        },
+        {
+          "element": "versteckt: Behind the rise",
+          "tag": "fact",
+          "facts": [
+            "livy-gracchus-strikes-at-hamae"
+          ]
+        },
+        {
+          "element": "The course of the way",
+          "tag": "invented",
+          "why": "No source names it"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "gracchus-sklaven",
+      "made_from": "53804d119cf6",
+      "stage": "kampanien",
+      "camera": {
+        "start": "Scene 2. Campania, 60 km wide; then Cumae and the ground before it, 15 km; the walls, 5 km",
+        "end": "Closes once to 4 km",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "A drill field at the camp. The front squares stand straight; behind them four others are crooked, turn too late and bump into each other. Then a second try, and they turn as one.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "tiberius-gracchus",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "tiberius-gracchus",
+          "do": [],
+          "where": "Before the lines",
+          "facts": [
+            "livy-gracchus-trains-the-volunteers"
+          ]
+        },
+        {
+          "id": "geuebte",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [],
+          "where": "In front",
+          "facts": [
+            "livy-gracchus-trains-the-volunteers"
+          ]
+        },
+        {
+          "id": "rekruten",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move",
+            "turn"
+          ],
+          "where": "Behind, out of step",
+          "facts": [
+            "livy-gracchus-trains-the-volunteers"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside the lines",
+          "facts": [
+            "livy-gracchus-trains-the-volunteers"
+          ]
+        }
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "morning",
+        "sure": "assumed",
+        "why": "No source gives the hour."
+      },
+      "effects": [
+        "Weather: clear",
+        "At the end nobody can tell the crooked ones from the others: that is his order, seen",
+        "Cannot be drawn yet: mixed old armour"
+      ],
+      "words": [
+        "Word on the map: 'Gestern noch Sklaven'"
+      ],
+      "sound": "Commands, feet out of time, then in time",
+      "sources": [
+        {
+          "element": "tiberius-gracchus: Before the lines",
+          "tag": "fact",
+          "facts": [
+            "livy-gracchus-trains-the-volunteers"
+          ]
+        },
+        {
+          "element": "geuebte: In front",
+          "tag": "fact",
+          "facts": [
+            "livy-gracchus-trains-the-volunteers"
+          ]
+        },
+        {
+          "element": "rekruten: Behind, out of step",
+          "tag": "fact",
+          "facts": [
+            "livy-gracchus-trains-the-volunteers"
+          ]
+        },
+        {
+          "element": "wort: Beside the lines",
+          "tag": "fact",
+          "facts": [
+            "livy-gracchus-trains-the-volunteers"
+          ]
+        },
+        {
+          "element": "Number of men and ships and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        },
+        {
+          "element": "Slaves armed after Cannae",
+          "tag": "fact",
+          "facts": [
+            "livy-slaves-armed-after-cannae"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "gracchus-nacht",
+      "made_from": "fa8f764c4e2f",
+      "stage": "kampanien",
+      "camera": {
+        "start": "Scene 2. Campania, 60 km wide; then Cumae and the ground before it, 15 km; the walls, 5 km",
+        "end": "Opens once to 15 km",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Night. At Hamae the fire burns high. At Cumae a gate opens without a light, and a dark red column flows out, quiet, towards the fire.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "kolonne",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "From Cumae to Hamae",
+          "facts": [
+            "livy-gracchus-strikes-at-hamae"
+          ]
+        },
+        {
+          "id": "feuer",
+          "element": "fire",
+          "side": "neutral",
+          "do": [],
+          "where": "At the sanctuary",
+          "facts": [
+            "livy-gracchus-strikes-at-hamae"
+          ]
+        },
+        {
+          "id": "capuaner",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [],
+          "where": "Round the fire",
+          "facts": [
+            "livy-gracchus-strikes-at-hamae"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside the column",
+          "facts": [
+            "livy-gracchus-strikes-at-hamae"
+          ]
+        }
+      ],
+      "time": {
+        "light": "night",
+        "hour": "after dark",
+        "sure": "fact",
+        "facts": [
+          "livy-gracchus-strikes-at-hamae"
+        ]
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Word on the map: 'Schweigend hinaus'"
+      ],
+      "sound": "No voice at all; far off, singing",
+      "sources": [
+        {
+          "element": "kolonne: From Cumae to Hamae",
+          "tag": "fact",
+          "facts": [
+            "livy-gracchus-strikes-at-hamae"
+          ]
+        },
+        {
+          "element": "feuer: At the sanctuary",
+          "tag": "fact",
+          "facts": [
+            "livy-gracchus-strikes-at-hamae"
+          ]
+        },
+        {
+          "element": "capuaner: Round the fire",
+          "tag": "fact",
+          "facts": [
+            "livy-gracchus-strikes-at-hamae"
+          ]
+        },
+        {
+          "element": "wort: Beside the column",
+          "tag": "fact",
+          "facts": [
+            "livy-gracchus-strikes-at-hamae"
+          ]
+        },
+        {
+          "element": "The course of the way",
+          "tag": "invented",
+          "why": "Three miles, no more is known"
+        },
+        {
+          "element": "Number of men and ships and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "gracchus-angriff",
+      "made_from": "653a252312cf",
+      "stage": "kampanien",
+      "camera": {
+        "start": "Scene 2. Campania, 60 km wide; then Cumae and the ground before it, 15 km; the walls, 5 km",
+        "end": "Closes once to 5 km",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The camp from above, a ring with sleeping squares. At four gates at once red wedges push in. Inside, green turns round too late.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "angriff",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move",
+            "fight"
+          ],
+          "where": "Through all gates",
+          "facts": [
+            "livy-gracchus-strikes-at-hamae"
+          ]
+        },
+        {
+          "id": "capuaner",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "fight",
+            "die"
+          ],
+          "where": "Inside, asleep",
+          "facts": [
+            "livy-gracchus-strikes-at-hamae"
+          ]
+        },
+        {
+          "id": "feuer",
+          "element": "fire",
+          "side": "neutral",
+          "do": [],
+          "where": "In the camp and at the sanctuary",
+          "facts": [
+            "livy-gracchus-strikes-at-hamae"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Above the camp",
+          "facts": [
+            "livy-gracchus-strikes-at-hamae"
+          ]
+        }
+      ],
+      "time": {
+        "light": "night",
+        "hour": "midnight",
+        "sure": "fact",
+        "facts": [
+          "livy-gracchus-strikes-at-hamae"
+        ]
+      },
+      "effects": [
+        "Weather: clear",
+        "The fight of the episode's middle: 25 seconds, no more"
+      ],
+      "words": [
+        "Word on the map: 'Durch alle Tore zugleich'"
+      ],
+      "sound": "One shout, then all of them",
+      "sources": [
+        {
+          "element": "angriff: Through all gates",
+          "tag": "fact",
+          "facts": [
+            "livy-gracchus-strikes-at-hamae"
+          ]
+        },
+        {
+          "element": "capuaner: Inside, asleep",
+          "tag": "fact",
+          "facts": [
+            "livy-gracchus-strikes-at-hamae"
+          ]
+        },
+        {
+          "element": "feuer: In the camp and at the sanctuary",
+          "tag": "fact",
+          "facts": [
+            "livy-gracchus-strikes-at-hamae"
+          ]
+        },
+        {
+          "element": "wort: Above the camp",
+          "tag": "fact",
+          "facts": [
+            "livy-gracchus-strikes-at-hamae"
+          ]
+        },
+        {
+          "element": "Number of men and ships and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        },
+        {
+          "element": "Four gates",
+          "tag": "invented",
+          "why": "Livy says all gates, not how many"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "gracchus-zurueck",
+      "made_from": "5524029f8f4b",
+      "stage": "kampanien",
+      "camera": {
+        "start": "Scene 2. Campania, 60 km wide; then Cumae and the ground before it, 15 km; the walls, 5 km",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "First light. The red column is already leaving on the left, home to Cumae. Green columns come running from the right and stop at the open gate. Before them lies what the night has left.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "gefallene",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [],
+          "where": "Inside the ring",
+          "facts": [
+            "livy-gracchus-strikes-at-hamae"
+          ]
+        },
+        {
+          "id": "abzug",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "Out to the left, back to Cumae",
+          "facts": [
+            "livy-gracchus-strikes-at-hamae"
+          ]
+        },
+        {
+          "id": "heer",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "From the right, then stopped",
+          "facts": [
+            "livy-gracchus-strikes-at-hamae"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [
+            "move"
+          ],
+          "where": "At their head",
+          "facts": [
+            "livy-gracchus-strikes-at-hamae"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Inside the camp",
+          "facts": [
+            "livy-gracchus-strikes-at-hamae"
+          ]
+        }
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "daybreak",
+        "sure": "assumed",
+        "why": "It follows the night attack."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: the empty tents of a camp"
+      ],
+      "words": [
+        "Word on the map: 'Nur noch die Toten'"
+      ],
+      "sources": [
+        {
+          "element": "gefallene: Inside the ring",
+          "tag": "fact",
+          "facts": [
+            "livy-gracchus-strikes-at-hamae"
+          ]
+        },
+        {
+          "element": "abzug: Out to the left, back to Cumae",
+          "tag": "fact",
+          "facts": [
+            "livy-gracchus-strikes-at-hamae"
+          ]
+        },
+        {
+          "element": "heer: From the right, then stopped",
+          "tag": "fact",
+          "facts": [
+            "livy-gracchus-strikes-at-hamae"
+          ]
+        },
+        {
+          "element": "hannibal: At their head",
+          "tag": "fact",
+          "facts": [
+            "livy-gracchus-strikes-at-hamae"
+          ]
+        },
+        {
+          "element": "wort: Inside the camp",
+          "tag": "fact",
+          "facts": [
+            "livy-gracchus-strikes-at-hamae"
+          ]
+        },
+        {
+          "element": "Number of men and ships and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "turm-hannibal",
+      "made_from": "ef0ec094bee4",
+      "stage": "kampanien",
+      "camera": {
+        "start": "Scene 2. Campania, 60 km wide; then Cumae and the ground before it, 15 km; the walls, 5 km",
+        "end": "Opens once to 60 km",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Wide again. The green camp has moved to Cumae. In the north, behind the river, a second red banner stands and does not cross.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [
+            "move"
+          ],
+          "where": "Before Cumae",
+          "facts": [
+            "livy-gracchus-strikes-at-hamae"
+          ]
+        },
+        {
+          "id": "lager",
+          "element": "camp",
+          "side": "carthage",
+          "do": [
+            "appear"
+          ],
+          "where": "Before Cumae",
+          "facts": [
+            "livy-cumae-burns-the-tower"
+          ]
+        },
+        {
+          "id": "fabius",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "fabius",
+          "do": [
+            "appear"
+          ],
+          "where": "North of the Volturnus",
+          "facts": [
+            "livy-gracchus-strikes-at-hamae"
+          ]
+        },
+        {
+          "id": "lager-fabius",
+          "element": "camp",
+          "side": "rome",
+          "do": [],
+          "where": "Beside him",
+          "facts": [
+            "livy-gracchus-strikes-at-hamae"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside Fabius",
+          "facts": [
+            "livy-gracchus-strikes-at-hamae"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Word on the map: 'Schlechte Vorzeichen'"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: Before Cumae",
+          "tag": "fact",
+          "facts": [
+            "livy-gracchus-strikes-at-hamae"
+          ]
+        },
+        {
+          "element": "lager: Before Cumae",
+          "tag": "fact",
+          "facts": [
+            "livy-cumae-burns-the-tower"
+          ]
+        },
+        {
+          "element": "fabius: North of the Volturnus",
+          "tag": "fact",
+          "facts": [
+            "livy-gracchus-strikes-at-hamae"
+          ]
+        },
+        {
+          "element": "lager-fabius: Beside him",
+          "tag": "fact",
+          "facts": [
+            "livy-gracchus-strikes-at-hamae"
+          ]
+        },
+        {
+          "element": "wort: Beside Fabius",
+          "tag": "fact",
+          "facts": [
+            "livy-gracchus-strikes-at-hamae"
+          ]
+        },
+        {
+          "element": "Where Fabius' camp lay",
+          "tag": "invented",
+          "why": "North of the river, no more is known"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "turm-bau",
+      "made_from": "63e3f60670cd",
+      "stage": "kampanien",
+      "camera": {
+        "start": "Scene 2. Campania, 60 km wide; then Cumae and the ground before it, 15 km; the walls, 5 km",
+        "end": "Closes once to 5 km",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The wall of Cumae, close. Green squares push something tall and wooden up the slope, a hand's breadth at a time. On the wall beams go up, and they are higher.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Behind his men",
+          "facts": [
+            "livy-cumae-burns-the-tower"
+          ]
+        },
+        {
+          "id": "angriff",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Before the wall",
+          "facts": [
+            "livy-cumae-burns-the-tower"
+          ]
+        },
+        {
+          "id": "tiberius-gracchus",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "tiberius-gracchus",
+          "do": [],
+          "where": "On the high ground of the town",
+          "facts": [
+            "livy-cumae-burns-the-tower"
+          ]
+        },
+        {
+          "id": "verteidiger",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [],
+          "where": "Behind the wall",
+          "facts": [
+            "livy-cumae-burns-the-tower"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Between the towers",
+          "facts": [
+            "livy-cumae-burns-the-tower"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: a siege tower on wheels and a tower on the wall (the pieces of Saguntum, set to men)",
+        "Cannot be drawn yet: stones and spears in the air"
+      ],
+      "words": [
+        "Word on the map: 'Zwei Türme'"
+      ],
+      "sound": "Wood on wood, slow",
+      "sources": [
+        {
+          "element": "hannibal: Behind his men",
+          "tag": "fact",
+          "facts": [
+            "livy-cumae-burns-the-tower"
+          ]
+        },
+        {
+          "element": "angriff: Before the wall",
+          "tag": "fact",
+          "facts": [
+            "livy-cumae-burns-the-tower"
+          ]
+        },
+        {
+          "element": "tiberius-gracchus: On the high ground of the town",
+          "tag": "fact",
+          "facts": [
+            "livy-cumae-burns-the-tower"
+          ]
+        },
+        {
+          "element": "verteidiger: Behind the wall",
+          "tag": "fact",
+          "facts": [
+            "livy-cumae-burns-the-tower"
+          ]
+        },
+        {
+          "element": "wort: Between the towers",
+          "tag": "fact",
+          "facts": [
+            "livy-cumae-burns-the-tower"
+          ]
+        },
+        {
+          "element": "At which stretch of the wall",
+          "tag": "invented",
+          "why": "No source says so"
+        },
+        {
+          "element": "Number of men and ships and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "turm-feuer",
+      "made_from": "7283c350c5b8",
+      "stage": "kampanien",
+      "camera": {
+        "start": "Scene 2. Campania, 60 km wide; then Cumae and the ground before it, 15 km; the walls, 5 km",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Torches fly, all at the same moment, and the tower is a pillar of fire. Two gates open at its foot. Red squares run out on both sides, and the green ones run.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "feuer",
+          "element": "fire",
+          "side": "neutral",
+          "do": [
+            "appear"
+          ],
+          "where": "At the wall, where the tower stands",
+          "facts": [
+            "livy-cumae-burns-the-tower"
+          ]
+        },
+        {
+          "id": "ausfall",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move",
+            "fight"
+          ],
+          "where": "Out of two gates",
+          "facts": [
+            "livy-cumae-burns-the-tower"
+          ]
+        },
+        {
+          "id": "angriff",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "fight",
+            "rout"
+          ],
+          "where": "Back towards their camp",
+          "facts": [
+            "livy-cumae-burns-the-tower"
+          ]
+        },
+        {
+          "id": "tiberius-gracchus",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "tiberius-gracchus",
+          "do": [],
+          "where": "On the high ground of the town",
+          "facts": [
+            "livy-cumae-burns-the-tower"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Behind his men",
+          "facts": [
+            "livy-cumae-burns-the-tower"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Above the fire",
+          "facts": [
+            "livy-cumae-burns-the-tower"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "The second fight, 20 seconds; the recruits of gracchus-sklaven run in step",
+        "Cannot be drawn yet: a siege tower that burns",
+        "Cannot be drawn yet: torches in flight"
+      ],
+      "words": [
+        "Word on the map: 'Der Turm brennt'"
+      ],
+      "sources": [
+        {
+          "element": "feuer: At the wall, where the tower stands",
+          "tag": "fact",
+          "facts": [
+            "livy-cumae-burns-the-tower"
+          ]
+        },
+        {
+          "element": "ausfall: Out of two gates",
+          "tag": "fact",
+          "facts": [
+            "livy-cumae-burns-the-tower"
+          ]
+        },
+        {
+          "element": "angriff: Back towards their camp",
+          "tag": "fact",
+          "facts": [
+            "livy-cumae-burns-the-tower"
+          ]
+        },
+        {
+          "element": "tiberius-gracchus: On the high ground of the town",
+          "tag": "fact",
+          "facts": [
+            "livy-cumae-burns-the-tower"
+          ]
+        },
+        {
+          "element": "hannibal: Behind his men",
+          "tag": "fact",
+          "facts": [
+            "livy-cumae-burns-the-tower"
+          ]
+        },
+        {
+          "element": "wort: Above the fire",
+          "tag": "fact",
+          "facts": [
+            "livy-cumae-burns-the-tower"
+          ]
+        },
+        {
+          "element": "Number of men and ships and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "turm-abzug",
+      "made_from": "2c5e4a17013f",
+      "stage": "kampanien",
+      "camera": {
+        "start": "Scene 2. Campania, 60 km wide; then Cumae and the ground before it, 15 km; the walls, 5 km",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Morning. A long green line stands ready for battle and waits. The gates stay shut. After a while the line folds up, from the left to the right, and leaves.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "linie",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Before the town, in one line",
+          "facts": [
+            "livy-cumae-burns-the-tower"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [
+            "move"
+          ],
+          "where": "Behind it",
+          "facts": [
+            "livy-cumae-burns-the-tower"
+          ]
+        },
+        {
+          "id": "tiberius-gracchus",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "tiberius-gracchus",
+          "do": [],
+          "where": "On the high ground of the town",
+          "facts": [
+            "livy-cumae-burns-the-tower"
+          ]
+        },
+        {
+          "id": "verteidiger",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [],
+          "where": "Behind the wall",
+          "facts": [
+            "livy-cumae-burns-the-tower"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "At the gate",
+          "facts": [
+            "livy-cumae-burns-the-tower"
+          ]
+        }
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "morning",
+        "sure": "assumed",
+        "why": "The day after the fire."
+      },
+      "effects": [
+        "Weather: clear",
+        "Three seconds in which nothing happens: that is his mistake he does not make"
+      ],
+      "words": [
+        "Word on the map: 'Das Tor bleibt zu'"
+      ],
+      "sources": [
+        {
+          "element": "linie: Before the town, in one line",
+          "tag": "fact",
+          "facts": [
+            "livy-cumae-burns-the-tower"
+          ]
+        },
+        {
+          "element": "hannibal: Behind it",
+          "tag": "fact",
+          "facts": [
+            "livy-cumae-burns-the-tower"
+          ]
+        },
+        {
+          "element": "tiberius-gracchus: On the high ground of the town",
+          "tag": "fact",
+          "facts": [
+            "livy-cumae-burns-the-tower"
+          ]
+        },
+        {
+          "element": "verteidiger: Behind the wall",
+          "tag": "fact",
+          "facts": [
+            "livy-cumae-burns-the-tower"
+          ]
+        },
+        {
+          "element": "wort: At the gate",
+          "tag": "fact",
+          "facts": [
+            "livy-cumae-burns-the-tower"
+          ]
+        },
+        {
+          "element": "Number of men and ships and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "brief-schiffe",
+      "made_from": "da66f7551ccf",
+      "stage": "kampanien",
+      "camera": {
+        "start": "Scene 2. Campania, 60 km wide; then Cumae and the ground before it, 15 km; the walls, 5 km",
+        "end": "Opens once to 15 km",
+        "why": "Two threads meet in one picture: the letters from scene 1 and the consul of scene 2"
+      },
+      "happens": "The sea off Cumae. Five sails come up from the south, one behind the other. A small boat goes out to meet them.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "schiffe",
+          "element": "ship",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "Off Cumae, one behind the other",
+          "facts": [
+            "livy-gracchus-reads-the-letters"
+          ]
+        },
+        {
+          "id": "boot",
+          "element": "boat",
+          "side": "neutral",
+          "do": [
+            "move"
+          ],
+          "where": "From the town out to them",
+          "facts": [
+            "livy-gracchus-reads-the-letters"
+          ]
+        },
+        {
+          "id": "tiberius-gracchus",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "tiberius-gracchus",
+          "do": [],
+          "where": "In the town",
+          "facts": [
+            "livy-gracchus-reads-the-letters"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the ships",
+          "facts": [
+            "livy-gracchus-reads-the-letters"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "The five ships are those of meer-rom, in the same order",
+        "Cannot be drawn yet: a sealed roll in a hand"
+      ],
+      "words": [
+        "Word on the map: 'Freund oder Feind?'"
+      ],
+      "sources": [
+        {
+          "element": "schiffe: Off Cumae, one behind the other",
+          "tag": "fact",
+          "facts": [
+            "livy-gracchus-reads-the-letters"
+          ]
+        },
+        {
+          "element": "boot: From the town out to them",
+          "tag": "fact",
+          "facts": [
+            "livy-gracchus-reads-the-letters"
+          ]
+        },
+        {
+          "element": "tiberius-gracchus: In the town",
+          "tag": "fact",
+          "facts": [
+            "livy-gracchus-reads-the-letters"
+          ]
+        },
+        {
+          "element": "wort: Over the ships",
+          "tag": "fact",
+          "facts": [
+            "livy-gracchus-reads-the-letters"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "brief-senat",
+      "made_from": "ef9e3b55ad98",
+      "stage": "adria",
+      "camera": {
+        "start": "Scene 3. From Rome to Macedonia, then the coast of Illyria, as in scene 1",
+        "end": "The same: the camera stands still",
+        "why": "Back to the view that holds both, Rome and Philip"
+      },
+      "happens": "The wide map in the evening. Rome alone is lit. A thought stands over it, and it points east, across the sea.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "gedanke",
+          "element": "sign.thought",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside Rome",
+          "facts": [
+            "livy-rome-sends-a-fleet-against-philip"
+          ]
+        },
+        {
+          "id": "philip-v",
+          "element": "counter.hero",
+          "side": "macedon",
+          "for": "philip-v",
+          "do": [],
+          "where": "At Pella, small",
+          "facts": [
+            "livy-gracchus-reads-the-letters"
+          ]
+        },
+        {
+          "id": "feuer",
+          "element": "fire",
+          "side": "neutral",
+          "do": [],
+          "where": "In Rome",
+          "facts": [
+            "livy-rome-sends-a-fleet-against-philip"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: the Senate as a room is not needed; the map says it"
+      ],
+      "words": [
+        "Thought cloud: 'Noch ein Krieg, gegen Makedonien?' Im Senat, nach Livius 23.38"
+      ],
+      "sources": [
+        {
+          "element": "gedanke: Beside Rome",
+          "tag": "fact",
+          "facts": [
+            "livy-rome-sends-a-fleet-against-philip"
+          ]
+        },
+        {
+          "element": "philip-v: At Pella, small",
+          "tag": "fact",
+          "facts": [
+            "livy-gracchus-reads-the-letters"
+          ]
+        },
+        {
+          "element": "feuer: In Rome",
+          "tag": "fact",
+          "facts": [
+            "livy-rome-sends-a-fleet-against-philip"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "brief-flotte",
+      "made_from": "88ffa7e0e069",
+      "stage": "adria",
+      "camera": {
+        "start": "Scene 3. From Rome to Macedonia, then the coast of Illyria, as in scene 1",
+        "end": "Closes once to 610 km",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Red ships gather at Tarentum and spread along the narrow sea, north to south, until they lie across it like a bolt. The banner beside them is the praetor's of the first minute.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "schiffe",
+          "element": "ship",
+          "side": "rome",
+          "do": [
+            "appear",
+            "move"
+          ],
+          "where": "Across the strait",
+          "facts": [
+            "livy-rome-sends-a-fleet-against-philip"
+          ]
+        },
+        {
+          "id": "valerius-laevinus",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "valerius-laevinus",
+          "do": [
+            "appear"
+          ],
+          "where": "At Tarentum",
+          "facts": [
+            "livy-rome-sends-a-fleet-against-philip"
+          ]
+        },
+        {
+          "id": "staedte",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [],
+          "where": "At Dyrrhachium, Apollonia and Orikon",
+          "facts": [
+            "goldsworthy-philip-limited-war"
+          ]
+        },
+        {
+          "id": "philip-v",
+          "element": "counter.hero",
+          "side": "macedon",
+          "for": "philip-v",
+          "do": [],
+          "where": "At Pella, small",
+          "facts": [
+            "livy-rome-sends-a-fleet-against-philip"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the ships",
+          "facts": [
+            "livy-rome-sends-a-fleet-against-philip"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Laevinus' banner keeps the name strip, so that he is recognised"
+      ],
+      "words": [
+        "Word on the map: '55 Schiffe'"
+      ],
+      "sources": [
+        {
+          "element": "schiffe: Across the strait",
+          "tag": "fact",
+          "facts": [
+            "livy-rome-sends-a-fleet-against-philip"
+          ]
+        },
+        {
+          "element": "valerius-laevinus: At Tarentum",
+          "tag": "fact",
+          "facts": [
+            "livy-rome-sends-a-fleet-against-philip"
+          ]
+        },
+        {
+          "element": "staedte: At Dyrrhachium, Apollonia and Orikon",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-philip-limited-war"
+          ]
+        },
+        {
+          "element": "philip-v: At Pella, small",
+          "tag": "fact",
+          "facts": [
+            "livy-rome-sends-a-fleet-against-philip"
+          ]
+        },
+        {
+          "element": "wort: Over the ships",
+          "tag": "fact",
+          "facts": [
+            "livy-rome-sends-a-fleet-against-philip"
+          ]
+        },
+        {
+          "element": "Number of men and ships and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "brief-koenig",
+      "made_from": "120efcdfce6d",
+      "stage": "adria",
+      "camera": {
+        "start": "Scene 3. From Rome to Macedonia, then the coast of Illyria, as in scene 1",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "One small boat gets through and reaches the eastern coast. The violet banner hears it, too late. Over the land the light turns from summer to autumn.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "boot",
+          "element": "boat",
+          "side": "neutral",
+          "do": [
+            "move"
+          ],
+          "where": "To the coast south of Corcyra",
+          "facts": [
+            "livy-philip-loses-a-summer"
+          ]
+        },
+        {
+          "id": "philip-v",
+          "element": "counter.hero",
+          "side": "macedon",
+          "for": "philip-v",
+          "do": [],
+          "where": "At Pella",
+          "facts": [
+            "livy-philip-loses-a-summer"
+          ]
+        },
+        {
+          "id": "schiffe",
+          "element": "ship",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "Across the strait",
+          "facts": [
+            "livy-rome-sends-a-fleet-against-philip"
+          ]
+        },
+        {
+          "id": "valerius-laevinus",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "valerius-laevinus",
+          "do": [],
+          "where": "At Tarentum, small",
+          "facts": [
+            "livy-rome-sends-a-fleet-against-philip"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Below Philip",
+          "facts": [
+            "livy-philip-loses-a-summer"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: fields that turn from gold to brown"
+      ],
+      "words": [
+        "Word on the map: 'Ein Sommer verloren'"
+      ],
+      "sources": [
+        {
+          "element": "boot: To the coast south of Corcyra",
+          "tag": "fact",
+          "facts": [
+            "livy-philip-loses-a-summer"
+          ]
+        },
+        {
+          "element": "philip-v: At Pella",
+          "tag": "fact",
+          "facts": [
+            "livy-philip-loses-a-summer"
+          ]
+        },
+        {
+          "element": "schiffe: Across the strait",
+          "tag": "fact",
+          "facts": [
+            "livy-rome-sends-a-fleet-against-philip"
+          ]
+        },
+        {
+          "element": "valerius-laevinus: At Tarentum, small",
+          "tag": "fact",
+          "facts": [
+            "livy-rome-sends-a-fleet-against-philip"
+          ]
+        },
+        {
+          "element": "wort: Below Philip",
+          "tag": "fact",
+          "facts": [
+            "livy-philip-loses-a-summer"
+          ]
+        },
+        {
+          "element": "Where the ship landed",
+          "tag": "invented",
+          "why": "No source says so"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "hilfe-mago",
+      "made_from": "f2f192eea352",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 4. Carthage and Italy, 1,300 km wide, then opened to Spain, 1,800 km",
+        "end": "The same: the camera stands still",
+        "why": "Carthage, Italy and Spain have to stand in one picture: help can only go one way"
+      },
+      "happens": "Carthage, its harbour full of green ships. A dashed line runs from them to Italy, where the small green banner stands. Then a single ship comes in from the west.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "mago",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "mago",
+          "do": [
+            "appear"
+          ],
+          "where": "At Carthage",
+          "facts": [
+            "livy-magos-army-sent-to-spain"
+          ]
+        },
+        {
+          "id": "schiffe",
+          "element": "ship",
+          "side": "carthage",
+          "do": [
+            "appear"
+          ],
+          "where": "Off Carthage",
+          "facts": [
+            "livy-magos-army-sent-to-spain"
+          ]
+        },
+        {
+          "id": "weg",
+          "element": "arrow.move",
+          "do": [
+            "grow"
+          ],
+          "where": "From Carthage to Campania, planned",
+          "facts": [
+            "livy-magos-army-sent-to-spain"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Above Capua, small",
+          "facts": [
+            "livy-magos-army-sent-to-spain"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: horses, elephants and silver on the quay",
+        "On a scorched page: a plan (#928). The picture of the card does not show the page yet"
+      ],
+      "words": [
+        "Word at the way: '12.000 Mann für Hannibal'"
+      ],
+      "sources": [
+        {
+          "element": "mago: At Carthage",
+          "tag": "fact",
+          "facts": [
+            "livy-magos-army-sent-to-spain"
+          ]
+        },
+        {
+          "element": "schiffe: Off Carthage",
+          "tag": "fact",
+          "facts": [
+            "livy-magos-army-sent-to-spain"
+          ]
+        },
+        {
+          "element": "weg: From Carthage to Campania, planned",
+          "tag": "fact",
+          "facts": [
+            "livy-magos-army-sent-to-spain"
+          ]
+        },
+        {
+          "element": "hannibal: Above Capua, small",
+          "tag": "fact",
+          "facts": [
+            "livy-magos-army-sent-to-spain"
+          ]
+        },
+        {
+          "element": "Number of men and ships and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        },
+        {
+          "element": "The way to Italy",
+          "tag": "assumed",
+          "why": "Planned, never sailed"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "hilfe-spanien",
+      "made_from": "544434a50252",
+      "stage": "campaign",
+      "camera": {
+        "start": "Scene 4. Carthage and Italy, 1,300 km wide, then opened to Spain, 1,800 km",
+        "end": "Opens once from 1,300 to 1,800 km",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The dashed line to Italy goes out. The fleet turns, and a new line grows, long, to the west, to Spain. In Italy the green banner stands alone.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "realms",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "schiffe",
+          "element": "ship",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "From Carthage westwards",
+          "facts": [
+            "livy-magos-army-sent-to-spain"
+          ]
+        },
+        {
+          "id": "weg",
+          "element": "arrow.move",
+          "do": [
+            "grow"
+          ],
+          "where": "From Carthage to New Carthage",
+          "facts": [
+            "livy-magos-army-sent-to-spain"
+          ]
+        },
+        {
+          "id": "mago",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "mago",
+          "do": [],
+          "where": "At Carthage, small",
+          "facts": [
+            "livy-magos-army-sent-to-spain"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Above Capua, small",
+          "facts": [
+            "hoyos-one-reinforcement"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Word at the way: 'Nach Spanien statt nach Italien'"
+      ],
+      "sources": [
+        {
+          "element": "schiffe: From Carthage westwards",
+          "tag": "fact",
+          "facts": [
+            "livy-magos-army-sent-to-spain"
+          ]
+        },
+        {
+          "element": "weg: From Carthage to New Carthage",
+          "tag": "fact",
+          "facts": [
+            "livy-magos-army-sent-to-spain"
+          ]
+        },
+        {
+          "element": "mago: At Carthage, small",
+          "tag": "fact",
+          "facts": [
+            "livy-magos-army-sent-to-spain"
+          ]
+        },
+        {
+          "element": "hannibal: Above Capua, small",
+          "tag": "fact",
+          "facts": [
+            "hoyos-one-reinforcement"
+          ]
+        },
+        {
+          "element": "The course of the voyage",
+          "tag": "invented",
+          "why": "Livy says to Spain, no more"
+        },
+        {
+          "element": "One reinforcement only, perhaps in 214",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-bomilcar-in-214"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "hilfe-samniten",
+      "made_from": "02609e110f1d",
+      "stage": "kampanien",
+      "camera": {
+        "start": "Scene 5. The hills behind Nola, 40 km wide; then Nola, 6 km, as in episode 11",
+        "end": "The same: the camera stands still",
+        "why": "Cut to the ground of episode 11: the same Marcellus, a year later"
+      },
+      "happens": "The hills behind Nola in the evening. One fire, then a second, a third, a fourth. A red banner goes from one to the next. Nobody comes to stop it.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "marcellus",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "marcellus",
+          "do": [
+            "move"
+          ],
+          "where": "In the hills",
+          "facts": [
+            "livy-samnites-complain-to-hannibal"
+          ]
+        },
+        {
+          "id": "legion",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "Behind him",
+          "facts": [
+            "livy-samnites-complain-to-hannibal"
+          ]
+        },
+        {
+          "id": "feuer",
+          "element": "fire",
+          "side": "neutral",
+          "do": [
+            "appear"
+          ],
+          "where": "Four villages",
+          "facts": [
+            "livy-samnites-complain-to-hannibal"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the fires",
+          "facts": [
+            "livy-samnites-complain-to-hannibal"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: villages that burn"
+      ],
+      "words": [
+        "Word on the map: 'Wer schützt uns?'"
+      ],
+      "sources": [
+        {
+          "element": "marcellus: In the hills",
+          "tag": "fact",
+          "facts": [
+            "livy-samnites-complain-to-hannibal"
+          ]
+        },
+        {
+          "element": "legion: Behind him",
+          "tag": "fact",
+          "facts": [
+            "livy-samnites-complain-to-hannibal"
+          ]
+        },
+        {
+          "element": "feuer: Four villages",
+          "tag": "fact",
+          "facts": [
+            "livy-samnites-complain-to-hannibal"
+          ]
+        },
+        {
+          "element": "wort: Over the fires",
+          "tag": "fact",
+          "facts": [
+            "livy-samnites-complain-to-hannibal"
+          ]
+        },
+        {
+          "element": "Where the villages lay",
+          "tag": "invented",
+          "why": "East of Nola; the sources name the people, not the places"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "hilfe-nola",
+      "made_from": "0a7073e20972",
+      "stage": "kampanien",
+      "camera": {
+        "start": "Scene 5. The hills behind Nola, 40 km wide; then Nola, 6 km, as in episode 11",
+        "end": "Closes once to 6 km",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Nola again, the ring of wall, the red squares inside. The green line stands where it stood last year. At its edge a small troop of riders walks away, quietly, and does not look back.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "marcellus",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "marcellus",
+          "do": [],
+          "where": "Inside Nola",
+          "facts": [
+            "livy-nola-second-year"
+          ]
+        },
+        {
+          "id": "besatzung",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [],
+          "where": "Inside the ring",
+          "facts": [
+            "livy-nola-second-year"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Before his line",
+          "facts": [
+            "livy-nola-second-year"
+          ]
+        },
+        {
+          "id": "linie",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [],
+          "where": "North of the town",
+          "facts": [
+            "livy-nola-second-year"
+          ]
+        },
+        {
+          "id": "reiter",
+          "element": "counter.horse",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Away from the line, towards the Romans",
+          "facts": [
+            "livy-nola-second-year"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside the riders",
+          "facts": [
+            "livy-nola-second-year"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Camera, ring and line are those of episode 11, so that the viewer sees: nothing has changed for him, except this troop"
+      ],
+      "words": [
+        "Word on the map: '272 Reiter gehen'"
+      ],
+      "sound": "Hooves at a walk",
+      "sources": [
+        {
+          "element": "marcellus: Inside Nola",
+          "tag": "fact",
+          "facts": [
+            "livy-nola-second-year"
+          ]
+        },
+        {
+          "element": "besatzung: Inside the ring",
+          "tag": "fact",
+          "facts": [
+            "livy-nola-second-year"
+          ]
+        },
+        {
+          "element": "hannibal: Before his line",
+          "tag": "fact",
+          "facts": [
+            "livy-nola-second-year"
+          ]
+        },
+        {
+          "element": "linie: North of the town",
+          "tag": "fact",
+          "facts": [
+            "livy-nola-second-year"
+          ]
+        },
+        {
+          "element": "reiter: Away from the line, towards the Romans",
+          "tag": "fact",
+          "facts": [
+            "livy-nola-second-year"
+          ]
+        },
+        {
+          "element": "wort: Beside the riders",
+          "tag": "fact",
+          "facts": [
+            "livy-nola-second-year"
+          ]
+        },
+        {
+          "element": "Number of men and ships and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        },
+        {
+          "element": "Whether Marcellus won is disputed",
+          "tag": "fact",
+          "facts": [
+            "hoyos-nola-victories-roman-tradition"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "fluss-angriff",
+      "made_from": "eaa90a7c7319",
+      "stage": "apollonia",
+      "camera": {
+        "start": "Scene 6. The mouth of the Aous and Apollonia, 36 km wide; then the king's camp, 10 and 5 km",
+        "end": "The same: the camera stands still",
+        "why": "The last cut to the ground: the whole defeat of the king happens in this one landscape"
+      },
+      "happens": "A river winds from the sea through flat land. A string of small boats pushes up it, bend after bend. On its low hill, the red ring of Apollonia.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "boote",
+          "element": "boat",
+          "side": "neutral",
+          "do": [
+            "move"
+          ],
+          "where": "Up the river",
+          "facts": [
+            "livy-philip-flees-half-dressed"
+          ]
+        },
+        {
+          "id": "philip-v",
+          "element": "counter.hero",
+          "side": "macedon",
+          "for": "philip-v",
+          "do": [
+            "appear"
+          ],
+          "where": "Between the river and the town",
+          "facts": [
+            "livy-philip-flees-half-dressed"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the boats",
+          "facts": [
+            "livy-philip-flees-half-dressed"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: towns close up"
+      ],
+      "words": [
+        "Label: 'Apollonia'",
+        "Word on the map: '120 kleine Schiffe'"
+      ],
+      "sources": [
+        {
+          "element": "boote: Up the river",
+          "tag": "fact",
+          "facts": [
+            "livy-philip-flees-half-dressed"
+          ]
+        },
+        {
+          "element": "philip-v: Between the river and the town",
+          "tag": "fact",
+          "facts": [
+            "livy-philip-flees-half-dressed"
+          ]
+        },
+        {
+          "element": "wort: Over the boats",
+          "tag": "fact",
+          "facts": [
+            "livy-philip-flees-half-dressed"
+          ]
+        },
+        {
+          "element": "River and coast as they run today",
+          "tag": "assumed",
+          "why": "In antiquity the sea lay nearer to Apollonia and the river ran closer to it"
+        },
+        {
+          "element": "Where the king's camp lay",
+          "tag": "invented",
+          "why": "Between the town and the river; Livy only says before the town, with a way to the ships"
+        },
+        {
+          "element": "Orikon stays in the words",
+          "tag": "assumed",
+          "why": "It lies 40 km further south, outside this picture"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "fluss-stadt",
+      "made_from": "0f3436605d23",
+      "stage": "apollonia",
+      "camera": {
+        "start": "Scene 6. The mouth of the Aous and Apollonia, 36 km wide; then the king's camp, 10 and 5 km",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Night. Red ships lie at the mouth. A thin line leaves them and makes a wide curve to the north, far from the river, to the back gate. Beside the river the violet banner sleeps.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "schiffe",
+          "element": "ship",
+          "side": "rome",
+          "do": [
+            "appear"
+          ],
+          "where": "At the river's mouth",
+          "facts": [
+            "livy-philip-flees-half-dressed"
+          ]
+        },
+        {
+          "id": "weg",
+          "element": "arrow.move",
+          "do": [
+            "grow"
+          ],
+          "where": "From the mouth north of the plain to the town",
+          "facts": [
+            "livy-philip-flees-half-dressed"
+          ]
+        },
+        {
+          "id": "philip-v",
+          "element": "counter.hero",
+          "side": "macedon",
+          "for": "philip-v",
+          "do": [],
+          "where": "At his camp",
+          "facts": [
+            "livy-philip-flees-half-dressed"
+          ]
+        }
+      ],
+      "time": {
+        "light": "night",
+        "hour": "night",
+        "sure": "fact",
+        "facts": [
+          "livy-philip-flees-half-dressed"
+        ]
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: men who march without a light"
+      ],
+      "words": [
+        "Word at the way: 'Zweitausend Mann, lautlos'"
+      ],
+      "sound": "Frogs; steps in wet grass",
+      "sources": [
+        {
+          "element": "schiffe: At the river's mouth",
+          "tag": "fact",
+          "facts": [
+            "livy-philip-flees-half-dressed"
+          ]
+        },
+        {
+          "element": "weg: From the mouth north of the plain to the town",
+          "tag": "fact",
+          "facts": [
+            "livy-philip-flees-half-dressed"
+          ]
+        },
+        {
+          "element": "philip-v: At his camp",
+          "tag": "fact",
+          "facts": [
+            "livy-philip-flees-half-dressed"
+          ]
+        },
+        {
+          "element": "River and coast as they run today",
+          "tag": "assumed",
+          "why": "In antiquity the sea lay nearer to Apollonia and the river ran closer to it"
+        },
+        {
+          "element": "Where the king's camp lay",
+          "tag": "invented",
+          "why": "Between the town and the river; Livy only says before the town, with a way to the ships"
+        },
+        {
+          "element": "The course of the way",
+          "tag": "invented",
+          "why": "Livy: a way the king's men did not watch"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "fluss-ruhe",
+      "made_from": "1a3100c9149a",
+      "stage": "apollonia",
+      "camera": {
+        "start": "Scene 6. The mouth of the Aous and Apollonia, 36 km wide; then the king's camp, 10 and 5 km",
+        "end": "Closes once to 10 km",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Daylight. Inside the ring red squares sit still. Outside, three kilometres away, the king's camp lies in the sun, its gate open, nobody on the wall.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "roemer",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [],
+          "where": "Inside the town, sitting",
+          "facts": [
+            "livy-philip-flees-half-dressed"
+          ]
+        },
+        {
+          "id": "philip-v",
+          "element": "counter.hero",
+          "side": "macedon",
+          "for": "philip-v",
+          "do": [],
+          "where": "In his camp",
+          "facts": [
+            "livy-philip-flees-half-dressed"
+          ]
+        },
+        {
+          "id": "lager-maenner",
+          "element": "counter.foot",
+          "side": "macedon",
+          "do": [
+            "move"
+          ],
+          "where": "In the camp",
+          "facts": [
+            "livy-philip-flees-half-dressed"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside the camp",
+          "facts": [
+            "livy-philip-flees-half-dressed"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "The viewer knows, the king does not: hold the picture for four seconds"
+      ],
+      "words": [
+        "Word on the map: 'Philipp ahnt nichts'"
+      ],
+      "sources": [
+        {
+          "element": "roemer: Inside the town, sitting",
+          "tag": "fact",
+          "facts": [
+            "livy-philip-flees-half-dressed"
+          ]
+        },
+        {
+          "element": "philip-v: In his camp",
+          "tag": "fact",
+          "facts": [
+            "livy-philip-flees-half-dressed"
+          ]
+        },
+        {
+          "element": "lager-maenner: In the camp",
+          "tag": "fact",
+          "facts": [
+            "livy-philip-flees-half-dressed"
+          ]
+        },
+        {
+          "element": "wort: Beside the camp",
+          "tag": "fact",
+          "facts": [
+            "livy-philip-flees-half-dressed"
+          ]
+        },
+        {
+          "element": "River and coast as they run today",
+          "tag": "assumed",
+          "why": "In antiquity the sea lay nearer to Apollonia and the river ran closer to it"
+        },
+        {
+          "element": "Where the king's camp lay",
+          "tag": "invented",
+          "why": "Between the town and the river; Livy only says before the town, with a way to the ships"
+        },
+        {
+          "element": "Number of men and ships and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "fluss-lager",
+      "made_from": "71ac520ad195",
+      "stage": "apollonia",
+      "camera": {
+        "start": "Scene 6. The mouth of the Aous and Apollonia, 36 km wide; then the king's camp, 10 and 5 km",
+        "end": "Closes once to 5 km",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The next night, closer. A dark red stream runs in at the open gate and parts between the sleeping squares. No sound, no torch. Then the first of the sleepers falls.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "roemer",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move",
+            "fight"
+          ],
+          "where": "Through the gate into the camp",
+          "facts": [
+            "livy-philip-flees-half-dressed"
+          ]
+        },
+        {
+          "id": "schlafende",
+          "element": "counter.foot",
+          "side": "macedon",
+          "do": [
+            "fight",
+            "die"
+          ],
+          "where": "In the camp, asleep",
+          "facts": [
+            "livy-philip-flees-half-dressed"
+          ]
+        },
+        {
+          "id": "philip-v",
+          "element": "counter.hero",
+          "side": "macedon",
+          "for": "philip-v",
+          "do": [],
+          "where": "At his tent",
+          "facts": [
+            "livy-philip-flees-half-dressed"
+          ]
+        },
+        {
+          "id": "feuer",
+          "element": "fire",
+          "side": "neutral",
+          "do": [],
+          "where": "One lamp at the gate",
+          "facts": [
+            "livy-philip-flees-half-dressed"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "At the gate",
+          "facts": [
+            "livy-philip-flees-half-dressed"
+          ]
+        }
+      ],
+      "time": {
+        "light": "night",
+        "hour": "the next night",
+        "sure": "fact",
+        "facts": [
+          "livy-philip-flees-half-dressed"
+        ]
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Word on the map: 'Tausend sind schon drin'"
+      ],
+      "sound": "Nothing; then one cry",
+      "sources": [
+        {
+          "element": "roemer: Through the gate into the camp",
+          "tag": "fact",
+          "facts": [
+            "livy-philip-flees-half-dressed"
+          ]
+        },
+        {
+          "element": "schlafende: In the camp, asleep",
+          "tag": "fact",
+          "facts": [
+            "livy-philip-flees-half-dressed"
+          ]
+        },
+        {
+          "element": "philip-v: At his tent",
+          "tag": "fact",
+          "facts": [
+            "livy-philip-flees-half-dressed"
+          ]
+        },
+        {
+          "element": "feuer: One lamp at the gate",
+          "tag": "fact",
+          "facts": [
+            "livy-philip-flees-half-dressed"
+          ]
+        },
+        {
+          "element": "wort: At the gate",
+          "tag": "fact",
+          "facts": [
+            "livy-philip-flees-half-dressed"
+          ]
+        },
+        {
+          "element": "Where the king's camp lay",
+          "tag": "invented",
+          "why": "Between the town and the river; Livy only says before the town, with a way to the ships"
+        },
+        {
+          "element": "Number of men and ships and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "fluss-koenig",
+      "made_from": "e1a600d49a7a",
+      "stage": "apollonia",
+      "camera": {
+        "start": "Scene 6. The mouth of the Aous and Apollonia, 36 km wide; then the king's camp, 10 and 5 km",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Everything runs. Out of the camp, down to the water, violet without shields and without order. In front of them all, alone, the king's portrait.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "philip-v",
+          "element": "counter.hero",
+          "side": "macedon",
+          "for": "philip-v",
+          "do": [
+            "move"
+          ],
+          "where": "Ahead of his men, to the river",
+          "facts": [
+            "livy-philip-flees-half-dressed"
+          ]
+        },
+        {
+          "id": "fluechtende",
+          "element": "counter.foot",
+          "side": "macedon",
+          "do": [
+            "rout"
+          ],
+          "where": "Behind him",
+          "facts": [
+            "livy-philip-flees-half-dressed"
+          ]
+        },
+        {
+          "id": "roemer",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "In the camp and after them",
+          "facts": [
+            "livy-philip-flees-half-dressed"
+          ]
+        },
+        {
+          "id": "feuer",
+          "element": "fire",
+          "side": "neutral",
+          "do": [
+            "appear"
+          ],
+          "where": "In the camp",
+          "facts": [
+            "livy-philip-flees-half-dressed"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside the king",
+          "facts": [
+            "livy-philip-flees-half-dressed"
+          ]
+        }
+      ],
+      "time": {
+        "light": "night",
+        "hour": "the next night",
+        "sure": "fact",
+        "facts": [
+          "livy-philip-flees-half-dressed"
+        ]
+      },
+      "effects": [
+        "Weather: clear",
+        "No joke in the words; the picture does it: his guard is gone, he runs alone",
+        "Cannot be drawn yet: a king in his shirt"
+      ],
+      "words": [
+        "Word on the map: 'Zu den Schiffen!'"
+      ],
+      "sources": [
+        {
+          "element": "philip-v: Ahead of his men, to the river",
+          "tag": "fact",
+          "facts": [
+            "livy-philip-flees-half-dressed"
+          ]
+        },
+        {
+          "element": "fluechtende: Behind him",
+          "tag": "fact",
+          "facts": [
+            "livy-philip-flees-half-dressed"
+          ]
+        },
+        {
+          "element": "roemer: In the camp and after them",
+          "tag": "fact",
+          "facts": [
+            "livy-philip-flees-half-dressed"
+          ]
+        },
+        {
+          "element": "feuer: In the camp",
+          "tag": "fact",
+          "facts": [
+            "livy-philip-flees-half-dressed"
+          ]
+        },
+        {
+          "element": "wort: Beside the king",
+          "tag": "fact",
+          "facts": [
+            "livy-philip-flees-half-dressed"
+          ]
+        },
+        {
+          "element": "Where the king's camp lay",
+          "tag": "invented",
+          "why": "Between the town and the river; Livy only says before the town, with a way to the ships"
+        },
+        {
+          "element": "Number of men and ships and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "fluss-feuer",
+      "made_from": "6f6a7ecf7fb9",
+      "stage": "apollonia",
+      "camera": {
+        "start": "Scene 6. The mouth of the Aous and Apollonia, 36 km wide; then the king's camp, 10 and 5 km",
+        "end": "Opens once to 36 km",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Wide. The mouth is shut by red ships. Along the bank one fire after another: his own boats. A long violet column walks to the east, into the mountains, without a spear.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "schiffe",
+          "element": "ship",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "Across the river's mouth",
+          "facts": [
+            "livy-philip-burns-his-ships"
+          ]
+        },
+        {
+          "id": "feuer",
+          "element": "fire",
+          "side": "neutral",
+          "do": [
+            "appear"
+          ],
+          "where": "Along the bank, his own ships",
+          "facts": [
+            "livy-philip-burns-his-ships"
+          ]
+        },
+        {
+          "id": "philip-v",
+          "element": "counter.hero",
+          "side": "macedon",
+          "for": "philip-v",
+          "do": [
+            "move"
+          ],
+          "where": "At the head of his men",
+          "facts": [
+            "livy-philip-burns-his-ships"
+          ]
+        },
+        {
+          "id": "kolonne",
+          "element": "counter.foot",
+          "side": "macedon",
+          "do": [
+            "move"
+          ],
+          "where": "Towards the mountains",
+          "facts": [
+            "livy-philip-burns-his-ships"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "At the mouth",
+          "facts": [
+            "livy-philip-burns-his-ships"
+          ]
+        }
+      ],
+      "time": {
+        "light": "night",
+        "hour": "night",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: ships drawn up on a bank that burn"
+      ],
+      "words": [
+        "Word on the map: 'Die Mündung ist zu'"
+      ],
+      "sound": "Fire, far away",
+      "sources": [
+        {
+          "element": "schiffe: Across the river's mouth",
+          "tag": "fact",
+          "facts": [
+            "livy-philip-burns-his-ships"
+          ]
+        },
+        {
+          "element": "feuer: Along the bank, his own ships",
+          "tag": "fact",
+          "facts": [
+            "livy-philip-burns-his-ships"
+          ]
+        },
+        {
+          "element": "philip-v: At the head of his men",
+          "tag": "fact",
+          "facts": [
+            "livy-philip-burns-his-ships"
+          ]
+        },
+        {
+          "element": "kolonne: Towards the mountains",
+          "tag": "fact",
+          "facts": [
+            "livy-philip-burns-his-ships"
+          ]
+        },
+        {
+          "element": "wort: At the mouth",
+          "tag": "fact",
+          "facts": [
+            "livy-philip-burns-his-ships"
+          ]
+        },
+        {
+          "element": "River and coast as they run today",
+          "tag": "assumed",
+          "why": "In antiquity the sea lay nearer to Apollonia and the river ran closer to it"
+        },
+        {
+          "element": "Number of men and ships and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "fluss-bilanz",
+      "made_from": "5a2644b973eb",
+      "stage": "adria",
+      "camera": {
+        "start": "Scene 7. From Rome to Macedonia, as in scene 1; then Sicily, 620 km wide",
+        "end": "The same: the camera stands still",
+        "why": "The view in which the plan was made; now it is empty"
+      },
+      "happens": "The map from Rome to Macedonia. Red ships lie along the eastern coast. The violet banner is back where it stood. Between the two a pale line over the sea, the great plan, goes out.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "schiffe",
+          "element": "ship",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "Off Illyria",
+          "facts": [
+            "livy-philip-burns-his-ships"
+          ]
+        },
+        {
+          "id": "philip-v",
+          "element": "counter.hero",
+          "side": "macedon",
+          "for": "philip-v",
+          "do": [],
+          "where": "At Pella, small",
+          "facts": [
+            "hoyos-philip-never-asked"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Above Capua, small",
+          "facts": [
+            "hoyos-philip-not-wanted-in-italy"
+          ]
+        },
+        {
+          "id": "staedte",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [],
+          "where": "On the coast, still red",
+          "facts": [
+            "goldsworthy-livy-may-exaggerate-apollonia"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the ships",
+          "facts": [
+            "livy-philip-burns-his-ships"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear"
+      ],
+      "words": [
+        "Word on the map: 'Rom hält das Meer'"
+      ],
+      "sources": [
+        {
+          "element": "schiffe: Off Illyria",
+          "tag": "fact",
+          "facts": [
+            "livy-philip-burns-his-ships"
+          ]
+        },
+        {
+          "element": "philip-v: At Pella, small",
+          "tag": "fact",
+          "facts": [
+            "hoyos-philip-never-asked"
+          ]
+        },
+        {
+          "element": "hannibal: Above Capua, small",
+          "tag": "fact",
+          "facts": [
+            "hoyos-philip-not-wanted-in-italy"
+          ]
+        },
+        {
+          "element": "staedte: On the coast, still red",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-livy-may-exaggerate-apollonia"
+          ]
+        },
+        {
+          "element": "wort: Over the ships",
+          "tag": "fact",
+          "facts": [
+            "livy-philip-burns-his-ships"
+          ]
+        },
+        {
+          "element": "Perhaps smaller than Livy says",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-livy-may-exaggerate-apollonia"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "hieron-treue",
+      "made_from": "4d65b71a114a",
+      "stage": "adria",
+      "camera": {
+        "start": "Scene 7. From Rome to Macedonia, as in scene 1; then Sicily, 620 km wide",
+        "end": "Moves once to Sicily, 620 km",
+        "why": "No cut: the next episode is already on this map"
+      },
+      "happens": "The camera glides south to Sicily. One great city at the edge of the sea, one lamp in it. The lamp burns low.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "feuer",
+          "element": "fire",
+          "side": "neutral",
+          "do": [],
+          "where": "In Syracuse",
+          "facts": [
+            "livy-hiero-asks-for-loyalty"
+          ]
+        },
+        {
+          "id": "worte",
+          "element": "sign.speech",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside the speaker",
+          "facts": [
+            "livy-hiero-asks-for-loyalty"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: an old man, close; a portrait of Hieron"
+      ],
+      "words": [
+        "Speech bubble: 'Brecht das Bündnis mit Rom nicht!' König Hieron, nach Livius 24.4",
+        "Label: 'Syrakus'"
+      ],
+      "sound": "A slow breath",
+      "sources": [
+        {
+          "element": "feuer: In Syracuse",
+          "tag": "fact",
+          "facts": [
+            "livy-hiero-asks-for-loyalty"
+          ]
+        },
+        {
+          "element": "worte: Beside the speaker",
+          "tag": "fact",
+          "facts": [
+            "livy-hiero-asks-for-loyalty"
+          ]
+        },
+        {
+          "element": "Grain, archers, a golden Victory",
+          "tag": "fact",
+          "facts": [
+            "livy-hiero-sends-help-216"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "hieron-enkel",
+      "made_from": "6632aa4f5981",
+      "stage": "adria",
+      "camera": {
+        "start": "Scene 7. From Rome to Macedonia, as in scene 1; then Sicily, 620 km wide",
+        "end": "Stands still; the last picture is held four seconds",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The lamp is out. Morning over Syracuse, and nobody cheers. From the harbour a line leaves for the north, along the coast, to the small green banner.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside Syracuse",
+          "facts": [
+            "livy-hiero-asks-for-loyalty"
+          ]
+        },
+        {
+          "id": "weg",
+          "element": "arrow.move",
+          "do": [
+            "grow"
+          ],
+          "where": "From Syracuse to Campania",
+          "facts": [
+            "livy-hieronymus-joins-hannibal"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Above Capua, small",
+          "facts": [
+            "livy-hieronymus-joins-hannibal"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "morning",
+        "sure": "assumed",
+        "why": "No source gives the hour."
+      },
+      "effects": [
+        "Weather: clear",
+        "The way stays lit when everything else grows dark: episode 13 begins at its other end",
+        "Cannot be drawn yet: a square full of silent people"
+      ],
+      "words": [
+        "Word on the map: 'Ein König von fünfzehn Jahren'",
+        "Word at the way: 'Gesandte zu Hannibal'"
+      ],
+      "sources": [
+        {
+          "element": "wort: Beside Syracuse",
+          "tag": "fact",
+          "facts": [
+            "livy-hiero-asks-for-loyalty"
+          ]
+        },
+        {
+          "element": "weg: From Syracuse to Campania",
+          "tag": "fact",
+          "facts": [
+            "livy-hieronymus-joins-hannibal"
+          ]
+        },
+        {
+          "element": "hannibal: Above Capua, small",
+          "tag": "fact",
+          "facts": [
+            "livy-hieronymus-joins-hannibal"
+          ]
+        },
+        {
+          "element": "The course of the way",
+          "tag": "invented",
+          "why": "No source names it"
+        },
+        {
+          "element": "Two brothers from Hannibal's army come back with them",
+          "tag": "fact",
+          "facts": [
+            "polybius-hippocrates-and-epicydes"
+          ]
+        }
+      ],
+      "changed_in": 1
+    }
+  ]
+}

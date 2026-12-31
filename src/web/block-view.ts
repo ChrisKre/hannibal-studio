@@ -7,15 +7,19 @@ import { Color } from "three";
 import style from "../../data/block-style.json" with { type: "json" };
 import { type BlockGround, held, TILT } from "../scene/block-ground.ts";
 import { cityScene } from "../kits/cities/index.ts";
-import { clearings, H, sideOf, signsOnMen, type Plan, planAt, sizeAt } from "../scene/blocks.ts";
-import { between, borderBlocks, citiesOf, citySides, type CityStand, cityStates, landUnder, MAP, type Realms, type RealmsInput, realmsOf, stateOf, type Then, thenKey, townParts, townsBetween, townsOf, type TownStand } from "../scene/block-map.ts";
+import { cameraAt, clearings, H, sideOf, signsOnMen, type Plan, planAt, sizeAt } from "../scene/blocks.ts";
+import { between, borderBlocks, citiesOf, citySides, type CityStand, cityStates, foundedLooks, landUnder, MAP, type Realms, type RealmsInput, realmsOf, stateOf, type Then, thenKey, townParts, townsBetween, townsOf, type TownStand } from "../scene/block-map.ts";
 import type { Projection } from "../geo/projection.ts";
 import type { Stage } from "./ground.ts";
 import { type LeaderStand, leaderWide } from "../kits/banner/index.ts";
 import { burnAt } from "../kits/fire/index.ts";
 import type { Moment, Scene, View } from "../scene/model.ts";
 import { BlockRenderer } from "./blocks.ts";
+import type { CutNow } from "../kits/cuts/index.ts";
+import { drawCut, drawLine, drawNames, heightsSaid, type Room, roomFor, sideOf as cutSide, slid } from "./block-cut.ts";
 import { drawKits } from "../kits/draw.ts";
+import type { PageNow } from "../kits/pages/index.ts";
+import type { PageShown } from "./block-page.ts";
 import { credit } from "./ground.ts";
 import { look, SIGN_FONTS } from "../kits/signs/look.ts";
 import { strip } from "../kits/signs/told.ts";
@@ -88,6 +92,9 @@ export class BlockView {
   /** The style signs are drawn in instead of the scene's own, to try it on. */
   signs: string | undefined;
   private readonly g: BlockGround;
+  /** The land of the last picture, where it was cut open: its halves have slid apart. */
+  private apart: { now: CutNow; room: Room } | null = null;
+  private readonly rooms = new Map<string, Room>();
   private world: { stage: Stage & { projection: Projection }; realms: Record<string, RealmsInput> } | null = null;
   private readonly years = new Map<string, Realms>();
   private readonly masks = new Map<string, HTMLCanvasElement>();
@@ -178,30 +185,42 @@ export class BlockView {
     this.r.aim(v, w, h);
   }
   px(p: readonly [number, number]): [number, number] {
-    return this.r.px(p[0], p[1]);
+    const [x, y] = this.r.px(p[0], p[1]);
+    return [x, y + (this.apart ? slid(this.apart.now, this.apart.room, p[1]) : 0)];
   }
   ground(x: number, y: number): [number, number] {
-    return this.r.ground(x, y);
+    if (!this.apart) return this.r.ground(x, y);
+    // In the gap it is the line itself.
+    const { now, room } = this.apart;
+    const [north, south] = [now.y, now.y - 0.01].map((q) => slid(now, room, q)) as [number, number];
+    const [a, b] = [this.r.ground(x, y - north), this.r.ground(x, y - south)];
+    return a[1] >= now.y ? a : b[1] < now.y ? b : [a[0], now.y];
   }
 
   draw(ctx: Ctx, scene: Scene, m: Moment, u: number, asked: View = m.view): void {
     const [w, h] = [ctx.canvas.width, ctx.canvas.height];
     const view = held(this.g, asked, w, h);
+    this.apart = null;
     if (scene !== this.last) {
       this.last = scene;
+      this.rooms.clear();
       const clear = clearings(scene);
       const key = clear.map((p) => p.map((q) => Math.round(q / 60)).join()).sort().join(" ");
       if (key !== this.planted) this.r.plant(clear);
       this.planted = key;
     }
-    const plan = planAt(scene, this.r.on, m.t, view, m);
+    // Whoever is on a page is drawn alone, and on the land only as far as the page has not taken him yet.
+    const onLand = m.marks.some((q) => q.page) ? { ...m, marks: m.marks.flatMap((q) => (!q.page ? [q] : q.page.land > 0.001 ? [{ ...q, alpha: q.alpha * q.page.land }] : [])) } : m;
+    const plan = planAt(scene, this.r.on, m.t, view, onLand);
+    const page = this.page(scene, m, view, w, h, u);
     const realms = this.realms(m);
     let cities: CityStand[] = [];
     let towns: TownStand[] = [];
     if (this.r.on.map) {
-      cities = citiesOf(this.world?.stage.places ?? [], this.r.on, view, this.sides(m), m.cities);
       const input = this.world?.realms[m.realms?.campaign ?? CAMPAIGN];
-      const states = input ? cityStates(input, m.realms?.then ?? { year: 218 }, m.realms?.from) : {};
+      const then = m.realms?.then ?? { year: 218 };
+      cities = citiesOf(this.world?.stage.places ?? [], this.r.on, view, this.sides(m), input ? foundedLooks(input, m.cities, then, m.realms?.from) : m.cities);
+      const states = input ? cityStates(input, then, m.realms?.from) : {};
       const top = (s: string) => COLOURS[s]!.top;
       for (const c of cities) {
         // A fire of the scene that stands in a city sets it alight, as it does a camp.
@@ -216,7 +235,7 @@ export class BlockView {
       const up = m.realms?.alpha ?? 0;
       if (realms && up > 0.02) plan.blocks.push(...borderBlocks(realms, this.r.on, view, sideOf).map((b) => ({ ...b, H: b.H * up })));
     }
-    this.r.draw(plan, w, h, { ss: this.ss, cities, clear: towns.map((t) => [t.x, t.y, 0.62 * t.wide * t.shown]) });
+    this.r.draw(plan, w, h, { ss: this.ss, page, cities, clear: towns.map((t) => [t.x, t.y, 0.62 * t.wide * t.shown]) });
     this.townsShown = towns;
     this.armies = plan.armies;
     ctx.save();
@@ -243,7 +262,10 @@ export class BlockView {
     }
     if (this.r.on.map && this.named) this.names(ctx, cities, towns, u, heads.map((q) => q.box));
     this.water(ctx, plan, u);
-    this.over(ctx, m, u, this.signs ?? scene.file.sign_style);
+    drawKits(ctx, m.effects, { px: (p) => this.px(p), u, t: m.t, ink: INK.name, halo: INK.halo });
+    const cut = (m.effects.cuts as CutNow[])[0];
+    const said = cut ? this.cut(ctx, scene, m, plan, cut, view, asked === m.view, u) : [];
+    this.over(ctx, said.length ? { ...m, texts: [...m.texts, ...said] } : m, u, this.signs ?? scene.file.sign_style);
     // A sign of a group with a commander stands beside his banner.
     const banners = heads.filter((h) => h.l.alpha > 0.3).map((h) => ({ of: h.l.of, x: h.box[0], y: h.box[1], w: h.box[2] - h.box[0], h: h.box[3] - h.box[1], top: h.top }));
     const bannerOf = (group: string | null) => banners.find((h) => h.of.startsWith(`${group}/`));
@@ -254,6 +276,50 @@ export class BlockView {
     }) }));
     ctx.restore();
     credit(ctx, u);
+  }
+
+  /** The page that is open, where it lies on this picture, and who is on it. */
+  private page(scene: Scene, m: Moment, view: View, w: number, h: number, u: number): { plan: Plan; shown: PageShown } | null {
+    const now = (m.effects.pages as PageNow[])[0];
+    if (!now) return null;
+    this.r.aim(view, w, h);
+    const [x, y] = now.line[0]!;
+    const drawnFor = cameraAt(scene, now.drawn).mpu;
+    const none = Object.fromEntries(Object.keys(m.effects).map((k) => [k, []])) as Moment["effects"];
+    return {
+      plan: planAt(scene, this.r.on, m.t, view, { ...m, leaders: [], effects: none, marks: m.marks.filter((q) => q.page) }, "marks"),
+      shown: { at: this.px([x, y]), line: now.line.map((p) => this.px(p)), r: (now.r / view.mpu) * u, unit: (drawnFor / view.mpu) * u, open: now.open, seed: [Math.abs(x / 97) % 900, Math.abs(y / 89) % 900] },
+    };
+  }
+
+  /** Cuts the finished map open and shows the land from the side in the gap; gives back what the picture then has to say. */
+  private cut(ctx: Ctx, scene: Scene, m: Moment, plan: Plan, now: CutNow, view: View, own: boolean, u: number): Moment["texts"] {
+    const { width: w, height: h } = ctx.canvas;
+    const high = (x: number, y: number) => this.r.on.height(x, y);
+    // One gap for all the seconds it shows, whatever the scene's camera does; a free view has its own.
+    const [a, b] = now.between;
+    const views = own ? Array.from({ length: 25 }, (_, i) => held(this.g, cameraAt(scene, a + ((b - a) * i) / 24.001), w, h)) : [view];
+    const key = `${w}x${h} ${own ? a : `${view.x} ${view.mpu}`} ${now.y}`;
+    let room = this.rooms.get(key);
+    if (!room) this.rooms.set(key, (room = roomFor(now, views, high, w, h, u)));
+    const s = cutSide(now, room, view, (p) => this.px(p), high, w, h, u);
+    if (now.open < 0.002) {
+      drawLine(ctx, now, s.edge, u);
+      return [];
+    }
+    const map = document.createElement("canvas");
+    [map.width, map.height] = [w, h];
+    map.getContext("2d")!.drawImage(ctx.canvas, 0, 0);
+    const { tall } = s;
+    this.r.side(plan, { x: view.x, y: now.y, mpp: s.mpp, low: s.low }, w, tall, h, { ss: this.ss });
+    const strip = document.createElement("canvas");
+    [strip.width, strip.height] = [w, tall];
+    strip.getContext("2d")!.drawImage(this.r.canvas, 0, h - tall, w, tall, 0, 0, w, tall);
+    drawCut(ctx, map, strip, now, room, s, plan.light.night, u);
+    drawNames(ctx, now, s, view, high, u, INK.name);
+    this.apart = { now, room };
+    const text = heightsSaid(this.g.raise);
+    return text ? [{ text, kind: "caption", screen: [(178 * u) / w, 1 - (52 * u) / h], alpha: now.open } as Moment["texts"][number]] : [];
   }
 
   /** The box of men on the picture who stand between two corners of the ground, for a sign to keep clear of. */
@@ -472,10 +538,9 @@ export class BlockView {
     }
   }
 
-  /** Effects and words. */
+  /** Words. */
   private over(ctx: Ctx, m: Moment, u: number, style?: string): void {
     const [w, h] = [ctx.canvas.width, ctx.canvas.height];
-    drawKits(ctx, m.effects, { px: (p) => this.px(p), u, t: m.t, ink: INK.name, halo: INK.halo });
     const signs = look(undefined, style);
     const told = signs.told === "ribbon";
     for (const s of m.texts) {

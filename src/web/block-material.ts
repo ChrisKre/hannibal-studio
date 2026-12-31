@@ -69,8 +69,8 @@ const LIGHTS_FRAGMENT = T.ShaderChunk.lights_fragment_begin
   .replace(/#endif\s*#if defined\( RE_IndirectSpecular \)/, "irradiance *= mix(airS.yzw, vec3(1.), airUp);\n#endif\n#if defined( RE_IndirectSpecular )");
 
 export type Shader = { uniforms: Record<string, { value: unknown }>; vertexShader: string; fragmentShader: string };
-/** Every material writes its colour and its normal in one pass: the ink needs both, and drawing twice costs twice. `inked`: false for what has edges of its own. */
-export const two = <M extends T.Material>(m: M, more?: (q: Shader) => void, inked = true): M => {
+/** Every material writes its colour and its normal in one pass: the ink needs both, and drawing twice costs twice. `inked`: false for what has edges of its own. `thing`: what stands on the land and stays itself where the land turns into a page (block-page.ts). */
+export const two = <M extends T.Material>(m: M, more?: (q: Shader) => void, inked = true, thing = false): M => {
   m.onBeforeCompile = (q: Shader) => {
     const lit = !(m instanceof T.MeshBasicMaterial);
     if (lit) Object.assign(q.uniforms, AIR);
@@ -78,12 +78,12 @@ export const two = <M extends T.Material>(m: M, more?: (q: Shader) => void, inke
       .replace("#include <common>", `layout(location = 1) out highp vec4 outN;\n#include <common>${lit ? `\n${AIR_GLSL}` : ""}`)
       // What has no ink wears its side's colour, and a yellow sun would turn blue grey: it stands in whiter light.
       .replace("#include <lights_fragment_begin>", inked ? LIGHTS_FRAGMENT : LIGHTS_FRAGMENT.replace("mix(airS.x, 1., airUp);", "mix(airS.x, 1., airUp);\ndirectLight.color = mix(directLight.color, vec3(.62, .70, .80) * dot(directLight.color, vec3(.3, .59, .11)) * 1.1, .75);"))
-      .replace("#include <opaque_fragment>", `#include <opaque_fragment>\noutN = vec4(${m instanceof T.MeshBasicMaterial ? ".5,.5,1." : "normalize(normal) * .5 + .5"}, ${inked ? "1." : ".5"});`);
+      .replace("#include <opaque_fragment>", `#include <opaque_fragment>\noutN = vec4(${m instanceof T.MeshBasicMaterial ? ".5,.5,1." : "normalize(normal) * .5 + .5"}, ${inked ? (thing ? ".9" : "1.") : ".5"});`);
     more?.(q);
   };
   // three.js tells programs apart by the text of onBeforeCompile alone, which is the same for every material here: without
   // a key of its own, what has no ink got the program of what has.
-  m.customProgramCacheKey = () => `${inked} ${more ?? ""}`;
+  m.customProgramCacheKey = () => `${inked} ${thing} ${more ?? ""}`;
   return m;
 };
 /** A number of data/block-style.json as GLSL. */
@@ -104,15 +104,19 @@ export const shade = (() => {
   return t;
 })();
 
+/** 1 while what is on a page is drawn alone (block-page.ts): then how much of a thing is seen goes into its picture as a share, not as a grain. */
+export const ALONE = { alone: { value: 0 } };
 /**
  * What comes or goes is seen a little at a time, in its place and at its own size: of a thing that is half there every
  * second pixel is drawn, evenly spread, and the finer picture they are taken from makes one even veil of them.
  */
 export const fades = (q: Shader) => {
+  Object.assign(q.uniforms, ALONE);
   q.vertexShader = q.vertexShader.replace("#include <common>", "#include <common>\nattribute float there;varying float seen;").replace("#include <begin_vertex>", "#include <begin_vertex>\nseen=there;");
   q.fragmentShader = q.fragmentShader
-    .replace("#include <common>", "#include <common>\nvarying float seen;float half2(vec2 a){a=floor(a);return fract(a.x/2.+a.y*a.y*.75);}")
-    .replace("#include <clipping_planes_fragment>", "#include <clipping_planes_fragment>\nif(seen<.999&&half2(.5*gl_FragCoord.xy)*.25+half2(gl_FragCoord.xy)+.03125>=seen)discard;");
+    .replace("#include <common>", "#include <common>\nvarying float seen;uniform float alone;float half2(vec2 a){a=floor(a);return fract(a.x/2.+a.y*a.y*.75);}")
+    .replace("#include <clipping_planes_fragment>", "#include <clipping_planes_fragment>\nif(alone<.5&&seen<.999&&half2(.5*gl_FragCoord.xy)*.25+half2(gl_FragCoord.xy)+.03125>=seen)discard;")
+    .replace(/outN = vec4\(.*\);/, (s) => `${s}\nif(alone>.5)outN.a=seen;`);
 };
 
 /** So many of one shape, none shown yet. `fading`: each has a share of itself to be seen (`fades`), its shadow too. */

@@ -17,6 +17,8 @@ One private Artifact page, "Episode pages" ([#114](https://github.com/ChrisKre/h
 
 **What it holds:** claims, ids, statuses and the episode's own words. Never a passage's text or the words a fact quotes, so a private book's words never reach the page. **What the owner writes there** (comments on a part, beat, fact, the episode or the series; ticks; a request for `locked` or `published`) stays in the page's store until the Read run turns it into issues; a tick is a note, not a signature, and a request changes no status. The storyboard has a tab of its own, with its stills, sound and takes ([below](#storyboard-feedback)).
 
+**A storyboard's pictures** come in one file each, `stills/EPISODE/BRIEF-vN.json`: an array of `{ file, type, base64 }`, one picture a line (WebP where ffmpeg is there). An artifact holds at most 512 files, and 30 storyboards have more than 1,200 pictures. The page loads the file when its episode is opened.
+
 ### Listening pages: `content/listening.json`
 
 ```json

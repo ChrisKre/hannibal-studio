@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8">
+<title>Probeschau Rhône</title>
+<meta name="claude:search" content="Eine Seite zum Probeschauen eines Kartenfilms. Während der Film läuft, drückt der Zuschauer einen von drei Knöpfen: zieht sich, verstehe ich nicht, hier würde ich gehen. Danach zeigt eine Zeitleiste, bei welchem Satz das war. Mehrere Antworten lassen sich zusammen auswerten. Dunkel, olivgrün.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@800&family=Alegreya+Sans:wght@400;500;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;min-width:0}
+body{margin:0;color-scheme:dark;background:#1f2716;color:#efe9cf;font:17px/1.5 "Alegreya Sans",system-ui,sans-serif;padding:20px max(4vw,16px) 60px}
+main{max-width:1000px;margin:auto}h1,h2{font-family:Alegreya,Georgia,serif;line-height:1.05;margin:0 0 .35em}h1{font-size:clamp(30px,5vw,44px)}h2{font-size:28px;margin-top:40px}
+p{margin:0 0 .8em;max-width:68ch}.s{color:#c3c39d}
+video{display:block;width:100%;background:#000}
+.k{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0}
+button{font:800 18px/1.2 "Alegreya Sans",sans-serif;min-height:60px;border:0;color:#14190d;cursor:pointer;padding:8px}
+button:focus-visible,textarea:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.a{background:#e9c46a}.b{background:#9ecbe6}.c{background:#ff8a6b}.q{background:#465034;color:#efe9cf;min-height:46px;font-size:16px;padding:8px 16px}
+#line{position:relative;height:66px;background:#161c10;cursor:pointer;margin:6px 0}
+#line i{position:absolute;top:0;bottom:0;border-left:1px solid #37402a}#line b{position:absolute;width:4px;height:20px}#now{position:absolute;top:0;bottom:0;width:2px;background:#fff}
+ol{list-style:none;padding:0;margin:0}li{padding:9px 0;border-top:1px solid #465034;display:grid;grid-template-columns:52px minmax(0,1fr);gap:10px}li span{font-weight:800}
+textarea{width:100%;min-height:90px;background:#161c10;color:#efe9cf;border:1px solid #465034;font:16px/1.4 monospace;padding:10px}
+.r{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0;align-items:center}
+</style></head><body><main>
+<h1>Schau zu und drück, wenn es hakt</h1>
+<p>Der Film dauert knapp elf Minuten. Er ist ein Entwurf: Das Bild springt einmal in der Sekunde, Stimme und Musik sind vorläufig. Du musst nichts über Geschichte wissen. Tippe während des Films, so oft du willst.</p>
+<video id="v" src="film.mp4" poster="film.jpg" controls playsinline preload="metadata"></video>
+<div class="k"><button class="a" id="bL">Zieht sich</button><button class="b" id="bV">Verstehe ich nicht</button><button class="c" id="bA">Hier würde ich gehen</button></div>
+<p class="s">Tasten: 1, 2, 3. Rückgängig: Z.</p>
+<div id="line" role="img" aria-label="Zeitleiste mit deinen Marken"></div>
+<div class="r"><button class="q" id="undo">Letzte zurücknehmen</button><button class="q" id="copy">Mein Ergebnis kopieren</button><span class="s" id="msg" role="status"></span></div>
+<h2>Bei diesen Sätzen</h2><ol id="out"></ol>
+<h2>Mehrere Antworten zusammen</h2>
+<p class="s">Jeder Zuschauer schickt seine kopierte Zeile. Füge sie hier untereinander ein, dann zeigt die Seite, bei welchen Sätzen die meisten gedrückt haben. Nichts davon wird gespeichert oder gesendet.</p>
+<textarea id="all" aria-label="Kopierte Zeilen" placeholder="L45 V112 A301"></textarea>
+<ol id="sum"></ol>
+<p class="s" style="margin-top:40px;font-size:14px">Musik: „The Descent“, „Prelude and Action“, „Dark Times“, „Crusade“, „Hero Down“, „Interloper“, „Hitman“ von Kevin MacLeod (incompetech.com), <a style="color:inherit" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Höhendaten: produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.</p>
+</main>
+<script>{
+const $=i=>document.getElementById(i),v=$('v'),T=641,N={L:'Zieht sich',V:'Verstehe ich nicht',A:'Hier würde ich gehen'},C={L:'#e9c46a',V:'#9ecbe6',A:'#ff8a6b'},Y={L:2,V:23,A:44};
+let S=[],M=[];try{M=JSON.parse(localStorage.getItem('rhone-marken')||'[]')}catch{}
+const mm=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0'),beat=t=>S.findIndex(b=>t>=b[0]&&t<b[1]);
+const li=(t,k,x)=>{const l=document.createElement('li'),a=document.createElement('span'),d=document.createElement('div'),b=document.createElement('span');a.textContent=mm(t);b.textContent=k+'. ';if(C[k])b.style.color=C[k];d.append(b,x);l.append(a,d);return l};
+function draw(){const L=$('line');L.textContent='';S.forEach(b=>{const i=document.createElement('i');i.style.left=b[0]/T*100+'%';L.append(i)});
+M.forEach(([k,t])=>{const b=document.createElement('b');b.style.cssText=`left:${t/T*100}%;top:${Y[k]}px;background:${C[k]}`;L.append(b)});const n=document.createElement('div');n.id='now';n.style.left=v.currentTime/T*100+'%';L.append(n);
+$('out').replaceChildren(...(M.length?[...M].sort((a,b)=>a[1]-b[1]).map(([k,t])=>{const l=li(t,N[k],(S[beat(t)]||[0,0,''])[2]);l.querySelector('div span').style.color=C[k];return l}):[li(0,'Noch nichts gedrückt','Wenn du drückst, steht hier der Satz dazu.')]));try{localStorage.setItem('rhone-marken',JSON.stringify(M))}catch{}}
+const add=k=>{M.push([k,Math.round(v.currentTime)]);$('msg').textContent=N[k]+' bei '+mm(v.currentTime);draw()},undo=()=>{M.pop();$('msg').textContent='';draw()};
+$('bL').onclick=()=>add('L');$('bV').onclick=()=>add('V');$('bA').onclick=()=>add('A');$('undo').onclick=undo;
+addEventListener('keydown',e=>{if(e.target.id==='all'||e.metaKey||e.ctrlKey||e.repeat)return;const k={1:'L',2:'V',3:'A'}[e.key];if(k)add(k);else if(e.key==='z')undo()});
+$('line').onclick=e=>{const r=$('line').getBoundingClientRect();v.currentTime=(e.clientX-r.left)/r.width*T};
+v.ontimeupdate=()=>{const n=$('now');if(n)n.style.left=v.currentTime/T*100+'%'};
+$('copy').onclick=async()=>{const t=M.map(m=>m[0]+m[1]).join(' ')+' Ende'+Math.round(v.currentTime);try{await navigator.clipboard.writeText(t);$('msg').textContent='Kopiert. Schick die Zeile an den, der dich gebeten hat.'}catch{$('msg').textContent=t}};
+$('all').oninput=()=>{const c=new Map;$('all').value.split('\n').forEach((l,who)=>{for(const m of l.matchAll(/\b([LVA])(\d{1,3})\b/g)){const b=beat(+m[2]);if(b<0)continue;const o=c.get(b)||{L:new Set,V:new Set,A:new Set};o[m[1]].add(who);c.set(b,o)}});
+$('sum').replaceChildren(...[...c].map(([b,o])=>[b,o,new Set([...o.L,...o.V,...o.A]).size]).sort((x,y)=>y[2]-x[2]).map(([b,o,n])=>li(S[b][0],n+' Zuschauer'+' ('+Object.keys(N).filter(k=>o[k].size).map(k=>N[k].toLowerCase()+' '+o[k].size).join(', ')+')',S[b][2])))};
+fetch('saetze.json').then(r=>r.json()).then(j=>{S=j;draw()});draw();
+}</script></body></html>

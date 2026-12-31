@@ -45,10 +45,42 @@ Every episode opens and ends the same way, made from its episode file and the se
 | `chapter-PART` | 4 s | "Kapitel N" and the part's title over a spear; beside them the land in ink, into which the colours run. For every part but the cold open and the title |
 | `end` | 20 s | "Nächste Folge" and the next episode's title (by `number` in `content/episodes/`); the boxes YouTube's end-screen elements take stay free, two videos in the frame of spears, subscribe in the ring at the lower left (`END_FREE`: our layout, placed by hand in YouTube Studio) |
 
-- **What a series says**: `cards` in its [`data/series.json`](../shared-studio/README.md#settings-of-a-series). A series without it has no cards, and the command says so.
+- **What the map shows:** how things stood in the story, by its [events](../facts-and-library/formats.md#what-an-event-changes) and their facts (`standsOf` in `src/scene/cards.ts`). The title and the chapters show the moment right before the first of the episode's `events` within its `span`, so that a title gives nothing away; the end screen the moment after the last one. An event the episode only looks back or ahead to lies outside the span and does not count. Nobody writes a year on an episode: a wrong map is corrected at the event.
+- **What a series says**: its motif, side and map, in `cards` of its [`data/series.json`](../shared-studio/README.md#settings-of-a-series). A series without it has no cards, and the command says so.
 - **What an episode may say**, each optional: `"opens": { "look": [x, y], "width_km": 430 }`, the land its title opens and its chapters show, in metres on the cards' stage; on a part `"opens"` for a chapter's own land, and `"page": "black"` for gold on black. The black page is for a part that tells of a night, a death or the fall of a city, and for nothing else.
 
 Each card goes to `renders/films/cards-EPISODE/CARD.mp4` with its report. [`master`](#the-finished-film-npm-run-master-327) places them between the shots.
+
+## Pages inside a scene (`leaves`, #773)
+
+For a sentence or two the picture of a scene turns into a page of the book and back into the map. A scene file lists them in `leaves`; `src/kits/book/index.ts` says what is allowed, `leaves.ts` has the layouts, `src/web/leaves.ts` draws them. In the editor they stand in the timeline, in the evidence lens and in the list of things; they are written by the agent's tools (`add` to `leaves`), not by a click yet.
+
+```json
+"leaves": [{ "id": "heer", "page": "numbers", "from": "am-ebro", "to": "am-ebro.end", "words": "Hannibals Heer", "note": "Mann", "source": "Polybius",
+  "lines": [{ "words": "am Ebro", "number": 102000, "facts": ["…"] }, { "words": "an der Rhône", "number": 46000, "facts": ["…"] }] }]
+```
+
+| `page` | For | Needs | May have | Comes and goes by |
+|---|---|---|---|---|
+| `question` | The question the story now asks | `words` | | `leaf` |
+| `year` | A jump in time; the years beside it stand on a spear | `number`, the year BC | `words`: "Ein Jahr vorher" | `leaf` |
+| `person` | Who comes in; drawn in ink, then in colour | `who`: one leader of the series; `words`, the name | `note` | `leaf` |
+| `opponents` | Two who meet | `who`: two leaders | | `blade` |
+| `scene` | The running picture in a frame of spears | `words` under it | | `ink` |
+| `source` | Who says so | `words`, `source`, a fact | | `leaf` |
+| `tellings` | Two tellings that disagree | `words`; two `lines` with `words`, `source`, facts, and in `note` how sure it is | | `leaf` |
+| `plan` | What somebody means to do, fears or believes: only drawn, never in colour | `words` at its goal, `way` (two places or more), a fact, and in `assume` what of the way no source gives | `note` | `ink` |
+| `numbers` | Two to four numbers as rows of spears | `words`; `lines` with `words`, `number`, facts; `note`: what is counted | `source` | `leaf` |
+| `thing` | The picture explained | `words`; one to three `lines` with `words`, `on` (a place) and `note` | `note` | `ink` |
+| `outcome` | How it ended, with the broken disc of a side | `words` | `note` | `fire` |
+| `turn` | No page: the way from the picture just before `from` to the picture now, for a jump of the camera; 0.4 to 3 s | | | `fire` |
+
+- **Every page** also takes `of` (the side whose shield and spears it carries), `skin` (`"black"` for a night, a death or the fall of a city), and `in` and `out`, its ways if not its kind's own. **The ways mean something:** `fire` another place, `leaf` a turned page and another time, `ink` something only drawn, `blade` a battle.
+- **Time.** A way takes 1.1 s, so a page needs at least 3.2 s; what lies on it is written while it comes.
+- **Who has no portrait** is shown by the shield of their side. One spear stands for 1, 2 or 5 with noughts, so that no row needs more than 22; the page says for how many.
+- **Checked** (`npm run check`): facts or `assume` behind every page but `question` and `turn`; facts behind each telling and number, and the number in one of them; leaders the series knows; one page at a time; the camera stands still under a `plan` and a `thing`. A sign or a text under a page is a warning.
+- **Pictures that are not 16:9** show the page in the middle, dark round it. Ways between two scenes of a film are not built.
+- **Not the same as `pages`:** those turn [a piece of the land](../effects/README.md#a-page) into parchment while the scene goes on, and are the rule for a plan, a fear or a memory. The `plan` here is for a map with nobody on it, only a way.
 
 ## Packaging: titles, thumbnails and the sources page
 

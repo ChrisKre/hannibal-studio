@@ -141,13 +141,16 @@ if(pt==1){float st=${F(1 / 46)};vec2 g=vec2(sgn(su+vec2(st,0.)).g-sgn(su-vec2(st
         // Who has fallen lies in the shadow of those who stand: a little light of its own keeps it to be seen.
         .replace("#include <emissivemap_fragment>", "totalEmissiveRadiance+=diffuseColor.rgb*((pt==3||sg.x>.5?.24:.12)+(pt>1?.7:.45)*pSay.y);");
       fades(q);
-    });
+    }, true, true);
     // All at once: made when first needed, their order, and with it the picture, would hang on what was drawn before.
     for (const kind of KINDS) {
       const g = shape(kind);
       for (const [k, n] of Object.entries(PER)) g.setAttribute(k, new T.InstancedBufferAttribute(new Float32Array(MOST * n), n));
       this.meshes.set(kind, many(scene, g, this.mat, MOST, true));
     }
+  }
+  get things(): T.InstancedMesh[] {
+    return [...this.meshes.values()];
   }
   draw(list: readonly Block[], turn: (q: Block) => T.Quaternion): void {
     for (const o of this.meshes.values()) o.count = 0;

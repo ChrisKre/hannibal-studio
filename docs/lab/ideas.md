@@ -20,7 +20,7 @@
 | 8 | [Draw only what is expensive once](#8-draw-only-what-is-expensive-once) | Technology | M | Low | New |
 | 9 | [A blind test of new German voices](#9-a-blind-test-of-new-german-voices) | Technology | S | Low | New |
 | 10 | [One film, a second language](#10-one-film-a-second-language) | Technology | M | Medium | New, touches a decision |
-| 11 | [The boredom button](#11-the-boredom-button) | Tools | S | Low | New |
+| 11 | [The boredom button](gaps.md#five-strangers-before-we-polish-more) | Tools | S | Low | Tested 31 Dec 2026 as a page with the Rhône film; waits for the owner |
 | 12 | [Point and say it](#12-point-and-say-it) | Tools | M | Medium | New |
 | 13 | [The sea drawn by its ships](#13-the-sea-drawn-by-its-ships) | Datasets | M | Medium | New |
 | 14 | [Are you driving on a Roman road?](#14-are-you-driving-on-a-roman-road) | Datasets | M | Medium | New |
@@ -42,11 +42,20 @@
 | 30 | [The war runs backwards](round-3.md#the-war-runs-backwards) | Storytelling | S to M | Low | **Picked** 30 Dec 2026 for Hannibal episode 15, issue #879 |
 | 31 | [The long shadow: an entrance for a new person](#31-the-long-shadow) | Storytelling | M | Low | **Picked** 30 Dec 2026 for Hannibal episode 5, only for Scipio, issue #875 |
 | 32 | [Formations for each army and age](#32-formations-for-each-army-and-age) | Animation | M | Low | **Picked** 30 Dec 2026, with the tortoise for Caesar, issue #890 |
-| 33 | [The shadow comes back](round-4.md#the-shadow-comes-back) | Storytelling, maps | M | Low | **Tested** 30 Dec 2026, waits for the owner |
-| 34 | [The king who was never at home](round-4.md#the-king-who-was-never-at-home) | New series, datasets | L, the first film M | Medium | **Tested** 30 Dec 2026, waits for the owner |
-| 35 | [Hannibal live](round-4.md#hannibal-live) | New format | M | High | **Tested** 30 Dec 2026, waits for the owner |
+| 33 | [The shadow comes back](round-4.md#the-shadow-comes-back) | Storytelling, maps | M | Low | **Kept for later** (owner, 31 Dec 2026), after a [third trial](round-4.md#third-look-one-shadow-from-the-atlantic-to-luxor): "We don't need the clip yet. I doubt I will use it for Hannibal". Nobody works on it until he says so |
+| 34 | [The king who was never at home](round-4.md#the-king-who-was-never-at-home) | New series, datasets | L, the first film M | Medium | **Kept for later** (owner, 31 Dec 2026), after a trial script: nobody works on it until he says so |
+| 35 | [Hannibal live](round-4.md#hannibal-live) | New format | M | High | **Picked** (owner, 31 Dec 2026) as the night at the Rubicon, with Caesar's episode 13: [#945](https://github.com/ChrisKre/hannibal-studio/issues/945). No stream without his yes |
 | 36 | [Fly the camera yourself](#36-fly-the-camera-yourself) | Tools | M | Medium | New |
 | 37 | [The water comes](#37-the-water-comes) | New series | L | Medium | New |
+| 38 | [The land raises its blocks](block-workshop.md#the-land-raises-its-blocks) | Animation | S to M | Low | **Kept** for a series told in blocks: "None for now" (owner, 31 Dec 2026) |
+| 39 | [The block that crumbles](block-workshop.md#the-block-that-crumbles) | Animation | M | Low | **Kept** for a series told in blocks: "None for now" (owner, 31 Dec 2026) |
+| 40 | [Lit from within](block-workshop.md#lit-from-within) | Animation | M | Medium | **Kept** for a series told in blocks: "None for now" (owner, 31 Dec 2026) |
+| 41 | [Cut the land open](battle-map.md#cut-the-land-open) | Maps | M | Low | **Picked** 31 Dec 2026 for Caesar episode 1, issue [#942](https://github.com/ChrisKre/hannibal-studio/issues/942), and Hannibal episode 21, issue [#943](https://github.com/ChrisKre/hannibal-studio/issues/943) |
+| 42 | [The field is a sundial](battle-map.md#the-field-is-a-sundial) | Maps | S to M | Low | **Picked** 31 Dec 2026 for Hannibal episode 23, issue [#944](https://github.com/ChrisKre/hannibal-studio/issues/944) |
+| 43 | [How far a trumpet carries](battle-map.md#how-far-a-trumpet-carries) | Maps, sound | M | Medium | **Picked** 31 Dec 2026 for Caesar episode 10, issue [#953](https://github.com/ChrisKre/hannibal-studio/issues/953); waits for the script |
+| 44 | [Let the picture speak first](gaps.md#let-the-picture-speak-first) | Storytelling, sound | S | Low | Tested 31 Dec 2026 on the Rhône film; waits for the owner |
+| 45 | [One real thing in every episode](gaps.md#one-real-thing-in-every-episode) | Storytelling | S per object | Medium | Tested 31 Dec 2026 with a coin; waits for the owner |
+| 46 | [A rough cut of the whole episode first](whole-episode.md) | Tools, storytelling | S to M | Low | Tested 31 Dec 2026 on Hannibal episode 4; waits for the owner |
 
 ## Tested
 
@@ -220,7 +229,7 @@
 
 - **In one sentence:** a private page plays a rough cut, and a few friends press a key whenever they are bored; the result is a curve over the beats.
 - **Why the owner would care:** the first reaction of real people, before a film is finished. Tools that [predict viewers with AI](https://www.itechguides.com/ai-virality-scores-for-youtube/) are no substitute.
-- **Reuse:** the episode pages. **Effort:** S. **Risk:** low. **Unproven:** whether five people are enough to see anything.
+- **Built as a trial** with the Rhône film: [test page](gaps.md#five-strangers-before-we-polish-more). **Effort:** S. **Risk:** low. **Unproven:** whether five people are enough to see anything.
 
 ### 12. Point and say it
 

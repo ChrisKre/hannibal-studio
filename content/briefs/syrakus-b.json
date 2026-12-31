@@ -1,0 +1,5050 @@
+{
+  "format": 1,
+  "script": "syrakus-b",
+  "episode": "syrakus",
+  "version": 1,
+  "fidelity": "board",
+  "changes": [
+    {
+      "version": 1,
+      "what": "First storyboard of episode 13: nine scenes, eight cuts, three maps, nothing drawn. The storm on the sea wall stands in one view.",
+      "answers": []
+    }
+  ],
+  "approved": null,
+  "ideas": [
+    {
+      "id": "stimmt-das",
+      "state": "used",
+      "beats": [
+        "sturm-spiegel"
+      ]
+    }
+  ],
+  "header": {
+    "stages": [
+      {
+        "stage": "syrakus",
+        "beats": "Scene 1, auftakt-flotte to titel",
+        "why": "The duel in one picture: a fleet and one man."
+      },
+      {
+        "stage": "adria",
+        "beats": "Scene 2, koenig-erbe to koenig-cannae",
+        "why": "How a friend of Rome becomes an enemy."
+      },
+      {
+        "stage": "syrakus",
+        "beats": "Scene 3, koenig-gasse to luege-tor",
+        "why": "Murder, peace and a lie, on one ground from Leontini to Syracuse."
+      },
+      {
+        "stage": "syrakus",
+        "beats": "Scene 4, plan-rom to hunger-plan",
+        "why": "The storm, and the man who stops it."
+      },
+      {
+        "stage": "adria",
+        "beats": "Scene 5, hunger-karthago",
+        "why": "Carthage puts everything on this island."
+      },
+      {
+        "stage": "henna",
+        "beats": "Scene 6, henna-theater to henna-toga",
+        "why": "Fear as a weapon, on a rock."
+      },
+      {
+        "stage": "adria",
+        "beats": "Scene 7, henna-folge",
+        "why": "What fear brings: the opposite."
+      },
+      {
+        "stage": "syrakus",
+        "beats": "Scene 8, maenner-bitte to ende-ehre",
+        "why": "The wall, the plague, the fleet, the end."
+      },
+      {
+        "stage": "adria",
+        "beats": "Scene 9, bilanz",
+        "why": "From Syracuse to Tarentum."
+      }
+    ],
+    "theme": "Block style, signs in the medieval book. No drawn scene; the lane in Leontini, the ship on its stern and the yard of Archimedes could be shown in real men, if the owner wants them.",
+    "light": "Given by sources: the night attack of the ships, the night on the wall and the morning after, the last hour before dawn at the harbour. Everything else is assumed and marked on its card.",
+    "counters": "Small men everywhere. Limestone men are Greeks: Syracuse and the towns of Sicily.",
+    "standards": "Hieronymus, Hippocrates, Archimedes, Marcellus, Appius, Himilco and Hannibal. Archimedes has a banner like a commander: he is one.",
+    "effects": "One great fight, the storm on the sea wall (60 to 80 seconds). The storm of Leontini and the land wall take 15 seconds each. Henna is no fight and is not shown as one.",
+    "needs": [
+      "The engines of Syracuse: throwers, beams, the iron hand",
+      "Two ships tied together with a covered ladder",
+      "A city close up: houses, theatre, gates",
+      "People without shields; men who kneel",
+      "Portraits of Archimedes, Hieronymus, Hippocrates, Appius and Himilco"
+    ],
+    "open": [
+      "Limestone for the Greek cities is a proposal",
+      "The course of the walls follows the edge of the heights; a map of the ancient city from a book would be better before the scenes are built",
+      "The ground of Syracuse and of Henna is new, with this pull request; the coast is today's"
+    ]
+  },
+  "beats": [
+    {
+      "id": "auftakt-flotte",
+      "made_from": "92b67f55edac",
+      "stage": "syrakus",
+      "camera": {
+        "start": "Scene 1. Syracuse and its two harbours, 15 km wide; then the sea wall, 3 km",
+        "end": "The same: the camera stands still",
+        "why": "The whole duel in one picture: a city, a fleet, an army"
+      },
+      "happens": "Calm blue water, a limestone city on its heights, and in front of it a long arc of red sails that does not hurry. On the other side, behind the hill, small red squares move up at the same moment.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "schiffe",
+          "element": "ship",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "East of the city, in an arc",
+          "facts": [
+            "polybius-harp-ships"
+          ]
+        },
+        {
+          "id": "heer",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "North-west of the wall",
+          "facts": [
+            "polybius-five-days-for-syracuse"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the first ships",
+          "facts": [
+            "polybius-harp-ships"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "The five days of the plan are spoken, not written",
+        "Cannot be drawn yet: houses, temples and streets inside the walls of Syracuse"
+      ],
+      "words": [
+        "Word on the map: 'Sechzig Kriegsschiffe'"
+      ],
+      "sound": "Oars, all in one beat",
+      "sources": [
+        {
+          "element": "schiffe: East of the city, in an arc",
+          "tag": "fact",
+          "facts": [
+            "polybius-harp-ships"
+          ]
+        },
+        {
+          "element": "heer: North-west of the wall",
+          "tag": "fact",
+          "facts": [
+            "polybius-five-days-for-syracuse"
+          ]
+        },
+        {
+          "element": "wort: Over the first ships",
+          "tag": "fact",
+          "facts": [
+            "polybius-harp-ships"
+          ]
+        },
+        {
+          "element": "Number of men and ships and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        },
+        {
+          "element": "The course of the walls",
+          "tag": "invented",
+          "why": "Drawn along the edge of the heights as it runs today; no text gives the line"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "auftakt-mann",
+      "made_from": "86248b50da4a",
+      "stage": "syrakus",
+      "camera": {
+        "start": "Scene 1. Syracuse and its two harbours, 15 km wide; then the sea wall, 3 km",
+        "end": "Closes once from 15 to 3 km",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The camera comes down to the sea wall. It is evening. One small figure stands behind the wall, alone, and looks up, not out to sea.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "archimedes",
+          "element": "counter.hero",
+          "side": "greeks",
+          "for": "archimedes",
+          "do": [
+            "appear"
+          ],
+          "where": "Behind the sea wall",
+          "facts": [
+            "livy-one-man-in-syracuse"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside him",
+          "facts": [
+            "livy-one-man-in-syracuse"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "Sixty ships were just in the picture, now one man: the measure of the episode",
+        "Cannot be drawn yet: tall covered shapes on a wall"
+      ],
+      "words": [
+        "Word on the map: 'Er beobachtet die Sterne'"
+      ],
+      "sound": "The sea; nothing else",
+      "sources": [
+        {
+          "element": "archimedes: Behind the sea wall",
+          "tag": "fact",
+          "facts": [
+            "livy-one-man-in-syracuse"
+          ]
+        },
+        {
+          "element": "wort: Beside him",
+          "tag": "fact",
+          "facts": [
+            "livy-one-man-in-syracuse"
+          ]
+        },
+        {
+          "element": "The course of the walls",
+          "tag": "invented",
+          "why": "Drawn along the edge of the heights as it runs today; no text gives the line"
+        },
+        {
+          "element": "Where exactly",
+          "tag": "invented",
+          "why": "Livy and Polybius say only that he was in the city"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "titel",
+      "made_from": "d9b6af9fec15",
+      "stage": "syrakus",
+      "camera": {
+        "start": "Scene 1. Syracuse and its two harbours, 15 km wide; then the sea wall, 3 km",
+        "end": "The same: the camera stands still",
+        "why": "The title page of the series, 8 seconds"
+      },
+      "happens": "The scorched page of the chronicle. In its window: Sicily and the sea around it.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "titel",
+          "element": "sign.question",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "On the page",
+          "tag": "assumed",
+          "why": "The episode's title, no claim"
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "no hour",
+        "sure": "assumed",
+        "why": "A title, not a moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "Drawn by the studio's own title card; the fire opens over the view of this scene"
+      ],
+      "words": [
+        "Title: 'Folge 13: Archimedes'"
+      ],
+      "sources": [
+        {
+          "element": "titel: On the page",
+          "tag": "assumed",
+          "why": "The episode's title, no claim"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "koenig-erbe",
+      "made_from": "3be1145c5974",
+      "stage": "adria",
+      "camera": {
+        "start": "Scene 2. Italy and Sicily, 1,100 km wide; then Sicily alone, 430 km",
+        "end": "The same: the camera stands still",
+        "why": "Two years earlier: where the city stood before the siege"
+      },
+      "happens": "Italy and Sicily from above. At Syracuse stands an old limestone banner, quiet beside red Italy. It sinks, and a new one goes up in its place, smaller and brighter, and flutters too much.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hieronymus",
+          "element": "counter.hero",
+          "side": "greeks",
+          "for": "hieronymus",
+          "do": [
+            "appear"
+          ],
+          "where": "At Syracuse",
+          "facts": [
+            "livy-hieronymus-dressed-as-a-king"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside the city",
+          "facts": [
+            "livy-hiero-asks-for-loyalty"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Limestone is a new colour: the Greek cities",
+        "Cannot be drawn yet: a boy's portrait for Hieronymus"
+      ],
+      "words": [
+        "Word on the map: 'Fünfzig Jahre Bündnis'",
+        "Name on the banner: 'Hieronymus'"
+      ],
+      "sources": [
+        {
+          "element": "hieronymus: At Syracuse",
+          "tag": "fact",
+          "facts": [
+            "livy-hieronymus-dressed-as-a-king"
+          ]
+        },
+        {
+          "element": "wort: Beside the city",
+          "tag": "fact",
+          "facts": [
+            "livy-hiero-asks-for-loyalty"
+          ]
+        },
+        {
+          "element": "The banner stands beside the city",
+          "tag": "assumed",
+          "why": "He lives in it"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "koenig-brueder",
+      "made_from": "cb284ed6eac8",
+      "stage": "adria",
+      "camera": {
+        "start": "Scene 2. Italy and Sicily, 1,100 km wide; then Sicily alone, 430 km",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "From Hannibal's banner near Capua a line goes south over the sea to Syracuse. When it arrives, the young banner turns to the north and leans towards it.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Near Capua, small",
+          "facts": [
+            "polybius-hippocrates-and-epicydes"
+          ]
+        },
+        {
+          "id": "hieronymus",
+          "element": "counter.hero",
+          "side": "greeks",
+          "for": "hieronymus",
+          "do": [
+            "move"
+          ],
+          "where": "At Syracuse",
+          "facts": [
+            "polybius-hippocrates-and-epicydes"
+          ]
+        },
+        {
+          "id": "weg",
+          "element": "arrow.move",
+          "do": [
+            "grow"
+          ],
+          "where": "From Capua over the sea to Syracuse",
+          "facts": [
+            "polybius-hippocrates-and-epicydes"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "At the way",
+          "facts": [
+            "polybius-hippocrates-and-epicydes"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Hannibal wins this city without a soldier: only a line, no troops"
+      ],
+      "words": [
+        "Word at the way: 'Zwei Brüder aus Hannibals Heer'"
+      ],
+      "sources": [
+        {
+          "element": "hannibal: Near Capua, small",
+          "tag": "fact",
+          "facts": [
+            "polybius-hippocrates-and-epicydes"
+          ]
+        },
+        {
+          "element": "hieronymus: At Syracuse",
+          "tag": "fact",
+          "facts": [
+            "polybius-hippocrates-and-epicydes"
+          ]
+        },
+        {
+          "element": "weg: From Capua over the sea to Syracuse",
+          "tag": "fact",
+          "facts": [
+            "polybius-hippocrates-and-epicydes"
+          ]
+        },
+        {
+          "element": "wort: At the way",
+          "tag": "fact",
+          "facts": [
+            "polybius-hippocrates-and-epicydes"
+          ]
+        },
+        {
+          "element": "The course of the voyage",
+          "tag": "invented",
+          "why": "No source describes it"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "koenig-cannae",
+      "made_from": "810376ca7bba",
+      "stage": "adria",
+      "camera": {
+        "start": "Scene 2. Italy and Sicily, 1,100 km wide; then Sicily alone, 430 km",
+        "end": "Closes once from 1,100 to 430 km",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Closer: Sicily. A small red group stands before the city and waits. The question comes from the young banner, and it is no question. The red group turns round.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hieronymus",
+          "element": "counter.hero",
+          "side": "greeks",
+          "for": "hieronymus",
+          "do": [],
+          "where": "At Syracuse, small",
+          "facts": [
+            "livy-hieronymus-asks-about-cannae"
+          ]
+        },
+        {
+          "id": "gesandte",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "turn",
+            "move"
+          ],
+          "where": "Before the city",
+          "facts": [
+            "livy-hieronymus-asks-about-cannae"
+          ]
+        },
+        {
+          "id": "worte",
+          "element": "sign.speech",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside the speaker",
+          "facts": [
+            "livy-hieronymus-asks-about-cannae"
+          ]
+        }
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: envoys: a small group without shields",
+        "Cannot be drawn yet: half of Sicily, then all of it, in one colour for a moment"
+      ],
+      "words": [
+        "Speech bubble: 'Wie ist es euch bei Cannae ergangen?' Hieronymus, nach Livius 24.6"
+      ],
+      "sound": "A boy laughs; nobody else does",
+      "sources": [
+        {
+          "element": "hieronymus: At Syracuse, small",
+          "tag": "fact",
+          "facts": [
+            "livy-hieronymus-asks-about-cannae"
+          ]
+        },
+        {
+          "element": "gesandte: Before the city",
+          "tag": "fact",
+          "facts": [
+            "livy-hieronymus-asks-about-cannae"
+          ]
+        },
+        {
+          "element": "worte: Beside the speaker",
+          "tag": "fact",
+          "facts": [
+            "livy-hieronymus-asks-about-cannae"
+          ]
+        },
+        {
+          "element": "Half the island, then all of it",
+          "tag": "fact",
+          "facts": [
+            "polybius-hieronymus-wants-all-sicily"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "koenig-gasse",
+      "made_from": "13921fa483cb",
+      "stage": "syrakus",
+      "camera": {
+        "start": "Scene 3. Leontini, 2 to 4 km wide; the city of Syracuse, 4 km; the road between them, 6 km",
+        "end": "The same: the camera stands still",
+        "why": "A place of its own: the murder needs a lane"
+      },
+      "happens": "Leontini. Two long walls and a lane between them. The young king goes in front, his guard behind him, close. The first man of the guard stops. A gap opens, a hand's breadth.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hieronymus",
+          "element": "counter.hero",
+          "side": "greeks",
+          "for": "hieronymus",
+          "do": [
+            "move"
+          ],
+          "where": "In front, in the lane",
+          "facts": [
+            "livy-dinomenes-and-the-shoe"
+          ]
+        },
+        {
+          "id": "wache",
+          "element": "counter.foot",
+          "side": "greeks",
+          "do": [
+            "move"
+          ],
+          "where": "Behind him, close",
+          "facts": [
+            "livy-dinomenes-and-the-shoe"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the gap",
+          "facts": [
+            "livy-dinomenes-and-the-shoe"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "The camera does not move; only the gap grows",
+        "Cannot be drawn yet: a street between houses"
+      ],
+      "words": [
+        "Word on the map: 'Nur ein Knoten am Schuh'"
+      ],
+      "sound": "Many steps, then fewer",
+      "sources": [
+        {
+          "element": "hieronymus: In front, in the lane",
+          "tag": "fact",
+          "facts": [
+            "livy-dinomenes-and-the-shoe"
+          ]
+        },
+        {
+          "element": "wache: Behind him, close",
+          "tag": "fact",
+          "facts": [
+            "livy-dinomenes-and-the-shoe"
+          ]
+        },
+        {
+          "element": "wort: Over the gap",
+          "tag": "fact",
+          "facts": [
+            "livy-dinomenes-and-the-shoe"
+          ]
+        },
+        {
+          "element": "The lane",
+          "tag": "invented",
+          "why": "Livy: a narrow street that led to the market; its walls are ours"
+        },
+        {
+          "element": "Number of men and ships and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "koenig-tod",
+      "made_from": "f73e8f2eb48e",
+      "stage": "syrakus",
+      "camera": {
+        "start": "Scene 3. Leontini, 2 to 4 km wide; the city of Syracuse, 4 km; the road between them, 6 km",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The gap is wide now. The banner goes on alone, and from the wall beside it four men step into the lane. The banner falls. The guard runs, too late.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hieronymus",
+          "element": "counter.hero",
+          "side": "greeks",
+          "for": "hieronymus",
+          "do": [
+            "move",
+            "fade"
+          ],
+          "where": "Alone in the lane",
+          "facts": [
+            "livy-dinomenes-and-the-shoe"
+          ]
+        },
+        {
+          "id": "verschwoerer",
+          "element": "counter.foot",
+          "side": "greeks",
+          "do": [
+            "appear",
+            "move"
+          ],
+          "where": "Out of the empty house",
+          "facts": [
+            "livy-dinomenes-and-the-shoe"
+          ]
+        },
+        {
+          "id": "wache",
+          "element": "counter.foot",
+          "side": "greeks",
+          "do": [
+            "move"
+          ],
+          "where": "Behind, held up",
+          "facts": [
+            "livy-dinomenes-and-the-shoe"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the king",
+          "facts": [
+            "livy-dinomenes-and-the-shoe"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "No blow is shown: only the banner that is no longer there",
+        "Cannot be drawn yet: a street between houses",
+        "Cannot be drawn yet: a purple cloak on the ground"
+      ],
+      "words": [
+        "Word on the map: 'Einen Augenblick allein'"
+      ],
+      "sources": [
+        {
+          "element": "hieronymus: Alone in the lane",
+          "tag": "fact",
+          "facts": [
+            "livy-dinomenes-and-the-shoe"
+          ]
+        },
+        {
+          "element": "verschwoerer: Out of the empty house",
+          "tag": "fact",
+          "facts": [
+            "livy-dinomenes-and-the-shoe"
+          ]
+        },
+        {
+          "element": "wache: Behind, held up",
+          "tag": "fact",
+          "facts": [
+            "livy-dinomenes-and-the-shoe"
+          ]
+        },
+        {
+          "element": "wort: Over the king",
+          "tag": "fact",
+          "facts": [
+            "livy-dinomenes-and-the-shoe"
+          ]
+        },
+        {
+          "element": "The lane",
+          "tag": "invented",
+          "why": "Livy: a narrow street that led to the market; its walls are ours"
+        },
+        {
+          "element": "Dusk when the news reaches Syracuse",
+          "tag": "fact",
+          "facts": [
+            "livy-bloody-robe-in-syracuse"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "stadt-streit",
+      "made_from": "dcd35e98f4b8",
+      "stage": "syrakus",
+      "camera": {
+        "start": "Scene 3. Leontini, 2 to 4 km wide; the city of Syracuse, 4 km; the road between them, 6 km",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Syracuse, inside the walls. Two crowds of the same colour stand opposite each other, and the ground between them is empty. One man steps into it.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "haelfte-eins",
+          "element": "counter.foot",
+          "side": "greeks",
+          "do": [
+            "move"
+          ],
+          "where": "West of the empty ground",
+          "facts": [
+            "livy-apollonides-warns-syracuse"
+          ]
+        },
+        {
+          "id": "haelfte-zwei",
+          "element": "counter.foot",
+          "side": "greeks",
+          "do": [
+            "move"
+          ],
+          "where": "East of it",
+          "facts": [
+            "livy-apollonides-warns-syracuse"
+          ]
+        },
+        {
+          "id": "sprecher",
+          "element": "counter.foot",
+          "side": "greeks",
+          "do": [
+            "move"
+          ],
+          "where": "Between them",
+          "facts": [
+            "livy-apollonides-warns-syracuse"
+          ]
+        },
+        {
+          "id": "worte",
+          "element": "sign.speech",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside the speaker",
+          "facts": [
+            "livy-apollonides-warns-syracuse"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "The killing of the family is spoken over the empty ground and not shown",
+        "Cannot be drawn yet: houses, temples and streets inside the walls of Syracuse"
+      ],
+      "words": [
+        "Speech bubble: 'Wählt, wen ihr wollt, aber alle denselben!' Apollonides, nach Livius 24.28"
+      ],
+      "sound": "Two crowds, then one voice",
+      "sources": [
+        {
+          "element": "haelfte-eins: West of the empty ground",
+          "tag": "fact",
+          "facts": [
+            "livy-apollonides-warns-syracuse"
+          ]
+        },
+        {
+          "element": "haelfte-zwei: East of it",
+          "tag": "fact",
+          "facts": [
+            "livy-apollonides-warns-syracuse"
+          ]
+        },
+        {
+          "element": "sprecher: Between them",
+          "tag": "fact",
+          "facts": [
+            "livy-apollonides-warns-syracuse"
+          ]
+        },
+        {
+          "element": "worte: Beside the speaker",
+          "tag": "fact",
+          "facts": [
+            "livy-apollonides-warns-syracuse"
+          ]
+        },
+        {
+          "element": "The course of the walls",
+          "tag": "invented",
+          "why": "Drawn along the edge of the heights as it runs today; no text gives the line"
+        },
+        {
+          "element": "Number of men and ships and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        },
+        {
+          "element": "The royal family is killed",
+          "tag": "fact",
+          "facts": [
+            "livy-hieros-family-wiped-out"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "stadt-frieden",
+      "made_from": "7b07a0ba2ede",
+      "stage": "syrakus",
+      "camera": {
+        "start": "Scene 3. Leontini, 2 to 4 km wide; the city of Syracuse, 4 km; the road between them, 6 km",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The two crowds close up into one. Only at the edge, one banner turns away and goes towards the gate in the west.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "buerger",
+          "element": "counter.foot",
+          "side": "greeks",
+          "do": [
+            "move"
+          ],
+          "where": "In the middle, now together",
+          "facts": [
+            "livy-syracuse-votes-for-peace"
+          ]
+        },
+        {
+          "id": "hippocrates",
+          "element": "counter.hero",
+          "side": "greeks",
+          "for": "hippocrates",
+          "do": [
+            "move"
+          ],
+          "where": "At the edge, on his way out",
+          "facts": [
+            "livy-cretans-shelter-the-brothers"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the crowd",
+          "facts": [
+            "livy-syracuse-votes-for-peace"
+          ]
+        }
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: houses, temples and streets inside the walls of Syracuse"
+      ],
+      "words": [
+        "Word on the map: 'Frieden mit Rom'",
+        "Name on the banner: 'Hippokrates'"
+      ],
+      "sound": "Relief; one door that closes",
+      "sources": [
+        {
+          "element": "buerger: In the middle, now together",
+          "tag": "fact",
+          "facts": [
+            "livy-syracuse-votes-for-peace"
+          ]
+        },
+        {
+          "element": "hippocrates: At the edge, on his way out",
+          "tag": "fact",
+          "facts": [
+            "livy-cretans-shelter-the-brothers"
+          ]
+        },
+        {
+          "element": "wort: Over the crowd",
+          "tag": "fact",
+          "facts": [
+            "livy-syracuse-votes-for-peace"
+          ]
+        },
+        {
+          "element": "Number of men and ships and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        },
+        {
+          "element": "One banner stands for both brothers",
+          "tag": "assumed",
+          "why": "Epicydes goes with Hippocrates"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "luege-leontinoi",
+      "made_from": "22c4aa902761",
+      "stage": "syrakus",
+      "camera": {
+        "start": "Scene 3. Leontini, 2 to 4 km wide; the city of Syracuse, 4 km; the road between them, 6 km",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Leontini again, this time from outside. Red squares go straight at the opening of the wall and through it, without stopping. Behind them Marcellus' banner. The limestone squares inside do not move.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "sturm",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move",
+            "fight"
+          ],
+          "where": "Through the gap in the wall",
+          "facts": [
+            "livy-false-news-from-leontini"
+          ]
+        },
+        {
+          "id": "stadtleute",
+          "element": "counter.foot",
+          "side": "greeks",
+          "do": [],
+          "where": "Inside, standing still",
+          "facts": [
+            "livy-false-news-from-leontini"
+          ]
+        },
+        {
+          "id": "marcellus",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "marcellus",
+          "do": [],
+          "where": "Behind his men",
+          "facts": [
+            "livy-false-news-from-leontini"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the gap",
+          "facts": [
+            "livy-false-news-from-leontini"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "The unharmed squares are the evidence: the next card lies about them",
+        "Cannot be drawn yet: a town close up"
+      ],
+      "words": [
+        "Word on the map: 'Beim ersten Sturm'",
+        "Label: 'Leontinoi'"
+      ],
+      "sources": [
+        {
+          "element": "sturm: Through the gap in the wall",
+          "tag": "fact",
+          "facts": [
+            "livy-false-news-from-leontini"
+          ]
+        },
+        {
+          "element": "stadtleute: Inside, standing still",
+          "tag": "fact",
+          "facts": [
+            "livy-false-news-from-leontini"
+          ]
+        },
+        {
+          "element": "marcellus: Behind his men",
+          "tag": "fact",
+          "facts": [
+            "livy-false-news-from-leontini"
+          ]
+        },
+        {
+          "element": "wort: Over the gap",
+          "tag": "fact",
+          "facts": [
+            "livy-false-news-from-leontini"
+          ]
+        },
+        {
+          "element": "Number of men and ships and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        },
+        {
+          "element": "The wall of Leontini",
+          "tag": "invented",
+          "why": "A ring stands for it"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "luege-geruecht",
+      "made_from": "f20a5474f234",
+      "stage": "syrakus",
+      "camera": {
+        "start": "Scene 3. Leontini, 2 to 4 km wide; the city of Syracuse, 4 km; the road between them, 6 km",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "A long limestone column on the road by the sea. A single rider comes towards it. He calls, and the column stops, first the head, then the rest, man running into man.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "heer",
+          "element": "counter.foot",
+          "side": "greeks",
+          "do": [
+            "move"
+          ],
+          "where": "On the road, in a column",
+          "facts": [
+            "livy-false-news-from-leontini"
+          ]
+        },
+        {
+          "id": "bote",
+          "element": "counter.horse",
+          "side": "greeks",
+          "do": [
+            "move"
+          ],
+          "where": "Before its head",
+          "facts": [
+            "livy-false-news-from-leontini"
+          ]
+        },
+        {
+          "id": "worte",
+          "element": "sign.speech",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside the speaker",
+          "facts": [
+            "livy-false-news-from-leontini"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "The viewer has just seen that it is false"
+      ],
+      "words": [
+        "Speech bubble: 'Kein erwachsener Mann lebt mehr!' Ein Bote, nach Livius 24.30"
+      ],
+      "sound": "One horse; then a murmur that runs along the column",
+      "sources": [
+        {
+          "element": "heer: On the road, in a column",
+          "tag": "fact",
+          "facts": [
+            "livy-false-news-from-leontini"
+          ]
+        },
+        {
+          "element": "bote: Before its head",
+          "tag": "fact",
+          "facts": [
+            "livy-false-news-from-leontini"
+          ]
+        },
+        {
+          "element": "worte: Beside the speaker",
+          "tag": "fact",
+          "facts": [
+            "livy-false-news-from-leontini"
+          ]
+        },
+        {
+          "element": "The place on the road",
+          "tag": "invented",
+          "why": "Livy names a river and Megara; ours lies near Megara"
+        },
+        {
+          "element": "Number of men and ships and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "luege-kreter",
+      "made_from": "cb433fa52f60",
+      "stage": "syrakus",
+      "camera": {
+        "start": "Scene 3. Leontini, 2 to 4 km wide; the city of Syracuse, 4 km; the road between them, 6 km",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The same road. Hippocrates' banner comes on foot, straight towards the men who hunt him. The head of the column opens and takes him in.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hippocrates",
+          "element": "counter.hero",
+          "side": "greeks",
+          "for": "hippocrates",
+          "do": [
+            "move"
+          ],
+          "where": "Before the column, coming nearer",
+          "facts": [
+            "livy-cretans-shelter-the-brothers"
+          ]
+        },
+        {
+          "id": "kreter",
+          "element": "counter.foot",
+          "side": "greeks",
+          "do": [
+            "move"
+          ],
+          "where": "At the head of the column",
+          "facts": [
+            "livy-cretans-shelter-the-brothers"
+          ]
+        },
+        {
+          "id": "worte",
+          "element": "sign.speech",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the head of the column",
+          "facts": [
+            "livy-cretans-shelter-the-brothers"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Same column, same place: only the banner is new",
+        "Cannot be drawn yet: two men with green branches"
+      ],
+      "words": [
+        "Speech bubble: 'Wir teilen euer Schicksal!' Die Kreter, nach Livius 24.31"
+      ],
+      "sources": [
+        {
+          "element": "hippocrates: Before the column, coming nearer",
+          "tag": "fact",
+          "facts": [
+            "livy-cretans-shelter-the-brothers"
+          ]
+        },
+        {
+          "element": "kreter: At the head of the column",
+          "tag": "fact",
+          "facts": [
+            "livy-cretans-shelter-the-brothers"
+          ]
+        },
+        {
+          "element": "worte: Over the head of the column",
+          "tag": "fact",
+          "facts": [
+            "livy-cretans-shelter-the-brothers"
+          ]
+        },
+        {
+          "element": "The place on the road",
+          "tag": "invented",
+          "why": "Livy names a river and Megara; ours lies near Megara"
+        },
+        {
+          "element": "Number of men and ships and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        },
+        {
+          "element": "Hannibal had let them go at Trasimene",
+          "tag": "fact",
+          "facts": [
+            "livy-cretans-shelter-the-brothers"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "luege-brief",
+      "made_from": "3115289c0fe9",
+      "stage": "syrakus",
+      "camera": {
+        "start": "Scene 3. Leontini, 2 to 4 km wide; the city of Syracuse, 4 km; the road between them, 6 km",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The column has become a crowd in a half circle. In the middle the banner, and beside it a sheet of writing. The seal is genuine; the letter is not.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "hippocrates",
+          "element": "counter.hero",
+          "side": "greeks",
+          "for": "hippocrates",
+          "do": [],
+          "where": "In the middle",
+          "facts": [
+            "livy-forged-letter-to-marcellus"
+          ]
+        },
+        {
+          "id": "soldaten",
+          "element": "counter.foot",
+          "side": "greeks",
+          "do": [
+            "move"
+          ],
+          "where": "Round him",
+          "facts": [
+            "livy-forged-letter-to-marcellus"
+          ]
+        },
+        {
+          "id": "brief",
+          "element": "sign.source",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the crowd",
+          "facts": [
+            "livy-forged-letter-to-marcellus"
+          ]
+        }
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "The source line says it openly: forged"
+      ],
+      "words": [
+        "Letter: 'Du hast in Leontinoi keinen geschont. Befreie uns auch von den Söldnern!' Der gefälschte Brief, nach Livius 24.31"
+      ],
+      "sound": "One man reads; at the end a roar",
+      "sources": [
+        {
+          "element": "hippocrates: In the middle",
+          "tag": "fact",
+          "facts": [
+            "livy-forged-letter-to-marcellus"
+          ]
+        },
+        {
+          "element": "soldaten: Round him",
+          "tag": "fact",
+          "facts": [
+            "livy-forged-letter-to-marcellus"
+          ]
+        },
+        {
+          "element": "brief: Over the crowd",
+          "tag": "fact",
+          "facts": [
+            "livy-forged-letter-to-marcellus"
+          ]
+        },
+        {
+          "element": "The place on the road",
+          "tag": "invented",
+          "why": "Livy names a river and Megara; ours lies near Megara"
+        },
+        {
+          "element": "Number of men and ships and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        },
+        {
+          "element": "The wording of the letter",
+          "tag": "assumed",
+          "why": "Its content after Livy, in our words"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "luege-tor",
+      "made_from": "052f31906905",
+      "stage": "syrakus",
+      "camera": {
+        "start": "Scene 3. Leontini, 2 to 4 km wide; the city of Syracuse, 4 km; the road between them, 6 km",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The northern gate of Syracuse in the evening. Outside press the soldiers, inside the crowd, both against the same wood. It breaks in the middle.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "soldaten",
+          "element": "counter.foot",
+          "side": "greeks",
+          "do": [
+            "move"
+          ],
+          "where": "Outside the gate",
+          "facts": [
+            "livy-syracuse-gates-broken-open"
+          ]
+        },
+        {
+          "id": "buerger",
+          "element": "counter.foot",
+          "side": "greeks",
+          "do": [
+            "move"
+          ],
+          "where": "Inside the gate",
+          "facts": [
+            "livy-syracuse-gates-broken-open"
+          ]
+        },
+        {
+          "id": "hippocrates",
+          "element": "counter.hero",
+          "side": "greeks",
+          "for": "hippocrates",
+          "do": [
+            "move"
+          ],
+          "where": "Outside, with his men",
+          "facts": [
+            "livy-syracuse-gates-broken-open"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "In the gate",
+          "facts": [
+            "livy-syracuse-gates-broken-open"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: a gate that breaks",
+        "Cannot be drawn yet: houses, temples and streets inside the walls of Syracuse"
+      ],
+      "words": [
+        "Word on the map: 'Von beiden Seiten'"
+      ],
+      "sound": "Wood that bends, and then does not",
+      "sources": [
+        {
+          "element": "soldaten: Outside the gate",
+          "tag": "fact",
+          "facts": [
+            "livy-syracuse-gates-broken-open"
+          ]
+        },
+        {
+          "element": "buerger: Inside the gate",
+          "tag": "fact",
+          "facts": [
+            "livy-syracuse-gates-broken-open"
+          ]
+        },
+        {
+          "element": "hippocrates: Outside, with his men",
+          "tag": "fact",
+          "facts": [
+            "livy-syracuse-gates-broken-open"
+          ]
+        },
+        {
+          "element": "wort: In the gate",
+          "tag": "fact",
+          "facts": [
+            "livy-syracuse-gates-broken-open"
+          ]
+        },
+        {
+          "element": "The course of the walls",
+          "tag": "invented",
+          "why": "Drawn along the edge of the heights as it runs today; no text gives the line"
+        },
+        {
+          "element": "Number of men and ships and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        },
+        {
+          "element": "Where exactly",
+          "tag": "invented",
+          "why": "Livy names the Hexapylum, in the north of the wall; the exact spot is ours"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "plan-rom",
+      "made_from": "cd15b1db27ef",
+      "stage": "syrakus",
+      "camera": {
+        "start": "Scene 4. Syracuse, 15 km wide; the sea wall, 3 km; the iron hand, 1.8 km; at the end Syracuse and Megara, 36 km",
+        "end": "The same: the camera stands still",
+        "why": "The way back to the opening: now the viewer knows why they are here"
+      },
+      "happens": "The first picture again, now with names. Red sails in the east, a red camp in the north-west, a banner for the army.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "schiffe",
+          "element": "ship",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "East of the city",
+          "facts": [
+            "livy-siege-of-syracuse-begins"
+          ]
+        },
+        {
+          "id": "appius-claudius",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "appius-claudius",
+          "do": [
+            "appear"
+          ],
+          "where": "With the army in the north-west",
+          "facts": [
+            "livy-siege-of-syracuse-begins"
+          ]
+        },
+        {
+          "id": "heer",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "Before the northern wall",
+          "facts": [
+            "livy-siege-of-syracuse-begins"
+          ]
+        },
+        {
+          "id": "lager",
+          "element": "camp",
+          "side": "rome",
+          "do": [
+            "appear"
+          ],
+          "where": "In the north-west",
+          "facts": [
+            "livy-siege-of-syracuse-begins"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Between army and fleet",
+          "facts": [
+            "livy-siege-of-syracuse-begins"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Marcellus is with the ships and has no banner on the water",
+        "Cannot be drawn yet: houses, temples and streets inside the walls of Syracuse"
+      ],
+      "words": [
+        "Word on the map: 'Zu Land und zu Wasser'",
+        "Labels: 'Epipolai', 'Achradina', 'Ortygia'",
+        "Name on the banner: 'Appius'"
+      ],
+      "sources": [
+        {
+          "element": "schiffe: East of the city",
+          "tag": "fact",
+          "facts": [
+            "livy-siege-of-syracuse-begins"
+          ]
+        },
+        {
+          "element": "appius-claudius: With the army in the north-west",
+          "tag": "fact",
+          "facts": [
+            "livy-siege-of-syracuse-begins"
+          ]
+        },
+        {
+          "element": "heer: Before the northern wall",
+          "tag": "fact",
+          "facts": [
+            "livy-siege-of-syracuse-begins"
+          ]
+        },
+        {
+          "element": "lager: In the north-west",
+          "tag": "fact",
+          "facts": [
+            "livy-siege-of-syracuse-begins"
+          ]
+        },
+        {
+          "element": "wort: Between army and fleet",
+          "tag": "fact",
+          "facts": [
+            "livy-siege-of-syracuse-begins"
+          ]
+        },
+        {
+          "element": "The course of the walls",
+          "tag": "invented",
+          "why": "Drawn along the edge of the heights as it runs today; no text gives the line"
+        },
+        {
+          "element": "Number of men and ships and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        },
+        {
+          "element": "Where exactly",
+          "tag": "invented",
+          "why": "Livy: the army at the Hexapylum, the fleet off Achradina; where the camp stood is ours"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "plan-archimedes",
+      "made_from": "8123c15a4ed6",
+      "stage": "syrakus",
+      "camera": {
+        "start": "Scene 4. Syracuse, 15 km wide; the sea wall, 3 km; the iron hand, 1.8 km; at the end Syracuse and Megara, 36 km",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Behind the sea wall, evening light. Along the wall covers come off, one after another, and behind each stands a crew. The old man walks past them and stops nowhere.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "archimedes",
+          "element": "counter.hero",
+          "side": "greeks",
+          "for": "archimedes",
+          "do": [
+            "move"
+          ],
+          "where": "Behind the wall",
+          "facts": [
+            "archimedes-engines"
+          ]
+        },
+        {
+          "id": "mannschaft",
+          "element": "counter.foot",
+          "side": "greeks",
+          "do": [
+            "appear"
+          ],
+          "where": "At their engines along the wall",
+          "facts": [
+            "archimedes-engines"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the wall",
+          "facts": [
+            "archimedes-engines"
+          ]
+        }
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "From large to small, like organ pipes: the next cards play them in this order",
+        "Cannot be drawn yet: stone throwers and bolt throwers behind a wall"
+      ],
+      "words": [
+        "Word on the map: 'Für jede Entfernung eins'"
+      ],
+      "sound": "Cloth, wood, a wheel",
+      "sources": [
+        {
+          "element": "archimedes: Behind the wall",
+          "tag": "fact",
+          "facts": [
+            "archimedes-engines"
+          ]
+        },
+        {
+          "element": "mannschaft: At their engines along the wall",
+          "tag": "fact",
+          "facts": [
+            "archimedes-engines"
+          ]
+        },
+        {
+          "element": "wort: Over the wall",
+          "tag": "fact",
+          "facts": [
+            "archimedes-engines"
+          ]
+        },
+        {
+          "element": "The course of the walls",
+          "tag": "invented",
+          "why": "Drawn along the edge of the heights as it runs today; no text gives the line"
+        },
+        {
+          "element": "Hiero had paid for them",
+          "tag": "fact",
+          "facts": [
+            "livy-one-man-in-syracuse"
+          ]
+        },
+        {
+          "element": "Number of men and ships and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "plan-harfe",
+      "made_from": "47ed81ffafab",
+      "stage": "syrakus",
+      "camera": {
+        "start": "Scene 4. Syracuse, 15 km wide; the sea wall, 3 km; the iron hand, 1.8 km; at the end Syracuse and Megara, 36 km",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Out at sea. Red ships move together two by two until their sides touch. Between the masts something long is lifted.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "schiffe",
+          "element": "ship",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "Off the sea wall, in pairs",
+          "facts": [
+            "polybius-harp-ships"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside a pair",
+          "facts": [
+            "polybius-harp-ships"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Eight ships, four pairs: the number can be counted",
+        "Cannot be drawn yet: two ships tied side by side with a covered ladder"
+      ],
+      "words": [
+        "Word on the map: 'Immer zwei Schiffe, eine Harfe'"
+      ],
+      "sound": "Ropes that tighten: one deep string",
+      "sources": [
+        {
+          "element": "schiffe: Off the sea wall, in pairs",
+          "tag": "fact",
+          "facts": [
+            "polybius-harp-ships"
+          ]
+        },
+        {
+          "element": "wort: Beside a pair",
+          "tag": "fact",
+          "facts": [
+            "polybius-harp-ships"
+          ]
+        },
+        {
+          "element": "Number of men and ships and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        },
+        {
+          "element": "Four pairs",
+          "tag": "assumed",
+          "why": "The script says four; Polybius' eight ships make four pairs"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "sturm-weit",
+      "made_from": "97b72e0daf64",
+      "stage": "syrakus",
+      "camera": {
+        "start": "Scene 4. Syracuse, 15 km wide; the sea wall, 3 km; the iron hand, 1.8 km; at the end Syracuse and Megara, 36 km",
+        "end": "The same: the camera stands still",
+        "why": "The storm begins: from here to sturm-faellt one view"
+      },
+      "happens": "The ships row towards the wall. White water jumps up between them, far too early. They go on, and it jumps up again, closer.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "schiffe",
+          "element": "ship",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "On their way to the wall",
+          "facts": [
+            "archimedes-engines"
+          ]
+        },
+        {
+          "id": "mannschaft",
+          "element": "counter.foot",
+          "side": "greeks",
+          "do": [],
+          "where": "Behind the wall",
+          "facts": [
+            "archimedes-engines"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the first ships",
+          "facts": [
+            "archimedes-engines"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "The great battle of the episode, 60 to 80 seconds up to sturm-faellt",
+        "Cannot be drawn yet: stone throwers and bolt throwers behind a wall",
+        "Cannot be drawn yet: stones that fall into the sea"
+      ],
+      "words": [
+        "Word on the map: 'Zu weit und schon getroffen'"
+      ],
+      "sound": "A blow, a long whistle, water",
+      "sources": [
+        {
+          "element": "schiffe: On their way to the wall",
+          "tag": "fact",
+          "facts": [
+            "archimedes-engines"
+          ]
+        },
+        {
+          "element": "mannschaft: Behind the wall",
+          "tag": "fact",
+          "facts": [
+            "archimedes-engines"
+          ]
+        },
+        {
+          "element": "wort: Over the first ships",
+          "tag": "fact",
+          "facts": [
+            "archimedes-engines"
+          ]
+        },
+        {
+          "element": "The course of the walls",
+          "tag": "invented",
+          "why": "Drawn along the edge of the heights as it runs today; no text gives the line"
+        },
+        {
+          "element": "Number of men and ships and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "sturm-nacht",
+      "made_from": "7c141d010feb",
+      "stage": "syrakus",
+      "camera": {
+        "start": "Scene 4. Syracuse, 15 km wide; the sea wall, 3 km; the iron hand, 1.8 km; at the end Syracuse and Megara, 36 km",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The same view at night. The hulls lie close under the wall, black on black. Not a sound. Then from the foot of the wall, all at once, thin lines.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "schiffe",
+          "element": "ship",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "Close under the wall",
+          "facts": [
+            "polybius-beams-over-the-wall"
+          ]
+        },
+        {
+          "id": "schuetzen",
+          "element": "counter.foot",
+          "side": "greeks",
+          "do": [],
+          "where": "Behind the wall",
+          "facts": [
+            "polybius-beams-over-the-wall"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "At the wall",
+          "facts": [
+            "polybius-beams-over-the-wall"
+          ]
+        }
+      ],
+      "time": {
+        "light": "night",
+        "hour": "night",
+        "sure": "fact",
+        "facts": [
+          "archimedes-engines"
+        ]
+      },
+      "effects": [
+        "Weather: clear",
+        "Light only on the water",
+        "Cannot be drawn yet: arrows from holes in a wall"
+      ],
+      "words": [
+        "Word on the map: 'Löcher in der Mauer'"
+      ],
+      "sources": [
+        {
+          "element": "schiffe: Close under the wall",
+          "tag": "fact",
+          "facts": [
+            "polybius-beams-over-the-wall"
+          ]
+        },
+        {
+          "element": "schuetzen: Behind the wall",
+          "tag": "fact",
+          "facts": [
+            "polybius-beams-over-the-wall"
+          ]
+        },
+        {
+          "element": "wort: At the wall",
+          "tag": "fact",
+          "facts": [
+            "polybius-beams-over-the-wall"
+          ]
+        },
+        {
+          "element": "The course of the walls",
+          "tag": "invented",
+          "why": "Drawn along the edge of the heights as it runs today; no text gives the line"
+        },
+        {
+          "element": "Number of men and ships and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "sturm-harfen",
+      "made_from": "5806a3a1a950",
+      "stage": "syrakus",
+      "camera": {
+        "start": "Scene 4. Syracuse, 15 km wide; the sea wall, 3 km; the iron hand, 1.8 km; at the end Syracuse and Megara, 36 km",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Day. The pairs come up to the wall, the ladders rise. Over the wall long beams swing out, and what hangs from them drops.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "schiffe",
+          "element": "ship",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "At the wall, in pairs",
+          "facts": [
+            "polybius-beams-over-the-wall"
+          ]
+        },
+        {
+          "id": "mannschaft",
+          "element": "counter.foot",
+          "side": "greeks",
+          "do": [],
+          "where": "Behind the wall",
+          "facts": [
+            "polybius-beams-over-the-wall"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the wall",
+          "facts": [
+            "polybius-beams-over-the-wall"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Each beam comes from a place where a moment ago there was nothing",
+        "Cannot be drawn yet: two ships tied side by side with a covered ladder",
+        "Cannot be drawn yet: beams that swing out over a wall and drop stones"
+      ],
+      "words": [
+        "Word on the map: 'Balken schwenken heraus'"
+      ],
+      "sound": "Wood creaks, a second of silence, a crash",
+      "sources": [
+        {
+          "element": "schiffe: At the wall, in pairs",
+          "tag": "fact",
+          "facts": [
+            "polybius-beams-over-the-wall"
+          ]
+        },
+        {
+          "element": "mannschaft: Behind the wall",
+          "tag": "fact",
+          "facts": [
+            "polybius-beams-over-the-wall"
+          ]
+        },
+        {
+          "element": "wort: Over the wall",
+          "tag": "fact",
+          "facts": [
+            "polybius-beams-over-the-wall"
+          ]
+        },
+        {
+          "element": "The course of the walls",
+          "tag": "invented",
+          "why": "Drawn along the edge of the heights as it runs today; no text gives the line"
+        },
+        {
+          "element": "Number of men and ships and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "sturm-hand",
+      "made_from": "1cf296bfcbfd",
+      "stage": "syrakus",
+      "camera": {
+        "start": "Scene 4. Syracuse, 15 km wide; the sea wall, 3 km; the iron hand, 1.8 km; at the end Syracuse and Megara, 36 km",
+        "end": "Closes once from 3 to 1.8 km",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Very close. One ship lies with its bow at the wall. From above something comes down on a chain, feels its way, grips. The bow goes up.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "schiffe",
+          "element": "ship",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "With its bow to the wall",
+          "facts": [
+            "polybius-iron-hand"
+          ]
+        },
+        {
+          "id": "andere",
+          "element": "ship",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "Behind it, holding back",
+          "facts": [
+            "polybius-iron-hand"
+          ]
+        },
+        {
+          "id": "archimedes",
+          "element": "counter.hero",
+          "side": "greeks",
+          "for": "archimedes",
+          "do": [],
+          "where": "Behind the wall",
+          "facts": [
+            "polybius-iron-hand"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the ship",
+          "facts": [
+            "polybius-iron-hand"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "The picture everybody will remember: 15 seconds, without a cut, until the ship stands upright",
+        "Cannot be drawn yet: the iron hand on its chain, and a ship that stands upright"
+      ],
+      "words": [
+        "Word on the map: 'Die eiserne Hand'"
+      ],
+      "sound": "A chain, link by link",
+      "sources": [
+        {
+          "element": "schiffe: With its bow to the wall",
+          "tag": "fact",
+          "facts": [
+            "polybius-iron-hand"
+          ]
+        },
+        {
+          "element": "andere: Behind it, holding back",
+          "tag": "fact",
+          "facts": [
+            "polybius-iron-hand"
+          ]
+        },
+        {
+          "element": "archimedes: Behind the wall",
+          "tag": "fact",
+          "facts": [
+            "polybius-iron-hand"
+          ]
+        },
+        {
+          "element": "wort: Over the ship",
+          "tag": "fact",
+          "facts": [
+            "polybius-iron-hand"
+          ]
+        },
+        {
+          "element": "The course of the walls",
+          "tag": "invented",
+          "why": "Drawn along the edge of the heights as it runs today; no text gives the line"
+        },
+        {
+          "element": "One man steers it with a lever",
+          "tag": "fact",
+          "facts": [
+            "polybius-iron-hand"
+          ]
+        },
+        {
+          "element": "Archimedes stands behind it",
+          "tag": "assumed",
+          "why": "Polybius names him as its maker, not as the man at the lever"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "sturm-faellt",
+      "made_from": "3f7427856ee4",
+      "stage": "syrakus",
+      "camera": {
+        "start": "Scene 4. Syracuse, 15 km wide; the sea wall, 3 km; the iron hand, 1.8 km; at the end Syracuse and Megara, 36 km",
+        "end": "Opens once from 1.8 to 3 km",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The hand lets go. The ship falls, and the wave runs along the whole line. Ships lie crosswise, one points out to sea. Marcellus' words stand over the farthest one.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "schiffe",
+          "element": "ship",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "At the wall, crosswise",
+          "facts": [
+            "polybius-iron-hand"
+          ]
+        },
+        {
+          "id": "hintere",
+          "element": "ship",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "Farther out, turning back",
+          "facts": [
+            "polybius-iron-hand"
+          ]
+        },
+        {
+          "id": "mannschaft",
+          "element": "counter.foot",
+          "side": "greeks",
+          "do": [],
+          "where": "Behind the wall",
+          "facts": [
+            "polybius-iron-hand"
+          ]
+        },
+        {
+          "id": "worte",
+          "element": "sign.speech",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the ships farther out",
+          "facts": [
+            "polybius-marcellus-jokes"
+          ]
+        }
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: the iron hand on its chain, and a ship that stands upright",
+        "Cannot be drawn yet: a ship on its side"
+      ],
+      "words": [
+        "Speech bubble: 'Er schöpft mit meinen Schiffen das Meer aus!' Marcellus, nach Polybius 8.8"
+      ],
+      "sound": "A great splash; then somebody laughs, tired",
+      "sources": [
+        {
+          "element": "schiffe: At the wall, crosswise",
+          "tag": "fact",
+          "facts": [
+            "polybius-iron-hand"
+          ]
+        },
+        {
+          "element": "hintere: Farther out, turning back",
+          "tag": "fact",
+          "facts": [
+            "polybius-iron-hand"
+          ]
+        },
+        {
+          "element": "mannschaft: Behind the wall",
+          "tag": "fact",
+          "facts": [
+            "polybius-iron-hand"
+          ]
+        },
+        {
+          "element": "worte: Over the ships farther out",
+          "tag": "fact",
+          "facts": [
+            "polybius-marcellus-jokes"
+          ]
+        },
+        {
+          "element": "The course of the walls",
+          "tag": "invented",
+          "why": "Drawn along the edge of the heights as it runs today; no text gives the line"
+        },
+        {
+          "element": "Number of men and ships and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        },
+        {
+          "element": "The wording",
+          "tag": "assumed",
+          "why": "Polybius reports the joke; the words are ours"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "sturm-land",
+      "made_from": "ea58f5c0a1e6",
+      "stage": "syrakus",
+      "camera": {
+        "start": "Scene 4. Syracuse, 15 km wide; the sea wall, 3 km; the iron hand, 1.8 km; at the end Syracuse and Megara, 36 km",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The other side of the city. Red squares lie scattered on the slope before the wall. The last row turns, then the one before it.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "sturm",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move",
+            "rout"
+          ],
+          "where": "Before the wall, flowing back",
+          "facts": [
+            "polybius-only-one-old-man"
+          ]
+        },
+        {
+          "id": "verteidiger",
+          "element": "counter.foot",
+          "side": "greeks",
+          "do": [],
+          "where": "Behind the wall",
+          "facts": [
+            "polybius-only-one-old-man"
+          ]
+        },
+        {
+          "id": "appius-claudius",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "appius-claudius",
+          "do": [],
+          "where": "Behind his men",
+          "facts": [
+            "polybius-only-one-old-man"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Below the wall",
+          "facts": [
+            "polybius-only-one-old-man"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Fifteen seconds; the fight at sea was the great one",
+        "Cannot be drawn yet: the iron hand on its chain, and a ship that stands upright",
+        "Cannot be drawn yet: stone throwers and bolt throwers behind a wall"
+      ],
+      "words": [
+        "Word on the map: 'Kein Sturm mehr'"
+      ],
+      "sources": [
+        {
+          "element": "sturm: Before the wall, flowing back",
+          "tag": "fact",
+          "facts": [
+            "polybius-only-one-old-man"
+          ]
+        },
+        {
+          "element": "verteidiger: Behind the wall",
+          "tag": "fact",
+          "facts": [
+            "polybius-only-one-old-man"
+          ]
+        },
+        {
+          "element": "appius-claudius: Behind his men",
+          "tag": "fact",
+          "facts": [
+            "polybius-only-one-old-man"
+          ]
+        },
+        {
+          "element": "wort: Below the wall",
+          "tag": "fact",
+          "facts": [
+            "polybius-only-one-old-man"
+          ]
+        },
+        {
+          "element": "The course of the walls",
+          "tag": "invented",
+          "why": "Drawn along the edge of the heights as it runs today; no text gives the line"
+        },
+        {
+          "element": "Number of men and ships and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        },
+        {
+          "element": "Where exactly",
+          "tag": "invented",
+          "why": "Polybius: at the Hexapylum; we show the slope beside it"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "sturm-spiegel",
+      "made_from": "7d31dfcee3bb",
+      "stage": "syrakus",
+      "camera": {
+        "start": "Scene 4. Syracuse, 15 km wide; the sea wall, 3 km; the iron hand, 1.8 km; at the end Syracuse and Megara, 36 km",
+        "end": "The same: the camera stands still",
+        "why": "Same place, but what is shown here is only told"
+      },
+      "happens": "Evening, the ship at the wall as before. A bright spot wanders over its sail, and the sail begins to glow. Then the spot goes out, and the ship lies there unharmed.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "schiffe",
+          "element": "ship",
+          "side": "rome",
+          "do": [],
+          "where": "At the wall, as in sturm-hand",
+          "facts": [
+            "goldsworthy-archimedes-mirror-late"
+          ]
+        },
+        {
+          "id": "feuer",
+          "element": "fire",
+          "side": "neutral",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "On the ship, pale, then gone",
+          "facts": [
+            "goldsworthy-archimedes-mirror-late"
+          ]
+        },
+        {
+          "id": "frage",
+          "element": "sign.question",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the sea",
+          "facts": [
+            "goldsworthy-archimedes-mirror-late"
+          ]
+        }
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "no hour",
+        "sure": "assumed",
+        "why": "A later story, not a moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "The small returning sign 'Stimmt das?' (#811), as in episode 11",
+        "The fire takes itself back: nothing is burnt",
+        "On a scorched page: a doubted telling (#928). The picture of the card does not show the page yet"
+      ],
+      "words": [
+        "Question: 'Stimmt das? Der Spiegel, der Schiffe verbrennt'"
+      ],
+      "sound": "A thin, high tone that breaks off",
+      "sources": [
+        {
+          "element": "schiffe: At the wall, as in sturm-hand",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-archimedes-mirror-late"
+          ]
+        },
+        {
+          "element": "feuer: On the ship, pale, then gone",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-archimedes-mirror-late"
+          ]
+        },
+        {
+          "element": "frage: Over the sea",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-archimedes-mirror-late"
+          ]
+        },
+        {
+          "element": "The course of the walls",
+          "tag": "invented",
+          "why": "Drawn along the edge of the heights as it runs today; no text gives the line"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "hunger-plan",
+      "made_from": "3cf7a9d55ec5",
+      "stage": "syrakus",
+      "camera": {
+        "start": "Scene 4. Syracuse, 15 km wide; the sea wall, 3 km; the iron hand, 1.8 km; at the end Syracuse and Megara, 36 km",
+        "end": "Opens once from 3 to 36 km",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The camera opens slowly to the north. A thin red ring stays round Syracuse. A smaller column leaves it, along the coast, and ahead of it a town already smokes.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "ring",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "Round Syracuse",
+          "facts": [
+            "polybius-only-one-old-man"
+          ]
+        },
+        {
+          "id": "appius-claudius",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "appius-claudius",
+          "do": [],
+          "where": "At the ring",
+          "facts": [
+            "polybius-only-one-old-man"
+          ]
+        },
+        {
+          "id": "zug",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "On the coast road to the north",
+          "facts": [
+            "livy-marcellus-destroys-megara"
+          ]
+        },
+        {
+          "id": "marcellus",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "marcellus",
+          "do": [
+            "move"
+          ],
+          "where": "At the head of the column",
+          "facts": [
+            "livy-marcellus-destroys-megara"
+          ]
+        },
+        {
+          "id": "feuer",
+          "element": "fire",
+          "side": "neutral",
+          "do": [
+            "appear"
+          ],
+          "where": "At Megara",
+          "facts": [
+            "livy-marcellus-destroys-megara"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside the ring",
+          "facts": [
+            "polybius-only-one-old-man"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: a town that is torn down"
+      ],
+      "words": [
+        "Word on the map: 'Zwei Drittel bleiben'",
+        "Labels: 'Megara', 'Syrakus'"
+      ],
+      "sources": [
+        {
+          "element": "ring: Round Syracuse",
+          "tag": "fact",
+          "facts": [
+            "polybius-only-one-old-man"
+          ]
+        },
+        {
+          "element": "appius-claudius: At the ring",
+          "tag": "fact",
+          "facts": [
+            "polybius-only-one-old-man"
+          ]
+        },
+        {
+          "element": "zug: On the coast road to the north",
+          "tag": "fact",
+          "facts": [
+            "livy-marcellus-destroys-megara"
+          ]
+        },
+        {
+          "element": "marcellus: At the head of the column",
+          "tag": "fact",
+          "facts": [
+            "livy-marcellus-destroys-megara"
+          ]
+        },
+        {
+          "element": "feuer: At Megara",
+          "tag": "fact",
+          "facts": [
+            "livy-marcellus-destroys-megara"
+          ]
+        },
+        {
+          "element": "wort: Beside the ring",
+          "tag": "fact",
+          "facts": [
+            "polybius-only-one-old-man"
+          ]
+        },
+        {
+          "element": "Number of men and ships and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        },
+        {
+          "element": "The ring",
+          "tag": "invented",
+          "why": "Polybius: he cut off supplies by land and sea; the line is ours"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "hunger-karthago",
+      "made_from": "680e4c4dfb4a",
+      "stage": "adria",
+      "camera": {
+        "start": "Scene 5. Sicily, 430 km wide, as in scene 2",
+        "end": "The same: the camera stands still",
+        "why": "Carthage enters: the map has to be wide"
+      },
+      "happens": "All of Sicily. On the south coast a green fleet lies at anchor, and behind it the largest green banner the island has seen goes up. In the east Marcellus' small red one.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "himilco",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "himilco",
+          "do": [
+            "appear",
+            "move"
+          ],
+          "where": "Behind Agrigentum",
+          "facts": [
+            "livy-himilco-takes-agrigentum"
+          ]
+        },
+        {
+          "id": "schiffe",
+          "element": "ship",
+          "side": "carthage",
+          "do": [
+            "appear"
+          ],
+          "where": "Off the south coast",
+          "facts": [
+            "livy-himilco-takes-agrigentum"
+          ]
+        },
+        {
+          "id": "marcellus",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "marcellus",
+          "do": [],
+          "where": "Before Syracuse, small",
+          "facts": [
+            "livy-marcellus-catches-hippocrates-at-acrillae"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "At the ships",
+          "facts": [
+            "livy-himilco-takes-agrigentum"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Hippocrates' night march is spoken",
+        "Cannot be drawn yet: elephants on the campaign map"
+      ],
+      "words": [
+        "Word on the map: '25.000 Mann und zwölf Elefanten'",
+        "Name on the banner: 'Himilko'",
+        "Label: 'Agrigent'"
+      ],
+      "sources": [
+        {
+          "element": "himilco: Behind Agrigentum",
+          "tag": "fact",
+          "facts": [
+            "livy-himilco-takes-agrigentum"
+          ]
+        },
+        {
+          "element": "schiffe: Off the south coast",
+          "tag": "fact",
+          "facts": [
+            "livy-himilco-takes-agrigentum"
+          ]
+        },
+        {
+          "element": "marcellus: Before Syracuse, small",
+          "tag": "fact",
+          "facts": [
+            "livy-marcellus-catches-hippocrates-at-acrillae"
+          ]
+        },
+        {
+          "element": "wort: At the ships",
+          "tag": "fact",
+          "facts": [
+            "livy-himilco-takes-agrigentum"
+          ]
+        },
+        {
+          "element": "They landed at Heraclea Minoa",
+          "tag": "fact",
+          "facts": [
+            "livy-himilco-takes-agrigentum"
+          ]
+        },
+        {
+          "element": "Number of men and ships and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "henna-theater",
+      "made_from": "651939ba24fb",
+      "stage": "henna",
+      "camera": {
+        "start": "Scene 6. The rock of Henna, 3.4 km wide",
+        "end": "The same: the camera stands still",
+        "why": "A place of its own for the darkest moment of the episode"
+      },
+      "happens": "A rock in the middle of the island, steep on all sides. On its edge a half circle full of people, close together. On the upper rim stand red squares, evenly spaced, and look down.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "volk",
+          "element": "counter.foot",
+          "side": "greeks",
+          "do": [
+            "appear"
+          ],
+          "where": "In the theatre, unarmed",
+          "facts": [
+            "livy-pinarius-strikes-at-henna"
+          ]
+        },
+        {
+          "id": "besatzung",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "Round the upper rim",
+          "facts": [
+            "livy-pinarius-strikes-at-henna"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside the theatre",
+          "facts": [
+            "livy-pinarius-strikes-at-henna"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Nobody moves for ten seconds; the viewer counts the red squares",
+        "Cannot be drawn yet: a theatre with its rows",
+        "Cannot be drawn yet: people without shields"
+      ],
+      "words": [
+        "Word on the map: 'Alle ohne Waffen'",
+        "Label: 'Henna'"
+      ],
+      "sound": "Voices of many people; no weapon",
+      "sources": [
+        {
+          "element": "volk: In the theatre, unarmed",
+          "tag": "fact",
+          "facts": [
+            "livy-pinarius-strikes-at-henna"
+          ]
+        },
+        {
+          "element": "besatzung: Round the upper rim",
+          "tag": "fact",
+          "facts": [
+            "livy-pinarius-strikes-at-henna"
+          ]
+        },
+        {
+          "element": "wort: Beside the theatre",
+          "tag": "fact",
+          "facts": [
+            "livy-pinarius-strikes-at-henna"
+          ]
+        },
+        {
+          "element": "The theatre and its place",
+          "tag": "invented",
+          "why": "Livy names a theatre in Henna; none has been found, ours lies on the edge of the rock"
+        },
+        {
+          "element": "Number of men and ships and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        },
+        {
+          "element": "Limestone men",
+          "tag": "assumed",
+          "why": "The Greek towns of Sicily share the colour of Syracuse"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "henna-toga",
+      "made_from": "e22041fdc20f",
+      "stage": "henna",
+      "camera": {
+        "start": "Scene 6. The rock of Henna, 3.4 km wide",
+        "end": "Stands still, then turns away before the first blow",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The same picture, darker. On the rim one small white movement. The red squares take one step down, all at once. Here the camera leaves them and rises to the empty sky over the rocks.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "volk",
+          "element": "counter.foot",
+          "side": "greeks",
+          "do": [],
+          "where": "In the theatre",
+          "facts": [
+            "livy-pinarius-strikes-at-henna"
+          ]
+        },
+        {
+          "id": "besatzung",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "One step down",
+          "facts": [
+            "livy-pinarius-strikes-at-henna"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the rim",
+          "facts": [
+            "livy-pinarius-strikes-at-henna"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "no hour",
+        "sure": "assumed",
+        "why": "No source gives the hour; the light goes with the story."
+      },
+      "effects": [
+        "Weather: clear",
+        "No fight and no dead in the picture: they were unarmed",
+        "Cannot be drawn yet: a toga that is lifted",
+        "Cannot be drawn yet: a theatre with its rows"
+      ],
+      "words": [
+        "Word on the map: 'Das Zeichen'"
+      ],
+      "sound": "The voices stop. Wind.",
+      "sources": [
+        {
+          "element": "volk: In the theatre",
+          "tag": "fact",
+          "facts": [
+            "livy-pinarius-strikes-at-henna"
+          ]
+        },
+        {
+          "element": "besatzung: One step down",
+          "tag": "fact",
+          "facts": [
+            "livy-pinarius-strikes-at-henna"
+          ]
+        },
+        {
+          "element": "wort: Over the rim",
+          "tag": "fact",
+          "facts": [
+            "livy-pinarius-strikes-at-henna"
+          ]
+        },
+        {
+          "element": "The theatre and its place",
+          "tag": "invented",
+          "why": "Livy names a theatre in Henna; none has been found, ours lies on the edge of the rock"
+        },
+        {
+          "element": "Number of men and ships and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "henna-folge",
+      "made_from": "b7992ba0e249",
+      "stage": "adria",
+      "camera": {
+        "start": "Scene 7. Sicily, 430 km wide, as in scene 5",
+        "end": "The same: the camera stands still",
+        "why": "The answer to the killing is the size of the island"
+      },
+      "happens": "Sicily from above. At Henna a small fire. From there the green runs outward like a ring in water, town after town, almost to the coasts.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "feuer",
+          "element": "fire",
+          "side": "neutral",
+          "do": [],
+          "where": "At Henna",
+          "facts": [
+            "livy-henna-turns-sicily"
+          ]
+        },
+        {
+          "id": "staedte",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "appear"
+          ],
+          "where": "At the towns that change sides",
+          "facts": [
+            "livy-henna-turns-sicily"
+          ]
+        },
+        {
+          "id": "himilco",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "himilco",
+          "do": [],
+          "where": "Behind Agrigentum, small",
+          "facts": [
+            "livy-himilco-takes-agrigentum"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over Henna",
+          "facts": [
+            "livy-henna-turns-sicily"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "The ring has the speed of a rider"
+      ],
+      "words": [
+        "Word on the map: 'In kaum einem Tag'",
+        "Label: 'Henna'"
+      ],
+      "sound": "Bells of cattle, far away; then hooves",
+      "sources": [
+        {
+          "element": "feuer: At Henna",
+          "tag": "fact",
+          "facts": [
+            "livy-henna-turns-sicily"
+          ]
+        },
+        {
+          "element": "staedte: At the towns that change sides",
+          "tag": "fact",
+          "facts": [
+            "livy-henna-turns-sicily"
+          ]
+        },
+        {
+          "element": "himilco: Behind Agrigentum, small",
+          "tag": "fact",
+          "facts": [
+            "livy-himilco-takes-agrigentum"
+          ]
+        },
+        {
+          "element": "wort: Over Henna",
+          "tag": "fact",
+          "facts": [
+            "livy-henna-turns-sicily"
+          ]
+        },
+        {
+          "element": "Which towns change sides",
+          "tag": "invented",
+          "why": "Livy gives no names; five stand for them"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "maenner-bitte",
+      "made_from": "b33cf1c1a94c",
+      "stage": "syrakus",
+      "camera": {
+        "start": "Scene 8. The camp and the wall, 3 km wide; the whole city, 15 km; at the end Cape Pachynus, 45 km, and the harbour, 4 km",
+        "end": "The same: the camera stands still",
+        "why": "One evening in the camp: people instead of moves"
+      },
+      "happens": "A quiet red camp in low light. Three squares without a banner stand before Marcellus. They go down on their knees, the first row, then all.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "marcellus",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "marcellus",
+          "do": [],
+          "where": "In the middle of the camp",
+          "facts": [
+            "livy-cannae-men-ask-to-fight"
+          ]
+        },
+        {
+          "id": "cannae",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "Before him",
+          "facts": [
+            "livy-cannae-men-ask-to-fight"
+          ]
+        },
+        {
+          "id": "worte",
+          "element": "sign.speech",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the men",
+          "facts": [
+            "livy-cannae-men-ask-to-fight"
+          ]
+        }
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "The same men as at the end of episode 10",
+        "Cannot be drawn yet: men who kneel"
+      ],
+      "words": [
+        "Speech bubble: 'Gib uns die schwerste Aufgabe!' Die Männer von Cannae, nach Livius 25.6"
+      ],
+      "sound": "Armour that touches the ground",
+      "sources": [
+        {
+          "element": "marcellus: In the middle of the camp",
+          "tag": "fact",
+          "facts": [
+            "livy-cannae-men-ask-to-fight"
+          ]
+        },
+        {
+          "element": "cannae: Before him",
+          "tag": "fact",
+          "facts": [
+            "livy-cannae-men-ask-to-fight"
+          ]
+        },
+        {
+          "element": "worte: Over the men",
+          "tag": "fact",
+          "facts": [
+            "livy-cannae-men-ask-to-fight"
+          ]
+        },
+        {
+          "element": "The camp",
+          "tag": "invented",
+          "why": "Livy says winter quarters; ours lies west of the city, where the siege goes on"
+        },
+        {
+          "element": "Number of men and ships and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        },
+        {
+          "element": "Banished to Sicily since Cannae",
+          "tag": "fact",
+          "facts": [
+            "goldsworthy-survivors-sent-to-sicily"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "maenner-antwort",
+      "made_from": "fd93bd478e2e",
+      "stage": "syrakus",
+      "camera": {
+        "start": "Scene 8. The camp and the wall, 3 km wide; the whole city, 15 km; at the end Cape Pachynus, 45 km, and the harbour, 4 km",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The same camp, darker. A sheet of writing hangs over it. The squares get up, come apart, and go, each to his own fire.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "marcellus",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "marcellus",
+          "do": [],
+          "where": "In the middle, alone",
+          "facts": [
+            "livy-cannae-men-ask-to-fight"
+          ]
+        },
+        {
+          "id": "cannae",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "Going apart",
+          "facts": [
+            "livy-cannae-men-ask-to-fight"
+          ]
+        },
+        {
+          "id": "brief",
+          "element": "sign.source",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the camp",
+          "facts": [
+            "livy-cannae-men-ask-to-fight"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "The evening after; no source gives the hour."
+      },
+      "effects": [
+        "Weather: clear",
+        "They will come back in episode 27, in Africa"
+      ],
+      "words": [
+        "Letter: 'Nach Italien darf keiner zurück, solange der Feind dort steht.' Der Senat, nach Livius 25.7"
+      ],
+      "sound": "A seal is broken; nobody speaks",
+      "sources": [
+        {
+          "element": "marcellus: In the middle, alone",
+          "tag": "fact",
+          "facts": [
+            "livy-cannae-men-ask-to-fight"
+          ]
+        },
+        {
+          "element": "cannae: Going apart",
+          "tag": "fact",
+          "facts": [
+            "livy-cannae-men-ask-to-fight"
+          ]
+        },
+        {
+          "element": "brief: Over the camp",
+          "tag": "fact",
+          "facts": [
+            "livy-cannae-men-ask-to-fight"
+          ]
+        },
+        {
+          "element": "The camp",
+          "tag": "invented",
+          "why": "Livy says winter quarters; ours lies west of the city, where the siege goes on"
+        },
+        {
+          "element": "Number of men and ships and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        },
+        {
+          "element": "The wording of the letter",
+          "tag": "assumed",
+          "why": "Its content after Livy, in our words"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "mauer-steine",
+      "made_from": "d1d4a9c62427",
+      "stage": "syrakus",
+      "camera": {
+        "start": "Scene 8. The camp and the wall, 3 km wide; the whole city, 15 km; at the end Cape Pachynus, 45 km, and the harbour, 4 km",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The northern wall, close. Two small groups stand on both sides of it and talk. One red man stands a little apart and looks at the wall, from the bottom to the top, from the bottom to the top.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "roemer",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [],
+          "where": "Outside, at the talks",
+          "facts": [
+            "livy-counting-the-stones-of-syracuse"
+          ]
+        },
+        {
+          "id": "syrakuser",
+          "element": "counter.foot",
+          "side": "greeks",
+          "do": [],
+          "where": "Inside, at the talks",
+          "facts": [
+            "livy-counting-the-stones-of-syracuse"
+          ]
+        },
+        {
+          "id": "zaehler",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "Apart from them",
+          "facts": [
+            "livy-counting-the-stones-of-syracuse"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside him",
+          "facts": [
+            "livy-counting-the-stones-of-syracuse"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Stone by stone a thin line climbs the wall and stops: low enough",
+        "Cannot be drawn yet: a wall whose stones can be counted"
+      ],
+      "words": [
+        "Word on the map: 'Er zählt die Steine'"
+      ],
+      "sound": "Talk in the background; close by, whispered numbers",
+      "sources": [
+        {
+          "element": "roemer: Outside, at the talks",
+          "tag": "fact",
+          "facts": [
+            "livy-counting-the-stones-of-syracuse"
+          ]
+        },
+        {
+          "element": "syrakuser: Inside, at the talks",
+          "tag": "fact",
+          "facts": [
+            "livy-counting-the-stones-of-syracuse"
+          ]
+        },
+        {
+          "element": "zaehler: Apart from them",
+          "tag": "fact",
+          "facts": [
+            "livy-counting-the-stones-of-syracuse"
+          ]
+        },
+        {
+          "element": "wort: Beside him",
+          "tag": "fact",
+          "facts": [
+            "livy-counting-the-stones-of-syracuse"
+          ]
+        },
+        {
+          "element": "The course of the walls",
+          "tag": "invented",
+          "why": "Drawn along the edge of the heights as it runs today; no text gives the line"
+        },
+        {
+          "element": "The place of the tower Galeagra",
+          "tag": "invented",
+          "why": "Livy: near the harbour of Trogilus; ours lies on the northern wall"
+        },
+        {
+          "element": "Number of men and ships and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "mauer-fest",
+      "made_from": "a0bbe47d328b",
+      "stage": "syrakus",
+      "camera": {
+        "start": "Scene 8. The camp and the wall, 3 km wide; the whole city, 15 km; at the end Cape Pachynus, 45 km, and the harbour, 4 km",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Inside the city, evening. Fires in all quarters, people in loose groups between them. Nobody stands at the wall.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "buerger",
+          "element": "counter.foot",
+          "side": "greeks",
+          "do": [
+            "move"
+          ],
+          "where": "Between the fires",
+          "facts": [
+            "livy-feast-of-diana-at-syracuse"
+          ]
+        },
+        {
+          "id": "feuer",
+          "element": "fire",
+          "side": "neutral",
+          "do": [
+            "appear"
+          ],
+          "where": "In all quarters",
+          "facts": [
+            "livy-feast-of-diana-at-syracuse"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the city",
+          "facts": [
+            "livy-feast-of-diana-at-syracuse"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: houses, temples and streets inside the walls of Syracuse",
+        "Cannot be drawn yet: jars, lamps and garlands"
+      ],
+      "words": [
+        "Word on the map: 'Drei Tage Fest, reichlich Wein'"
+      ],
+      "sound": "Flutes, laughter",
+      "sources": [
+        {
+          "element": "buerger: Between the fires",
+          "tag": "fact",
+          "facts": [
+            "livy-feast-of-diana-at-syracuse"
+          ]
+        },
+        {
+          "element": "feuer: In all quarters",
+          "tag": "fact",
+          "facts": [
+            "livy-feast-of-diana-at-syracuse"
+          ]
+        },
+        {
+          "element": "wort: Over the city",
+          "tag": "fact",
+          "facts": [
+            "livy-feast-of-diana-at-syracuse"
+          ]
+        },
+        {
+          "element": "The course of the walls",
+          "tag": "invented",
+          "why": "Drawn along the edge of the heights as it runs today; no text gives the line"
+        },
+        {
+          "element": "Number of men and ships and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "mauer-nacht",
+      "made_from": "1f5141de580b",
+      "stage": "syrakus",
+      "camera": {
+        "start": "Scene 8. The camp and the wall, 3 km wide; the whole city, 15 km; at the end Cape Pachynus, 45 km, and the harbour, 4 km",
+        "end": "The same: the camera stands still",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The northern wall at night, the picture of the counted stones. A thin red line comes along its foot and goes up, man behind man. On the wall one fire, and nobody beside it.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "kletterer",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "At the foot of the wall",
+          "facts": [
+            "livy-feast-of-diana-at-syracuse"
+          ]
+        },
+        {
+          "id": "oben",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "Already behind the wall",
+          "facts": [
+            "livy-feast-of-diana-at-syracuse"
+          ]
+        },
+        {
+          "id": "feuer",
+          "element": "fire",
+          "side": "neutral",
+          "do": [],
+          "where": "At a watch post",
+          "facts": [
+            "livy-feast-of-diana-at-syracuse"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Inside the wall",
+          "facts": [
+            "livy-feast-of-diana-at-syracuse"
+          ]
+        }
+      ],
+      "time": {
+        "light": "night",
+        "hour": "night",
+        "sure": "fact",
+        "facts": [
+          "livy-feast-of-diana-at-syracuse"
+        ]
+      },
+      "effects": [
+        "Weather: clear",
+        "No music. The trumpet at the end is the first loud sound for a minute",
+        "Cannot be drawn yet: ladders at a wall",
+        "Cannot be drawn yet: sleeping guards in a tower"
+      ],
+      "words": [
+        "Word on the map: 'Tausend Mann, lautlos'"
+      ],
+      "sound": "Breath, a rung; then one trumpet",
+      "sources": [
+        {
+          "element": "kletterer: At the foot of the wall",
+          "tag": "fact",
+          "facts": [
+            "livy-feast-of-diana-at-syracuse"
+          ]
+        },
+        {
+          "element": "oben: Already behind the wall",
+          "tag": "fact",
+          "facts": [
+            "livy-feast-of-diana-at-syracuse"
+          ]
+        },
+        {
+          "element": "feuer: At a watch post",
+          "tag": "fact",
+          "facts": [
+            "livy-feast-of-diana-at-syracuse"
+          ]
+        },
+        {
+          "element": "wort: Inside the wall",
+          "tag": "fact",
+          "facts": [
+            "livy-feast-of-diana-at-syracuse"
+          ]
+        },
+        {
+          "element": "The course of the walls",
+          "tag": "invented",
+          "why": "Drawn along the edge of the heights as it runs today; no text gives the line"
+        },
+        {
+          "element": "The place of the tower Galeagra",
+          "tag": "invented",
+          "why": "Livy: near the harbour of Trogilus; ours lies on the northern wall"
+        },
+        {
+          "element": "Number of men and ships and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "mauer-weint",
+      "made_from": "b8e960d56c0a",
+      "stage": "syrakus",
+      "camera": {
+        "start": "Scene 8. The camp and the wall, 3 km wide; the whole city, 15 km; at the end Cape Pachynus, 45 km, and the harbour, 4 km",
+        "end": "Opens once from 3 to 15 km",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Sunrise. The whole city lies below in golden light: two harbours, walls, the sea. On the heights one small banner stands still, his men behind him.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "marcellus",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "marcellus",
+          "do": [
+            "move"
+          ],
+          "where": "On the heights of Epipolae",
+          "facts": [
+            "livy-marcellus-weeps-over-syracuse"
+          ]
+        },
+        {
+          "id": "heer",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "Behind him",
+          "facts": [
+            "livy-marcellus-weeps-over-syracuse"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside him",
+          "facts": [
+            "livy-marcellus-weeps-over-syracuse"
+          ]
+        }
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "dawn",
+        "sure": "fact",
+        "facts": [
+          "livy-feast-of-diana-at-syracuse"
+        ]
+      },
+      "effects": [
+        "Weather: clear",
+        "Eight seconds without a word",
+        "The word says it openly: it is said",
+        "Cannot be drawn yet: houses, temples and streets inside the walls of Syracuse"
+      ],
+      "words": [
+        "Word on the map: 'Es heißt, dass er weint'",
+        "Labels: 'Achradina', 'Ortygia'"
+      ],
+      "sound": "Morning birds",
+      "sources": [
+        {
+          "element": "marcellus: On the heights of Epipolae",
+          "tag": "fact",
+          "facts": [
+            "livy-marcellus-weeps-over-syracuse"
+          ]
+        },
+        {
+          "element": "heer: Behind him",
+          "tag": "fact",
+          "facts": [
+            "livy-marcellus-weeps-over-syracuse"
+          ]
+        },
+        {
+          "element": "wort: Beside him",
+          "tag": "fact",
+          "facts": [
+            "livy-marcellus-weeps-over-syracuse"
+          ]
+        },
+        {
+          "element": "The course of the walls",
+          "tag": "invented",
+          "why": "Drawn along the edge of the heights as it runs today; no text gives the line"
+        },
+        {
+          "element": "Number of men and ships and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "mauer-beute",
+      "made_from": "5884a553a9e7",
+      "stage": "syrakus",
+      "camera": {
+        "start": "Scene 8. The camp and the wall, 3 km wide; the whole city, 15 km; at the end Cape Pachynus, 45 km, and the harbour, 4 km",
+        "end": "Closes once from 15 to 5 km",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The outer quarters. Red squares come apart into small groups between the houses. At the inner wall limestone squares stand close and do not let anybody near.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "pluenderer",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "In the outer quarters",
+          "facts": [
+            "livy-plunder-without-killing"
+          ]
+        },
+        {
+          "id": "verteidiger",
+          "element": "counter.foot",
+          "side": "greeks",
+          "do": [],
+          "where": "Behind the inner wall",
+          "facts": [
+            "livy-marcellus-weeps-over-syracuse"
+          ]
+        },
+        {
+          "id": "marcellus",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "marcellus",
+          "do": [],
+          "where": "On the heights",
+          "facts": [
+            "livy-plunder-without-killing"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over the outer quarters",
+          "facts": [
+            "livy-plunder-without-killing"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: houses, temples and streets inside the walls of Syracuse",
+        "Cannot be drawn yet: carts and open doors"
+      ],
+      "words": [
+        "Word on the map: 'Alles, nur kein Blut'"
+      ],
+      "sound": "Doors; no cry",
+      "sources": [
+        {
+          "element": "pluenderer: In the outer quarters",
+          "tag": "fact",
+          "facts": [
+            "livy-plunder-without-killing"
+          ]
+        },
+        {
+          "element": "verteidiger: Behind the inner wall",
+          "tag": "fact",
+          "facts": [
+            "livy-marcellus-weeps-over-syracuse"
+          ]
+        },
+        {
+          "element": "marcellus: On the heights",
+          "tag": "fact",
+          "facts": [
+            "livy-plunder-without-killing"
+          ]
+        },
+        {
+          "element": "wort: Over the outer quarters",
+          "tag": "fact",
+          "facts": [
+            "livy-plunder-without-killing"
+          ]
+        },
+        {
+          "element": "The course of the walls",
+          "tag": "invented",
+          "why": "Drawn along the edge of the heights as it runs today; no text gives the line"
+        },
+        {
+          "element": "Number of men and ships and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "pest-heere",
+      "made_from": "be295a348b19",
+      "stage": "syrakus",
+      "camera": {
+        "start": "Scene 8. The camp and the wall, 3 km wide; the whole city, 15 km; at the end Cape Pachynus, 45 km, and the harbour, 4 km",
+        "end": "Opens once from 5 to 12 km",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "South of the city, in the low land by the river, a green camp has grown. Between it and the inner wall stands Marcellus, red, with a front on each side. The air shimmers.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "himilco",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "himilco",
+          "do": [
+            "appear"
+          ],
+          "where": "In the camp by the river",
+          "facts": [
+            "livy-plague-at-syracuse"
+          ]
+        },
+        {
+          "id": "karthager",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "appear"
+          ],
+          "where": "In the camp",
+          "facts": [
+            "livy-plague-at-syracuse"
+          ]
+        },
+        {
+          "id": "marcellus",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "marcellus",
+          "do": [],
+          "where": "On the heights, between the two",
+          "facts": [
+            "livy-plague-at-syracuse"
+          ]
+        },
+        {
+          "id": "roemer",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "With two fronts",
+          "facts": [
+            "livy-plague-at-syracuse"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Over Marcellus",
+          "facts": [
+            "livy-plague-at-syracuse"
+          ]
+        }
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear, heavy heat",
+        "The autumn of the plague: the green of the marsh is a little too green",
+        "Cannot be drawn yet: air that shimmers"
+      ],
+      "words": [
+        "Word on the map: 'Zwischen zwei Feinden'"
+      ],
+      "sound": "Flies",
+      "sources": [
+        {
+          "element": "himilco: In the camp by the river",
+          "tag": "fact",
+          "facts": [
+            "livy-plague-at-syracuse"
+          ]
+        },
+        {
+          "element": "karthager: In the camp",
+          "tag": "fact",
+          "facts": [
+            "livy-plague-at-syracuse"
+          ]
+        },
+        {
+          "element": "marcellus: On the heights, between the two",
+          "tag": "fact",
+          "facts": [
+            "livy-plague-at-syracuse"
+          ]
+        },
+        {
+          "element": "roemer: With two fronts",
+          "tag": "fact",
+          "facts": [
+            "livy-plague-at-syracuse"
+          ]
+        },
+        {
+          "element": "wort: Over Marcellus",
+          "tag": "fact",
+          "facts": [
+            "livy-plague-at-syracuse"
+          ]
+        },
+        {
+          "element": "The course of the walls",
+          "tag": "invented",
+          "why": "Drawn along the edge of the heights as it runs today; no text gives the line"
+        },
+        {
+          "element": "The camp in the marsh",
+          "tag": "invented",
+          "why": "Livy: near the great harbour; the low ground at the Anapus is our place"
+        },
+        {
+          "element": "Number of men and ships and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "pest-ende",
+      "made_from": "4e71daa35490",
+      "stage": "syrakus",
+      "camera": {
+        "start": "Scene 8. The camp and the wall, 3 km wide; the whole city, 15 km; at the end Cape Pachynus, 45 km, and the harbour, 4 km",
+        "end": "Closes once from 12 to 6 km",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The camp in the marsh at night. One fire after another goes out. A few men are left, far apart. At the end one light, and then it is dark.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "karthager",
+          "element": "counter.foot",
+          "side": "carthage",
+          "do": [
+            "fade",
+            "die"
+          ],
+          "where": "In the camp, fewer and fewer",
+          "facts": [
+            "livy-plague-at-syracuse"
+          ]
+        },
+        {
+          "id": "feuer",
+          "element": "fire",
+          "side": "neutral",
+          "do": [
+            "fade"
+          ],
+          "where": "In the camp, the last one",
+          "facts": [
+            "livy-plague-at-syracuse"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside the camp",
+          "facts": [
+            "livy-plague-at-syracuse"
+          ]
+        }
+      ],
+      "time": {
+        "light": "night",
+        "hour": "night",
+        "sure": "assumed",
+        "why": "No source gives the hour; the fires need the dark."
+      },
+      "effects": [
+        "Weather: clear",
+        "No sick and no dead: only the fires"
+      ],
+      "words": [
+        "Word on the map: 'Ein ganzes Heer verschwindet'"
+      ],
+      "sound": "With every fire one voice less",
+      "sources": [
+        {
+          "element": "karthager: In the camp, fewer and fewer",
+          "tag": "fact",
+          "facts": [
+            "livy-plague-at-syracuse"
+          ]
+        },
+        {
+          "element": "feuer: In the camp, the last one",
+          "tag": "fact",
+          "facts": [
+            "livy-plague-at-syracuse"
+          ]
+        },
+        {
+          "element": "wort: Beside the camp",
+          "tag": "fact",
+          "facts": [
+            "livy-plague-at-syracuse"
+          ]
+        },
+        {
+          "element": "The camp in the marsh",
+          "tag": "invented",
+          "why": "Livy: near the great harbour; the low ground at the Anapus is our place"
+        },
+        {
+          "element": "Number of men and ships and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "flotte-wendet",
+      "made_from": "e64af9a27e99",
+      "stage": "syrakus",
+      "camera": {
+        "start": "Scene 8. The camp and the wall, 3 km wide; the whole city, 15 km; at the end Cape Pachynus, 45 km, and the harbour, 4 km",
+        "end": "Opens once to 45 km and goes south",
+        "why": "The decision falls at sea, outside the picture of the city"
+      },
+      "happens": "The camera goes south along the coast to a cape. Green sails fill the sea below it, more than ever before. A thin red row comes down from the north. For days nothing. Then the green ones turn away, all of them, to the east.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "schiffe",
+          "element": "ship",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "From the north towards the cape",
+          "facts": [
+            "livy-bomilcar-sails-past-syracuse"
+          ]
+        },
+        {
+          "id": "karthager",
+          "element": "ship",
+          "side": "carthage",
+          "do": [
+            "appear",
+            "move"
+          ],
+          "where": "Off the cape",
+          "facts": [
+            "livy-bomilcar-sails-past-syracuse"
+          ]
+        },
+        {
+          "id": "weg",
+          "element": "arrow.move",
+          "do": [
+            "grow"
+          ],
+          "where": "From the cape out to the north-east",
+          "facts": [
+            "livy-bomilcar-sails-past-syracuse"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "At the way",
+          "facts": [
+            "livy-bomilcar-sails-past-syracuse"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "Thirty seconds: the longest wait of the episode, and then no battle"
+      ],
+      "words": [
+        "Word at the way: 'Nach Tarent'",
+        "Label: 'Kap Pachynos'"
+      ],
+      "sound": "Wind that slowly drops",
+      "sources": [
+        {
+          "element": "schiffe: From the north towards the cape",
+          "tag": "fact",
+          "facts": [
+            "livy-bomilcar-sails-past-syracuse"
+          ]
+        },
+        {
+          "element": "karthager: Off the cape",
+          "tag": "fact",
+          "facts": [
+            "livy-bomilcar-sails-past-syracuse"
+          ]
+        },
+        {
+          "element": "weg: From the cape out to the north-east",
+          "tag": "fact",
+          "facts": [
+            "livy-bomilcar-sails-past-syracuse"
+          ]
+        },
+        {
+          "element": "wort: At the way",
+          "tag": "fact",
+          "facts": [
+            "livy-bomilcar-sails-past-syracuse"
+          ]
+        },
+        {
+          "element": "Number of men and ships and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        },
+        {
+          "element": "For the first time Carthage's fleet is the larger one",
+          "tag": "fact",
+          "facts": [
+            "lazenby-carthages-fleet-outnumbered-rome-once"
+          ]
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "ende-tor",
+      "made_from": "692cf51ac8fc",
+      "stage": "syrakus",
+      "camera": {
+        "start": "Scene 8. The camp and the wall, 3 km wide; the whole city, 15 km; at the end Cape Pachynus, 45 km, and the harbour, 4 km",
+        "end": "Closes once from 45 to 4 km",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "Night at the harbour. A single boat is towed along the wall of the Island. In the wall a small gate opens, from inside, and closes again behind the men.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "boot",
+          "element": "boat",
+          "side": "neutral",
+          "do": [
+            "move"
+          ],
+          "where": "Along the wall of the Island",
+          "facts": [
+            "livy-moericus-opens-the-gate"
+          ]
+        },
+        {
+          "id": "soldaten",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "In the gate",
+          "facts": [
+            "livy-moericus-opens-the-gate"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "At the gate",
+          "facts": [
+            "livy-moericus-opens-the-gate"
+          ]
+        }
+      ],
+      "time": {
+        "light": "night",
+        "hour": "before dawn",
+        "sure": "fact",
+        "facts": [
+          "livy-moericus-opens-the-gate"
+        ]
+      },
+      "effects": [
+        "Weather: clear",
+        "Cannot be drawn yet: a gate that opens"
+      ],
+      "words": [
+        "Word on the map: 'Ein Tor geht von innen auf'",
+        "Label: 'Arethusa'"
+      ],
+      "sound": "An oar, a bolt",
+      "sources": [
+        {
+          "element": "boot: Along the wall of the Island",
+          "tag": "fact",
+          "facts": [
+            "livy-moericus-opens-the-gate"
+          ]
+        },
+        {
+          "element": "soldaten: In the gate",
+          "tag": "fact",
+          "facts": [
+            "livy-moericus-opens-the-gate"
+          ]
+        },
+        {
+          "element": "wort: At the gate",
+          "tag": "fact",
+          "facts": [
+            "livy-moericus-opens-the-gate"
+          ]
+        },
+        {
+          "element": "The course of the walls",
+          "tag": "invented",
+          "why": "Drawn along the edge of the heights as it runs today; no text gives the line"
+        },
+        {
+          "element": "Number of men and ships and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "ende-archimedes",
+      "made_from": "ab910bc3e286",
+      "stage": "syrakus",
+      "camera": {
+        "start": "Scene 8. The camp and the wall, 3 km wide; the whole city, 15 km; at the end Cape Pachynus, 45 km, and the harbour, 4 km",
+        "end": "Closes once from 4 to 1.4 km",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "A yard, golden light. The old man sits alone. Beside him, on the ground, circles. A single red man comes in from the right and stops. Then only the circles.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "archimedes",
+          "element": "counter.hero",
+          "side": "greeks",
+          "for": "archimedes",
+          "do": [
+            "fade"
+          ],
+          "where": "In the yard",
+          "facts": [
+            "archimedes-killed"
+          ]
+        },
+        {
+          "id": "soldat",
+          "element": "counter.foot",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "From the right",
+          "facts": [
+            "archimedes-killed"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "At his feet",
+          "facts": [
+            "archimedes-killed"
+          ]
+        }
+      ],
+      "time": {
+        "light": "golden",
+        "hour": "no hour",
+        "sure": "assumed",
+        "why": "No source gives the hour."
+      },
+      "effects": [
+        "Weather: clear",
+        "The blow is not shown; the drawing stays for four seconds",
+        "Cannot be drawn yet: figures drawn in the dust"
+      ],
+      "words": [
+        "Word on the map: 'Er zeichnet im Staub'"
+      ],
+      "sound": "A stick in the sand; it stops",
+      "sources": [
+        {
+          "element": "archimedes: In the yard",
+          "tag": "fact",
+          "facts": [
+            "archimedes-killed"
+          ]
+        },
+        {
+          "element": "soldat: From the right",
+          "tag": "fact",
+          "facts": [
+            "archimedes-killed"
+          ]
+        },
+        {
+          "element": "wort: At his feet",
+          "tag": "fact",
+          "facts": [
+            "archimedes-killed"
+          ]
+        },
+        {
+          "element": "Where exactly",
+          "tag": "invented",
+          "why": "No source says where he sat"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "ende-ehre",
+      "made_from": "162d209c1c82",
+      "stage": "syrakus",
+      "camera": {
+        "start": "Scene 8. The camp and the wall, 3 km wide; the whole city, 15 km; at the end Cape Pachynus, 45 km, and the harbour, 4 km",
+        "end": "Opens once from 1.4 to 5 km",
+        "why": "One place, one view, no cut inside the scene"
+      },
+      "happens": "The harbour by day. Red ships lie at the quay, low in the water. Marcellus' banner stands beside them for a long time. Then the first ship puts out.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "marcellus",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "marcellus",
+          "do": [],
+          "where": "Above the harbour",
+          "facts": [
+            "livy-marcellus-honours-archimedes"
+          ]
+        },
+        {
+          "id": "schiffe",
+          "element": "ship",
+          "side": "rome",
+          "do": [
+            "move"
+          ],
+          "where": "In the great harbour",
+          "facts": [
+            "livy-syracusan-art-goes-to-rome"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "At the ships",
+          "facts": [
+            "livy-syracusan-art-goes-to-rome"
+          ]
+        }
+      ],
+      "time": {
+        "light": "day",
+        "hour": "unknown",
+        "sure": "assumed",
+        "why": "No source gives the hour; day claims nothing."
+      },
+      "effects": [
+        "Weather: clear",
+        "He honours the man and takes the art: both in one picture",
+        "Cannot be drawn yet: houses, temples and streets inside the walls of Syracuse",
+        "Cannot be drawn yet: statues in a ship's hold"
+      ],
+      "words": [
+        "Word on the map: 'Statuen für Rom'"
+      ],
+      "sources": [
+        {
+          "element": "marcellus: Above the harbour",
+          "tag": "fact",
+          "facts": [
+            "livy-marcellus-honours-archimedes"
+          ]
+        },
+        {
+          "element": "schiffe: In the great harbour",
+          "tag": "fact",
+          "facts": [
+            "livy-syracusan-art-goes-to-rome"
+          ]
+        },
+        {
+          "element": "wort: At the ships",
+          "tag": "fact",
+          "facts": [
+            "livy-syracusan-art-goes-to-rome"
+          ]
+        },
+        {
+          "element": "The course of the walls",
+          "tag": "invented",
+          "why": "Drawn along the edge of the heights as it runs today; no text gives the line"
+        },
+        {
+          "element": "Number of men and ships and their exact places",
+          "tag": "invented",
+          "why": "One stands for many; the sources give only the order of things"
+        }
+      ],
+      "changed_in": 1
+    },
+    {
+      "id": "bilanz",
+      "made_from": "dc6b3e0c5bf0",
+      "stage": "adria",
+      "camera": {
+        "start": "Scene 9. Italy and Sicily, 1,100 km wide, as in scene 2",
+        "end": "The same: the camera stands still",
+        "why": "The end opens the next episode: two places, one sea"
+      },
+      "happens": "Italy and Sicily, evening. Syracuse is red now. The light goes north-east over the sea to the heel of Italy, where Hannibal's banner stands before a town by the water.",
+      "layers": [
+        "ground",
+        "rivers",
+        "woods",
+        "light",
+        "troops"
+      ],
+      "cast": [
+        {
+          "id": "marcellus",
+          "element": "counter.hero",
+          "side": "rome",
+          "for": "marcellus",
+          "do": [],
+          "where": "At Syracuse, small",
+          "facts": [
+            "livy-moericus-opens-the-gate"
+          ]
+        },
+        {
+          "id": "hannibal",
+          "element": "counter.hero",
+          "side": "carthage",
+          "for": "hannibal",
+          "do": [],
+          "where": "Near Tarentum",
+          "facts": [
+            "livy-tarentum-a-port-for-philip"
+          ]
+        },
+        {
+          "id": "wort",
+          "element": "sign.word",
+          "do": [
+            "appear",
+            "fade"
+          ],
+          "where": "Beside Tarentum",
+          "facts": [
+            "livy-tarentum-a-port-for-philip"
+          ]
+        }
+      ],
+      "time": {
+        "light": "evening",
+        "hour": "evening",
+        "sure": "assumed",
+        "why": "No source gives the hour; low light suits the moment."
+      },
+      "effects": [
+        "Weather: clear",
+        "The last sentence is spoken over a picture that stands still",
+        "Cannot be drawn yet: hunters with dogs at a gate, at night"
+      ],
+      "words": [
+        "Word on the map: 'Als Nächstes: Tarent'",
+        "City name: 'Tarent'"
+      ],
+      "sound": "Dogs, far away",
+      "sources": [
+        {
+          "element": "marcellus: At Syracuse, small",
+          "tag": "fact",
+          "facts": [
+            "livy-moericus-opens-the-gate"
+          ]
+        },
+        {
+          "element": "hannibal: Near Tarentum",
+          "tag": "fact",
+          "facts": [
+            "livy-tarentum-a-port-for-philip"
+          ]
+        },
+        {
+          "element": "wort: Beside Tarentum",
+          "tag": "fact",
+          "facts": [
+            "livy-tarentum-a-port-for-philip"
+          ]
+        },
+        {
+          "element": "Where Hannibal stands",
+          "tag": "assumed",
+          "why": "He lay near Tarentum; the exact place is ours"
+        }
+      ],
+      "changed_in": 1
+    }
+  ]
+}

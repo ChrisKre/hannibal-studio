@@ -7,7 +7,18 @@
     "to": "50"
   },
   "question": "Wann ist ein Krieg zu Ende?",
-  "events": [],
+  "events": [
+    "bellovaci-beaten",
+    "eburones-wasted-again",
+    "dumnacus-beaten",
+    "lucterius-in-uxellodunum",
+    "siege-of-uxellodunum",
+    "aquitania-submits",
+    "commius-makes-peace",
+    "quiet-winter",
+    "caesar-cheered-in-italy",
+    "two-legions-taken"
+  ],
   "threads": [
     "labienus",
     "commius",
@@ -25,8 +36,27 @@
     }
   ],
   "gaps": [
-    "No facts yet. Main passages: Gallic War 8 (by Hirtius); Plutarch, Caesar 28 and 29",
-    "Where Uxellodunum lay is argued about: a fact is needed before any map"
+    "No facts yet from Plutarch, Caesar 28 and 29. The facts rest on Gallic War 8, by Hirtius"
   ],
-  "note": "Season 1, Gallien. Turning point: the spring runs dry, and the town takes it for the will of the gods. Main battle or decision: Caesar has the hands of the fighters cut off; then Rome takes two legions from him. Shape, a first idea: aftermath. The episode is approved (30 December 2026), the title is a working title. All this points to passages and is not a fact yet."
+  "note": "Season 1, Gallien. Turning point: the spring runs dry, and the town takes it for the will of the gods. Main battle or decision: Caesar has the hands of the fighters cut off; then Rome takes two legions from him. Shape, a first idea: aftermath. The episode is approved (30 December 2026), the title is a working title. All this points to passages and is not a fact yet.",
+  "seen": {
+    "outline": [
+      "aquitania-gives-hostages",
+      "bellovaci-behind-a-wall-of-fire",
+      "caesar-keeps-gaul-quiet",
+      "caesar-loses-two-legions",
+      "carnutes-and-the-coast-submit",
+      "commius-never-sees-a-roman-again",
+      "correus-will-not-give-in",
+      "dumnacus-beaten-at-the-loire",
+      "goldsworthy-doubts-the-million",
+      "hands-cut-off-at-uxellodunum",
+      "italian-towns-cheer-caesar",
+      "labienus-tries-to-have-commius-killed",
+      "land-of-ambiorix-wasted-again",
+      "landmark-uxellodunum-puy-dissolud",
+      "lucterius-takes-uxellodunum",
+      "spring-of-uxellodunum-runs-dry"
+    ]
+  }
 }

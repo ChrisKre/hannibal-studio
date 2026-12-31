@@ -1,9 +1,11 @@
 /** Which cities the viewer sees on the campaign map (#521): a scene shows, names, lights and enlarges them, and never says who holds them. */
 import assert from "node:assert/strict";
+import { join } from "node:path";
 import { test } from "node:test";
+import { readWorld } from "../src/check/world.ts";
 import type { Footing } from "../src/scene/block-ground.ts";
 import type { Camps } from "../src/kits/kit.ts";
-import { citiesOf, type CityStand, cityStates, MAP, type RealmsInput, townParts, townsBetween, townsOf } from "../src/scene/block-map.ts";
+import { citiesOf, type CityStand, cityStates, foundedLooks, MAP, type RealmsInput, townParts, townsBetween, townsOf } from "../src/scene/block-map.ts";
 import { momentOf, resolve, type SceneFile, type Script } from "../src/scene/model.ts";
 import { cityLand, cityPieces, cityScene, growing, standsUp } from "../src/kits/cities/index.ts";
 import { CITIES, CITY_IDS, CITY_PLANS } from "../src/scene/settings.ts";
@@ -160,6 +162,17 @@ const input = {
   },
 } as unknown as RealmsInput;
 const stageProjection = { lon0: 10, lat0: 40, k0: 1 };
+
+test("Cities: none stands before the event that founded it, whatever a scene asks for", () => {
+  const input = { world: readWorld(join(import.meta.dirname, "..")) } as RealmsInput;
+  for (const c of CITIES) if (c.after) assert.ok(input.world.steps.some((e) => e.id === c.after), `${c.id}: no event ${c.after}`);
+  const id = "new-carthage", asked = { [id]: [1, 1, 0, 1] as [number, number, number, number] };
+  assert.deepEqual(foundedLooks(input, asked, { year: 264 })[id], [0, 0, 0, 1]);
+  assert.equal(citiesOf([{ id, label: id, x: 0, y: 0 }], flat, view, {}, foundedLooks(input, {}, { year: 264 })).length, 0);
+  assert.deepEqual(foundedLooks(input, asked, { year: 218 })[id], asked[id]);
+  assert.equal(foundedLooks(input, asked, { year: 218 }, { then: { year: 264 }, u: 0.25 })[id]![0], 0.25, "it comes up as the map moves on");
+  assert.equal(foundedLooks(input, {}, { year: 264 }).capua, undefined, "an older city is left alone");
+});
 
 test("Towns: they carry their holder's colour, none without a fact, and stand from the event that founded them", () => {
   const at = (after: string | null, mpu = 300) => townsOf(input, stageProjection, flat, { x: 0, y: 0, mpu }, { after }, []);

@@ -15,6 +15,7 @@ import { join } from "node:path";
 import { packagingProblems, type Packaging, sourcesData, sourcesLine } from "../app/packaging.ts";
 import { Project, type Script } from "../check/content.ts";
 import { type Episode, episodeNeeds } from "../check/episodes.ts";
+import { readWorld } from "../check/world.ts";
 import { cardsOf, type EpisodeLike, nextEpisode } from "../scene/cards.ts";
 import { loadScene, needsThree, sceneSite } from "../scene/command.ts";
 import type { SceneFile } from "../scene/model.ts";
@@ -124,7 +125,7 @@ export async function master(root: string, args: string[], fps = 30): Promise<nu
     const cut = scriptCut(root, e.script);
     const parts = partStarts(root, id, e, e.script, cut.ids[0]!);
     const all = p.ids("episodes").map((x) => p.read<EpisodeLike>("episodes", x)!);
-    const placed = placeCards(cardsOf({ parts: [], ...e } as EpisodeLike, nextEpisode(e as unknown as EpisodeLike, all)), parts, cut.seconds);
+    const placed = placeCards(cardsOf({ parts: [], ...e } as EpisodeLike, nextEpisode(e as unknown as EpisodeLike, all), readWorld(root).steps), parts, cut.seconds);
     const jobs = masterJobs(cut.shots, placed, fps, fps * 10);
     const scenes = Object.fromEntries(cut.ids.map((s, i) => [s, cut.scenes[i]!]));
     const stages = new Set([...cut.scenes.map((s) => s.stage), ...placed.map((x) => x.card.stage)]);

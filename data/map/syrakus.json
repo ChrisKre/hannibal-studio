@@ -1,0 +1,59 @@
+{
+ "about": "The south-east of Sicily for episode 13: Syracuse with its two harbours, the heights of Epipolae and the marsh of the Anapus, Leontini and Megara in the north, Cape Pachynus in the south. Made for the storyboard. The coast is drawn as it runs today.",
+ "projection": {
+  "kind": "transverse mercator, WGS 84",
+  "lon0": 15.26,
+  "lat0": 37.07,
+  "k0": 1,
+  "why": "Conformal, centred on the stage."
+ },
+ "stage": {
+  "west": -71976,
+  "east": 61656,
+  "south": -45000,
+  "north": 30168,
+  "cell": 24,
+  "why": "134 by 75 km, 16:9: from Leontini to Cape Pachynus"
+ },
+ "water": {
+  "west": -72000,
+  "east": 62000,
+  "south": -45000,
+  "north": 31000,
+  "cell": 100,
+  "riverKm2": 120,
+  "plain": {
+   "radius": 1200,
+   "relief": 60,
+   "km2": 120
+  },
+  "thin": 3,
+  "why": "The Anapus and the greater rivers of this corner",
+  "tiles": [
+   "N36_00_E014_00",
+   "N36_00_E015_00",
+   "N37_00_E014_00",
+   "N37_00_E015_00"
+  ]
+ },
+ "tiles": [
+  "N36_00_E014_00",
+  "N36_00_E015_00",
+  "N37_00_E014_00",
+  "N37_00_E015_00"
+ ],
+ "relief": {
+  "azimuth": 315,
+  "altitude": 45,
+  "flat": 160,
+  "top": 900,
+  "why": "Light from the north-west, as on the other stages."
+ },
+ "shots": {
+  "a": {
+   "x": 0,
+   "y": -6000,
+   "width": 100000
+  }
+ }
+}

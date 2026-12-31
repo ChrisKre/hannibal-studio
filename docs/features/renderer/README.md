@@ -103,6 +103,7 @@ One part of the picture, one file in `src/web/`, so that work on the land and wo
 | `block-effects.ts` | The pieces of camps, wagons and small towns; flames, smoke, dust |
 | `block-light.ts` | Sun, sky and shadows by the hour and the weather, the shade of clouds, the lamps that fires are |
 | `block-weather.ts` | Rain, snow and mist in the air |
+| `block-page.ts` | The page for what is not really happening, and who stands on it |
 | `block-finish.ts` | Hollows, ink and the colour mood over the finished picture |
 | `block-material.ts` | What all of them draw with: noise, soft light, the ink's normals. A change here changes everything |
 | `block-shapes.ts` | Shapes and marks |
