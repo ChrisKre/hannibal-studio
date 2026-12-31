@@ -5,7 +5,7 @@
  */
 import type { Pair } from "../../scene/model.ts";
 import type { Soldier, Work } from "../kit.ts";
-import type { HaltNow } from "./index.ts";
+import { type HaltNow, SMALL } from "./index.ts";
 
 type Rand = (i: number, j?: number) => number;
 const TAU = 2 * Math.PI;
@@ -14,8 +14,9 @@ const PACE = 2.5;
 /** How the palisade runs: as that of the camp sign (../camp/) and the soil in src/web/block-land.ts. */
 const wave = (a: number) => 1 + 0.045 * Math.sin(a * 2 + 1.2) + 0.03 * Math.sin(a * 5 + 1);
 export const FLAT = 1.12;
-/** Half a gate's width, in heights. */
-const GATE = 2.6;
+/** What a camp's size decides, in heights: half a gate, how far tents and arms lie from their fire and from each other, and how quick the morning is. */
+const LARGE = { gate: 2.6, chief: 5.2, hut: 1, tent: 5, edge: -3, lane: 3.2, room: 5, fires: 4.6, apart: 2.9, arms: 3.9, post: 5, ride: [5.5, 2.4], quick: 1 } as const;
+const LITTLE = { gate: 2.1, chief: 2.6, hut: 0.62, tent: 3.3, edge: -1.5, lane: 1.8, room: 2.7, fires: 2.9, apart: 1.9, arms: 2.7, post: 2.6, ride: [2.6, 1.3], quick: 0.6 } as const;
 
 export interface Stay {
   t0: number;
@@ -94,12 +95,30 @@ const angleOf = ([x, y]: Pair) => Math.atan2(y * FLAT, x);
 const outOf = (p: Pair, R: number) => Math.hypot(p[0], p[1] * FLAT) - R * wave(angleOf(p));
 export const gateAngles = (gates: readonly number[]) => gates.map((g) => angleOf([Math.sin((g * Math.PI) / 180), Math.cos((g * Math.PI) / 180)]));
 
-export function planOf(now: HaltNow, before: readonly Soldier[], after: ReadonlyMap<string, Pair>, wood: readonly Pair[], rides: ReadonlySet<string>, H: Rand): Plan {
+/** `span`: from when until when each man is free for the camp, where they do not all come and go at once. `dry`: whether he can stand there. `beasts`: what stands in the camp and is gone round. */
+export interface Land {
+  span?: ReadonlyMap<string, Pair>;
+  dry?: (p: Pair) => boolean;
+  beasts?: readonly Pair[];
+}
+export function planOf(now: HaltNow, before: readonly Soldier[], after: ReadonlyMap<string, Pair>, wood: readonly Pair[], rides: ReadonlySet<string>, H: Rand, { span, dry = () => true, beasts = [] }: Land = {}): Plan {
   const { from: F, done: D, sleep: S, wake: W, to: E, reach: R } = now;
   const gates = gateAngles(now.gates);
   /** The ditch is dug until then; then the stakes go in. */
-  const dug = F + 0.62 * (D - F);
-  const free = (a: number, more = 0) => gates.every((g) => Math.abs(wrap(a - g)) * R > GATE + more);
+  // Where they come one after another, half of them are there some seconds before.
+  const come = span ? [...span.values()].map((q) => q[0]).sort((a, b) => a - b)[span.size >> 1]! : F;
+  const dug = span ? Math.min(D - 3.5, Math.max(F + 0.62 * (D - F), come + 6.5)) : F + 0.62 * (D - F);
+  const [little, night] = [R <= SMALL, now.night];
+  const size = little ? LITTLE : LARGE;
+  const open = Array.from({ length: 360 }, (_, i) => ((a) => gates.every((g) => Math.abs(wrap(a - g)) * R > size.gate) && dry(onRing(a, 1.5, R)))(((i + 0.5) * TAU) / 360 - Math.PI));
+  /** Whether the line runs on for a while there: between two arms of a river nobody builds three stakes. */
+  const runs = (a: number) => {
+    const i = Math.floor(((((a + Math.PI) / TAU) % 1) + 1) % 1 * 360);
+    let n = 0;
+    for (const step of [1, -1]) for (let k = 1; k < 180 && open[(i + step * k + 360) % 360]; k++) n++;
+    return n >= 25;
+  };
+  const free = (a: number, more = 0) => gates.every((g) => Math.abs(wrap(a - g)) * R > size.gate + more) && dry(onRing(a, 1.5, R)) && runs(a);
   const lanes = gates.map((g) => onRing(g, 0, R));
   const offLane = ([x, y]: Pair) => Math.min(...lanes.map(([gx, gy]) => {
     const l = Math.hypot(gx, gy);
@@ -108,26 +127,41 @@ export function planOf(now: HaltNow, before: readonly Soldier[], after: Readonly
 
   // ---------- the camp: the commander's tent, the fires, the tents round them
   const [lx, ly] = [lanes[0]![0] / Math.hypot(...lanes[0]!), lanes[0]![1] / Math.hypot(...lanes[0]!)];
-  const chief = { x: ly * 5.2, y: -lx * 5.2, h: Math.atan2(-lx, -ly), up: F + 0.3 * (D - F), down: W + 5 };
+  // On the side of the way where fewer animals stand.
+  const by = [1, -1].map((k): Pair => [k * ly * size.chief, -k * lx * size.chief]);
+  const clear = (p: Pair) => Math.min(9, ...beasts.map((q) => dist(p, q)));
+  const [cx, cy] = clear(by[1]!) > clear(by[0]!) ? by[1]! : by[0]!;
+  const chief = { x: cx, y: cy, h: Math.atan2(-lx, -ly), up: now.built ? -1e6 : Math.max(F + 0.3 * (D - F), span ? come + 4 : 0), down: W + 5 * size.quick };
   const near = (r: number, n: number, turn: number): Pair[] => Array.from({ length: n }, (_, i): Pair => {
     const a = gates[0]! + turn + (TAU * i) / n;
     return [Math.cos(a) * r + (H(i, 41 + n) - 0.5) * 1.4, (Math.sin(a) * r) / FLAT + (H(i, 42 + n) - 0.5) * 1.4];
   });
-  const hearths = [...near(0.755 * R, 8, Math.PI / 8), ...near(0.4 * R, 4, Math.PI / 4)].filter((p) => dist(p, [chief.x, chief.y]) > 6);
-  const fires: Fire[] = hearths.map(([x, y], i) => ({ x, y, from: D - 3 + 5 * H(i, 43), to: W + 1 + 3 * H(i, 44) }));
+  const all = little ? near(0.56 * R, Math.max(3, Math.round(R / 2)), Math.PI / Math.max(3, Math.round(R / 2))) : [...near(0.755 * R, 8, Math.PI / 8), ...near(0.4 * R, 4, Math.PI / 4)];
+  const good = all.filter((p) => dist(p, [chief.x, chief.y]) > (little ? 2.6 : 6) && dry(p) && beasts.every((q) => dist(p, q) > 2));
+  const hearths = good.length ? good : all.slice(0, 1);
+  const fires: Fire[] = hearths.map(([x, y], i) => ({ x, y, from: now.built ? F - 1e6 : D - 3 + 5 * H(i, 43), to: W + 1 + 3 * size.quick * H(i, 44) }));
   const spots: { p: Pair; h: number; of: number; s: number }[] = [];
   hearths.forEach((f, of) => {
     const turn = 6.28 * H(of, 45);
     for (let i = 0; i < 8; i++) {
       const a = turn + (TAU * i) / 8 + (H(of * 9 + i, 46) - 0.5) * 0.3;
-      const r = 5 + 0.7 * H(of * 9 + i, 47);
+      const r = size.tent + 0.7 * H(of * 9 + i, 47);
       const p: Pair = [f[0] + Math.cos(a) * r, f[1] + Math.sin(a) * r];
-      if (outOf(p, R) > -3 || offLane(p) < 3.2 || dist(p, [chief.x, chief.y]) < 5) continue;
-      if (hearths.some((q, j) => j !== of && dist(p, q) < 4.6) || spots.some((q) => dist(p, q.p) < 2.9)) continue;
+      if (outOf(p, R) > size.edge || offLane(p) < size.lane || dist(p, [chief.x, chief.y]) < size.room || !dry(p)) continue;
+      if (hearths.some((q, j) => j !== of && dist(p, q) < size.fires) || spots.some((q) => dist(p, q.p) < size.apart) || beasts.some((q) => dist(p, q) < 1.3)) continue;
       // Its mouth looks towards the fire.
-      spots.push({ p, h: -a + (H(of * 9 + i, 48) - 0.5) * 0.5, of, s: 0.9 + 0.25 * H(of * 9 + i, 49) });
+      spots.push({ p, h: -a + (H(of * 9 + i, 48) - 0.5) * 0.5, of, s: size.hut * (0.9 + 0.25 * H(of * 9 + i, 49)) });
     }
   });
+  // A small camp has little room round its fires: more tents stand where there is some, the more the better the place.
+  if (little)
+    for (let i = 0; i < 90 && spots.length < R; i++) {
+      const [r, a] = [R * Math.sqrt((i + 0.5) / 90), i * 2.4 + 6.28 * H(1, 50)];
+      const p: Pair = [Math.cos(a) * r, (Math.sin(a) * r) / FLAT];
+      if (outOf(p, R) > size.edge || offLane(p) < 1.5 || dist(p, [chief.x, chief.y]) < size.room || !dry(p) || hearths.some((q) => dist(p, q) < 2.5) || spots.some((q) => dist(p, q.p) < size.apart) || beasts.some((q) => dist(p, q) < 1.3)) continue;
+      const of = hearths.map((q, j) => ({ j, l: dist(p, q) })).sort((m, n) => m.l - n.l)[0]!.j;
+      spots.push({ p, h: Math.atan2(p[1] - hearths[of]![1], hearths[of]![0] - p[0]) + (H(i, 48) - 0.5) * 0.5, of, s: size.hut * (0.9 + 0.25 * H(i, 49)) });
+    }
 
   /** A way that goes round tents, and through a gate where the palisade already stands. */
   const route = (a: Pair, b: Pair, t: number, tents: boolean): Pair[] => {
@@ -143,7 +177,7 @@ export function planOf(now: HaltNow, before: readonly Soldier[], after: Readonly
       const l = dist(p, to);
       if (tents && l > 1) {
         const [ux, uy] = [(to[0] - p[0]) / l, (to[1] - p[1]) / l];
-        const round = [...spots.map((q) => ({ p: q.p, r: 1.9 })), { p: [chief.x, chief.y] as Pair, r: 3.6 }].flatMap(({ p: q, r }) => {
+        const round = [...spots.map((q) => ({ p: q.p, r: little ? 1.2 : 1.9 })), { p: [chief.x, chief.y] as Pair, r: little ? 2.1 : 3.6 }].flatMap(({ p: q, r }) => {
           const s = (q[0] - p[0]) * ux + (q[1] - p[1]) * uy;
           const off = (q[0] - p[0]) * uy - (q[1] - p[1]) * ux;
           if (s < 1 || s > l - 1 || Math.abs(off) >= r) return [];
@@ -158,9 +192,9 @@ export function planOf(now: HaltNow, before: readonly Soldier[], after: Readonly
     return out;
   };
   /** Writes one man's day down. */
-  const writer = (id: string, at: Pair) => {
+  const writer = (id: string, at: Pair, [since, until]: Pair) => {
     const parts: Way["parts"] = [];
-    let [t, here] = [F, at];
+    let [t, here] = [since, at];
     const w = {
       now: () => t,
       here: () => here,
@@ -173,7 +207,9 @@ export function planOf(now: HaltNow, before: readonly Soldier[], after: Readonly
         const far = p.map(() => 0);
         for (let i = 1; i < p.length; i++) far[i] = far[i - 1]! + dist(p[i - 1]!, p[i]!);
         const l = far.at(-1)!;
-        if (l > 1e-3) parts.push({ t0: t, t1: t + l / pace, p, far, work, armed }), (t += l / pace);
+        // Whoever is still out when the time runs short hurries.
+        const quick = !rides.has(id) && t + l / pace > until - 5 ? Math.min(4.6, Math.max(pace, l / Math.max(0.5, until - 5 - t))) : pace;
+        if (l > 1e-3) parts.push({ t0: t, t1: t + l / quick, p, far, work, armed }), (t += l / quick);
         here = to;
         return w;
       },
@@ -181,7 +217,7 @@ export function planOf(now: HaltNow, before: readonly Soldier[], after: Readonly
       home(to: Pair, face: Pair) {
         const p = route(here, to, t, t < W + 5);
         const l = p.reduce((n, q, i) => (i ? n + dist(p[i - 1]!, q) : 0), 0);
-        w.go(to, "stand", true, Math.min(4.2, Math.max(PACE, l / Math.max(1, E - 0.6 - t))));
+        w.go(to, "stand", true, Math.min(4.6, Math.max(PACE, l / Math.max(1, until - 0.6 - t))));
         return w.stay(Infinity, face, "stand", true);
       },
       done: (): Way => ({ id, parts }),
@@ -192,7 +228,7 @@ export function planOf(now: HaltNow, before: readonly Soldier[], after: Readonly
   // ---------- who does what
   const every = before.map((q, i) => ({ q, i, at: [q.x, q.y] as Pair }));
   const men = every.filter((m) => !rides.has(m.q.id));
-  const role = (i: number) => ((v) => (v < 0.08 ? "guard" : v < (now.palisade ? 0.5 : 0.08) ? "dig" : v < (now.palisade ? 0.68 : 0.4) ? "wood" : "tent"))(H(i, 51));
+  const role = (i: number) => ((v) => (v < 0.08 ? "guard" : v < (now.palisade ? 0.5 : 0.08) ? "dig" : v < (now.palisade ? 0.68 : 0.4) || !spots.length ? "wood" : "tent"))(H(i, 51));
   const room = hearths.map(() => Math.ceil((1.08 * men.length) / hearths.length));
   const home = new Map<number, { of: number; seat: number }>();
   for (const m of [...men].sort((a, b) => H(a.i, 52) - H(b.i, 52))) {
@@ -216,18 +252,19 @@ export function planOf(now: HaltNow, before: readonly Soldier[], after: Readonly
     const { of, seat } = home.get(m.i)!;
     const [ring, k, n] = seat < 11 ? [1.75, seat, 11] : seat < 27 ? [2.7, seat - 11, 16] : [3.55, seat - 27, 20];
     const a = 6.28 * H(of, 53) + (TAU * (k + 0.35 * (H(m.i, 54) - 0.5))) / n;
-    return [hearths[of]![0] + ring * Math.cos(a), hearths[of]![1] + ring * Math.sin(a)];
+    const at: Pair = [hearths[of]![0] + ring * Math.cos(a), hearths[of]![1] + ring * Math.sin(a)];
+    return dry(at) ? at : hearths[of]!;
   };
   const armsOf = (m: { i: number }): Pair => {
     const { of, seat } = home.get(m.i)!;
     // In heaps of seven, here and there round the fire.
     const [heap, k] = [Math.floor(seat / 7), seat % 7];
     const a = 6.28 * H(of, 55) + 1.25 * heap + 0.5 * H(of * 7 + heap, 56);
-    const r = 3.9 + 0.9 * H(of * 7 + heap, 57);
+    const r = size.arms + 0.9 * H(of * 7 + heap, 57);
     const [b, l] = [k * 1.05 + 6 * H(heap, of), k ? 0.36 + 0.1 * H(m.i, 58) : 0];
     const at: Pair = [hearths[of]![0] + r * Math.cos(a), hearths[of]![1] + r * Math.sin(a)];
     // Well inside the palisade.
-    const inside = Math.min(1, 1 - (outOf(at, R) + 3) / R);
+    const inside = Math.min(1, 1 - (outOf(at, R) - size.edge) / R);
     return [at[0] * inside + l * Math.cos(b), at[1] * inside + l * Math.sin(b)];
   };
   /** Places shared out along the line by where each man comes from. */
@@ -256,8 +293,12 @@ export function planOf(now: HaltNow, before: readonly Soldier[], after: Readonly
   const ways = every.map((m): Way => {
     const { q, i, at } = m;
     const [c, s] = [Math.cos(q.h), -Math.sin(q.h)];
-    const w = writer(q.id, at);
-    w.stay(F + 0.2 + 2.6 * H(i, 56), [at[0] + 9 * c, at[1] + 9 * s], "stand", true);
+    const own: Pair = span?.get(q.id) ?? [F, E];
+    const ends = own[1];
+    const w = writer(q.id, at, own);
+    // Whose unit marches off later has more time.
+    const more = Math.max(0, own[1] - E);
+    w.stay(own[0] + 0.2 + 2.6 * size.quick * H(i, 56), [at[0] + 9 * c, at[1] + 9 * s], "stand", true);
     const what = role(i);
     const back = after.get(q.id) ?? at;
     const face: Pair = [back[0] + 9 * c, back[1] + 9 * s];
@@ -265,11 +306,20 @@ export function planOf(now: HaltNow, before: readonly Soldier[], after: Readonly
       // The horse ride to and fro before the camp, on the side from which they came to it.
       const mid = angleOf(at);
       const own = (((i * 7) % 12) / 12 - 0.5) * 1.5;
-      for (let k = 0; w.now() < W + 2; k++) {
+      /** He turns back while there is time to be in his place at an easy pace. */
+      const early = () => {
+        const p = route(w.here(), back, w.now(), true);
+        return w.now() < Math.min(W + 2 + more, ends - 1 - p.reduce((n, q, i) => (i ? n + dist(p[i - 1]!, q) : 0), 0) / 3);
+      };
+      for (let k = 0; early(); k++) {
         const goal = mid + own + (k % 2 ? -0.75 : 0.75);
-        const [a0, far] = [angleOf(w.here()), 5.5 + 2.4 * (i % 3)];
+        const [a0, far] = [angleOf(w.here()), size.ride[0] + size.ride[1] * (i % 3)];
         const n = Math.max(1, Math.round(Math.abs(wrap(goal - a0)) / 0.18));
-        for (let j = 1; j <= n && w.now() < W + 2; j++) w.go(onRing(a0 + (wrap(goal - a0) * j) / n, far, R), "stand", true, 1.9);
+        for (let j = 1; j <= n && early(); j++) {
+          const to = onRing(a0 + (wrap(goal - a0) * j) / n, far, R);
+          if (!dry(to)) break;
+          w.go(to, "stand", true, 1.9);
+        }
         w.stay(w.now() + 1 + 3 * H(i, 60 + k), onRing(goal, 60, R), "stand", true);
       }
       return w.home(back, face).done();
@@ -277,10 +327,10 @@ export function planOf(now: HaltNow, before: readonly Soldier[], after: Readonly
     if (what === "guard") {
       const a = posts.get(i)!;
       // First out in the open, looking away from the camp; before the stakes close the line, over the bank to his post inside it.
-      w.go(onRing(a, 5, R), "stand", true).stay(dug - 2.5 + 2 * H(i, 57), onRing(a, 60, R), "stand", true);
+      if (!now.built && w.now() < dug - 3) w.go(onRing(a, size.post, R), "stand", true).stay(dug - 2.5 + 2 * H(i, 57), onRing(a, 60, R), "stand", true);
       let b = a;
-      w.go(onRing(b, now.palisade ? -1.15 : 2, R), "stand", true, 2, true);
-      for (let k = 0; w.now() < W + 1; k++) {
+      w.go(onRing(b, now.palisade ? -1.15 : 2, R), "stand", true, 2, !now.built && w.now() < dug + 1);
+      for (let k = 0; w.now() < W + 1 + more; k++) {
         w.stay(w.now() + 1.6 + 2.5 * H(i, 60 + k), onRing(b, 60, R), "stand", true);
         const next = a + (((k % 2 ? -1 : 1) * (1.5 + 2.5 * H(i, 70 + k))) / R) * (k % 2 ? 0.2 : 1);
         if (free(next, 0.4)) w.go(onRing((b = next), now.palisade ? -1.15 : 2, R), "stand", true, 1.1);
@@ -292,14 +342,20 @@ export function planOf(now: HaltNow, before: readonly Soldier[], after: Readonly
     const lay = armsOf(m);
     w.go(lay, "stand", true).stay(w.now() + 0.5, fire, "bend", true);
     const laid = w.now();
-    if (what === "dig") {
+    if (now.built) {
+      // The camp stands: there is nothing to build.
+    } else if (what === "dig") {
       const a = slots.get(i)!;
-      w.go(onRing(a, 1.1, R), "stand", false);
-      const began = w.now();
-      w.stay(dug + 0.6 * H(i, 58), onRing(a, -3, R), "dig", false);
-      works.push({ a, from: began, to: dug });
-      // Over the bank before the first stake stands.
-      w.go(onRing(a, -0.95, R), "stand", false, 2, true).stay(D - 1 + 2.5 * H(i, 59), onRing(a, 5, R), "hammer", false);
+      if (w.now() + dist(w.here(), onRing(a, 1.1, R)) / PACE < dug - 1) {
+        w.go(onRing(a, 1.1, R), "stand", false);
+        const began = w.now();
+        w.stay(dug + 0.6 * H(i, 58), onRing(a, -3, R), "dig", false);
+        works.push({ a, from: began, to: dug });
+        // Over the bank before the first stake stands.
+        w.go(onRing(a, -0.95, R), "stand", false, 2, true);
+      } else w.go(onRing(a, -0.95, R), "stand", false);
+      // Who came too late for the ditch goes straight to the stakes.
+      w.stay(D - 1 + 2.5 * H(i, 59), onRing(a, 5, R), "hammer", false);
     } else if (what === "wood") {
       const mine = [...wood].sort((a, b) => Math.abs(wrap(angleOf(a) - angleOf(at))) - Math.abs(wrap(angleOf(b) - angleOf(at))))[H(i, 60) < 0.7 ? 0 : wood.length - 1]!;
       for (let k = 0; k < 6; k++) {
@@ -326,9 +382,35 @@ export function planOf(now: HaltNow, before: readonly Soldier[], after: Readonly
     }
     // The evening: to the fire. Most sleep in the tents, some sit all night.
     w.go(seat, "stand", false, 2.1);
+    // A longer time in the camp is not spent sitting: now and then each gets up, fetches wood, mends a tent, looks over the bank or visits another fire.
+    const ready = night ? S : W + more;
+    /** So long before that nobody starts anything new: his way there and back takes that long. */
+    const last = little ? 12 : 30;
+    if (ready - w.now() > last)
+      for (let k = 0; w.now() < ready - last; k++) {
+        const dice = H(i, 140 + 3 * k);
+        const pace = 1.7 + 0.6 * H(i, 141 + 3 * k);
+        w.stay(w.now() + 2 + 6 * H(i, 142 + 3 * k), fire, "sit", false);
+        if (w.now() > ready - last + 3) break;
+        const a = angleOf(seat) + (H(i, 143 + 3 * k) - 0.5) * 1.6;
+        const tent = spots.length ? spots[Math.floor(H(i, 144 + 3 * k) * spots.length)]!.p : seat;
+        const by = onRing(a, -1.6, R);
+        if (dice < 0.3 && dry(by)) w.go(by, "stand", false, pace).stay(w.now() + 0.8, onRing(a, 5, R), "bend", false).go([fire[0] + 0.62 * (seat[0] - fire[0]), fire[1] + 0.62 * (seat[1] - fire[1])], "carry", false, 1.8).stay(w.now() + 0.7, fire, "bend", false);
+        else if (dice < 0.55) {
+          const b = 6.28 * H(i, 145 + 3 * k);
+          w.go([tent[0] + 1.5 * Math.cos(b), tent[1] + 1.5 * Math.sin(b)], "stand", false, pace).stay(w.now() + 2 + 2 * H(i, 146 + 3 * k), tent, H(i, 147 + 3 * k) < 0.5 ? "pull" : "hammer", false);
+        } else if (dice < 0.75 && free(a, 0.6)) w.go(by, "stand", false, pace).stay(w.now() + 2 + 3 * H(i, 146 + 3 * k), onRing(a, 60, R), "stand", false);
+        else {
+          const other = hearths[Math.floor(H(i, 148 + 3 * k) * hearths.length)]!;
+          const b = 6.28 * H(i, 149 + 3 * k);
+          w.go([other[0] + 2.9 * Math.cos(b), other[1] + 2.9 * Math.sin(b)], "stand", false, pace).stay(w.now() + 2 + 3 * H(i, 146 + 3 * k), other, "stand", false);
+        }
+        w.go(seat, "stand", false, pace);
+      }
     const lie = spots.map((q, j) => ({ q, j })).filter((x) => x.q.of === home.get(i)!.of);
-    const up = W + 2.2 * H(i, 65);
-    if (H(i, 66) < 0.62 && lie.length) {
+    // Whoever has far to go to his place gets up first.
+    const up = Math.min(W + 0.6 * more + 2.2 * size.quick * H(i, 65), ends - 2.5 - (dist(seat, lay) + 1.3 * dist(lay, back)) / 3);
+    if (night && H(i, 66) < 0.62 && lie.length) {
       const { p } = lie[Math.floor(H(i, 67) * lie.length)]!.q;
       const l = dist(p, fire);
       const mouth: Pair = [p[0] + (1.5 * (fire[0] - p[0])) / l, p[1] + (1.5 * (fire[1] - p[1])) / l];
@@ -341,16 +423,17 @@ export function planOf(now: HaltNow, before: readonly Soldier[], after: Readonly
   });
 
   // ---------- what their work leaves
-  const tents = spots.map((q, k): Tent => ({ x: q.p[0], y: q.p[1], h: q.h, s: q.s, up: (raised[k] || F + 0.55 * (D - F)) + 0.4, down: W + 3.2 + 2.2 * H(k, 72) }));
+  const tents = spots.map((q, k): Tent => ({ x: q.p[0], y: q.p[1], h: q.h, s: q.s, up: now.built ? -1e6 : (raised[k] || F + 0.55 * (D - F)) + 0.4, down: W + (3.2 + 2.2 * H(k, 72)) * size.quick }));
   const steps = Math.round((TAU * R) / 0.7);
   // Every stretch is the work of the man nearest to it, a little later the farther he stands.
-  const ditch = works.length ? Array.from({ length: steps }, (_, j): Dug => {
+  const line = Array.from({ length: steps }, (_, j) => ((j + 0.5) / steps) * TAU - Math.PI).filter((a) => free(a));
+  const ditch = now.built ? (now.palisade ? line.map((a): Dug => ({ a, from: -1e6, to: -1e6 + 1 })) : []) : works.length ? Array.from({ length: steps }, (_, j): Dug => {
     const a = ((j + 0.5) / steps) * TAU - Math.PI;
     const best = works.reduce((p, q) => (Math.abs(wrap(q.a - a)) < Math.abs(wrap(p.a - a)) ? q : p));
     return { a, from: Math.min(best.to - 1.5, best.from + 1.5 * Math.abs(wrap(best.a - a)) * R), to: best.to };
   }).filter((q) => free(q.a)) : [];
   const many = Math.round((TAU * R) / 0.62);
-  const stakes = now.palisade ? Array.from({ length: many }, (_, j) => ({ a: (j / many) * TAU - Math.PI, j, at: dug + 1.4 + (D - dug - 1.6) * (0.15 + 0.85 * H(j, 73)) })).filter((q) => free(q.a)) : [];
+  const stakes = now.palisade ? Array.from({ length: many }, (_, j) => ({ a: (j / many) * TAU - Math.PI, j, at: now.built ? -1e6 : dug + 1.4 * size.quick + (D - dug - 1.6 * size.quick) * (0.15 + 0.85 * H(j, 73)) })).filter((q) => free(q.a)) : [];
   return { ways, tents, fires, lit: litOf(fires), dug: ditch, stakes, logs, arms, chief };
 }
 

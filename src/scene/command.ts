@@ -8,6 +8,7 @@
  * `npm run scene -- stops SCRIPT`            where every army stops, as a table and as maps into renders/stops
  */
 import style from "../../data/block-style.json" with { type: "json" };
+import { campsOf } from "./camps.ts";
 import { MEN, menProblems, menSpans } from "./men-check.ts";
 import { shownSpans } from "./shown.ts";
 import { drawnNow, drawnState, looksAt, spansText, writeDrawn } from "./drawn.ts";
@@ -180,6 +181,16 @@ export async function scene(root: string, args: string[]): Promise<number> {
       console.log(problems.length ? `${problems.length} problems` : `${f.stops.length} stops, all in order`);
       return problems.length ? 1 : 0;
     }
+    if (sub === "camps" && name) {
+      // Which halts could be camps, by the script's list of stops (camps.ts); the last line is a batch for the studio.
+      const s = loadScene(root, name);
+      const claim = (id: string) => ((file) => (existsSync(file) ? (JSON.parse(readFileSync(file, "utf8")) as { claim: string }).claim : ""))(join(root, "content", "facts", `${id}.json`));
+      const list = campsOf(name, s, readStops(root, s.file.script), (id) => /palisade|entrench|rampart|fortif/i.test(claim(id)));
+      for (const q of list) console.log(`${q.from.toFixed(1)}–${q.to.toFixed(1)} s  ${q.group}: ${q.entry ? `camp, ${q.entry.built ? "stands already" : "is built"}, ${q.entry.palisade ? "with" : "without"} a palisade` : q.why}`);
+      const ops = list.flatMap((q) => (q.entry ? [{ op: "add", scene: name, target: "halts", value: q.entry }] : []));
+      if (ops.length) console.log(JSON.stringify({ note: "Camps from the list of stops", ops }));
+      return 0;
+    }
     if (sub === "changed") {
       // Which finished scenes the code draws differently than when they were last looked at (drawn.ts).
       const dir = join(root, "data", "drawn");
@@ -233,7 +244,7 @@ export async function scene(root: string, args: string[]): Promise<number> {
     console.error((e as Error).message);
     return 1;
   }
-  console.error("Usage: scene times SCENE | scene ground SCENE | scene banks SCENE | scene stops SCRIPT | scene pace SCENE | scene men SCENE [FROM TO] | scene changed [SCENE] | scene seen SCENE [--film] | scene stills SCENE [SECONDS…] [--light day|evening|golden] [--signs STYLE] [--size WxH]");
+  console.error("Usage: scene times SCENE | scene ground SCENE | scene banks SCENE | scene stops SCRIPT | scene camps SCENE | scene pace SCENE | scene men SCENE [FROM TO] | scene changed [SCENE] | scene seen SCENE [--film] | scene stills SCENE [SECONDS…] [--light day|evening|golden] [--signs STYLE] [--size WxH]");
   return 1;
 }
 

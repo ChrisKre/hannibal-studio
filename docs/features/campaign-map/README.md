@@ -42,6 +42,8 @@ At sea the same holds: a few ships, a dashed wake behind them. The wake comes by
 
 ## The army and its commander
 
+An army that halts can make a camp and live in it ([format](../encounters/formats.md#an-army-makes-camp)).
+
 ![Hannibal's army as one column on the way to the Rhône, right behind his banner; the small group in the south is Hanno's, who stays](evidence/column.jpg)
 
 ![Hannibal's army before the column: loose bands at the Ebro, on the march, and closed; below, made up: Scipio beside him, and two commanders without a face. The banners in both pictures are the ones before 30 December](evidence/army-and-commander.jpg)

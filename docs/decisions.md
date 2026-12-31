@@ -118,7 +118,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - A siege looks like the picture of Saguntum: a walled city on its real hill, units on the walls, a wall that breaks open, six siege pieces. [26 Dec][26b]
 - Camps close up: an uneven palisade for Carthage and the Gauls, a square with ditch and streets for Rome. [26 Dec][26h]
 - What the Rhône film needs is built first. Large battles are designed now and built for Cannae, the film that tests the battle kit. [27 Dec][27a] [15 Dec][15a]
-- **An army that camps overnight comes to life close up,** where the sources name the camp: the men build, rest, stand guard and march out. The first is Hannibal's camp by the Rhône. [31 Dec](decisions/2026-12-31-camp-comes-alive.md)
+- **An army that camps comes to life on the map itself,** at every distance, without an extra close-up scene: it marches in, builds or lives in its camp and marches on. Which stop is a camp stands in the list of stops. [31 Dec](decisions/2026-12-31-camp-comes-alive.md)
 
 ## Adventure scenes
 

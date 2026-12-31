@@ -274,32 +274,39 @@ Scene list `volleys`, on close ground only ([#804](https://github.com/ChrisKre/h
 
 ### An army makes camp
 
-Scene list `halts`, on close ground and in the look `men` only. For a camp that stands overnight and that the sources name ([decision](../../decisions/2026-12-31-camp-comes-alive.md)); first used in the scene `rhone-lager`.
+Scene list `halts`, in the look `men` only: on close ground, near or wide, and on the campaign map ([decision](../../decisions/2026-12-31-camp-comes-alive.md)). `npm run scene -- camps SCENE` proposes entries from the script's [list of stops](../scenes/formats.md#stops): for every army that rests long enough at a stop with `doing: "camp"`, ready as a batch for `npm run studio -- op`.
 
-`{ groups, patrol?, on, from, done, sleep, wake, to, wood, gates, palisade, reach?, facts | assume }`
+`{ groups, from, to, palisade, built?, done?, sleep?, wake?, on?, wood?, gates?, reach?, patrol?, facts | assume }`
+
+On the campaign map the first four, and facts or a guess, are enough: `{ "groups": ["heer"], "from": "marsch +20", "to": "aufbruch -3", "palisade": true, "facts": ["…"] }`.
 
 | Field | What it says |
 |---|---|
-| `groups` | Whose men make the camp. They have arrived on its ground before `from` and stand still until `to` |
+| `groups` | Whose men make the camp. Close up they have arrived before `from` and stand still until `to`. On the campaign map they come and go unit by unit; each man begins when he is there |
 | `patrol` | Horse who ride to and fro before the camp meanwhile |
-| `on`, `reach` | The camp's middle, and how far its line lies from it, in heights of a man (24 unless said) |
-| `from`, `done` | The men leave their ranks; the camp stands. At least 18 seconds |
-| `sleep`, `wake` | They go to their tents (3 seconds after `done` or later) and get up (3 seconds after that or later) |
-| `to` | Everybody stands in his ranks again, at least 14 seconds after `wake`. From then on the groups march as their keys say |
-| `wood` | Places where wood is fetched |
-| `gates` | Compass directions of the gaps in the line. A key of the groups must lead them out through one |
+| `built` | `true`: the camp stands from the scene's first second and the army only lives in it. Then no `done` |
+| `on`, `reach` | The camp's middle, and how far its line lies from it, in heights of a man. Close up `on` is needed and `reach` is 24; up to 14 it is a small camp with small tents and a quicker day, which suits a wide battlefield. On the campaign map both are left out: the camp lies where the army stands, as large as its number of men needs |
+| `from`, `done` | The men leave their ranks; the camp stands. At least 18 seconds, 9 for a small camp or on the campaign map. Without `done`: soon after half of the men have come |
+| `sleep`, `wake` | They go to their tents (3 seconds after `done` or later) and get up (3 seconds after that or later). Without both they live by day: sit by the fires, fetch wood, mend tents, visit each other. The light of the hour is the scene's own `time` |
+| `to` | Everybody stands in his ranks again, at least 14 seconds after `wake`, 9 for a small camp or on the campaign map. From then on the groups march as the scene says. On the campaign map units leave for their column some 2.5 seconds before the march begins: `to` lies before that. An army that is still there at the end of the scene gets a `to` after it |
+| `wood` | Places where wood is fetched. On the campaign map chosen beside the camp |
+| `gates` | Compass directions of the gaps in the line. Close up a key of the groups must lead them out through one. On the campaign map they lie where the army comes from and goes to |
 | `palisade` | `true`: ditch, bank and stakes. `false`: tents and fires only |
 
 - **What each man does:** he lays down shield and weapon, then digs, sets stakes, fetches wood or raises a tent. A few keep their arms and stand guard. In the evening they sit by the fires, most sleep in the tents. In the morning they strike the tents, take up their own shields and go back to their own places.
 - **They are the same men** before, during and after. The list only says who does what, where and when (`plan.ts`); how a man walks stays with the troops, so soldiers who move differently one day can do the same work.
-- **What stays:** ditch, bank, stakes and ashes stay to the end of the scene, the empty camp too.
-- **Refused:** too short a halt (men would have to run), no wood or gate, neither facts nor `assume`.
-- **Not checked:** whether water or a steep slope lies under the camp, and whether the groups march out through a gate.
+- **What stays:** ditch, bank, stakes and ashes stay to the end of the scene, the empty camp too. On the campaign map it keeps its ground: a wider picture later shows it smaller.
+- **Water:** nobody digs, pitches a tent or lights a fire on it. **Slopes** are not refused; on the campaign map the camp moves up to half its size to get off a river, a lake or the high mountains.
+- **From afar** fires light less, so that the camp does not glow by day.
+- **Refused:** too short a halt (men would have to run), close up no wood or gate, one of `sleep` and `wake` without the other, neither facts nor `assume`.
+- **Not checked:** whether the groups march out through a gate.
 - **Invented:** who does which work, how many tents and fires there are, the shape of the line. That there was a camp and a palisade is the scene's claim and needs its facts.
 
 ![Digging, evening, morning, marching out: the trial](evidence/halt.jpg)
 
-The trial is made with `scratch/halt/clip.ts`, the scene `rhone-lager` with `scratch/halt/rhone-camp.ts`. A body that stands ready to march needs a march in before `from`, even before the picture opens, and a place to walk through if its way out turns sharply: else its men turn on the spot.
+![Campaign map: living in the camp, on the march, building, night](evidence/halt-map.jpg)
+
+The trials are made with `scratch/halt/clip.ts` (with `WIDE=1` as a battlefield 9 km wide) and `scratch/halt/map-camp.ts` (campaign map). A body that stands ready to march needs a march in before `from`, even before the picture opens, and a place to walk through if its way out turns sharply: else its men turn on the spot.
 
 ### What the sources give for structures
 

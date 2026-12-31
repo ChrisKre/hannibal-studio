@@ -188,6 +188,8 @@ export interface Soldier {
   /** Where he looks, clockwise from east in radians, and whose he is. */
   h: number;
   side: string;
+  /** He sits on a horse. */
+  rides?: true;
   /** How high he carries his shield above his feet, in his own heights; none for who has no shield. */
   arm?: number;
 }
@@ -202,10 +204,19 @@ export interface Ground {
   /** How much smaller things are on wide pictures, and how many layout units one of the troops' own units is. */
   size?: number;
   unit?: number;
+  /** A campaign map, not a picture close up, and how tall a man of its armies is there, in metres, where the scene's own camera stands at a second. */
+  map?: boolean;
+  man?(t: number): number;
   /** Metres to the water's edge, less than 0 on the water. */
   shore?(x: number, y: number): number;
+  /** On a campaign map: metres to the bed of the nearest river as it is drawn at a second, 0 or less in it. */
+  river?(x: number, y: number, t: number): number;
+  /** The land lies in the high mountains. */
+  high?(x: number, y: number): boolean;
   /** The men of a group at any second, in the size of this picture; those of a people on the move and its wagons without women and children. */
   soldiers?(group: string, t: number): Soldier[];
+  /** Where a group's pack animals and elephants stand at a second. */
+  beasts?(group: string, t: number): Pair[];
   /** The same men where the scene's own camera sees them at that second: who is chosen among them stays chosen, however the picture zooms. */
   chosen?(group: string, t: number): Soldier[];
   /** All entries of this effect that show now, this one among them. */
