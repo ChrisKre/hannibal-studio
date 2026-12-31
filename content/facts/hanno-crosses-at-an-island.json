@@ -1,5 +1,5 @@
 {
-  "claim": "A detachment under Hanno went upstream, 200 stades in Polybius, about 25 miles in Livy, to where an island divides the river, and crossed there on rafts",
+  "claim": "A detachment under Hanno went upstream, 200 stades in Polybius, about 25 miles in Livy, to where an island divides the river, and crossed there: on rafts in Polybius; in Livy the Spaniards swam over on skins and shields and the rest took rafts",
   "kind": "event",
   "sources": [
     {
@@ -23,14 +23,18 @@
       "words": "ratesque fabricatae"
     },
     {
+      "source": "livy-latin-21-27",
+      "words": "caetris superpositis incubantes flumen tranavere"
+    },
+    {
       "source": "livy-foster-21-27",
       "words": "Hanno, the son of Bomilcar"
     }
   ],
-  "hook": "The classic flanking move, done with a river: cross where nobody is watching",
+  "hook": "He crosses where nobody stands in his way",
   "status": "compared",
   "disputed_by": [],
   "compared": {
-    "hash": "4f936b25384a9248485b49f19216d404b607593ce53507344a198390d76671fe"
+    "hash": "7734d525eaef0985ae795e4c19297deceaa43bb686e1c8d10a180ea286396fc3"
   }
 }

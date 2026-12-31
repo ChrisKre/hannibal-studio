@@ -1,0 +1,225 @@
+{
+  "script": "rhone-probestueck",
+  "hash": "e21b2945dd976862a4d03dfa0f9b92bbc4eefec36fd346ea572b4650a549c962",
+  "by": "fact-checker",
+  "date": "2026-12-31",
+  "sentences": [
+    {
+      "beat": "falle-boote",
+      "n": 1,
+      "text": "Knapp vier Tagesmärsche vom Meer entfernt bereitet Hannibal den Übergang vor.",
+      "verdict": "supported",
+      "reason": "Polybius 3.42 [1]: he undertakes the crossing 'σχεδὸν ἡμερῶν τεττάρων ὁδὸν' from the sea. 'Knapp' matches 'σχεδόν'."
+    },
+    {
+      "beat": "falle-boote",
+      "n": 2,
+      "text": "Er kauft den Anwohnern ihre Boote ab, und sie helfen gern beim Bau von neuen, weil sie das riesige Heer wieder loswerden wollen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.42 [2] says he bought up the boats of the river dwellers. Livy 21.26 [7]-[8] says they gathered and built boats and themselves wanted the army across and their land relieved of so great a crowd as soon as possible."
+    },
+    {
+      "beat": "falle-boote",
+      "n": 3,
+      "text": "Nach zwei Tagen liegen am Ufer unzählige Fahrzeuge bereit.",
+      "verdict": "supported",
+      "reason": "Polybius 3.42 [3]: in two days there was a 'πλῆθος ἀναρίθμητον' of ferrying craft."
+    },
+    {
+      "beat": "falle-volcae",
+      "n": 1,
+      "text": "Doch die Volcae haben fast ihr ganzes Volk auf die andere Seite gebracht, damit der Fluss sie schützt wie eine Mauer.",
+      "verdict": "supported",
+      "reason": "Livy 21.26 [6]: 'omnibus ferme suis trans Rhodanum traiectis', so as to have the river 'pro munimento'. The wall is a fair image for 'munimentum'."
+    },
+    {
+      "beat": "falle-volcae",
+      "n": 2,
+      "text": "Gegen so viele Feinde lässt sich der Übergang nicht erzwingen, das sieht Hannibal ein.",
+      "verdict": "supported",
+      "reason": "Polybius 3.42 [5]: Hannibal concludes that crossing by force is not possible with so many enemies standing there."
+    },
+    {
+      "beat": "falle-volcae",
+      "n": 3,
+      "text": "Er kann aber auch nicht bleiben, weil er dann fürchten muss, von allen Seiten angegriffen zu werden.",
+      "verdict": "supported",
+      "reason": "Polybius 3.42 [5]: nor could he stay, lest he have to meet the enemy from all sides ('πανταχόθεν')."
+    },
+    {
+      "beat": "falle-hanno",
+      "n": 1,
+      "text": "Darum teilt Hannibal sein Heer.",
+      "verdict": "supported",
+      "reason": "Polybius 3.42 [5]-[6]: from this reasoning he sends off a part of the force; [10] names the forces left behind with him. Livy 21.27 [2] also has 'cum parte copiarum'."
+    },
+    {
+      "beat": "falle-hanno",
+      "n": 2,
+      "text": "In der dritten Nacht schickt er Hanno, den Sohn des Bomilkar, mit einem Teil der Truppen den Fluss hinauf, geführt von Männern aus der Gegend.",
+      "verdict": "supported",
+      "reason": "Polybius 3.42 [6]-[7]: on the third night a part of the force, native guides, Hanno son of Bomilcar in command, marching against the current. Livy 21.27 [2] agrees on Hanno and the direction."
+    },
+    {
+      "beat": "falle-hanno",
+      "n": 3,
+      "text": "Weit oberhalb soll Hanno heimlich übersetzen, auf der anderen Seite zurückkommen und den Volcae in den Rücken fallen, während Hannibal sie von vorn angreift.",
+      "verdict": "supported",
+      "reason": "Livy 21.27 [2]-[3]: a day's march upstream, cross as secretly as possible, lead the column round and attack the enemy from behind when needed. Hannibal's part in front, as planned, follows from Polybius 3.43 [2], [6] and [11] ('κατὰ τὴν πρόθεσιν')."
+    },
+    {
+      "beat": "falle-hanno",
+      "n": 4,
+      "text": "Damit das gelingt, müssen beide zur rechten Zeit angreifen.",
+      "verdict": "supported",
+      "reason": "Livy 21.27 [3] ('ut, cum opus facto sit, adoriatur'), [6] ('opportune exsequendum') and [7] ('ne tempori deesset') make the timing matter for both. The sentence sums this up; no writer states it as a rule."
+    },
+    {
+      "beat": "umweg-insel",
+      "n": 1,
+      "text": "Hanno marschiert fast vierzig Kilometer am Ufer entlang, bis eine kleine Insel den Strom teilt und das Wasser flacher wird.",
+      "verdict": "supported",
+      "reason": "Polybius 3.42 [7] gives 200 stades along the river to an island that divides it; Livy 21.27 [4] gives about 25 Roman miles, a small island and a shallower channel. Both distances come to roughly 35 to 37 km, so 'fast vierzig' holds."
+    },
+    {
+      "beat": "umweg-insel",
+      "n": 2,
+      "text": "Dort fällen seine Männer Bäume und binden Flöße, während die Spanier ihre Kleider in Schläuche stopfen, die Schilde darauflegen und hinüberschwimmen.",
+      "verdict": "supported",
+      "reason": "Livy 21.27 [5]: timber hastily felled and rafts made; the Spaniards put their clothes in skins, laid their shields on top and swam across. Polybius 3.42 [8] has the rafts tied together. 'Während' is read as a contrast between the two groups."
+    },
+    {
+      "beat": "umweg-insel",
+      "n": 3,
+      "text": "Hanno lässt die erschöpften Männer einen Tag lang ausruhen, doch er achtet darauf, den richtigen Zeitpunkt nicht zu verpassen.",
+      "verdict": "supported",
+      "reason": "Livy 21.27 [6]: the tired force is restored by one day's rest, 'intento duce ad consilium opportune exsequendum'. Polybius 3.42 [9] also has them rest that day."
+    },
+    {
+      "beat": "umweg-geteilt",
+      "n": 1,
+      "text": "Währenddessen wartet Hannibal unten am Fluss auf ein Rauchzeichen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.43 [2] has Hannibal hold back the crossing with his men ready, and [6] says the smoke was the agreed signal. 3.42 [10] places him with the remaining forces during Hanno's day of rest."
+    },
+    {
+      "beat": "umweg-geteilt",
+      "n": 2,
+      "text": "Sein Heer steht nun auf zwei Seiten des Stroms.",
+      "verdict": "supported",
+      "reason": "Polybius 3.42 [8]-[10] and 3.43 [1]: Hanno's part has crossed, the rest is still with Hannibal. Livy 21.27 [6]-[7] agrees."
+    },
+    {
+      "beat": "uebergang-rauch",
+      "n": 1,
+      "text": "In der fünften Nacht, noch vor Tagesanbruch, marschiert Hanno am anderen Ufer flussabwärts, auf die Volcae zu.",
+      "verdict": "supported",
+      "reason": "Polybius 3.43 [1]: on the fifth night, 'ὑπὸ τὴν ἑωθινήν', those who had crossed advanced along the river against the barbarians. The Greek means towards morning, which I read as still before daybreak, as Shuckburgh does."
+    },
+    {
+      "beat": "uebergang-rauch",
+      "n": 2,
+      "text": "Dann steigt drüben Rauch auf, und Hannibal befiehlt seinen Männern, in die Boote zu gehen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.43 [6]: on the agreed smoke signal he orders all to embark. Livy 21.27 [7] also has the smoke and then the signal to cross."
+    },
+    {
+      "beat": "uebergang-boote",
+      "n": 1,
+      "text": "Die großen Boote fahren weiter oben und brechen die Strömung, damit die leichten Einbäume unterhalb sicherer hinüberkommen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.43 [3]: the larger boats upstream take the force of the current so that the passage is safer for the dugouts below. Livy 21.27 [8] says the same."
+    },
+    {
+      "beat": "uebergang-boote",
+      "n": 2,
+      "text": "Viele Pferde schwimmen an Leinen hinterher.",
+      "verdict": "supported",
+      "reason": "Livy 21.27 [9]: 'equorum pars magna nantes loris a puppibus trahebantur'. Polybius 3.43 [4] has swimming horses on leads at the sterns."
+    },
+    {
+      "beat": "uebergang-boote",
+      "n": 3,
+      "text": "Schon als die Volcae die Vorbereitungen sahen, sind sie ungeordnet aus ihrem Lager ans Wasser geströmt.",
+      "verdict": "supported",
+      "reason": "Polybius 3.43 [5]: seeing the enemy's undertaking, the barbarians poured out of their camp in disorder to stop the landing, told before the embarkation in [6]; [8] has them at the river's edge."
+    },
+    {
+      "beat": "uebergang-boote",
+      "n": 4,
+      "text": "Vom einen Ufer feuern Hannibals Männer ihre Ruderer an, und vom anderen schallen ihnen die Kriegslieder der Volcae entgegen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.43 [8]: from one bank their own side cheered the men in the boats on, while the barbarians opposite sang their war songs ('παιανιζόντων'). Livy 21.28 [1]-[2] has the songs and the encouragement from the further bank."
+    },
+    {
+      "beat": "uebergang-geschrei",
+      "n": 1,
+      "text": "Doch dann bricht hinter den Volcae Geschrei los.",
+      "verdict": "supported",
+      "reason": "Livy 21.28 [3]: 'terribilior ab tergo adortus clamor'."
+    },
+    {
+      "beat": "uebergang-geschrei",
+      "n": 2,
+      "text": "Ihr Lager brennt.",
+      "verdict": "supported",
+      "reason": "Polybius 3.43 [9]: some of the Carthaginians on that side set the camp on fire."
+    },
+    {
+      "beat": "uebergang-kampf",
+      "n": 1,
+      "text": "Hanno hat das verlassene Lager genommen, und der größere Teil seiner Männer rückt schon auf das Ufer zu.",
+      "verdict": "supported",
+      "reason": "Livy 21.28 [3]: the camp captured by Hanno. Polybius 3.43 [9]: the barbarians had left their tents, and the larger part ('οἱ πλείους') rushed at those guarding the crossing."
+    },
+    {
+      "beat": "uebergang-kampf",
+      "n": 2,
+      "text": "Einige der Volcae laufen zurück, um ihre Zelte zu retten, andere stellen sich zum Kampf, und so ist ihre Abwehr zerrissen, als Hannibals erste Männer aus den Booten steigen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.43 [10]: some ran to the tents to help, others resisted and fought; [11] Hannibal at once forms up the first men to land; [12] names the disorder of the Celts. The torn defence sums up this split."
+    },
+    {
+      "beat": "uebergang-kampf",
+      "n": 3,
+      "text": "Jetzt haben die Volcae einen Gegner vor sich und einen im Rücken.",
+      "verdict": "supported",
+      "reason": "Livy 21.28 [3]: a twofold terror surrounds them, armed men landing from the boats and a battle line pressing from behind."
+    },
+    {
+      "beat": "uebergang-kampf",
+      "n": 4,
+      "text": "Sie versuchen, nach beiden Seiten durchzubrechen, doch sie werden zurückgeworfen.",
+      "verdict": "supported",
+      "reason": "Livy 21.28 [4]: 'utroque vim facere conati pellebantur'. The Latin says they tried force in both directions; 'durchzubrechen' is read as the same event, since 'perrumpunt' follows. Only Livy tells this; Polybius 3.43 [10]-[12] has fighting and a quick flight, which does not contradict it."
+    },
+    {
+      "beat": "uebergang-flucht",
+      "n": 1,
+      "text": "Schließlich brechen sie dort durch, wo der Weg noch am ehesten frei scheint, und fliehen in ihre Dörfer.",
+      "verdict": "supported",
+      "reason": "Livy 21.28 [4]: 'qua patere visum maxime iter perrumpunt' and they scatter to their villages. 'Schließlich' is read as the order of events (after the failed attempts), not as a long fight; Polybius 3.43 [12] says they turned to flight quickly."
+    },
+    {
+      "beat": "uebergang-flucht",
+      "n": 2,
+      "text": "Der Fluss hat sie nicht geschützt, weil Hannibal ihre Mauer umgangen hat.",
+      "verdict": "supported",
+      "reason": "Livy 21.26 [6] has the river as their bulwark, 21.27 [2]-[3] Hannibal's order to lead a column round to their rear, and 21.28 [3]-[4] the defeat between two forces. Polybius 3.43 [9]-[12] also ties the flight to the surprise from behind."
+    },
+    {
+      "beat": "uebergang-lager",
+      "n": 1,
+      "text": "Hannibal holt sein Heer herüber und lagert in dieser Nacht am Fluss.",
+      "verdict": "supported",
+      "reason": "Polybius 3.44 [1]-[2]: he brings all the forces over in a short time and camps that night right by the river."
+    },
+    {
+      "beat": "uebergang-lager",
+      "n": 2,
+      "text": "Doch das Schwierigste steht ihm hier noch bevor, denn seine siebenunddreißig Elefanten warten noch auf der anderen Seite.",
+      "verdict": "supported",
+      "reason": "Polybius 3.42 [11]: the crossing of the elephants gave him the most difficulty, and they were thirty-seven. 3.44 [4] and 3.45 [6] show they had not yet crossed after that night."
+    }
+  ]
+}

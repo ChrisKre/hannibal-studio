@@ -1,8 +1,8 @@
 {
   "fact": "hanno-crosses-at-an-island",
-  "hash": "257060effcf176fbee0c5211ed9097316e3c81a0e9a815b5f430293562cb4e07",
+  "hash": "40ae9cbf084f0c3b11c13b18f437d2a4b7ca8531f6ab3e7b11d8c70dcb4a88df",
   "verdict": "supported",
-  "reason": "Polybius 3.42.6-8: Hanno went 200 stades upstream to where the river divides round an island and crossed on rafts with no one hindering. Livy 21.27.4-5 gives about 25 miles, a small island and rafts, though he adds that the Spaniards swam across on skins.",
+  "reason": "Polybius 3.42 [6]-[8] gives part of the force under Hanno, 200 stades against the stream, a place where the river splits around an island, and the crossing on rafts; Livy 21.27 [2]-[6] gives about 25 miles upstream, the small island, the Spaniards swimming over on skins with their shields on top, and the rest of the force on rafts. The hook rests on Polybius [8], 'οὐδενὸς κωλύοντος' (nobody hindering).",
   "by": "fact-verifier",
-  "date": "2026-12-07"
+  "date": "2026-12-31"
 }

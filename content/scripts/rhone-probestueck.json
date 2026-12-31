@@ -1,0 +1,199 @@
+{
+  "title": "Probestück an der Rhône: die Szene am Fluss, gekürzte Worte (#975, Versuch)",
+  "language": "de",
+  "beats": [
+    {
+      "id": "falle-boote",
+      "text": "Knapp vier Tagesmärsche vom Meer entfernt bereitet Hannibal den Übergang vor. Er kauft den Anwohnern ihre Boote ab, und sie helfen gern beim Bau von neuen, weil sie das riesige Heer wieder loswerden wollen. Nach zwei Tagen liegen am Ufer unzählige Fahrzeuge bereit.",
+      "see": "Men hollow out trunks on the bank, boats pile up",
+      "facts": [
+        "rhone-crossing-place",
+        "dugout-canoes"
+      ],
+      "pace": {
+        "seconds": 21.3,
+        "sentences": [
+          0.4,
+          5.78,
+          16.44
+        ]
+      }
+    },
+    {
+      "id": "falle-volcae",
+      "text": "Doch die Volcae haben fast ihr ganzes Volk auf die andere Seite gebracht, damit der Fluss sie schützt wie eine Mauer. Gegen so viele Feinde lässt sich der Übergang nicht erzwingen, das sieht Hannibal ein. Er kann aber auch nicht bleiben, weil er dann fürchten muss, von allen Seiten angegriffen zu werden.",
+      "see": "The Volcae fill the far bank",
+      "facts": [
+        "volcae-hold-the-far-bank",
+        "livy-hanno-orders",
+        "hanno-sent-on-the-third-night",
+        "scipio-thinks-hannibal-far"
+      ],
+      "pace": {
+        "seconds": 25.8,
+        "sentences": [
+          0.6,
+          10.34,
+          16.85
+        ]
+      }
+    },
+    {
+      "id": "falle-hanno",
+      "text": "Darum teilt Hannibal sein Heer. In der dritten Nacht schickt er Hanno, den Sohn des Bomilkar, mit einem Teil der Truppen den Fluss hinauf, geführt von Männern aus der Gegend. Weit oberhalb soll Hanno heimlich übersetzen, auf der anderen Seite zurückkommen und den Volcae in den Rücken fallen, während Hannibal sie von vorn angreift. Damit das gelingt, müssen beide zur rechten Zeit angreifen.",
+      "see": "At night a column leaves the camp and goes up the river",
+      "facts": [
+        "hanno-sent-on-the-third-night",
+        "livy-hanno-orders",
+        "smoke-signal"
+      ],
+      "pace": {
+        "seconds": 31.7,
+        "sentences": [
+          1.5,
+          4.06,
+          15.85,
+          26.97
+        ]
+      }
+    },
+    {
+      "id": "umweg-insel",
+      "text": "Hanno marschiert fast vierzig Kilometer am Ufer entlang, bis eine kleine Insel den Strom teilt und das Wasser flacher wird. Dort fällen seine Männer Bäume und binden Flöße, während die Spanier ihre Kleider in Schläuche stopfen, die Schilde darauflegen und hinüberschwimmen. Hanno lässt die erschöpften Männer einen Tag lang ausruhen, doch er achtet darauf, den richtigen Zeitpunkt nicht zu verpassen.",
+      "see": "Rafts and swimmers cross at the island",
+      "facts": [
+        "hanno-crosses-at-an-island",
+        "livy-hanno-orders",
+        "hanno-sent-on-the-third-night"
+      ],
+      "pace": {
+        "seconds": 30.5,
+        "sentences": [
+          1,
+          10.58,
+          20.62
+        ]
+      }
+    },
+    {
+      "id": "umweg-geteilt",
+      "text": "Währenddessen wartet Hannibal unten am Fluss auf ein Rauchzeichen. Sein Heer steht nun auf zwei Seiten des Stroms.",
+      "see": "Hannibal waits at the river, his army on both banks",
+      "facts": [
+        "livy-hanno-orders",
+        "hanno-crosses-at-an-island",
+        "smoke-signal"
+      ],
+      "pace": {
+        "seconds": 14.1,
+        "sentences": [
+          1,
+          6.3
+        ]
+      }
+    },
+    {
+      "id": "uebergang-rauch",
+      "text": "In der fünften Nacht, noch vor Tagesanbruch, marschiert Hanno am anderen Ufer flussabwärts, auf die Volcae zu. Dann steigt drüben Rauch auf, und Hannibal befiehlt seinen Männern, in die Boote zu gehen.",
+      "see": "Smoke rises beyond the river, the men go to the boats",
+      "facts": [
+        "crossing-on-the-fifth-night",
+        "smoke-signal"
+      ],
+      "pace": {
+        "seconds": 20.7,
+        "sentences": [
+          0.8,
+          9.7
+        ]
+      }
+    },
+    {
+      "id": "uebergang-boote",
+      "text": "Die großen Boote fahren weiter oben und brechen die Strömung, damit die leichten Einbäume unterhalb sicherer hinüberkommen. Viele Pferde schwimmen an Leinen hinterher. Schon als die Volcae die Vorbereitungen sahen, sind sie ungeordnet aus ihrem Lager ans Wasser geströmt. Vom einen Ufer feuern Hannibals Männer ihre Ruderer an, und vom anderen schallen ihnen die Kriegslieder der Volcae entgegen.",
+      "see": "Big boats upstream, canoes below them, horses swim behind",
+      "facts": [
+        "boats-break-the-current",
+        "shouting-on-both-banks",
+        "crossing-on-the-fifth-night",
+        "volcae-hold-the-far-bank"
+      ],
+      "pace": {
+        "seconds": 28.9,
+        "sentences": [
+          0.3,
+          8.85,
+          12.07,
+          19.5
+        ]
+      }
+    },
+    {
+      "id": "uebergang-geschrei",
+      "text": "Doch dann bricht hinter den Volcae Geschrei los. Ihr Lager brennt.",
+      "see": "Smoke and fire behind the Volcae",
+      "facts": [
+        "gauls-caught-from-behind"
+      ],
+      "pace": {
+        "seconds": 7.7,
+        "sentences": [
+          0.2,
+          4.14
+        ]
+      }
+    },
+    {
+      "id": "uebergang-kampf",
+      "text": "Hanno hat das verlassene Lager genommen, und der größere Teil seiner Männer rückt schon auf das Ufer zu. Einige der Volcae laufen zurück, um ihre Zelte zu retten, andere stellen sich zum Kampf, und so ist ihre Abwehr zerrissen, als Hannibals erste Männer aus den Booten steigen. Jetzt haben die Volcae einen Gegner vor sich und einen im Rücken. Sie versuchen, nach beiden Seiten durchzubrechen, doch sie werden zurückgeworfen.",
+      "see": "The two attacks close on the Volcae",
+      "facts": [
+        "gauls-caught-from-behind",
+        "shouting-on-both-banks"
+      ],
+      "pace": {
+        "seconds": 40.8,
+        "sentences": [
+          0.4,
+          9.26,
+          25.69,
+          33.78
+        ]
+      }
+    },
+    {
+      "id": "uebergang-flucht",
+      "text": "Schließlich brechen sie dort durch, wo der Weg noch am ehesten frei scheint, und fliehen in ihre Dörfer. Der Fluss hat sie nicht geschützt, weil Hannibal ihre Mauer umgangen hat.",
+      "see": "The Volcae break through a gap and run",
+      "facts": [
+        "gauls-caught-from-behind",
+        "volcae-hold-the-far-bank",
+        "livy-hanno-orders"
+      ],
+      "pace": {
+        "seconds": 16.8,
+        "sentences": [
+          0.5,
+          9.66
+        ]
+      }
+    },
+    {
+      "id": "uebergang-lager",
+      "text": "Hannibal holt sein Heer herüber und lagert in dieser Nacht am Fluss. Doch das Schwierigste steht ihm hier noch bevor, denn seine siebenunddreißig Elefanten warten noch auf der anderen Seite.",
+      "see": "The rest of the army crosses and camps; the elephants stand on the other side",
+      "facts": [
+        "army-across-and-camped",
+        "elephants-thirty-seven",
+        "first-skirmish-at-the-rhone"
+      ],
+      "pace": {
+        "seconds": 19.5,
+        "sentences": [
+          1,
+          7.09
+        ]
+      }
+    }
+  ]
+}

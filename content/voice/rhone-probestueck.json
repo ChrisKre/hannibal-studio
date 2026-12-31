@@ -1,0 +1,79 @@
+{
+  "script": "rhone-probestueck",
+  "voice": "thorsten-high",
+  "stage": "draft",
+  "settings": {
+    "speed": 0.62,
+    "noise": 0.000001,
+    "noise_w": 0.000001
+  },
+  "how": "Made by npm run voice -- beats rhone-probestueck --speed 0.62, sherpa-onnx-node@1.13.8 (Piper VITS). Each beat's seconds are its speech alone; the scene adds its pause. The audio is in renders/voice/rhone-probestueck/ (outside git).",
+  "beats": [
+    {
+      "id": "falle-boote",
+      "text": "Knapp vier Tagesmärsche vom Meer entfernt bereitet Hannibal den Übergang vor. Er kauft den Anwohnern ihre Boote ab, und sie helfen gern beim Bau von neuen, weil sie das riesige Heer wieder loswerden wollen. Nach zwei Tagen liegen am Ufer unzählige Fahrzeuge bereit.",
+      "spoken": "Knapp vier Tagesmärsche vom Meer entfernt bereitet Hannibal den Übergang vor. Er kauft den Anwohnern ihre Boote ab, und sie helfen gern beim Bau von neuen, weil sie das riesige Heer wieder loswerden wollen. Nach zwei Tagen liegen am Ufer unzählige Fahrzeuge bereit.",
+      "seconds": 17.17
+    },
+    {
+      "id": "falle-volcae",
+      "text": "Doch die Volcae haben fast ihr ganzes Volk auf die andere Seite gebracht, damit der Fluss sie schützt wie eine Mauer. Gegen so viele Feinde lässt sich der Übergang nicht erzwingen, das sieht Hannibal ein. Er kann aber auch nicht bleiben, weil er dann fürchten muss, von allen Seiten angegriffen zu werden.",
+      "spoken": "Doch die Volcae haben fast ihr ganzes Volk auf die andere Seite gebracht, damit der Fluss sie schützt wie eine Mauer. Gegen so viele Feinde lässt sich der Übergang nicht erzwingen, das sieht Hannibal ein. Er kann aber auch nicht bleiben, weil er dann fürchten muss, von allen Seiten angegriffen zu werden.",
+      "seconds": 17.446
+    },
+    {
+      "id": "falle-hanno",
+      "text": "Darum teilt Hannibal sein Heer. In der dritten Nacht schickt er Hanno, den Sohn des Bomilkar, mit einem Teil der Truppen den Fluss hinauf, geführt von Männern aus der Gegend. Weit oberhalb soll Hanno heimlich übersetzen, auf der anderen Seite zurückkommen und den Volcae in den Rücken fallen, während Hannibal sie von vorn angreift. Damit das gelingt, müssen beide zur rechten Zeit angreifen.",
+      "spoken": "Darum teilt Hannibal sein Heer. In der dritten Nacht schickt er Hanno, den Sohn des Bomilkar, mit einem Teil der Truppen den Fluss hinauf, geführt von Männern aus der Gegend. Weit oberhalb soll Hanno heimlich übersetzen, auf der anderen Seite zurückkommen und den Volcae in den Rücken fallen, während Hannibal sie von vorn angreift. Damit das gelingt, müssen beide zur rechten Zeit angreifen.",
+      "seconds": 23.701
+    },
+    {
+      "id": "umweg-insel",
+      "text": "Hanno marschiert fast vierzig Kilometer am Ufer entlang, bis eine kleine Insel den Strom teilt und das Wasser flacher wird. Dort fällen seine Männer Bäume und binden Flöße, während die Spanier ihre Kleider in Schläuche stopfen, die Schilde darauflegen und hinüberschwimmen. Hanno lässt die erschöpften Männer einen Tag lang ausruhen, doch er achtet darauf, den richtigen Zeitpunkt nicht zu verpassen.",
+      "spoken": "Hanno marschiert fast vierzig Kilometer am Ufer entlang, bis eine kleine Insel den Strom teilt und das Wasser flacher wird. Dort fällen seine Männer Bäume und binden Flöße, während die Spanier ihre Kleider in Schläuche stopfen, die Schilde darauflegen und hinüberschwimmen. Hanno lässt die erschöpften Männer einen Tag lang ausruhen, doch er achtet darauf, den richtigen Zeitpunkt nicht zu verpassen.",
+      "seconds": 24.448
+    },
+    {
+      "id": "umweg-geteilt",
+      "text": "Währenddessen wartet Hannibal unten am Fluss auf ein Rauchzeichen. Sein Heer steht nun auf zwei Seiten des Stroms.",
+      "spoken": "Währenddessen wartet Hannibal unten am Fluss auf ein Rauchzeichen. Sein Heer steht nun auf zwei Seiten des Stroms.",
+      "seconds": 8.481
+    },
+    {
+      "id": "uebergang-rauch",
+      "text": "In der fünften Nacht, noch vor Tagesanbruch, marschiert Hanno am anderen Ufer flussabwärts, auf die Volcae zu. Dann steigt drüben Rauch auf, und Hannibal befiehlt seinen Männern, in die Boote zu gehen.",
+      "spoken": "In der fünften Nacht, noch vor Tagesanbruch, marschiert Hanno am anderen Ufer flussabwärts, auf die Volcae zu. Dann steigt drüben Rauch auf, und Hannibal befiehlt seinen Männern, in die Boote zu gehen.",
+      "seconds": 13.033
+    },
+    {
+      "id": "uebergang-boote",
+      "text": "Die großen Boote fahren weiter oben und brechen die Strömung, damit die leichten Einbäume unterhalb sicherer hinüberkommen. Viele Pferde schwimmen an Leinen hinterher. Schon als die Volcae die Vorbereitungen sahen, sind sie ungeordnet aus ihrem Lager ans Wasser geströmt. Vom einen Ufer feuern Hannibals Männer ihre Ruderer an, und vom anderen schallen ihnen die Kriegslieder der Volcae entgegen.",
+      "spoken": "Die großen Boote fahren weiter oben und brechen die Strömung, damit die leichten Einbäume unterhalb sicherer hinüberkommen. Viele Pferde schwimmen an Leinen hinterher. Schon als die Volcae die Vorbereitungen sahen, sind sie ungeordnet aus ihrem Lager ans Wasser geströmt. Vom einen Ufer feuern Hannibals Männer ihre Ruderer an, und vom anderen schallen ihnen die Kriegslieder der Volcae entgegen.",
+      "seconds": 26.206
+    },
+    {
+      "id": "uebergang-geschrei",
+      "text": "Doch dann bricht hinter den Volcae Geschrei los. Ihr Lager brennt.",
+      "spoken": "Doch dann bricht hinter den Volcae Geschrei los. Ihr Lager brennt.",
+      "seconds": 4.574
+    },
+    {
+      "id": "uebergang-kampf",
+      "text": "Hanno hat das verlassene Lager genommen, und der größere Teil seiner Männer rückt schon auf das Ufer zu. Einige der Volcae laufen zurück, um ihre Zelte zu retten, andere stellen sich zum Kampf, und so ist ihre Abwehr zerrissen, als Hannibals erste Männer aus den Booten steigen. Jetzt haben die Volcae einen Gegner vor sich und einen im Rücken. Sie versuchen, nach beiden Seiten durchzubrechen, doch sie werden zurückgeworfen.",
+      "spoken": "Hanno hat das verlassene Lager genommen, und der größere Teil seiner Männer rückt schon auf das Ufer zu. Einige der Volcae laufen zurück, um ihre Zelte zu retten, andere stellen sich zum Kampf, und so ist ihre Abwehr zerrissen, als Hannibals erste Männer aus den Booten steigen. Jetzt haben die Volcae einen Gegner vor sich und einen im Rücken. Sie versuchen, nach beiden Seiten durchzubrechen, doch sie werden zurückgeworfen.",
+      "seconds": 23.98
+    },
+    {
+      "id": "uebergang-flucht",
+      "text": "Schließlich brechen sie dort durch, wo der Weg noch am ehesten frei scheint, und fliehen in ihre Dörfer. Der Fluss hat sie nicht geschützt, weil Hannibal ihre Mauer umgangen hat.",
+      "spoken": "Schließlich brechen sie dort durch, wo der Weg noch am ehesten frei scheint, und fliehen in ihre Dörfer. Der Fluss hat sie nicht geschützt, weil Hannibal ihre Mauer umgangen hat.",
+      "seconds": 10.647
+    },
+    {
+      "id": "uebergang-lager",
+      "text": "Hannibal holt sein Heer herüber und lagert in dieser Nacht am Fluss. Doch das Schwierigste steht ihm hier noch bevor, denn seine siebenunddreißig Elefanten warten noch auf der anderen Seite.",
+      "spoken": "Hannibal holt sein Heer herüber und lagert in dieser Nacht am Fluss. Doch das Schwierigste steht ihm hier noch bevor, denn seine siebenunddreißig Elefanten warten noch auf der anderen Seite.",
+      "seconds": 11.418
+    }
+  ]
+}

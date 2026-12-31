@@ -5,12 +5,12 @@
  */
 import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
-import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { afterEach, test } from "node:test";
-import { chunksOf, cutOf, frameCount, sceneAt } from "../src/film/cut.ts";
+import { chunksOf, cutOf, frameCount, sceneAt, withSpots } from "../src/film/cut.ts";
 import { renderJobs, scriptCut } from "../src/film/film.ts";
 import { pageAt } from "../src/kits/book/pages.ts";
 import { chromePath } from "../src/map/stills.ts";
@@ -69,6 +69,16 @@ test("Chunks: cut at each change of scene and on the film's own grid; a part of 
   const part = chunksOf(shots, 30, 60, 70, 130);
   assert.deepEqual(part.map((c) => [c.scene, c.first, c.count]), [["wide", 70, 5], ["near", 75, 45], ["wide", 120, 10]]);
   assert.throws(() => chunksOf(shots, 30, 0), /whole number/);
+});
+
+test("Spot: a scene that opens on its own spot has chunks of its own for that time, and never opens over nothing", () => {
+  const cut = () => cutOf([{ id: "wide", spans: null, seconds: 10 }, { id: "near", spans: [[2, 6]], seconds: 10 }]).shots;
+  const spot = { seconds: 1.8, on: [0, 0] as [number, number] };
+  const all = chunksOf(withSpots(cut(), [{ scene: "near", at: 2, spot }]), 30, 60);
+  assert.deepEqual(all.slice(1, 4).map((c) => [c.scene, c.first, c.count, c.opens?.under]), [["near", 60, 54, "wide"], ["near", 114, 6, undefined], ["near", 120, 60, undefined]]);
+  assert.deepEqual(chunksOf(cut(), 30, 60).filter((c) => "opens" in c), [], "without the entry nothing changes");
+  assert.throws(() => withSpots(cut(), [{ scene: "wide", at: 0, spot }]), /no other scene/);
+  assert.throws(() => withSpots(cut(), [{ scene: "near", at: 2, spot: { ...spot, seconds: 5 } }]), /not on screen long enough/);
 });
 
 const episode = {
@@ -166,4 +176,27 @@ test("Film: one worker and three give the same bytes; every frame is there, acro
   const probe = execFileSync("ffprobe", ["-v", "error", "-count_frames", "-show_entries", "stream=nb_read_frames,width,height,r_frame_rate", "-of", "json", one.file], { encoding: "utf8" });
   const s = (JSON.parse(probe) as { streams: { nb_read_frames: string; width: number; height: number; r_frame_rate: string }[] }).streams[0]!;
   assert.deepEqual([Number(s.nb_read_frames), s.width, s.height, s.r_frame_rate], [45, 320, 180, "30/1"]);
+});
+
+test("Spot: two stages in one picture, the same bytes with one worker and two, then the close scene alone", { skip: !hasTools && "Chrome or ffmpeg not found" }, async () => {
+  const dir = inventedFilm();
+  inventedStage(dir, "close");
+  const file = join(dir, "content", "scenes", "near.json");
+  const near = JSON.parse(readFileSync(file, "utf8")) as SceneFile;
+  const write = (opens: object) => writeFileSync(file, JSON.stringify({ ...near, stage: "close", on_screen: [{ ...near.on_screen![0]!, opens }] }));
+  const o = { w: 320, h: 180, fps: 30, chunk: 10, stall: 120000 };
+  const site = sceneSite(dir, "/web/film.ts", ROOT);
+  const chunks = () => chunksOf(scriptCut(dir, "s").shots, 30, 10, 28, 40);
+  const draw = (name: string, workers: number, jobs = chunks()) => renderJobs(dir, site, jobs, join(dir, `${name}.mp4`), { ...o, workers });
+  const frames = (f: string) => execFileSync("ffmpeg", ["-v", "error", "-i", f, "-f", "framemd5", "-"], { encoding: "utf8" }).split("\n").filter((l) => l && !l.startsWith("#")).map((l) => l.split(",").pop()!.trim());
+  write({ seconds: 0.2, on: [0, 0] });
+  // The plain cut, in the same chunks: the encoder starts afresh at each.
+  const cut = await draw("cut", 1, chunks().map(({ opens: _, ...c }) => c));
+  const [one, two] = [await draw("one", 1), await draw("two", 2)];
+  assert.equal(one.sha256, two.sha256, "the number of workers changed the film");
+  const [was, now] = [frames(cut.file), frames(one.file)];
+  assert.equal(now.length, 12);
+  // The cut lies at frame 30. The opening takes six frames, and nothing outside of them changes.
+  assert.deepEqual([now.slice(0, 2), now.slice(8)], [was.slice(0, 2), was.slice(8)]);
+  for (let i = 2; i < 7; i++) assert.notEqual(now[i], was[i], `frame ${i} shows only one scene`);
 });

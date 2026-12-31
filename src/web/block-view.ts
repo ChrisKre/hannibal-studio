@@ -77,6 +77,8 @@ export class BlockView {
   readonly drawer: string;
   /** Whether the campaign map writes its cities' names: not behind a card's large letters. */
   named = true;
+  /** Whether the picture carries the map data's credit: not where it becomes a part of another picture (spot.ts), which carries its own. */
+  credited = true;
   /** How many times finer the picture is drawn before it is made smaller. */
   ss = 1.5;
   private readonly r: BlockRenderer;
@@ -277,7 +279,7 @@ export class BlockView {
       return [(x - this.g.west) / (this.g.w * this.g.cell), (this.g.north - y) / (this.g.h * this.g.cell)];
     }) }));
     ctx.restore();
-    credit(ctx, u);
+    if (this.credited) credit(ctx, u);
   }
 
   /** The page that is open, where it lies on this picture, and who is on it. */

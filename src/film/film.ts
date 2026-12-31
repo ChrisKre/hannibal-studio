@@ -29,9 +29,9 @@ import { readWorld } from "../check/world.ts";
 import { cardsOf, type Card, type EpisodeLike, nextEpisode } from "../scene/cards.ts";
 import { lightArg, lightQuery, loadScene, needsRoom, needsThree, sceneSite } from "../scene/command.ts";
 import { shownSpans } from "../scene/shown.ts";
-import type { SceneFile } from "../scene/model.ts";
+import { type SceneFile, timeOf } from "../scene/model.ts";
 import { body, CARD_FLAGS, CHROME_FLAGS, chromePath, serveSite } from "../map/stills.ts";
-import { type Chunk, chunksOf, cutOf, frameCount, type Shot } from "./cut.ts";
+import { type Chunk, chunksOf, cutOf, frameCount, type Opening, type Shot, withSpots } from "./cut.ts";
 
 /** The encoder's settings: fixed, so that the same frames give the same bytes. One thread per chunk; workers run in parallel. */
 export function encoderArgs(w: number, h: number, fps: number, chunk: number, out: string): string[] {
@@ -68,7 +68,7 @@ export interface FilmOptions {
   stall?: number;
 }
 /** A unit of work for a page: frames of a scene, or of a card. */
-export type Job = { scene: string; first: number; count: number; index: number } | { card: Card; first: number; count: number; index: number };
+export type Job = { scene: string; first: number; count: number; index: number; opens?: Opening } | { card: Card; first: number; count: number; index: number };
 
 export interface Rendered {
   file: string;
@@ -131,7 +131,7 @@ export async function renderJobs(root: string, site: ReturnType<typeof sceneSite
         const done = new Promise<number>((ok) => proc.once("exit", (c) => ok(c ?? 1)));
         running.set(job.index, { proc, done, file, got: 0, job, err, served: Date.now() });
         res.setHeader("Content-Type", "application/json");
-        return res.end(JSON.stringify({ id: job.index, ..."scene" in job ? { scene: job.scene } : { card: job.card }, first: job.first, count: job.count }));
+        return res.end(JSON.stringify({ id: job.index, ..."scene" in job ? { scene: job.scene, opens: job.opens } : { card: job.card }, first: job.first, count: job.count }));
       }
       if (req.method === "POST" && url.pathname === "/frame") {
         const r = running.get(n);
@@ -227,12 +227,17 @@ export function scriptCut(root: string, script: string): { ids: string[]; scenes
   const ids = readdirSync(dir).filter((f) => f.endsWith(".json")).map((f) => basename(f, ".json"));
   const mine = ids.map((id) => ({ id, s: loadScene(root, id) })).filter((x) => x.s.file.script === script);
   if (!mine.length) throw new Error(`no scene tells the script "${script}" (content/scenes/*.json "script")`);
+  const spots = mine.flatMap(({ id, s }) => (s.file.on_screen ?? []).flatMap((x) => (x.opens ? [{ scene: id, at: timeOf(x.from, s.beats), spot: x.opens }] : [])));
   const { shots, seconds } = cutOf(mine.map(({ id, s }) => ({ id, spans: s.file.on_screen?.length ? shownSpans(s) : null, seconds: s.seconds })));
-  return { ids: mine.map((x) => x.id), scenes: mine.map((x) => x.s.file), shots, seconds };
+  return { ids: mine.map((x) => x.id), scenes: mine.map((x) => x.s.file), shots: withSpots(shots, spots), seconds };
 }
 
 /** Refuses frames that cannot be drawn: a stage that is not built, somebody standing where nobody can. */
 export function canDraw(root: string, ids: string[], scenes: SceneFile[], chunks: Chunk[], fps: number): void {
+  // While a scene opens on its spot, the one before it is drawn too.
+  chunks = chunks.flatMap((c) => (c.opens ? [c, { ...c, scene: c.opens.under }] : [c]));
+  const stage = (id: string) => scenes[ids.indexOf(id)]!.stage;
+  for (const c of chunks) if (c.opens && c.scene !== c.opens.under && stage(c.scene) === stage(c.opens.under)) throw new Error(`${c.scene} opens over ${c.opens.under} on the same stage: move the camera instead`);
   const used = new Set(chunks.map((c) => c.scene));
   for (const s of new Set(scenes.filter((_, i) => used.has(ids[i]!)).map((x) => x.stage))) needsStage(root, s);
   for (const id of used) {
@@ -327,7 +332,7 @@ export async function film(root: string, args: string[]): Promise<number> {
     o.mark = scenes.some((s) => s.status === "draft") ? "DRAFT" : undefined;
     const tag = from !== undefined || to !== undefined ? `-${(first / fps).toFixed(1)}-${(last / fps).toFixed(1)}` : "";
     const out = outArg ? join(root, outArg) : join(outDir, `${sub}${tag}-${o.h}p.mp4`);
-    report(await renderJobs(root, site, chunks.map((c) => ({ scene: c.scene, first: c.first, count: c.count, index: c.index })), out, o), {
+    report(await renderJobs(root, site, chunks, out, o), {
       script: sub,
       from: first / fps,
       to: last / fps,

@@ -1,0 +1,3915 @@
+{
+  "format": 1,
+  "title": "Probestück: die Szene am Fluss in elf Schritten (#975, ein Versuch)",
+  "script": "rhone-probestueck",
+  "stage": "rhone-crossing",
+  "status": "draft",
+  "views": "trial",
+  "timing": {
+    "words_per_minute": 130,
+    "pause": 0.6,
+    "tail": 1.5,
+    "voice": true,
+    "how": "Made by scratch/river-scene/make.ts: every cue hangs on a spoken word."
+  },
+  "places": {
+    "crossing": {
+      "at": [
+        -6459,
+        -12820
+      ],
+      "why": "The crossing stage's mark `crossing`: reckoned by the studio from Polybius's 'about four days' march from the sea'; no source names the place."
+    },
+    "near-camp": {
+      "at": [
+        -12500,
+        -10900
+      ],
+      "why": "Guess of the studio, for the reference piece (#975): no source says where Hannibal camped before the crossing, only that he waited near the river. Six kilometres back, outside the picture of the fight."
+    },
+    "volcae-camp": {
+      "at": [
+        -4700,
+        -12700
+      ],
+      "why": "That the Volcae had a camp behind them is the fact gauls-caught-from-behind; where it stood is invented. The same spot as in rhone-am-fluss, so that the camp that burns is the camp seen before."
+    },
+    "track-west": {
+      "at": [
+        -16600,
+        -14850
+      ],
+      "why": "Guess of the studio, for the reference piece (#975): the way Hannibal's army came, at the west edge of the 24 km view. No road is handed down here."
+    },
+    "track-bend": {
+      "at": [
+        -14350,
+        -13650
+      ],
+      "why": "Guess of the studio, for the reference piece (#975): the track between the west edge and the camp."
+    },
+    "track-bank": {
+      "at": [
+        -8300,
+        -13500
+      ],
+      "why": "Guess of the studio, for the reference piece (#975): the track from the camp down to the boats."
+    },
+    "volcae-track": {
+      "at": [
+        -6250,
+        -14850
+      ],
+      "why": "Guess of the studio, for the reference piece (#975): the track from the Volcae's camp to the bank."
+    },
+    "village": {
+      "at": [
+        -1000,
+        -17250
+      ],
+      "why": "Guess of the studio, for the reference piece (#975): a village of the Volcae on the far bank. Livy says that they lived on both banks (volcae-hold-the-far-bank); no source names a village here. #976 chose the spot: level ground, where the first one was a rocky slope."
+    },
+    "hanno-island": {
+      "at": [
+        8036,
+        12783
+      ],
+      "why": "The stage's mark `hanno`: 200 stades up the river, reckoned from Polybius (hanno-crosses-at-an-island). No source names the island."
+    },
+    "hannibal-banner": {
+      "at": [
+        -7950,
+        -11650
+      ],
+      "why": "Guess of the studio, for the reference piece (#975): where Hannibal's banner stands, behind the middle of the bank (#977). Nothing is drawn there yet."
+    }
+  },
+  "rivers": [
+    {
+      "id": "rhone",
+      "name": "Rhône",
+      "through": [
+        -7215,
+        -13695
+      ]
+    },
+    {
+      "id": "rhone-ostarm",
+      "name": "Seitenarm der Rhône",
+      "through": [
+        6278,
+        6525
+      ],
+      "either": "A side arm of today's river near the reckoned island; no source tells of it."
+    },
+    {
+      "id": "gardon",
+      "name": "Gardon",
+      "through": [
+        -24180,
+        5145
+      ],
+      "either": "A side river upstream of the camps. No unit crosses it, and no source of this script names it."
+    }
+  ],
+  "land": {
+    "assume": "The woods, the plan of the camps and every house are drawn, not handed down (#976).",
+    "tracks": [
+      {
+        "points": [
+          [
+            -24000,
+            -16800
+          ],
+          "track-west",
+          "track-bend",
+          "near-camp"
+        ],
+        "assume": "Guess of the studio for the reference piece (#976): no source says where."
+      },
+      {
+        "points": [
+          "near-camp",
+          [
+            -10400,
+            -12300
+          ],
+          "track-bank",
+          [
+            -7560,
+            -13830
+          ]
+        ],
+        "assume": "Guess of the studio for the reference piece (#976): no source says where."
+      },
+      {
+        "points": [
+          "volcae-camp",
+          [
+            -5300,
+            -13900
+          ],
+          "volcae-track"
+        ],
+        "assume": "Guess of the studio for the reference piece (#976): no source says where."
+      },
+      {
+        "points": [
+          "volcae-camp",
+          [
+            -5250,
+            -12250
+          ],
+          [
+            -5560,
+            -11960
+          ]
+        ],
+        "assume": "Guess of the studio for the reference piece (#976): no source says where."
+      },
+      {
+        "points": [
+          "volcae-camp",
+          [
+            -3300,
+            -14800
+          ],
+          "village",
+          [
+            2500,
+            -18900
+          ],
+          [
+            9000,
+            -20300
+          ]
+        ],
+        "assume": "Guess of the studio for the reference piece (#976): no source says where."
+      }
+    ],
+    "villages": [
+      {
+        "at": "village",
+        "assume": "Guess of the studio for the reference piece (#976): no source says where."
+      }
+    ],
+    "open": [
+      {
+        "at": [
+          -6080,
+          -12960
+        ],
+        "r": 2600
+      }
+    ],
+    "woods": [
+      {
+        "points": [
+          [
+            -4440,
+            -11730
+          ],
+          [
+            -4090,
+            -11970
+          ],
+          [
+            -3850,
+            -12360
+          ],
+          [
+            -3790,
+            -12810
+          ],
+          [
+            -3940,
+            -13290
+          ]
+        ],
+        "wide": 430,
+        "assume": "Guess of the studio for the reference piece (#976): a camp with its back against a wood. No source says so."
+      }
+    ]
+  },
+  "pictures": [
+    {
+      "beat": "falle-boote",
+      "at": 18.5
+    },
+    {
+      "beat": "falle-volcae",
+      "at": 20
+    },
+    {
+      "beat": "falle-hanno",
+      "at": 26
+    },
+    {
+      "beat": "umweg-insel",
+      "at": 19
+    },
+    {
+      "beat": "umweg-geteilt",
+      "at": 8
+    },
+    {
+      "beat": "uebergang-rauch",
+      "at": 11
+    },
+    {
+      "beat": "uebergang-boote",
+      "at": 22
+    },
+    {
+      "beat": "uebergang-geschrei",
+      "at": 6
+    },
+    {
+      "beat": "uebergang-kampf",
+      "at": 30
+    },
+    {
+      "beat": "uebergang-flucht",
+      "at": 6
+    },
+    {
+      "beat": "uebergang-lager",
+      "at": 15
+    }
+  ],
+  "camera": [
+    {
+      "at": "falle-boote",
+      "look": [
+        -4900,
+        -12000
+      ],
+      "width_km": 24
+    },
+    {
+      "at": "falle-boote +4",
+      "seconds": 35.3,
+      "look": [
+        -4300,
+        -12000
+      ],
+      "width_km": 24
+    },
+    {
+      "at": "umweg-insel +0.2",
+      "seconds": 4.5,
+      "look": [
+        1500,
+        900
+      ],
+      "width_km": 50
+    },
+    {
+      "at": "umweg-geteilt +0.4",
+      "seconds": 5,
+      "look": [
+        -4600,
+        -12000
+      ],
+      "width_km": 24
+    },
+    {
+      "at": "uebergang-rauch +12.5",
+      "seconds": 5.6,
+      "look": [
+        -6250,
+        -12500
+      ],
+      "width_km": 5
+    },
+    {
+      "at": "uebergang-boote +1",
+      "seconds": 26.9,
+      "look": [
+        -6100,
+        -12560
+      ],
+      "width_km": 5
+    },
+    {
+      "at": "uebergang-geschrei +2.66",
+      "seconds": 1.4,
+      "look": [
+        -5600,
+        -12800
+      ],
+      "width_km": 5
+    },
+    {
+      "at": "uebergang-kampf +9.26",
+      "seconds": 22,
+      "look": [
+        -5650,
+        -12950
+      ],
+      "width_km": 4.4
+    },
+    {
+      "at": "uebergang-lager +0.3",
+      "seconds": 4,
+      "look": [
+        -6600,
+        -12200
+      ],
+      "width_km": 24
+    }
+  ],
+  "groups": [
+    {
+      "id": "h-reiter-nord",
+      "element": "counter.horse",
+      "side": "carthage",
+      "count": 1,
+      "basis": "invented",
+      "note": "The reference piece (#975): where it stands and which way it takes is the studio's guess.",
+      "facts": [
+        "army-at-the-rhone"
+      ],
+      "for": "carthaginian-army",
+      "banks": [
+        {
+          "at": "falle-boote",
+          "river": "rhone",
+          "bank": "right",
+          "facts": [
+            "hanno-sent-on-the-third-night",
+            "livy-hanno-orders"
+          ]
+        }
+      ],
+      "stands": [
+        {
+          "from": "falle-boote",
+          "to": "uebergang-lager +19.5",
+          "in": "others",
+          "why": "A closed front: side by side with the next unit."
+        }
+      ],
+      "men": [
+        {
+          "at": "falle-boote",
+          "horse": 4000,
+          "facts": [
+            "army-at-the-rhone"
+          ]
+        }
+      ],
+      "ranks": 2,
+      "keys": [
+        {
+          "at": "falle-boote",
+          "seconds": 0,
+          "points": [
+            [
+              -7000,
+              -12000
+            ]
+          ],
+          "facing": 119,
+          "alpha": 1
+        },
+        {
+          "at": "uebergang-lager -0.4",
+          "seconds": 1,
+          "alpha": 0
+        }
+      ]
+    },
+    {
+      "id": "h-front-nord",
+      "element": "counter.foot",
+      "side": "carthage",
+      "count": 1,
+      "basis": "invented",
+      "note": "The reference piece (#975): where it stands and which way it takes is the studio's guess.",
+      "facts": [
+        "army-at-the-rhone"
+      ],
+      "for": "carthaginian-army",
+      "banks": [
+        {
+          "at": "falle-boote",
+          "river": "rhone",
+          "bank": "right",
+          "facts": [
+            "hanno-sent-on-the-third-night",
+            "livy-hanno-orders"
+          ]
+        }
+      ],
+      "stands": [
+        {
+          "from": "falle-boote",
+          "to": "uebergang-lager +19.5",
+          "in": "others",
+          "why": "A closed front: side by side with the next unit."
+        }
+      ],
+      "men": [
+        {
+          "at": "falle-boote",
+          "foot": 9000,
+          "facts": [
+            "army-at-the-rhone"
+          ]
+        }
+      ],
+      "keys": [
+        {
+          "at": "falle-boote",
+          "seconds": 0,
+          "points": [
+            [
+              -7000,
+              -12000
+            ]
+          ],
+          "facing": 119,
+          "alpha": 1
+        },
+        {
+          "at": "uebergang-lager -0.4",
+          "seconds": 1,
+          "alpha": 0
+        }
+      ]
+    },
+    {
+      "id": "h-front-mitte",
+      "element": "counter.foot",
+      "side": "carthage",
+      "count": 1,
+      "basis": "invented",
+      "note": "The reference piece (#975): where it stands and which way it takes is the studio's guess.",
+      "facts": [
+        "army-at-the-rhone"
+      ],
+      "for": "carthaginian-army",
+      "banks": [
+        {
+          "at": "falle-boote",
+          "river": "rhone",
+          "bank": "right",
+          "facts": [
+            "hanno-sent-on-the-third-night",
+            "livy-hanno-orders"
+          ]
+        }
+      ],
+      "stands": [
+        {
+          "from": "falle-boote",
+          "to": "uebergang-lager +19.5",
+          "in": "others",
+          "why": "A closed front: side by side with the next unit."
+        }
+      ],
+      "men": [
+        {
+          "at": "falle-boote",
+          "foot": 9000,
+          "facts": [
+            "army-at-the-rhone"
+          ]
+        }
+      ],
+      "keys": [
+        {
+          "at": "falle-boote",
+          "seconds": 0,
+          "points": [
+            [
+              -7000,
+              -12000
+            ]
+          ],
+          "facing": 119,
+          "alpha": 1
+        },
+        {
+          "at": "uebergang-lager -0.4",
+          "seconds": 1,
+          "alpha": 0
+        }
+      ]
+    },
+    {
+      "id": "h-front-sued",
+      "element": "counter.foot",
+      "side": "carthage",
+      "count": 1,
+      "basis": "invented",
+      "note": "The reference piece (#975): where it stands and which way it takes is the studio's guess.",
+      "facts": [
+        "army-at-the-rhone"
+      ],
+      "for": "carthaginian-army",
+      "banks": [
+        {
+          "at": "falle-boote",
+          "river": "rhone",
+          "bank": "right",
+          "facts": [
+            "hanno-sent-on-the-third-night",
+            "livy-hanno-orders"
+          ]
+        }
+      ],
+      "stands": [
+        {
+          "from": "falle-boote",
+          "to": "uebergang-lager +19.5",
+          "in": "others",
+          "why": "A closed front: side by side with the next unit."
+        }
+      ],
+      "men": [
+        {
+          "at": "falle-boote",
+          "foot": 9000,
+          "facts": [
+            "army-at-the-rhone"
+          ]
+        }
+      ],
+      "keys": [
+        {
+          "at": "falle-boote",
+          "seconds": 0,
+          "points": [
+            [
+              -7000,
+              -12000
+            ]
+          ],
+          "facing": 119,
+          "alpha": 1
+        },
+        {
+          "at": "uebergang-lager -0.4",
+          "seconds": 1,
+          "alpha": 0
+        }
+      ]
+    },
+    {
+      "id": "h-reiter-sued",
+      "element": "counter.horse",
+      "side": "carthage",
+      "count": 1,
+      "basis": "invented",
+      "note": "The reference piece (#975): where it stands and which way it takes is the studio's guess.",
+      "facts": [
+        "army-at-the-rhone"
+      ],
+      "for": "carthaginian-army",
+      "banks": [
+        {
+          "at": "falle-boote",
+          "river": "rhone",
+          "bank": "right",
+          "facts": [
+            "hanno-sent-on-the-third-night",
+            "livy-hanno-orders"
+          ]
+        }
+      ],
+      "stands": [
+        {
+          "from": "falle-boote",
+          "to": "uebergang-lager +19.5",
+          "in": "others",
+          "why": "A closed front: side by side with the next unit."
+        }
+      ],
+      "men": [
+        {
+          "at": "falle-boote",
+          "horse": 4000,
+          "facts": [
+            "army-at-the-rhone"
+          ]
+        }
+      ],
+      "ranks": 2,
+      "keys": [
+        {
+          "at": "falle-boote",
+          "seconds": 0,
+          "points": [
+            [
+              -7000,
+              -12000
+            ]
+          ],
+          "facing": 119,
+          "alpha": 1
+        },
+        {
+          "at": "uebergang-lager -0.4",
+          "seconds": 1,
+          "alpha": 0
+        }
+      ]
+    },
+    {
+      "id": "v-front-sued",
+      "element": "counter.foot",
+      "side": "gauls",
+      "count": 1,
+      "basis": "invented",
+      "note": "The reference piece (#975): where it stands and which way it takes is the studio's guess.",
+      "facts": [
+        "volcae-hold-the-far-bank"
+      ],
+      "for": "volcae",
+      "banks": [
+        {
+          "at": "falle-boote",
+          "river": "rhone",
+          "bank": "left",
+          "facts": [
+            "volcae-hold-the-far-bank"
+          ]
+        }
+      ],
+      "stands": [
+        {
+          "from": "falle-boote",
+          "to": "uebergang-lager +19.5",
+          "in": "others",
+          "why": "A closed front: side by side with the next unit."
+        }
+      ],
+      "blocks": 8,
+      "ranks": 2,
+      "keys": [
+        {
+          "at": "falle-boote",
+          "seconds": 0,
+          "points": [
+            [
+              -6816,
+              -14632
+            ]
+          ],
+          "facing": -67,
+          "alpha": 0
+        },
+        {
+          "at": "falle-volcae +7.97",
+          "seconds": 0,
+          "points": [
+            [
+              -6816,
+              -14632
+            ]
+          ],
+          "facing": -67,
+          "alpha": 1
+        },
+        {
+          "at": "uebergang-rauch +18.3",
+          "seconds": 0,
+          "alpha": 0
+        }
+      ]
+    },
+    {
+      "id": "v-front-mitte",
+      "element": "counter.foot",
+      "side": "gauls",
+      "count": 1,
+      "basis": "invented",
+      "note": "The reference piece (#975): where it stands and which way it takes is the studio's guess.",
+      "facts": [
+        "volcae-hold-the-far-bank"
+      ],
+      "for": "volcae",
+      "banks": [
+        {
+          "at": "falle-boote",
+          "river": "rhone",
+          "bank": "left",
+          "facts": [
+            "volcae-hold-the-far-bank"
+          ]
+        }
+      ],
+      "stands": [
+        {
+          "from": "falle-boote",
+          "to": "uebergang-lager +19.5",
+          "in": "others",
+          "why": "A closed front: side by side with the next unit."
+        }
+      ],
+      "blocks": 8,
+      "ranks": 2,
+      "keys": [
+        {
+          "at": "falle-boote",
+          "seconds": 0,
+          "points": [
+            [
+              -6082,
+              -13427
+            ]
+          ],
+          "facing": -52,
+          "alpha": 0
+        },
+        {
+          "at": "falle-volcae +7.97",
+          "seconds": 0,
+          "points": [
+            [
+              -6082,
+              -13427
+            ]
+          ],
+          "facing": -52,
+          "alpha": 1
+        },
+        {
+          "at": "uebergang-rauch +18.3",
+          "seconds": 0,
+          "alpha": 0
+        }
+      ]
+    },
+    {
+      "id": "v-front-nord",
+      "element": "counter.foot",
+      "side": "gauls",
+      "count": 1,
+      "basis": "invented",
+      "note": "The reference piece (#975): where it stands and which way it takes is the studio's guess.",
+      "facts": [
+        "volcae-hold-the-far-bank"
+      ],
+      "for": "volcae",
+      "banks": [
+        {
+          "at": "falle-boote",
+          "river": "rhone",
+          "bank": "left",
+          "facts": [
+            "volcae-hold-the-far-bank"
+          ]
+        }
+      ],
+      "stands": [
+        {
+          "from": "falle-boote",
+          "to": "uebergang-lager +19.5",
+          "in": "others",
+          "why": "A closed front: side by side with the next unit."
+        }
+      ],
+      "blocks": 8,
+      "ranks": 2,
+      "keys": [
+        {
+          "at": "falle-boote",
+          "seconds": 0,
+          "points": [
+            [
+              -5314,
+              -12194
+            ]
+          ],
+          "facing": -65,
+          "alpha": 0
+        },
+        {
+          "at": "falle-volcae +7.97",
+          "seconds": 0,
+          "points": [
+            [
+              -5314,
+              -12194
+            ]
+          ],
+          "facing": -65,
+          "alpha": 1
+        },
+        {
+          "at": "uebergang-rauch +18.3",
+          "seconds": 0,
+          "alpha": 0
+        }
+      ]
+    },
+    {
+      "id": "v-reiter",
+      "element": "counter.horse",
+      "side": "gauls",
+      "count": 1,
+      "basis": "invented",
+      "note": "The reference piece (#975): where it stands and which way it takes is the studio's guess.",
+      "facts": [
+        "volcae-hold-the-far-bank"
+      ],
+      "for": "volcae",
+      "banks": [
+        {
+          "at": "falle-boote",
+          "river": "rhone",
+          "bank": "left",
+          "facts": [
+            "volcae-hold-the-far-bank"
+          ]
+        }
+      ],
+      "stands": [
+        {
+          "from": "falle-boote",
+          "to": "uebergang-lager +19.5",
+          "in": "others",
+          "why": "A closed front: side by side with the next unit."
+        }
+      ],
+      "blocks": 4,
+      "ranks": 2,
+      "keys": [
+        {
+          "at": "falle-boote",
+          "seconds": 0,
+          "points": [
+            [
+              -4747,
+              -11092
+            ]
+          ],
+          "facing": -81,
+          "alpha": 0
+        },
+        {
+          "at": "falle-volcae +7.97",
+          "seconds": 0,
+          "points": [
+            [
+              -4747,
+              -11092
+            ]
+          ],
+          "facing": -81,
+          "alpha": 1
+        },
+        {
+          "at": "uebergang-flucht +1.22",
+          "seconds": 0,
+          "alpha": 0
+        }
+      ]
+    },
+    {
+      "id": "v-front-sued-kommt",
+      "element": "counter.foot",
+      "side": "gauls",
+      "count": 1,
+      "basis": "invented",
+      "note": "The reference piece (#975): where it stands and which way it takes is the studio's guess.",
+      "facts": [
+        "volcae-hold-the-far-bank"
+      ],
+      "for": "volcae",
+      "banks": [
+        {
+          "at": "falle-boote",
+          "river": "rhone",
+          "bank": "left",
+          "facts": [
+            "volcae-hold-the-far-bank"
+          ]
+        }
+      ],
+      "stands": [
+        {
+          "from": "falle-boote",
+          "to": "uebergang-lager +19.5",
+          "in": "others",
+          "why": "On the road, one behind the other."
+        }
+      ],
+      "blocks": 8,
+      "ranks": 2,
+      "keys": []
+    },
+    {
+      "id": "v-front-mitte-kommt",
+      "element": "counter.foot",
+      "side": "gauls",
+      "count": 1,
+      "basis": "invented",
+      "note": "The reference piece (#975): where it stands and which way it takes is the studio's guess.",
+      "facts": [
+        "volcae-hold-the-far-bank"
+      ],
+      "for": "volcae",
+      "banks": [
+        {
+          "at": "falle-boote",
+          "river": "rhone",
+          "bank": "left",
+          "facts": [
+            "volcae-hold-the-far-bank"
+          ]
+        }
+      ],
+      "stands": [
+        {
+          "from": "falle-boote",
+          "to": "uebergang-lager +19.5",
+          "in": "others",
+          "why": "On the road, one behind the other."
+        }
+      ],
+      "blocks": 8,
+      "ranks": 2,
+      "keys": []
+    },
+    {
+      "id": "v-front-nord-kommt",
+      "element": "counter.foot",
+      "side": "gauls",
+      "count": 1,
+      "basis": "invented",
+      "note": "The reference piece (#975): where it stands and which way it takes is the studio's guess.",
+      "facts": [
+        "volcae-hold-the-far-bank"
+      ],
+      "for": "volcae",
+      "banks": [
+        {
+          "at": "falle-boote",
+          "river": "rhone",
+          "bank": "left",
+          "facts": [
+            "volcae-hold-the-far-bank"
+          ]
+        }
+      ],
+      "stands": [
+        {
+          "from": "falle-boote",
+          "to": "uebergang-lager +19.5",
+          "in": "others",
+          "why": "On the road, one behind the other."
+        }
+      ],
+      "blocks": 8,
+      "ranks": 2,
+      "keys": []
+    },
+    {
+      "id": "v-reiter-kommt",
+      "element": "counter.horse",
+      "side": "gauls",
+      "count": 1,
+      "basis": "invented",
+      "note": "The reference piece (#975): where it stands and which way it takes is the studio's guess.",
+      "facts": [
+        "volcae-hold-the-far-bank"
+      ],
+      "for": "volcae",
+      "banks": [
+        {
+          "at": "falle-boote",
+          "river": "rhone",
+          "bank": "left",
+          "facts": [
+            "volcae-hold-the-far-bank"
+          ]
+        }
+      ],
+      "stands": [
+        {
+          "from": "falle-boote",
+          "to": "uebergang-lager +19.5",
+          "in": "others",
+          "why": "On the road, one behind the other."
+        }
+      ],
+      "blocks": 4,
+      "ranks": 2,
+      "keys": []
+    },
+    {
+      "id": "v-reiter-flieht",
+      "element": "counter.horse",
+      "side": "gauls",
+      "count": 1,
+      "basis": "invented",
+      "note": "The reference piece (#975): where it stands and which way it takes is the studio's guess.",
+      "facts": [
+        "volcae-hold-the-far-bank"
+      ],
+      "for": "volcae",
+      "banks": [
+        {
+          "at": "falle-boote",
+          "river": "rhone",
+          "bank": "left",
+          "facts": [
+            "volcae-hold-the-far-bank"
+          ]
+        }
+      ],
+      "blocks": 4,
+      "ranks": 2,
+      "keys": []
+    },
+    {
+      "id": "v-lager-1",
+      "element": "counter.foot",
+      "side": "gauls",
+      "count": 1,
+      "basis": "invented",
+      "note": "The reference piece (#975): where it stands and which way it takes is the studio's guess.",
+      "facts": [
+        "volcae-hold-the-far-bank"
+      ],
+      "for": "volcae",
+      "banks": [
+        {
+          "at": "falle-boote",
+          "river": "rhone",
+          "bank": "left",
+          "facts": [
+            "volcae-hold-the-far-bank"
+          ]
+        }
+      ],
+      "blocks": 1,
+      "inside": {
+        "camp": "lager-volcae",
+        "at": [
+          -0.4,
+          0.34
+        ]
+      },
+      "keys": [
+        {
+          "at": "falle-boote",
+          "seconds": 0,
+          "points": [
+            [
+              -4700,
+              -12700
+            ]
+          ],
+          "facing": -51,
+          "alpha": 1
+        },
+        {
+          "at": "uebergang-boote +12.07",
+          "seconds": 0,
+          "alpha": 0
+        }
+      ]
+    },
+    {
+      "id": "v-lager-2",
+      "element": "counter.foot",
+      "side": "gauls",
+      "count": 1,
+      "basis": "invented",
+      "note": "The reference piece (#975): where it stands and which way it takes is the studio's guess.",
+      "facts": [
+        "volcae-hold-the-far-bank"
+      ],
+      "for": "volcae",
+      "banks": [
+        {
+          "at": "falle-boote",
+          "river": "rhone",
+          "bank": "left",
+          "facts": [
+            "volcae-hold-the-far-bank"
+          ]
+        }
+      ],
+      "blocks": 1,
+      "inside": {
+        "camp": "lager-volcae",
+        "at": [
+          -0.27,
+          -0.53
+        ]
+      },
+      "keys": [
+        {
+          "at": "falle-boote",
+          "seconds": 0,
+          "points": [
+            [
+              -4700,
+              -12700
+            ]
+          ],
+          "facing": -51,
+          "alpha": 1
+        },
+        {
+          "at": "uebergang-boote +12.07",
+          "seconds": 0,
+          "alpha": 0
+        }
+      ]
+    },
+    {
+      "id": "v-lager-3",
+      "element": "counter.foot",
+      "side": "gauls",
+      "count": 1,
+      "basis": "invented",
+      "note": "The reference piece (#975): where it stands and which way it takes is the studio's guess.",
+      "facts": [
+        "volcae-hold-the-far-bank"
+      ],
+      "for": "volcae",
+      "banks": [
+        {
+          "at": "falle-boote",
+          "river": "rhone",
+          "bank": "left",
+          "facts": [
+            "volcae-hold-the-far-bank"
+          ]
+        }
+      ],
+      "blocks": 1,
+      "inside": {
+        "camp": "lager-volcae",
+        "at": [
+          0.33,
+          -0.5
+        ]
+      },
+      "keys": [
+        {
+          "at": "falle-boote",
+          "seconds": 0,
+          "points": [
+            [
+              -4700,
+              -12700
+            ]
+          ],
+          "facing": -51,
+          "alpha": 1
+        },
+        {
+          "at": "uebergang-boote +12.07",
+          "seconds": 0,
+          "alpha": 0
+        }
+      ]
+    },
+    {
+      "id": "v-lauf-1",
+      "element": "counter.foot",
+      "side": "gauls",
+      "count": 1,
+      "basis": "invented",
+      "note": "The reference piece (#975): where it stands and which way it takes is the studio's guess.",
+      "facts": [
+        "gauls-caught-from-behind"
+      ],
+      "for": "volcae",
+      "banks": [
+        {
+          "at": "falle-boote",
+          "river": "rhone",
+          "bank": "left",
+          "facts": [
+            "volcae-hold-the-far-bank"
+          ]
+        }
+      ],
+      "blocks": 1,
+      "keys": []
+    },
+    {
+      "id": "v-lauf-2",
+      "element": "counter.foot",
+      "side": "gauls",
+      "count": 1,
+      "basis": "invented",
+      "note": "The reference piece (#975): where it stands and which way it takes is the studio's guess.",
+      "facts": [
+        "gauls-caught-from-behind"
+      ],
+      "for": "volcae",
+      "banks": [
+        {
+          "at": "falle-boote",
+          "river": "rhone",
+          "bank": "left",
+          "facts": [
+            "volcae-hold-the-far-bank"
+          ]
+        }
+      ],
+      "blocks": 1,
+      "keys": []
+    },
+    {
+      "id": "v-lauf-3",
+      "element": "counter.foot",
+      "side": "gauls",
+      "count": 1,
+      "basis": "invented",
+      "note": "The reference piece (#975): where it stands and which way it takes is the studio's guess.",
+      "facts": [
+        "gauls-caught-from-behind"
+      ],
+      "for": "volcae",
+      "banks": [
+        {
+          "at": "falle-boote",
+          "river": "rhone",
+          "bank": "left",
+          "facts": [
+            "volcae-hold-the-far-bank"
+          ]
+        }
+      ],
+      "blocks": 1,
+      "keys": []
+    },
+    {
+      "id": "stab",
+      "element": "counter.foot",
+      "side": "carthage",
+      "count": 1,
+      "basis": "invented",
+      "note": "The reference piece (#975): where it stands and which way it takes is the studio's guess.",
+      "facts": [
+        "army-at-the-rhone"
+      ],
+      "for": "carthaginian-army",
+      "banks": [
+        {
+          "at": "falle-boote",
+          "river": "rhone",
+          "bank": "right",
+          "facts": [
+            "hanno-sent-on-the-third-night",
+            "livy-hanno-orders"
+          ]
+        },
+        {
+          "at": "uebergang-lager +2",
+          "river": "rhone",
+          "bank": "left",
+          "facts": [
+            "army-across-and-camped"
+          ]
+        }
+      ],
+      "men": [
+        {
+          "at": "falle-boote",
+          "foot": 1000,
+          "assume": "His guard: a sign, not a number."
+        }
+      ],
+      "leader": {
+        "person": "hannibal",
+        "number": false,
+        "keys": [
+          {
+            "at": "falle-volcae +13.57",
+            "seconds": 2,
+            "show": "large"
+          },
+          {
+            "at": "falle-hanno +4.06",
+            "seconds": 2,
+            "show": "small"
+          },
+          {
+            "at": "umweg-geteilt +3.58",
+            "seconds": 2,
+            "show": "large"
+          },
+          {
+            "at": "uebergang-rauch +12.5",
+            "seconds": 2,
+            "show": "small"
+          }
+        ]
+      },
+      "keys": []
+    },
+    {
+      "id": "hanno-zug",
+      "element": "counter.foot",
+      "side": "carthage",
+      "count": 1,
+      "basis": "invented",
+      "note": "The reference piece (#975): where it stands and which way it takes is the studio's guess.",
+      "facts": [
+        "hanno-sent-on-the-third-night",
+        "livy-hanno-orders"
+      ],
+      "for": "hanno",
+      "banks": [
+        {
+          "at": "falle-boote",
+          "river": "rhone",
+          "bank": "right",
+          "facts": [
+            "hanno-sent-on-the-third-night",
+            "livy-hanno-orders"
+          ]
+        },
+        {
+          "at": "umweg-insel +13.59",
+          "river": "rhone",
+          "bank": "crossing",
+          "facts": [
+            "hanno-crosses-at-an-island"
+          ]
+        },
+        {
+          "at": "umweg-geteilt",
+          "river": "rhone",
+          "bank": "left",
+          "facts": [
+            "hanno-crosses-at-an-island"
+          ]
+        }
+      ],
+      "blocks": 6,
+      "leader": {
+        "person": "hanno",
+        "number": false,
+        "keys": [
+          {
+            "at": "falle-boote",
+            "seconds": 0,
+            "show": "hidden"
+          },
+          {
+            "at": "falle-hanno +6.01",
+            "seconds": 1,
+            "show": "small"
+          }
+        ]
+      },
+      "keys": []
+    },
+    {
+      "id": "h-nachzug",
+      "element": "counter.column",
+      "side": "carthage",
+      "count": 1,
+      "basis": "invented",
+      "note": "The reference piece (#975): where it stands and which way it takes is the studio's guess.",
+      "facts": [
+        "army-at-the-rhone"
+      ],
+      "for": "carthaginian-army",
+      "banks": [
+        {
+          "at": "falle-boote",
+          "river": "rhone",
+          "bank": "right",
+          "facts": [
+            "hanno-sent-on-the-third-night",
+            "livy-hanno-orders"
+          ]
+        }
+      ],
+      "men": [
+        {
+          "at": "falle-boote",
+          "foot": 11000,
+          "facts": [
+            "army-at-the-rhone"
+          ]
+        }
+      ],
+      "chain": {
+        "track": 0,
+        "wagon_after": 4
+      },
+      "keys": [
+        {
+          "at": "falle-boote",
+          "seconds": 0,
+          "points": [
+            [
+              -14900,
+              -13900
+            ]
+          ],
+          "facing": 60,
+          "alpha": 1
+        },
+        {
+          "at": "falle-boote",
+          "seconds": 40,
+          "points": [
+            [
+              -12500,
+              -10900
+            ]
+          ],
+          "ease": "linear"
+        },
+        {
+          "at": "umweg-insel",
+          "seconds": 2,
+          "alpha": 0
+        }
+      ]
+    },
+    {
+      "id": "lager-hannibal",
+      "element": "camp",
+      "side": "carthage",
+      "count": 1,
+      "basis": "invented",
+      "note": "The reference piece (#975): where it stands and which way it takes is the studio's guess.",
+      "facts": [
+        "army-at-the-rhone"
+      ],
+      "for": "carthaginian-army",
+      "banks": [
+        {
+          "at": "falle-boote",
+          "river": "rhone",
+          "bank": "right",
+          "facts": [
+            "hanno-sent-on-the-third-night",
+            "livy-hanno-orders"
+          ]
+        }
+      ],
+      "keys": [
+        {
+          "at": "falle-boote",
+          "seconds": 0,
+          "points": [
+            [
+              -12500,
+              -10900
+            ]
+          ],
+          "alpha": 1
+        }
+      ]
+    },
+    {
+      "id": "lager-volcae",
+      "element": "camp",
+      "side": "gauls",
+      "count": 1,
+      "basis": "invented",
+      "note": "The reference piece (#975): where it stands and which way it takes is the studio's guess.",
+      "facts": [
+        "gauls-caught-from-behind"
+      ],
+      "for": "volcae",
+      "banks": [
+        {
+          "at": "falle-boote",
+          "river": "rhone",
+          "bank": "left",
+          "facts": [
+            "volcae-hold-the-far-bank"
+          ]
+        }
+      ],
+      "keys": [
+        {
+          "at": "falle-boote",
+          "seconds": 0,
+          "points": [
+            [
+              -4700,
+              -12700
+            ]
+          ],
+          "alpha": 1
+        }
+      ]
+    },
+    {
+      "id": "feuer",
+      "element": "blaze",
+      "side": "neutral",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "gauls-caught-from-behind"
+      ],
+      "keys": [
+        {
+          "at": "uebergang-geschrei +4.14",
+          "seconds": 1.2,
+          "points": [
+            [
+              -4700,
+              -12700
+            ]
+          ],
+          "alpha": 1
+        },
+        {
+          "at": "uebergang-lager +1",
+          "seconds": 3,
+          "alpha": 0
+        }
+      ],
+      "note": "Polybius: the camp set on fire."
+    },
+    {
+      "id": "elefanten",
+      "element": "elephant",
+      "side": "carthage",
+      "count": 4,
+      "basis": "invented",
+      "note": "A sign for the thirty-seven, not a count. Where they stood is the studio's guess.",
+      "facts": [
+        "elephants-thirty-seven"
+      ],
+      "for": "carthaginian-army",
+      "banks": [
+        {
+          "at": "falle-boote",
+          "river": "rhone",
+          "bank": "right",
+          "facts": [
+            "hanno-sent-on-the-third-night",
+            "livy-hanno-orders"
+          ]
+        }
+      ],
+      "size": 5,
+      "keys": [
+        {
+          "at": "falle-boote",
+          "seconds": 0,
+          "points": [
+            [
+              -9700,
+              -12900
+            ],
+            [
+              -10500,
+              -13500
+            ],
+            [
+              -9600,
+              -14100
+            ],
+            [
+              -11300,
+              -13000
+            ]
+          ],
+          "facing": 110,
+          "alpha": 1
+        }
+      ]
+    },
+    {
+      "id": "boote-1",
+      "element": "boat",
+      "side": "carthage",
+      "count": 3,
+      "basis": "source",
+      "facts": [
+        "dugout-canoes",
+        "boats-break-the-current"
+      ],
+      "keys": [],
+      "note": "Boats bought and hollowed out: signs, not a count."
+    },
+    {
+      "id": "boote-2",
+      "element": "boat",
+      "side": "carthage",
+      "count": 3,
+      "basis": "source",
+      "facts": [
+        "dugout-canoes",
+        "boats-break-the-current"
+      ],
+      "keys": [],
+      "note": "Boats bought and hollowed out: signs, not a count."
+    },
+    {
+      "id": "boote-3",
+      "element": "boat",
+      "side": "carthage",
+      "count": 3,
+      "basis": "source",
+      "facts": [
+        "dugout-canoes",
+        "boats-break-the-current"
+      ],
+      "keys": [],
+      "note": "Boats bought and hollowed out: signs, not a count."
+    },
+    {
+      "id": "grosse-boote",
+      "element": "boat",
+      "side": "carthage",
+      "count": 3,
+      "basis": "source",
+      "facts": [
+        "boats-break-the-current"
+      ],
+      "keys": [],
+      "size": 1.5,
+      "note": "The larger boats, upstream, to break the current.",
+      "stands": [
+        {
+          "from": "falle-boote",
+          "to": "uebergang-lager +19.5",
+          "in": "others",
+          "why": "50 km wide the boats lie close."
+        }
+      ]
+    },
+    {
+      "id": "pferde",
+      "element": "horse",
+      "side": "carthage",
+      "count": 4,
+      "basis": "source",
+      "facts": [
+        "boats-break-the-current"
+      ],
+      "keys": [],
+      "note": "Horses swimming behind the boats."
+    },
+    {
+      "id": "vorn",
+      "element": "counter.foot",
+      "side": "carthage",
+      "count": 3,
+      "basis": "source",
+      "facts": [
+        "gauls-caught-from-behind"
+      ],
+      "keys": [],
+      "for": "carthaginians",
+      "note": "The armed men who go over first and step ashore in front of the Volcae.",
+      "banks": [
+        {
+          "at": "falle-boote",
+          "river": "rhone",
+          "bank": "right",
+          "facts": [
+            "hanno-sent-on-the-third-night",
+            "livy-hanno-orders"
+          ]
+        },
+        {
+          "at": "uebergang-boote",
+          "river": "rhone",
+          "bank": "crossing",
+          "facts": [
+            "gauls-caught-from-behind"
+          ]
+        },
+        {
+          "at": "uebergang-kampf +16.26",
+          "river": "rhone",
+          "bank": "left",
+          "facts": [
+            "gauls-caught-from-behind"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hanno",
+      "element": "counter.foot",
+      "side": "carthage",
+      "count": 3,
+      "basis": "source",
+      "facts": [
+        "hanno-sent-on-the-third-night",
+        "smoke-signal",
+        "gauls-caught-from-behind"
+      ],
+      "keys": [],
+      "for": "hanno",
+      "note": "Hanno's part of the army. It leaves up the near bank and comes back on the far one, behind the Volcae; the roads are drawn, not handed down.",
+      "banks": [
+        {
+          "at": "falle-boote",
+          "river": "rhone",
+          "bank": "left",
+          "facts": [
+            "gauls-caught-from-behind"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gallier",
+      "element": "counter.foot",
+      "side": "gauls",
+      "count": 3,
+      "basis": "source",
+      "facts": [
+        "volcae-hold-the-far-bank",
+        "gauls-caught-from-behind"
+      ],
+      "keys": [],
+      "for": "volcae",
+      "note": "The Volcae on the far bank, three units for one people.",
+      "banks": [
+        {
+          "at": "falle-boote",
+          "river": "rhone",
+          "bank": "left",
+          "facts": [
+            "volcae-hold-the-far-bank"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "floesse-insel",
+      "element": "raft",
+      "side": "carthage",
+      "count": 2,
+      "basis": "invented",
+      "note": "The reference piece (#975): where it stands and which way it takes is the studio's guess.",
+      "facts": [
+        "hanno-crosses-at-an-island"
+      ],
+      "for": "carthaginian-army",
+      "banks": [
+        {
+          "at": "falle-boote",
+          "river": "rhone",
+          "bank": "right",
+          "facts": [
+            "hanno-sent-on-the-third-night",
+            "livy-hanno-orders"
+          ]
+        }
+      ],
+      "size": 0.4,
+      "keys": []
+    },
+    {
+      "id": "d-nord",
+      "element": "counter.foot",
+      "side": "carthage",
+      "count": 1,
+      "basis": "invented",
+      "note": "The reference piece (#975): where it stands and which way it takes is the studio's guess.",
+      "facts": [
+        "army-across-and-camped"
+      ],
+      "for": "carthaginian-army",
+      "banks": [
+        {
+          "at": "falle-boote",
+          "river": "rhone",
+          "bank": "left",
+          "facts": [
+            "army-across-and-camped"
+          ]
+        }
+      ],
+      "men": [
+        {
+          "at": "falle-boote",
+          "foot": 9000,
+          "facts": [
+            "army-at-the-rhone"
+          ]
+        }
+      ],
+      "keys": [
+        {
+          "at": "falle-boote",
+          "seconds": 0,
+          "points": [
+            [
+              -5000,
+              -11200
+            ]
+          ],
+          "facing": -110,
+          "alpha": 0
+        },
+        {
+          "at": "uebergang-lager +2.6",
+          "seconds": 1.5,
+          "alpha": 1
+        }
+      ]
+    },
+    {
+      "id": "d-mitte",
+      "element": "counter.foot",
+      "side": "carthage",
+      "count": 1,
+      "basis": "invented",
+      "note": "The reference piece (#975): where it stands and which way it takes is the studio's guess.",
+      "facts": [
+        "army-across-and-camped"
+      ],
+      "for": "carthaginian-army",
+      "banks": [
+        {
+          "at": "falle-boote",
+          "river": "rhone",
+          "bank": "left",
+          "facts": [
+            "army-across-and-camped"
+          ]
+        }
+      ],
+      "men": [
+        {
+          "at": "falle-boote",
+          "foot": 9000,
+          "facts": [
+            "army-at-the-rhone"
+          ]
+        }
+      ],
+      "keys": [
+        {
+          "at": "falle-boote",
+          "seconds": 0,
+          "points": [
+            [
+              -5300,
+              -12500
+            ]
+          ],
+          "facing": -110,
+          "alpha": 0
+        },
+        {
+          "at": "uebergang-lager +2.6",
+          "seconds": 1.5,
+          "alpha": 1
+        }
+      ]
+    },
+    {
+      "id": "d-sued",
+      "element": "counter.foot",
+      "side": "carthage",
+      "count": 1,
+      "basis": "invented",
+      "note": "The reference piece (#975): where it stands and which way it takes is the studio's guess.",
+      "facts": [
+        "army-across-and-camped"
+      ],
+      "for": "carthaginian-army",
+      "banks": [
+        {
+          "at": "falle-boote",
+          "river": "rhone",
+          "bank": "left",
+          "facts": [
+            "army-across-and-camped"
+          ]
+        }
+      ],
+      "men": [
+        {
+          "at": "falle-boote",
+          "foot": 9000,
+          "facts": [
+            "army-at-the-rhone"
+          ]
+        }
+      ],
+      "keys": [
+        {
+          "at": "falle-boote",
+          "seconds": 0,
+          "points": [
+            [
+              -6200,
+              -14200
+            ]
+          ],
+          "facing": -110,
+          "alpha": 0
+        },
+        {
+          "at": "uebergang-lager +2.6",
+          "seconds": 1.5,
+          "alpha": 1
+        }
+      ]
+    }
+  ],
+  "intents": [
+    {
+      "id": "v-front-sued-zieht-ein",
+      "do": "march",
+      "group": "v-front-sued-kommt",
+      "from": "falle-boote",
+      "to": "falle-volcae +7.97",
+      "start": [
+        -2100,
+        -16500
+      ],
+      "via": [
+        [
+          -4000,
+          -15900
+        ],
+        [
+          -5988,
+          -14984
+        ],
+        [
+          -6816,
+          -14632
+        ]
+      ],
+      "assume": "The reference piece (#975): where it stands and which way it takes is the studio's guess.",
+      "fade": 0,
+      "vanish": {
+        "at": "falle-volcae +7.97",
+        "seconds": 0
+      }
+    },
+    {
+      "id": "v-front-mitte-zieht-ein",
+      "do": "march",
+      "group": "v-front-mitte-kommt",
+      "from": "falle-boote",
+      "to": "falle-volcae +7.97",
+      "start": [
+        -900,
+        -17900
+      ],
+      "via": [
+        [
+          -3400,
+          -15200
+        ],
+        [
+          -5373,
+          -13981
+        ],
+        [
+          -6082,
+          -13427
+        ]
+      ],
+      "assume": "The reference piece (#975): where it stands and which way it takes is the studio's guess.",
+      "fade": 0,
+      "vanish": {
+        "at": "falle-volcae +7.97",
+        "seconds": 0
+      }
+    },
+    {
+      "id": "v-front-nord-zieht-ein",
+      "do": "march",
+      "group": "v-front-nord-kommt",
+      "from": "falle-boote",
+      "to": "falle-volcae +7.97",
+      "start": [
+        700,
+        -16700
+      ],
+      "via": [
+        [
+          -2900,
+          -14200
+        ],
+        [
+          -4498,
+          -12574
+        ],
+        [
+          -5314,
+          -12194
+        ]
+      ],
+      "assume": "The reference piece (#975): where it stands and which way it takes is the studio's guess.",
+      "fade": 0,
+      "vanish": {
+        "at": "falle-volcae +7.97",
+        "seconds": 0
+      }
+    },
+    {
+      "id": "v-reiter-zieht-ein",
+      "do": "march",
+      "group": "v-reiter-kommt",
+      "from": "falle-boote",
+      "to": "falle-volcae +7.97",
+      "start": [
+        800,
+        -15000
+      ],
+      "via": [
+        [
+          -1500,
+          -13800
+        ],
+        [
+          -3858,
+          -11233
+        ],
+        [
+          -4747,
+          -11092
+        ]
+      ],
+      "assume": "The reference piece (#975): where it stands and which way it takes is the studio's guess.",
+      "fade": 0,
+      "vanish": {
+        "at": "falle-volcae +7.97",
+        "seconds": 0
+      }
+    },
+    {
+      "id": "stab-steht",
+      "do": "hold",
+      "group": "stab",
+      "from": "falle-boote",
+      "at": [
+        -9350,
+        -10700
+      ],
+      "fade": 0
+    },
+    {
+      "id": "stab-ans-ufer",
+      "do": "march",
+      "group": "stab",
+      "from": "umweg-geteilt +2.58",
+      "to": "umweg-geteilt +5.08",
+      "start": [
+        -9350,
+        -10700
+      ],
+      "via": [
+        [
+          -8900,
+          -10900
+        ]
+      ],
+      "assume": "The reference piece (#975): where it stands and which way it takes is the studio's guess."
+    },
+    {
+      "id": "stab-mit-hinunter",
+      "do": "march",
+      "group": "stab",
+      "from": "uebergang-rauch +12.5",
+      "to": "uebergang-rauch +18.3",
+      "start": [
+        -8900,
+        -10900
+      ],
+      "via": [
+        [
+          -8300,
+          -11300
+        ]
+      ],
+      "assume": "The reference piece (#975): where it stands and which way it takes is the studio's guess."
+    },
+    {
+      "id": "hanno-in-der-reihe",
+      "do": "hold",
+      "group": "hanno-zug",
+      "from": "falle-boote",
+      "at": [
+        -8750,
+        -12250
+      ],
+      "fade": 0
+    },
+    {
+      "id": "hanno-geht",
+      "do": "march",
+      "group": "hanno-zug",
+      "from": "falle-hanno +5.34",
+      "to": "falle-hanno +31.7",
+      "start": [
+        -8750,
+        -12250
+      ],
+      "via": [
+        [
+          -10500,
+          -11600
+        ],
+        [
+          -10900,
+          -8900
+        ],
+        [
+          -10500,
+          -6300
+        ],
+        [
+          -10100,
+          -5200
+        ]
+      ],
+      "assume": "The reference piece (#975): where it stands and which way it takes is the studio's guess.",
+      "facts": [
+        "hanno-sent-on-the-third-night",
+        "livy-hanno-orders"
+      ]
+    },
+    {
+      "id": "hanno-hinauf",
+      "do": "march",
+      "group": "hanno-zug",
+      "from": "umweg-insel +2",
+      "to": "umweg-insel +9.2",
+      "start": [
+        -10100,
+        -5200
+      ],
+      "via": [
+        [
+          -10000,
+          -2200
+        ],
+        [
+          -9200,
+          -900
+        ]
+      ],
+      "assume": "The reference piece (#975): where it stands and which way it takes is the studio's guess.",
+      "facts": [
+        "hanno-crosses-at-an-island"
+      ],
+      "vanish": {
+        "at": "umweg-insel +8.2",
+        "seconds": 1
+      }
+    },
+    {
+      "id": "hanno-zur-insel",
+      "do": "march",
+      "group": "hanno-zug",
+      "from": "umweg-insel +9.6",
+      "to": "umweg-insel +13.5",
+      "start": [
+        4900,
+        11200
+      ],
+      "via": [
+        [
+          6800,
+          12700
+        ]
+      ],
+      "assume": "The reference piece (#975): where it stands and which way it takes is the studio's guess.",
+      "facts": [
+        "hanno-crosses-at-an-island"
+      ],
+      "fade": 1
+    },
+    {
+      "id": "floesse-da",
+      "do": "hold",
+      "group": "floesse-insel",
+      "from": "umweg-insel +13.16",
+      "at": {
+        "points": [
+          [
+            8000,
+            12400
+          ],
+          [
+            8000,
+            13000
+          ]
+        ]
+      },
+      "facing": 90,
+      "fade": 1,
+      "vanish": {
+        "at": "umweg-insel +23.77",
+        "seconds": 1
+      },
+      "facts": [
+        "hanno-crosses-at-an-island"
+      ]
+    },
+    {
+      "id": "hanno-setzt-ueber",
+      "do": "cross",
+      "group": "hanno-zug",
+      "from": "umweg-insel +13.59",
+      "to": "umweg-insel +20.32",
+      "start": [
+        6800,
+        12700
+      ],
+      "via": [
+        [
+          6800,
+          12700
+        ],
+        [
+          9500,
+          12000
+        ]
+      ],
+      "assume": "The reference piece (#975): where it stands and which way it takes is the studio's guess.",
+      "facts": [
+        "hanno-crosses-at-an-island"
+      ],
+      "how": "On rafts, and the Spaniards swimming on skins and shields.",
+      "vanish": {
+        "at": "umweg-geteilt +0.5",
+        "seconds": 2
+      }
+    },
+    {
+      "id": "hanno-kommt-zurueck",
+      "do": "march",
+      "group": "hanno-zug",
+      "from": "uebergang-rauch +0.3",
+      "to": "uebergang-rauch +12.5",
+      "start": [
+        -1000,
+        -8000
+      ],
+      "via": [
+        [
+          -1300,
+          -9700
+        ],
+        [
+          -1900,
+          -11500
+        ]
+      ],
+      "assume": "The reference piece (#975): where it stands and which way it takes is the studio's guess.",
+      "facts": [
+        "crossing-on-the-fifth-night"
+      ],
+      "fade": 1.2
+    },
+    {
+      "id": "hanno-wartet-draussen",
+      "do": "hold",
+      "group": "hanno-zug",
+      "from": "uebergang-boote +0.1",
+      "vanish": {
+        "at": "uebergang-boote +3",
+        "seconds": 0
+      }
+    },
+    {
+      "id": "hanno-greift-an",
+      "do": "march",
+      "group": "hanno",
+      "from": "uebergang-geschrei -14",
+      "to": "uebergang-kampf -0.1",
+      "start": {
+        "points": [
+          [
+            -3080,
+            -13120
+          ],
+          [
+            -3010,
+            -13410
+          ],
+          [
+            -2940,
+            -13700
+          ]
+        ]
+      },
+      "via": [
+        {
+          "points": [
+            [
+              -4833,
+              -13185
+            ],
+            [
+              -4760,
+              -13476
+            ],
+            [
+              -4686,
+              -13767
+            ]
+          ]
+        }
+      ],
+      "assume": "The reference piece (#975): where it stands and which way it takes is the studio's guess.",
+      "facts": [
+        "gauls-caught-from-behind"
+      ],
+      "fade": 0
+    },
+    {
+      "id": "volcae-stehen",
+      "do": "hold",
+      "group": "gallier",
+      "from": "uebergang-rauch +18.3",
+      "at": {
+        "points": [
+          [
+            -5988,
+            -12741
+          ],
+          [
+            -6168,
+            -12975
+          ],
+          [
+            -6353,
+            -13200
+          ]
+        ]
+      },
+      "fade": 0
+    },
+    {
+      "id": "volcae-weichen",
+      "do": "march",
+      "group": "gallier",
+      "from": "uebergang-geschrei +0.8",
+      "to": "uebergang-geschrei +7.6",
+      "start": {
+        "points": [
+          [
+            -5988,
+            -12741
+          ],
+          [
+            -6168,
+            -12975
+          ],
+          [
+            -6353,
+            -13200
+          ]
+        ]
+      },
+      "via": [
+        {
+          "points": [
+            [
+              -5847,
+              -13007
+            ],
+            [
+              -6036,
+              -13241
+            ],
+            [
+              -6225,
+              -13474
+            ]
+          ]
+        }
+      ],
+      "assume": "The reference piece (#975): where it stands and which way it takes is the studio's guess.",
+      "facts": [
+        "gauls-caught-from-behind"
+      ]
+    },
+    {
+      "id": "v-lauf-1-ans-wasser",
+      "do": "march",
+      "group": "v-lauf-1",
+      "from": "uebergang-boote +12.07",
+      "to": "uebergang-boote +23.07",
+      "start": [
+        -4860,
+        -12564
+      ],
+      "via": [
+        [
+          -5480,
+          -12250
+        ]
+      ],
+      "assume": "The reference piece (#975): where it stands and which way it takes is the studio's guess.",
+      "facts": [
+        "shouting-on-both-banks"
+      ],
+      "fade": 0
+    },
+    {
+      "id": "v-lauf-1-zurueck",
+      "do": "march",
+      "group": "v-lauf-1",
+      "from": "uebergang-kampf +10.28",
+      "to": "uebergang-kampf +15.28",
+      "start": [
+        -5480,
+        -12250
+      ],
+      "via": [
+        [
+          -5230,
+          -12480
+        ]
+      ],
+      "assume": "The reference piece (#975): where it stands and which way it takes is the studio's guess.",
+      "facts": [
+        "gauls-caught-from-behind"
+      ]
+    },
+    {
+      "id": "v-lauf-1-flieht",
+      "do": "march",
+      "group": "v-lauf-1",
+      "from": "uebergang-kampf +37.52",
+      "to": "uebergang-flucht +16.8",
+      "start": [
+        -5230,
+        -12480
+      ],
+      "via": [
+        [
+          -5000,
+          -11700
+        ]
+      ],
+      "assume": "The reference piece (#975): where it stands and which way it takes is the studio's guess.",
+      "facts": [
+        "gauls-caught-from-behind"
+      ],
+      "vanish": {
+        "at": "uebergang-flucht +15.8",
+        "seconds": 1
+      }
+    },
+    {
+      "id": "v-lauf-2-ans-wasser",
+      "do": "march",
+      "group": "v-lauf-2",
+      "from": "uebergang-boote +12.07",
+      "to": "uebergang-boote +23.07",
+      "start": [
+        -4808,
+        -12912
+      ],
+      "via": [
+        [
+          -5400,
+          -12480
+        ]
+      ],
+      "assume": "The reference piece (#975): where it stands and which way it takes is the studio's guess.",
+      "facts": [
+        "shouting-on-both-banks"
+      ],
+      "fade": 0
+    },
+    {
+      "id": "v-lauf-2-zurueck",
+      "do": "march",
+      "group": "v-lauf-2",
+      "from": "uebergang-kampf +10.68",
+      "to": "uebergang-kampf +15.28",
+      "start": [
+        -5400,
+        -12480
+      ],
+      "via": [
+        [
+          -5190,
+          -12650
+        ]
+      ],
+      "assume": "The reference piece (#975): where it stands and which way it takes is the studio's guess.",
+      "facts": [
+        "gauls-caught-from-behind"
+      ]
+    },
+    {
+      "id": "v-lauf-2-flieht",
+      "do": "march",
+      "group": "v-lauf-2",
+      "from": "uebergang-kampf +38.52",
+      "to": "uebergang-flucht +16.8",
+      "start": [
+        -5190,
+        -12650
+      ],
+      "via": [
+        [
+          -4900,
+          -11700
+        ]
+      ],
+      "assume": "The reference piece (#975): where it stands and which way it takes is the studio's guess.",
+      "facts": [
+        "gauls-caught-from-behind"
+      ],
+      "vanish": {
+        "at": "uebergang-flucht +15.8",
+        "seconds": 1
+      }
+    },
+    {
+      "id": "v-lauf-3-ans-wasser",
+      "do": "march",
+      "group": "v-lauf-3",
+      "from": "uebergang-boote +12.07",
+      "to": "uebergang-boote +23.07",
+      "start": [
+        -4568,
+        -12900
+      ],
+      "via": [
+        [
+          -5250,
+          -12700
+        ]
+      ],
+      "assume": "The reference piece (#975): where it stands and which way it takes is the studio's guess.",
+      "facts": [
+        "shouting-on-both-banks"
+      ],
+      "fade": 0
+    },
+    {
+      "id": "v-lauf-3-zurueck",
+      "do": "march",
+      "group": "v-lauf-3",
+      "from": "uebergang-kampf +11.08",
+      "to": "uebergang-kampf +15.28",
+      "start": [
+        -5250,
+        -12700
+      ],
+      "via": [
+        [
+          -5150,
+          -12820
+        ]
+      ],
+      "assume": "The reference piece (#975): where it stands and which way it takes is the studio's guess.",
+      "facts": [
+        "gauls-caught-from-behind"
+      ]
+    },
+    {
+      "id": "v-lauf-3-flieht",
+      "do": "march",
+      "group": "v-lauf-3",
+      "from": "uebergang-kampf +39.52",
+      "to": "uebergang-flucht +16.8",
+      "start": [
+        -5150,
+        -12820
+      ],
+      "via": [
+        [
+          -4800,
+          -11700
+        ]
+      ],
+      "assume": "The reference piece (#975): where it stands and which way it takes is the studio's guess.",
+      "facts": [
+        "gauls-caught-from-behind"
+      ],
+      "vanish": {
+        "at": "uebergang-flucht +15.8",
+        "seconds": 1
+      }
+    },
+    {
+      "id": "reiter-fliehen",
+      "do": "march",
+      "group": "v-reiter-flieht",
+      "from": "uebergang-flucht +1.22",
+      "to": "uebergang-flucht +16.8",
+      "start": [
+        -5851,
+        -12547
+      ],
+      "via": [
+        [
+          -5520,
+          -12250
+        ],
+        [
+          -5300,
+          -11950
+        ]
+      ],
+      "assume": "The reference piece (#975): where it stands and which way it takes is the studio's guess.",
+      "facts": [
+        "gauls-caught-from-behind"
+      ],
+      "fade": 0,
+      "vanish": {
+        "at": "uebergang-flucht +16.2",
+        "seconds": 0.6
+      }
+    },
+    {
+      "id": "grosse-boote-weit",
+      "do": "hold",
+      "group": "grosse-boote",
+      "from": "umweg-insel +1",
+      "vanish": {
+        "at": "umweg-insel +1",
+        "seconds": 2
+      }
+    },
+    {
+      "id": "grosse-boote-wieder",
+      "do": "hold",
+      "group": "grosse-boote",
+      "from": "umweg-geteilt +3.58",
+      "at": {
+        "points": [
+          [
+            -5671,
+            -11322
+          ],
+          [
+            -5706,
+            -11539
+          ],
+          [
+            -5759,
+            -11740
+          ]
+        ]
+      },
+      "facing": 129,
+      "fade": 2
+    },
+    {
+      "id": "stab-setzt-ueber",
+      "do": "hold",
+      "group": "stab",
+      "from": "uebergang-lager",
+      "vanish": {
+        "at": "uebergang-lager",
+        "seconds": 1
+      }
+    },
+    {
+      "id": "gallier-ab",
+      "do": "hold",
+      "group": "gallier",
+      "from": "uebergang-lager +2.6",
+      "vanish": {
+        "at": "uebergang-lager +2.6",
+        "seconds": 0
+      }
+    },
+    {
+      "id": "hanno-ab",
+      "do": "hold",
+      "group": "hanno",
+      "from": "uebergang-lager +2.6",
+      "vanish": {
+        "at": "uebergang-lager +2.6",
+        "seconds": 0
+      }
+    },
+    {
+      "id": "stab-drueben",
+      "do": "march",
+      "group": "stab",
+      "from": "uebergang-lager +3",
+      "to": "uebergang-lager +5",
+      "start": [
+        -4000,
+        -12000
+      ],
+      "via": [
+        [
+          -4150,
+          -12050
+        ]
+      ],
+      "assume": "The reference piece (#975): where it stands and which way it takes is the studio's guess.",
+      "fade": 1.2
+    },
+    {
+      "id": "boote-1-warten",
+      "do": "hold",
+      "group": "boote-1",
+      "from": "falle-boote +7.61",
+      "at": {
+        "points": [
+          [
+            -5897,
+            -12054
+          ],
+          [
+            -5974,
+            -12171
+          ],
+          [
+            -6052,
+            -12288
+          ]
+        ]
+      },
+      "facing": 129,
+      "fade": 1
+    },
+    {
+      "id": "boote-2-warten",
+      "do": "hold",
+      "group": "boote-2",
+      "from": "falle-boote +9.89",
+      "at": {
+        "points": [
+          [
+            -6129,
+            -12406
+          ],
+          [
+            -6213,
+            -12518
+          ],
+          [
+            -6303,
+            -12626
+          ]
+        ]
+      },
+      "facing": 129,
+      "fade": 1
+    },
+    {
+      "id": "boote-3-warten",
+      "do": "hold",
+      "group": "boote-3",
+      "from": "falle-boote +18.46",
+      "at": {
+        "points": [
+          [
+            -6396,
+            -12730
+          ],
+          [
+            -6491,
+            -12833
+          ],
+          [
+            -6588,
+            -12935
+          ]
+        ]
+      },
+      "facing": 129,
+      "fade": 1
+    },
+    {
+      "id": "grosse-boote-warten",
+      "do": "hold",
+      "group": "grosse-boote",
+      "from": "falle-boote +16.44",
+      "at": {
+        "points": [
+          [
+            -5671,
+            -11322
+          ],
+          [
+            -5706,
+            -11539
+          ],
+          [
+            -5759,
+            -11740
+          ]
+        ]
+      },
+      "facing": 129,
+      "fade": 1
+    },
+    {
+      "id": "boote-1-ueberfahrt",
+      "do": "cross",
+      "group": "boote-1",
+      "from": "uebergang-boote +0.5",
+      "to": "uebergang-kampf +16.26",
+      "via": [
+        {
+          "points": [
+            [
+              -5897,
+              -12054
+            ],
+            [
+              -5974,
+              -12171
+            ],
+            [
+              -6052,
+              -12288
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -5949,
+              -12203
+            ],
+            [
+              -6026,
+              -12320
+            ],
+            [
+              -6105,
+              -12436
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -5999,
+              -12353
+            ],
+            [
+              -6081,
+              -12467
+            ],
+            [
+              -6167,
+              -12577
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -6059,
+              -12501
+            ],
+            [
+              -6149,
+              -12609
+            ],
+            [
+              -6239,
+              -12716
+            ]
+          ]
+        }
+      ],
+      "facing": 140,
+      "facts": [
+        "boats-break-the-current"
+      ]
+    },
+    {
+      "id": "boote-2-ueberfahrt",
+      "do": "cross",
+      "group": "boote-2",
+      "from": "uebergang-boote +0.8",
+      "to": "uebergang-kampf +16.26",
+      "via": [
+        {
+          "points": [
+            [
+              -6129,
+              -12406
+            ],
+            [
+              -6213,
+              -12518
+            ],
+            [
+              -6303,
+              -12626
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -6190,
+              -12548
+            ],
+            [
+              -6281,
+              -12654
+            ],
+            [
+              -6375,
+              -12758
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -6259,
+              -12683
+            ],
+            [
+              -6354,
+              -12786
+            ],
+            [
+              -6452,
+              -12887
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -6335,
+              -12818
+            ],
+            [
+              -6434,
+              -12918
+            ],
+            [
+              -6532,
+              -13019
+            ]
+          ]
+        }
+      ],
+      "facing": 140,
+      "facts": [
+        "boats-break-the-current"
+      ]
+    },
+    {
+      "id": "boote-3-ueberfahrt",
+      "do": "cross",
+      "group": "boote-3",
+      "from": "uebergang-boote +1.1",
+      "to": "uebergang-kampf +16.26",
+      "via": [
+        {
+          "points": [
+            [
+              -6396,
+              -12730
+            ],
+            [
+              -6491,
+              -12833
+            ],
+            [
+              -6588,
+              -12935
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -6471,
+              -12861
+            ],
+            [
+              -6570,
+              -12961
+            ],
+            [
+              -6666,
+              -13063
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -6549,
+              -12989
+            ],
+            [
+              -6646,
+              -13090
+            ],
+            [
+              -6732,
+              -13200
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -6626,
+              -13123
+            ],
+            [
+              -6711,
+              -13234
+            ],
+            [
+              -6795,
+              -13347
+            ]
+          ]
+        }
+      ],
+      "facing": 140,
+      "facts": [
+        "boats-break-the-current"
+      ]
+    },
+    {
+      "id": "grosse-boote-fahren",
+      "do": "cross",
+      "group": "grosse-boote",
+      "from": "uebergang-boote +0.1",
+      "to": "uebergang-boote +15.05",
+      "via": [
+        {
+          "points": [
+            [
+              -5671,
+              -11322
+            ],
+            [
+              -5706,
+              -11539
+            ],
+            [
+              -5759,
+              -11740
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -5657,
+              -11527
+            ],
+            [
+              -5716,
+              -11724
+            ],
+            [
+              -5781,
+              -11916
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -5669,
+              -11711
+            ],
+            [
+              -5733,
+              -11903
+            ],
+            [
+              -5807,
+              -12088
+            ]
+          ]
+        }
+      ],
+      "facing": 140,
+      "facts": [
+        "boats-break-the-current"
+      ]
+    },
+    {
+      "id": "pferde-im-wasser",
+      "do": "hold",
+      "group": "pferde",
+      "from": "uebergang-boote +7.85",
+      "at": {
+        "points": [
+          [
+            -6042,
+            -12181
+          ],
+          [
+            -6192,
+            -12419
+          ],
+          [
+            -6370,
+            -12636
+          ],
+          [
+            -6560,
+            -12842
+          ]
+        ]
+      },
+      "facing": 129,
+      "fade": 1
+    },
+    {
+      "id": "pferde-schwimmen",
+      "do": "cross",
+      "group": "pferde",
+      "from": "uebergang-boote +8.85",
+      "to": "uebergang-kampf +16.26",
+      "via": [
+        {
+          "points": [
+            [
+              -6042,
+              -12181
+            ],
+            [
+              -6192,
+              -12419
+            ],
+            [
+              -6370,
+              -12636
+            ],
+            [
+              -6560,
+              -12842
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -6098,
+              -12327
+            ],
+            [
+              -6263,
+              -12553
+            ],
+            [
+              -6447,
+              -12764
+            ],
+            [
+              -6642,
+              -12966
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -6155,
+              -12471
+            ],
+            [
+              -6335,
+              -12686
+            ],
+            [
+              -6527,
+              -12891
+            ],
+            [
+              -6719,
+              -13095
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -6228,
+              -12609
+            ],
+            [
+              -6417,
+              -12816
+            ],
+            [
+              -6610,
+              -13020
+            ],
+            [
+              -6788,
+              -13236
+            ]
+          ]
+        }
+      ],
+      "facing": 140,
+      "vanish": {
+        "at": "uebergang-kampf +16.26",
+        "seconds": 2
+      },
+      "facts": [
+        "boats-break-the-current"
+      ]
+    }
+  ],
+  "battles": [
+    {
+      "id": "am-ufer",
+      "from": "uebergang-kampf",
+      "until": "uebergang-lager +2.6",
+      "at": [
+        -6370,
+        -12970
+      ],
+      "ahead": 129,
+      "version": 1,
+      "facts": [
+        "gauls-caught-from-behind"
+      ],
+      "assume": "The sources say that Hanno's men fell on the Gauls from behind while others stepped off the boats, that they tried both ways, were thrown back and fled (Livy 21.28, Polybius 3.43). Everything finer is the picture's: three units on each side, where they stand, how long it lasts, who falls and which way they run. No number of blocks is a number of men.",
+      "units": [
+        {
+          "id": "g1",
+          "group": "gallier",
+          "blocks": 25,
+          "files": 5,
+          "at": [
+            -300,
+            430
+          ],
+          "facing": 180
+        },
+        {
+          "id": "g2",
+          "group": "gallier",
+          "blocks": 25,
+          "files": 5,
+          "at": [
+            0,
+            430
+          ],
+          "facing": 180
+        },
+        {
+          "id": "g3",
+          "group": "gallier",
+          "blocks": 25,
+          "files": 5,
+          "at": [
+            300,
+            430
+          ],
+          "facing": 180
+        },
+        {
+          "id": "h1",
+          "group": "hanno",
+          "blocks": 25,
+          "files": 5,
+          "at": [
+            -800,
+            1330
+          ],
+          "facing": 127
+        },
+        {
+          "id": "h2",
+          "group": "hanno",
+          "blocks": 25,
+          "files": 5,
+          "at": [
+            -620,
+            1570
+          ],
+          "facing": 127
+        },
+        {
+          "id": "h3",
+          "group": "hanno",
+          "blocks": 25,
+          "files": 5,
+          "at": [
+            -440,
+            1810
+          ],
+          "facing": 127
+        },
+        {
+          "id": "v1",
+          "group": "vorn",
+          "blocks": 25,
+          "files": 5
+        },
+        {
+          "id": "v2",
+          "group": "vorn",
+          "blocks": 25,
+          "files": 5
+        },
+        {
+          "id": "v3",
+          "group": "vorn",
+          "blocks": 25,
+          "files": 5
+        }
+      ],
+      "steps": [
+        {
+          "at": "uebergang-kampf +16.26",
+          "units": [
+            "v1",
+            "v2",
+            "v3"
+          ],
+          "do": "land",
+          "from": [
+            "boote-1",
+            "boote-2",
+            "boote-3"
+          ],
+          "form": [
+            [
+              -300,
+              350
+            ],
+            [
+              0,
+              350
+            ],
+            [
+              330,
+              370
+            ]
+          ]
+        }
+      ],
+      "meet": [
+        {
+          "units": [
+            "h1",
+            "h2",
+            "h3"
+          ],
+          "on": [
+            "g1",
+            "g2",
+            "g3"
+          ],
+          "from": "rear",
+          "pace": "charge",
+          "contact": "uebergang-kampf +20.6"
+        },
+        {
+          "units": [
+            "v1",
+            "v2",
+            "v3"
+          ],
+          "on": [
+            "g1",
+            "g2",
+            "g3"
+          ],
+          "contact": "uebergang-kampf +26.2"
+        }
+      ],
+      "ends": [
+        {
+          "units": [
+            "g1",
+            "g2",
+            "g3"
+          ],
+          "at": "uebergang-flucht +1.22",
+          "how": "flee",
+          "ways": [
+            [
+              [
+                650,
+                570
+              ],
+              [
+                950,
+                1500
+              ],
+              [
+                1200,
+                3200
+              ]
+            ],
+            [
+              [
+                -650,
+                570
+              ],
+              [
+                -850,
+                1400
+              ],
+              [
+                -500,
+                3200
+              ]
+            ]
+          ]
+        }
+      ],
+      "losses": {
+        "g1": 11,
+        "g2": 10,
+        "g3": 10,
+        "v1": 3,
+        "v2": 3,
+        "v3": 2,
+        "h1": 2,
+        "h2": 2,
+        "h3": 1
+      }
+    }
+  ],
+  "lines": [
+    {
+      "groups": [
+        "h-reiter-nord",
+        "h-front-nord",
+        "h-front-mitte",
+        "h-front-sued",
+        "h-reiter-sued"
+      ],
+      "front": [
+        [
+          -5850,
+          -9500
+        ],
+        [
+          -5900,
+          -10500
+        ],
+        [
+          -6100,
+          -11500
+        ],
+        [
+          -6480,
+          -12500
+        ],
+        [
+          -7180,
+          -13500
+        ],
+        [
+          -7750,
+          -14700
+        ],
+        [
+          -7900,
+          -15600
+        ]
+      ],
+      "middle": [
+        -6530,
+        -12600
+      ],
+      "faces": [
+        -4700,
+        -12700
+      ],
+      "assume": "The reference piece (#975): where it stands and which way it takes is the studio's guess."
+    },
+    {
+      "groups": [
+        "v-front-sued",
+        "v-front-mitte",
+        "v-front-nord",
+        "v-reiter"
+      ],
+      "front": [
+        [
+          -7550,
+          -15300
+        ],
+        [
+          -7440,
+          -14500
+        ],
+        [
+          -6800,
+          -13500
+        ],
+        [
+          -5950,
+          -12500
+        ],
+        [
+          -5460,
+          -11500
+        ],
+        [
+          -5300,
+          -10000
+        ]
+      ],
+      "middle": [
+        -6200,
+        -12830
+      ],
+      "faces": [
+        -8000,
+        -11900
+      ],
+      "assume": "The reference piece (#975): where it stands and which way it takes is the studio's guess."
+    }
+  ],
+  "troops": [
+    {
+      "at": 0,
+      "look": "blocks"
+    },
+    {
+      "at": "uebergang-rauch +12.3",
+      "look": "men",
+      "seconds": 1.8
+    },
+    {
+      "at": "uebergang-lager +2.6",
+      "look": "blocks"
+    }
+  ],
+  "plans": [
+    {
+      "at": "falle-hanno +15.85",
+      "until": "umweg-insel +0.9",
+      "side": "carthage",
+      "grow": 3,
+      "points": [
+        [
+          -7250,
+          -9900
+        ],
+        [
+          -8350,
+          -8750
+        ],
+        [
+          -8950,
+          -7000
+        ],
+        [
+          -9000,
+          -4600
+        ],
+        [
+          -8900,
+          -1800
+        ]
+      ],
+      "why": "Hannibal's plan: Hanno goes up the river at night and crosses far above.",
+      "facts": [
+        "hanno-sent-on-the-third-night",
+        "livy-hanno-orders",
+        "hanno-crosses-at-an-island"
+      ],
+      "assume": "The exact line is a guess of the studio (#976). The sources give the direction, about 200 stades up the river, and the attack from behind; the place of the crossing is reckoned."
+    },
+    {
+      "at": "falle-hanno +18.65",
+      "until": "umweg-insel +0.9",
+      "side": "carthage",
+      "grow": 4,
+      "points": [
+        [
+          2600,
+          -1000
+        ],
+        [
+          -300,
+          -5600
+        ],
+        [
+          -1300,
+          -9500
+        ],
+        [
+          -1500,
+          -12600
+        ],
+        [
+          -2600,
+          -14100
+        ],
+        [
+          -4700,
+          -13950
+        ]
+      ],
+      "why": "Hannibal's plan: he comes back on the far bank and falls on the Volcae from behind.",
+      "facts": [
+        "hanno-sent-on-the-third-night",
+        "livy-hanno-orders",
+        "hanno-crosses-at-an-island"
+      ],
+      "assume": "The exact line is a guess of the studio (#976). The sources give the direction, about 200 stades up the river, and the attack from behind; the place of the crossing is reckoned."
+    }
+  ],
+  "pages": [],
+  "flashes": [],
+  "time": [
+    {
+      "at": "falle-boote",
+      "light": "day",
+      "hour": "Tag",
+      "assume": "No source gives the hour; boats are built by day."
+    },
+    {
+      "at": "falle-hanno +0.1",
+      "seconds": 1.8,
+      "light": "night",
+      "hour": "3. Nacht",
+      "facts": [
+        "hanno-sent-on-the-third-night",
+        "livy-hanno-orders"
+      ]
+    },
+    {
+      "at": "umweg-insel +9.78",
+      "seconds": 3,
+      "light": "golden",
+      "hour": "Morgen",
+      "assume": "They marched by night (Livy 21.27); that it is morning at the island is ours."
+    },
+    {
+      "at": "umweg-insel +19.62",
+      "seconds": 2,
+      "light": "day",
+      "hour": "Ruhetag",
+      "facts": [
+        "hanno-crosses-at-an-island",
+        "livy-hanno-orders"
+      ]
+    },
+    {
+      "at": "umweg-geteilt +3.58",
+      "seconds": 4,
+      "light": "evening",
+      "hour": "Abend",
+      "assume": "He waits; the hour is ours."
+    },
+    {
+      "at": "uebergang-rauch",
+      "seconds": 1.2,
+      "light": "night",
+      "hour": "5. Nacht",
+      "facts": [
+        "crossing-on-the-fifth-night"
+      ]
+    },
+    {
+      "at": "uebergang-rauch +9.1",
+      "seconds": 3,
+      "light": "golden",
+      "hour": "vor Sonnenaufgang",
+      "facts": [
+        "crossing-on-the-fifth-night"
+      ]
+    },
+    {
+      "at": "uebergang-boote +8",
+      "seconds": 10,
+      "light": "day",
+      "hour": "Morgen",
+      "assume": "The crossing follows the fifth night."
+    },
+    {
+      "at": "uebergang-lager +1",
+      "seconds": 5,
+      "light": "evening",
+      "hour": "Abend",
+      "facts": [
+        "army-across-and-camped"
+      ]
+    }
+  ],
+  "smoke": [
+    {
+      "at": "uebergang-rauch +10.14",
+      "on": [
+        -2300,
+        -10900
+      ],
+      "seconds": 6,
+      "facts": [
+        "smoke-signal"
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "text": "Rhône",
+      "kind": "label",
+      "from": "falle-boote +1",
+      "to": "falle-hanno +31.7",
+      "on": [
+        -4300,
+        -7600
+      ],
+      "facts": [
+        "volcae-hold-the-far-bank"
+      ]
+    },
+    {
+      "text": "Volcae",
+      "kind": "label",
+      "from": "falle-volcae +1.12",
+      "to": "falle-hanno +31.7",
+      "on": [
+        -4300,
+        -15900
+      ],
+      "facts": [
+        "volcae-hold-the-far-bank"
+      ]
+    },
+    {
+      "text": "Rhône",
+      "kind": "label",
+      "from": "umweg-geteilt +3.93",
+      "to": "uebergang-rauch +12.5",
+      "on": [
+        -4300,
+        -7600
+      ],
+      "facts": [
+        "volcae-hold-the-far-bank"
+      ]
+    },
+    {
+      "text": "37 Elefanten",
+      "kind": "label",
+      "from": "uebergang-lager +10.71",
+      "to": "uebergang-lager +19.5",
+      "on": [
+        -9700,
+        -14650
+      ],
+      "facts": [
+        "elephants-thirty-seven"
+      ]
+    }
+  ],
+  "sounds": [
+    {
+      "sound": "river-current",
+      "at": "falle-boote",
+      "until": "falle-hanno +1.5",
+      "gain": -28
+    },
+    {
+      "sound": "river-current",
+      "at": "falle-hanno +1.5",
+      "until": "umweg-insel +30.5",
+      "gain": -32
+    },
+    {
+      "sound": "river-current",
+      "at": "umweg-geteilt",
+      "until": "uebergang-rauch +12.5",
+      "gain": -24
+    },
+    {
+      "sound": "river-current",
+      "at": "uebergang-rauch +12.5",
+      "until": "uebergang-lager +19.5",
+      "gain": -28
+    },
+    {
+      "id": "auto:elephant-trumpet",
+      "off": true
+    },
+    {
+      "sound": "wood-creak",
+      "at": "falle-boote +9.89",
+      "until": "falle-boote +21.3",
+      "gain": -26
+    },
+    {
+      "sound": "camp-murmur",
+      "at": "falle-volcae +1.12",
+      "until": "falle-volcae +25.8",
+      "gain": -24
+    },
+    {
+      "sound": "night-field",
+      "at": "falle-hanno +0.5",
+      "until": "umweg-insel +10.58",
+      "gain": -28
+    },
+    {
+      "sound": "march-column",
+      "at": "falle-hanno +5.94",
+      "until": "falle-hanno +15.85",
+      "gain": -28
+    },
+    {
+      "sound": "march-column",
+      "at": "umweg-insel +1.4",
+      "until": "umweg-insel +9",
+      "gain": -28
+    },
+    {
+      "sound": "wood-creak",
+      "at": "umweg-insel +10.58",
+      "until": "umweg-insel +13.59",
+      "gain": -24
+    },
+    {
+      "sound": "paddles-splash",
+      "at": "umweg-insel +13.59",
+      "until": "umweg-insel +20.62",
+      "gain": -26
+    },
+    {
+      "sound": "fire-crackle",
+      "at": "uebergang-rauch +10.94",
+      "until": "uebergang-rauch +12.5",
+      "gain": -32
+    },
+    {
+      "sound": "crowd-shout",
+      "at": "uebergang-boote +19.5",
+      "until": "uebergang-boote +28.9",
+      "gain": -22
+    },
+    {
+      "sound": "crowd-shout",
+      "at": "uebergang-geschrei +2.66",
+      "until": "uebergang-kampf +1",
+      "gain": -16
+    },
+    {
+      "sound": "fire-crackle",
+      "at": "uebergang-geschrei +4.64",
+      "until": "uebergang-flucht +16.8",
+      "gain": -20
+    },
+    {
+      "sound": "elephant-trumpet",
+      "at": "uebergang-lager +12.54",
+      "gain": -20
+    }
+  ]
+}
