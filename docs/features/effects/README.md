@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **State** | Twelve effects are built and a scene file can call them |
+| **State** | Thirteen effects are built and a scene file can call them |
 | **Still open** | [proposal.md](proposal.md): what a picture may show beyond its fact, and a list of wishes |
 | **Decided in** | [style guide](../../style.md#ink-plus-depth) (how fire, smoke and camps look) |
 
@@ -27,6 +27,7 @@ An effect follows from its second and a few numbers (where, when, how strong) al
 | Fog | `fog` | Dark banks close over the land one side knows nothing of, drift, and tear open again |
 | Weather | `weather` | Rain, a storm with lightning, snow that falls and lies, or mist. The light and the ground change with it ([below](#weather)) |
 | Page | `pages` | The land turns into scorched parchment, for what is planned, feared, remembered or only told ([below](#a-page)) |
+| Land cut open | `cuts` | The map slides apart along a line, and in the gap the slope is seen from the side with the same men on it ([below](#the-land-cut-open)) |
 | Page over the whole picture | `leaves` | The map turns into a page of the scorched chronicle and back ([film and packaging](../film-and-packaging/formats.md#pages-inside-a-scene-leaves-773)) |
 | Spotlight | `spotlights`, campaign map only | One realm's land stays lit, the rest goes dark |
 | Night, danger, relief | `moods` | Moonlight, in which fires light what stands round them; the edges darken; a warm light |
@@ -72,6 +73,22 @@ A page shows what is not really happening. When to use it: [style guide](../../s
 **Not possible yet:** a commander with his banner on a page, and a fight worked out block by block on it. The studio refuses both and says why.
 
 What is invented: the shape of the edge, stains and strokes. Code: `src/kits/pages/` says what is open at a second, `src/web/block-page.ts` draws it.
+
+## The land cut open
+
+![The hill near Bibracte, cut open along the attack](evidence/cut.jpg)
+
+From above a slope hardly shows, and slopes decide battles. A line runs over the field from west to east, the southern half of the map slides away, and in the gap stands the measured ground in profile ([#942](https://github.com/ChrisKre/hannibal-studio/issues/942)). The fields: [scene format](../scenes/formats.md#scenes-contentscenesidjson).
+
+- **Nothing is staged for it.** Men, javelins, trees, light and weather in the gap are those of the map at the same second, seen by a second, level camera. A place stands exactly under itself. The map's own camera does not change, and may move meanwhile.
+- **Heights are drawn too high,** as everywhere on close ground, and the picture says how many times while the land is open.
+- **Use it for a fight up or down a slope that runs from west to east or back.** An attack from north to south goes into the picture and shows no slope.
+- **Names and signs on the map** slide with their half. Words in the gap are `names` of the cut. A name does not follow its troops: end it with `to` before they walk on.
+- **It costs time:** a picture with the gap open takes about twice as long to draw.
+
+**Not possible yet:** a line in another direction, a page on the land at the same time, a campaign map. The studio refuses the last two and says why.
+
+What is invented: the layers in the earth. Where the line runs is a choice; how sure the place of the battle is, the scene has to say. Code: `src/kits/cuts/` says how far it is open at a second, `src/web/block-cut.ts` lays the picture apart, `side` in `src/web/blocks.ts` draws the view from the side.
 
 ## Camps
 

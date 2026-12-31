@@ -35,6 +35,10 @@ const TOP_FS = `vec3 mk=vec3(0.);if(top>.5){vec3 plain=texture2D(at,vec2((${F(PL
 vec2 one=max(fwidth(cell),vec2(1e-5)),d=min(cell,1.-cell)/one;float e=1.-smoothstep(ew-.8,ew+.8,min(d.x,d.y));e*=ew>0.?smoothstep(4.,9.,min(1./one.x,1./one.y)/ew):0.;
 mk=mix(mk,mix(plain*${F(style.blocks.edge.tone)},rim,own.y),e*.85)*lit;diffuseColor.rgb=mk;}`;
 
+/** From the side: how much higher a metre farther off stands, and the sky behind the hills. */
+const LEAN = 0.16;
+const SIDE_SKY = [0.045, 0.05, 0.075] as const;
+
 const MAX_BLOCKS = 6000;
 /** Points along one side of the shadows' sheet: the low sun draws every man's shadow long, so its edges must hold. */
 const SHADOW = 6144;
@@ -81,6 +85,10 @@ export class BlockRenderer {
   private readonly pages = new Pages();
   private readonly cam = new T.OrthographicCamera(-1, 1, 1, -1, 10, 1);
   readonly drawer: string;
+  private readonly level = new T.OrthographicCamera(-1, 1, 1, -1, 0, 1);
+  /** Finishes the view from the side, in a size of its own; made when a scene first cuts the land open. */
+  private sideFinish: Finish | null = null;
+  private hour: Hour | null = null;
   private size = [1, 1];
   private readonly noise: T.Texture;
 
@@ -243,6 +251,7 @@ export class BlockRenderer {
   /** Gives the graphics memory back; nothing can be drawn afterwards. */
   close(): void {
     this.finish.close();
+    this.sideFinish?.close();
     this.pages.close();
     this.R.dispose();
     this.R.forceContextLoss();
@@ -257,7 +266,7 @@ export class BlockRenderer {
     const [wide, tall] = [cam.right - cam.left, cam.top - cam.bottom];
     const y0 = this.land.floor(x, y);
 
-    const hour = this.light.set(p.light, p.air);
+    const hour = (this.hour = this.light.set(p.light, p.air));
     const { dir } = hour;
     this.land.look(p.t, mpu, p.air.rain, hour.night);
     this.light.air(cam, rt.width, rt.height, wide, p.t, p.air);
@@ -295,6 +304,40 @@ export class BlockRenderer {
     if (o.page) this.drawAlone(o.page.plan, hour, rt.width, rt.height);
     this.pages.set(this.finish.post.uniforms, o.page?.shown ?? null, hour.night, h, ss);
     this.finish.draw(this.R, cam, w, h, sub, hour);
+  }
+
+  /**
+   * The picture `draw` drew last, seen from the side (block-cut.ts): a strip of w × `tall` pixels at the lower edge of this.canvas,
+   * `mpp` metres a pixel, `low` the height at its lower edge. All south of the line `y` is left out. The camera looks north and
+   * level, and what lies farther stands a little higher, so that men in many ranks can be told apart while the heights at the
+   * line itself stay true.
+   */
+  side(p: Plan, s: { x: number; y: number; mpp: number; low: number }, w: number, tall: number, h: number, o: { ss?: number } = {}): void {
+    const { level: cam } = this;
+    const [ss, sub] = fineness(p.troops, o.ss ?? 1.5, h);
+    const finish = (this.sideFinish ??= new Finish(this.noise));
+    const rt = finish.open(w, tall, ss);
+    const [wide, up] = [w * s.mpp, tall * s.mpp];
+    Object.assign(cam, { left: -wide / 2, right: wide / 2, top: up, bottom: 0, near: 0, far: 16000 });
+    cam.position.set(s.x, s.low, -s.y);
+    cam.updateProjectionMatrix();
+    cam.projectionMatrix.elements[9] = -LEAN * cam.projectionMatrix.elements[5]!;
+    cam.projectionMatrixInverse.copy(cam.projectionMatrix).invert();
+    cam.updateMatrixWorld();
+    const { scene } = this;
+    const sky = scene.background;
+    scene.background = new T.Color(...SIDE_SKY).multiplyScalar(1 - 0.6 * this.hour!.night);
+    this.light.air(cam, rt.width, rt.height, wide, p.t, p.air);
+    this.R.setRenderTarget(rt);
+    this.R.render(scene, cam);
+    scene.background = sky;
+    setWeather(finish.post.uniforms, p.air, this.hour!.haze, cam, { x: s.x, y: s.y, mpu: p.view.mpu, low: s.low, deep: 90 }, p.t, false);
+    // Drops leave no rings on what is seen from the side.
+    finish.post.uniforms.wx!.value.w = 1;
+    this.R.setRenderTarget(null);
+    this.R.setViewport(0, 0, w, tall);
+    finish.draw(this.R, cam, w, tall, sub, this.hour!);
+    this.R.setViewport(0, 0, w, h);
   }
 
   /** Who is on a page, alone and seen by the same camera, into a picture of its own. */

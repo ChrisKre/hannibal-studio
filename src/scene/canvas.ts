@@ -38,6 +38,7 @@ export const NO_CANVAS: Record<string, string> = {
   halt: "its men come, build and go for over a minute: its picture is docs/features/encounters/evidence/halt.jpg",
   growth: "it shows what a series' own data hold (data/growth.json): its picture is a still of that series",
   page: "it shows who stands on it: its picture is docs/features/effects/evidence/page.jpg",
+  cut: "it shows the slope of a real battlefield: its picture is docs/features/effects/evidence/cut.jpg",
   "realm.name": "the map writes no realm names: the cities carry theirs",
   "day-scroll": "the scroll is drawn from the scene's texts in a later slice",
 };
