@@ -182,7 +182,7 @@ def darunter():
         path(C,((-.75,-5.6,.05),(0,0,-.06)),((.5,-4.5,.28),(0,0,-.14)),sm(t,58.6,73.6))
     return st
 # ---- 12 thousands of names in the dark, and they go out
-NAMED=['Dobristroh','Byhleguhre','Bluno','Nowawes','Wendischluppa','Saultitz','Wiesa','Güntheritz','Rackwitz','Horka','Goyatz','Zschorno']
+NAMED=['Dobristroh','Byhleguhre','Bluno','Nowawes','Wendischluppa','Saultitz','Wiesa','Güntheritz','Rackwitz','Horka','Goyatz']
 def tausende():
     P=P_(); ground(P,900); r=random.Random(8); sg=[]; rs=np.random.RandomState(6); outf=lambda o:75.4+8.6*(1-(1-o)**1.7); spots=[(-1.7,1.2),(1.9,2.6),(-3.6,4.2),(4.6,5.0),(.4,5.6),(-6.6,7.4),(2.9,8.4),(-2.6,9.0),(7.6,9.6),(.6,11.6),(-5.6,12.4),(5.0,13.0)]
     for i,(n,(x,y)) in enumerate(zip(NAMED,spots)):

@@ -73,7 +73,7 @@ On 30 December 2026 the owner chose "Blue night, build 95 seconds" and judges th
 
 - **Blue is outside, warm brown is the room.** One warm light in each picture leads the eye.
 - **What the sentence says, the paper does.** 150 lights are the 150 people, then the fence drops in round them, field by field. The plate "Rüterberg" folds down, the older name stands behind it, and at "verschwunden" its letters fall off and leave a faint print.
-- **Lights without a map are signs, not places.** In the shot of the thousands of lost names the lights stand on no map, because we have no list of the places. Only the twelve signs with a name are single real cases.
+- **Lights without a map are signs, not places.** In the shot of the thousands of lost names the lights stand on no map, because we have no list of the places. Only the eleven signs with a name are single real cases, each named in our facts.
 
 ![A light for each of the 150 people, and the fence](film-style/opening-fence.jpg)
 ![The room](film-style/opening-room.jpg)
