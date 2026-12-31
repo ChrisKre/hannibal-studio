@@ -1,8 +1,8 @@
 {
   "event": "zama-armies-draw-up",
-  "hash": "fccc68796455750c93ee2779c92253677f46b723252a2f3f3f66313f782539e6",
+  "hash": "fd1b6800dfdaa52e5b66d4454ebceaca2aa40795232eb1432b334997fdfe2a0d",
   "verdict": "supported",
-  "reason": "Polybius 15.9 and 15.11, Livy 30.33 and Goldsworthy p302 describe both commanders arraying their armies; the year 202 is marked guessed and no passage contradicts it (Livy 30.42 covers only the later embassies, not the deployment).",
+  "reason": "Polybius 15.9 and 15.11 and Livy 30.33 describe both commanders placing their troops; no passage given states the year, but 202 is marked guessed and nothing contradicts it.",
   "by": "fact-verifier",
-  "date": "2026-12-28"
+  "date": "2026-12-31"
 }

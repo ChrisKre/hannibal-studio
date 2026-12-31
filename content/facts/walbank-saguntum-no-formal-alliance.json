@@ -1,0 +1,17 @@
+{
+  "claim": "Walbank reports the view of Astin that Rome and Saguntum had no formal alliance, and that it is doubtful whether the city had even formally given itself into Rome's hands",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "walbank-polybius-3-1979-p765"
+    }
+  ],
+  "status": "compared",
+  "hook": "What exactly bound Rome to Saguntum? Perhaps no treaty at all",
+  "disputed_by": [
+    "saguntum-in-romes-faith"
+  ],
+  "compared": {
+    "hash": "c8e28e83107b8b0c4d2e057ec63c61c7816c905ae1cef2f80fa556e2e422e9d6"
+  }
+}

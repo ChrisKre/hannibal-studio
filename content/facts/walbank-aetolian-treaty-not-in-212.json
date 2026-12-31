@@ -1,0 +1,14 @@
+{
+  "claim": "Walbank says that Lehmann and Crake argue for 212 as the date of Rome's treaty with the Aetolians, but that they do not convince him; McDonald now accepts 211",
+  "kind": "date",
+  "sources": [
+    {
+      "source": "walbank-polybius-3-1979-p779"
+    }
+  ],
+  "status": "compared",
+  "hook": "211 or 212? The year of Rome's treaty with the Aetolians is in dispute",
+  "compared": {
+    "hash": "d7482155959f705f5d313f4721760f427d1c3189f3c89dadbfe8a2c4e39b9abe"
+  }
+}

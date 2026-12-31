@@ -1,8 +1,8 @@
 {
   "event": "battle-of-hibera",
-  "hash": "25efb316628bf747e1990769da92e1b8aaa10c049168a3e6404bc553f0e091cb",
+  "hash": "3ecedf0983928ffb12b1eeef8f62d07287287767a1a3a591628709834688d362",
   "verdict": "supported",
-  "reason": "Livy 23.28-29 has the two Roman commanders, identified as the Scipios by the dispatch at the end of 23.29, beating Hasdrubal in person in Spain and ending his march to Italy; the guessed years agree with Goldsworthy p250.",
+  "reason": "Livy 23.28-29 has both Roman commanders join forces against Hasdrubal in Spain, beat him, and so bar his way to Italy; 23.29.17 calls them the Scipios and Goldsworthy p250 names both brothers. The guessed span 216-215 matches Goldsworthy p250 and Lazenby p128.",
   "by": "fact-verifier",
-  "date": "2026-12-28"
+  "date": "2026-12-31"
 }

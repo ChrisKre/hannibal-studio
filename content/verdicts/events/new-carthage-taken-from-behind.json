@@ -1,0 +1,8 @@
+{
+  "event": "new-carthage-taken-from-behind",
+  "hash": "d774f2684b2b001f0be6cf944c26562a578d2c3e39229019cc6ef3d602c8ec24",
+  "verdict": "supported",
+  "reason": "Livy 26.46.2-6 has 500 men cross the lagoon, climb the undefended wall and strike the defenders 'ab tergo', after which the city is taken. The passage names neither the city nor the year, but both are marked guessed and nothing contradicts them.",
+  "by": "fact-verifier",
+  "date": "2026-12-31"
+}

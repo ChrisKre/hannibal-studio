@@ -10,5 +10,8 @@
   "status": "compared",
   "compared": {
     "hash": "4cfd48d7de0b962bb057aa1ed9498ae8446f0976d6bd3c128cce6db1f9e55cf5"
-  }
+  },
+  "disputed_by": [
+    "livy-casinum-casilinum"
+  ]
 }

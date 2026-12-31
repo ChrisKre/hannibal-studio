@@ -2040,6 +2040,15 @@
       ],
       "covered": [],
       "note": "Read for episode 30 (#552)."
+    },
+    "3.26": {
+      "date": "2026-12-31",
+      "hash": "002d3c5a88b0a5c04bf15ef989bd9b6385293efbb7e1f64f4d34628b4060c2ed",
+      "facts": [
+        "polybius-philinus-treaty-never-existed"
+      ],
+      "covered": [],
+      "note": "Read with the Greek for Walbank p767: the Greek says 'all' of Sicily only, not of Italy."
     }
   }
 }

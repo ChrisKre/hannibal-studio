@@ -1,8 +1,8 @@
 {
   "event": "trasimene-battle",
-  "hash": "30ce8cbb3459c953243b78b632da90354e271fe61cf7855d26d31cea8f94064b",
+  "hash": "6013fd84abaa7770bd3e0d950fe179fbc2e84466e14d1010d84e081c5009e931",
   "verdict": "supported",
-  "reason": "Livy 22.4 has Hannibal camped at the lake defile and giving the signal, and Polybius 3.84 and Livy 22.6 have Flaminius killed there; the guessed span includes the June date in Goldsworthy p187.",
+  "reason": "Polybius 3.82 names the Thrasymene lake and 3.84 tells of the attack and Flaminius' death there; Livy 22.4 has Hannibal camped at the spot giving the signal. The guessed span contains the June date on Goldsworthy p187.",
   "by": "fact-verifier",
-  "date": "2026-12-28"
+  "date": "2026-12-31"
 }

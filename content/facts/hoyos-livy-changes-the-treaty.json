@@ -10,5 +10,8 @@
   "status": "compared",
   "compared": {
     "hash": "27cde21967029cbaf5cd03fc73a69db3baa72ab14a7ec49f06b9dbdb2f5d010b"
-  }
+  },
+  "disputed_by": [
+    "livy-philip-treaty-terms"
+  ]
 }

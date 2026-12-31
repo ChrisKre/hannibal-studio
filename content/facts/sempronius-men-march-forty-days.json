@@ -18,7 +18,9 @@
   "when": "218 BC",
   "hook": "Forty days on foot from Lilybaeum to Ariminum",
   "status": "compared",
-  "disputed_by": [],
+  "disputed_by": [
+    "lazenby-forty-days-too-short"
+  ],
   "compared": {
     "hash": "25a7fde41102907fa116daead9b8bfa6ce8a34b2b05b3c986d7fd775c8451deb"
   }

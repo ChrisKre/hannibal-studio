@@ -1,8 +1,8 @@
 {
   "event": "taurini-chief-town-falls",
-  "hash": "842ee756ea2eed97b531b1c226301318087712843297a8993606a9bee6b2bd74",
+  "hash": "45295042f8d4bad25aaec948851d5ed54d88a74cf1d2d7f8bb520d69ba2bb09d",
   "verdict": "supported",
-  "reason": "Polybius 3.60 has Hannibal surround the Taurini's most important town and take it within three days.",
+  "reason": "Polybius 3.60 [8]-[9] says that Hannibal encamped around the Taurini's τὴν βαρυτάτην πόλιν and took it in three days. That gives the place and puts Hannibal himself there.",
   "by": "fact-verifier",
-  "date": "2026-12-28"
+  "date": "2026-12-31"
 }

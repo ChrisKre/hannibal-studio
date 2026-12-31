@@ -1,8 +1,8 @@
 {
   "event": "hanno-speaks-against-hannibal",
-  "hash": "fe8448e2b927a1d441d798f65510945166a7019f606b78b06a55f137465bd034",
+  "hash": "e199ce664a36af6938011134080f3f007f20bc1ee9f49de5551380e9db7522f6",
   "verdict": "supported",
-  "reason": "21.10.2-13 gives the speech against the rest of the Carthaginian senate while the siege was going on; 219 is marked guessed and not contradicted.",
+  "reason": "Livy 21.10 [2]-[13] gives Hanno's speech against Hannibal before the senate, and 21.11 [1] its reception. It falls during the siege of Saguntum, which Lazenby p26 puts in 219, so the guessed year is not contradicted.",
   "by": "fact-verifier",
-  "date": "2026-12-28"
+  "date": "2026-12-31"
 }
