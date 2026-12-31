@@ -8,7 +8,7 @@ import style from "../../data/block-style.json" with { type: "json" };
 import { type BlockGround, held, TILT } from "../scene/block-ground.ts";
 import { cityScene } from "../kits/cities/index.ts";
 import { cameraAt, clearings, H, sideOf, signsOnMen, type Plan, planAt, sizeAt } from "../scene/blocks.ts";
-import { between, borderBlocks, citiesOf, citySides, type CityStand, cityStates, landUnder, MAP, type Realms, type RealmsInput, realmsOf, stateOf, type Then, thenKey, townParts, townsBetween, townsOf, type TownStand } from "../scene/block-map.ts";
+import { between, borderBlocks, citiesOf, citySides, type CityStand, cityStates, foundedLooks, landUnder, MAP, type Realms, type RealmsInput, realmsOf, stateOf, type Then, thenKey, townParts, townsBetween, townsOf, type TownStand } from "../scene/block-map.ts";
 import type { Projection } from "../geo/projection.ts";
 import type { Stage } from "./ground.ts";
 import { type LeaderStand, leaderWide } from "../kits/banner/index.ts";
@@ -204,9 +204,10 @@ export class BlockView {
     let cities: CityStand[] = [];
     let towns: TownStand[] = [];
     if (this.r.on.map) {
-      cities = citiesOf(this.world?.stage.places ?? [], this.r.on, view, this.sides(m), m.cities);
       const input = this.world?.realms[m.realms?.campaign ?? CAMPAIGN];
-      const states = input ? cityStates(input, m.realms?.then ?? { year: 218 }, m.realms?.from) : {};
+      const then = m.realms?.then ?? { year: 218 };
+      cities = citiesOf(this.world?.stage.places ?? [], this.r.on, view, this.sides(m), input ? foundedLooks(input, m.cities, then, m.realms?.from) : m.cities);
+      const states = input ? cityStates(input, then, m.realms?.from) : {};
       const top = (s: string) => COLOURS[s]!.top;
       for (const c of cities) {
         // A fire of the scene that stands in a city sets it alight, as it does a camp.

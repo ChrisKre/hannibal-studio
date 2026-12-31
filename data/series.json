@@ -38,7 +38,7 @@
   "cities": [
     { "id": "rome", "rank": 1, "reach": 18 },
     { "id": "carthage", "rank": 1, "reach": 18 },
-    { "id": "new-carthage", "rank": 2, "reach": 12 },
+    { "id": "new-carthage", "rank": 2, "reach": 12, "after": "hasdrubal-commands-in-spain" },
     { "id": "saguntum", "rank": 2, "reach": 13 },
     { "id": "syracuse", "rank": 2, "reach": 14 },
     { "id": "massalia", "rank": 3, "reach": 9.5 },
