@@ -108,6 +108,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - Horse rides off and strikes again, except where a source says that it stayed, as at Cannae. [28 Dec][28f]
 - What a unit has lost it lacks in its next fight. Tiredness is not shown. [28 Dec][28f]
 - A fallen block tips over and lies there, dark, until the scene ends. [27 Dec][27c]
+- **Shown as blocks from beginning to end, troops move with weight,** each kind its own way; a side's usual losses are rounded once. The order alone still says who wins and who falls. [30 Dec](decisions/2026-12-30-blocks-have-weight.md)
 - In close pictures the front row of a unit carries its sign, in a marching column every block. [28 Dec][28i]
 - A position is raised ground: troops stand on ramparts and walls as on a hill. An unbroken wall is stormed only with ladders, a ram or a tower that a source names. [28 Dec][28a]
 - Shields and weapons show only in the front rank and only close up. A formation needs a source for that army: tight lines at the Rhône and Cannae, a tight group with shields in front at the gate of New Carthage in 209 BC. [27 Dec][27c] [28 Dec][28d]
@@ -140,6 +141,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - Music is free music for now, with the credit in the description. Sound starts sparse. [15 Dec][15c]
 - Subtitles are a German file beside the video, not in the picture. [15 Dec][15c]
 - **Every card that fills the picture is a page of one book, the scorched chronicle:** burnt parchment with ink, spears, thorns and battered shields; black pages with gold only for nights, deaths and the fall of a city. Every episode opens with its title card. [30 Dec](decisions/2026-12-30-scorched-chronicle.md)
+- **Each series has its own motif in that book:** Hannibal is revenge (burnt, glowing edges, thorns), Caesar ambition (pages soaked in red, flaked gold, laurel; purple instead of black). A new series picks its own. [31 Dec](decisions/2026-12-31-a-motif-for-each-series.md)
 - Films aim at 4K with 30 pictures a second. [7 Dec][7g]
 - **The same files give the same film** on the same setup. A picture follows from the scene file and its second; only a fight may be worked out from its first second. Films may be drawn with the graphics card (`--card`); a pixel may then differ now and then by one step of 255. [28 Dec][28c] [26 Dec][26g] [27 Dec][27b] [5 Dec][5c]
 - Each video's public sources page lives on GitHub Pages, in a repository of its own. [15 Dec][15d]

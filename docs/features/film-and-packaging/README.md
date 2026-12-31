@@ -12,9 +12,10 @@
 
 1. **The film.** The scenes of a script, cut together in the [block style](../../style.md), in 4K with 30 pictures a second. While a scene is a draft, every picture says DRAFT.
 2. **The cards.** Pages of one scorched medieval book: a title card that burns open over the place where the story begins, a chapter card per part whose map is first drawn in ink, and an end screen that names the next episode and leaves room for YouTube's own boxes.
-3. **Titles and thumbnails.** Three of each per episode, to choose from.
-4. **The words beside the film.** German subtitles as a file, and a description with the chapters, the link to the sources and the credits.
-5. **The sources page.** Public and in German: every spoken sentence with the passages it rests on. Guesses and disputes are marked.
+3. **Pages inside a scene.** For a question, a jump in time, a person, two opponents, a source, two tellings, a plan, numbers, an explanation or an outcome the map turns into a page of the same book and back: by fire, a turned leaf, ink or a blade ([what each needs](formats.md#pages-inside-a-scene-leaves-773)).
+4. **Titles and thumbnails.** Three of each per episode, to choose from.
+5. **The words beside the film.** German subtitles as a file, and a description with the chapters, the link to the sources and the credits.
+6. **The sources page.** Public and in German: every spoken sentence with the passages it rests on. Guesses and disputes are marked.
 
 ## What you do
 

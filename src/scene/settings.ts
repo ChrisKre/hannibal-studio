@@ -126,7 +126,10 @@ export interface CardView {
   width_km: number;
 }
 /** The series' cards (src/scene/cards.ts): whose shield and spears they carry, the stage of the map behind them and its year for an episode without a span, the view every card begins with, and where a title opens whose episode names no place. */
+/** What a series' book tells of: `thorn` revenge, burnt pages that still glow; `laurel` ambition, pages with gilded edges, soaked in red. */
+export const MOTIFS = ["thorn", "laurel"] as const;
 export interface CardSettings {
+  motif: (typeof MOTIFS)[number];
   side: Side;
   stage: string;
   year: number;

@@ -28,6 +28,8 @@ A skirmish of 15 to 20 seconds has only closing in, a short holding and breaking
 
 **The fallen lie where they fell,** dark and flat, until the scene ends. They still tell of the fight when it is over.
 
+**Shown as blocks from beginning to end,** troops move as heavy things: ranks step one after another, a blow runs through the unit, and each kind fights its own way ([how](formats.md#blocks-with-weight)).
+
 **On uneven ground** the rows stay straight for the eye, and each block stands on the real height. A column follows its valley.
 
 **A fight is ordered in a few lines:** who meets whom, from which side, when they touch, who breaks when. The studio finds the steps, and a version number makes one fight look different from the next ([how](formats.md#who-meets-whom)).
@@ -75,6 +77,7 @@ A skirmish of 15 to 20 seconds has only closing in, a short holding and breaking
 | What | Where | Exactly |
 |---|---|---|
 | Every block's way in a fight | `src/scene/battle.ts` | [Battles in a scene file](../scenes/formats.md#battles-block-by-block) |
+| The weight of blocks, and what each kind of troops does its own way | `src/scene/block-moves.ts` | [Blocks with weight](formats.md#blocks-with-weight) |
 | How units go along a way, together or one by one | `src/scene/lead.ts` | [Going together](formats.md#going-together) |
 | Ramparts: their line, their height, who mans them, their pieces | `src/kits/rampart/` | [In a scene](formats.md#a-rampart-in-a-scene) |
 | Javelins and arrows: who throws, where they strike, their look | `src/kits/volley/` | [Javelins and arrows](formats.md#javelins-and-arrows) |

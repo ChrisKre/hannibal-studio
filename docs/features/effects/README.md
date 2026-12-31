@@ -27,6 +27,7 @@ An effect follows from its second and a few numbers (where, when, how strong) al
 | Fog | `fog` | Dark banks close over the land one side knows nothing of, drift, and tear open again |
 | Weather | `weather` | Rain, a storm with lightning, snow that falls and lies, or mist. The light and the ground change with it ([below](#weather)) |
 | Page | `pages` | The land turns into scorched parchment, for what is planned, feared, remembered or only told ([below](#a-page)) |
+| Page over the whole picture | `leaves` | The map turns into a page of the scorched chronicle and back ([film and packaging](../film-and-packaging/formats.md#pages-inside-a-scene-leaves-773)) |
 | Spotlight | `spotlights`, campaign map only | One realm's land stays lit, the rest goes dark |
 | Night, danger, relief | `moods` | Moonlight, in which fires light what stands round them; the edges darken; a warm light |
 
