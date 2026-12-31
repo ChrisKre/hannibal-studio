@@ -12,7 +12,7 @@
     },
     {
       "version": 2,
-      "what": "Viel weniger Schnitte: 15 Ansichten und 14 Schnitte statt 42 Bildwechseln. Der Wall an der Rhone hat Lücken. Nach der Freigabe: der Wortlaut von vier Karten nach dem Skript aus #742.",
+      "what": "Viel weniger Schnitte: 15 Ansichten und 14 Schnitte statt 42 Bildwechseln. Der Wall an der Rhone hat Lücken. Nach der Freigabe: der Wortlaut von vier Karten nach dem Skript aus #742. Am 31. Dezember 2026: das aufgeschnittene Land in hang-speere und hang-schwerter, vom Eigentümer mit „Build it“ gewählt (#942).",
       "answers": []
     }
   ],
@@ -2225,7 +2225,7 @@
         "end": "rückt ein Stück hangabwärts",
         "why": "Kein Schnitt. Sie bleibt nah und rückt mit den Speeren den Hang hinunter."
       },
-      "happens": "Ein Schwarm Speere fliegt hangabwärts in die dichte Reihe. Schilde hängen paarweise zusammen. Männer schütteln den Arm und lassen den Schild fallen. In der Reihe öffnen sich Lücken.",
+      "happens": "Ein Schwarm Speere fliegt hangabwärts in die dichte Reihe. Schilde hängen paarweise zusammen. Männer schütteln den Arm und lassen den Schild fallen. In der Reihe öffnen sich Lücken. Dazu öffnet sich das Land an der Linie des Angriffs: Im Spalt steht der Hang im Profil, und die Speere fallen von oben (#942).",
       "layers": [
         "Grund",
         "Geschosse"
@@ -2265,7 +2265,7 @@
         "end": "5,6 km breit",
         "why": "Kein Schnitt. Langsam zurück ins weite Bild: So merkt man, wie weit die Römer von oben weg sind."
       },
-      "happens": "Die Reihe zerbricht. Die Römer laufen in die Lücken, der Hang hinter ihnen wird leer. Die Helvetier weichen auf die Anhöhe gegenüber.",
+      "happens": "Die Reihe zerbricht. Die Römer laufen in die Lücken, der Hang hinter ihnen wird leer. Die Helvetier weichen auf die Anhöhe gegenüber. Nach dem Angriff schließt sich das Land wieder (#942).",
       "layers": [
         "Grund",
         "Volk und Wagen"
