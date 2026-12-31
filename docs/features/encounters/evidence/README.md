@@ -152,3 +152,4 @@ HANNIBAL_ROOT=/tmp/javelins node scratch/javelins/stills.ts OUT [NAME…]
 
 - **Every man was measured** four times a second over the 112 seconds (`men-check.ts`): nobody jumps, whirls, slides or stands in the water.
 - **Pictures without a halt did not change.** Seconds 20, 60, 140 and 300 of Hannibal's scene `rhone-am-fluss`, drawn with the code before and after, are the same to the byte.
+- **On the campaign map** [halt-map.jpg](halt-map.jpg) shows seconds 2, 21, 38 and 49 of the trial `scratch/halt/map-camp.ts`, which needs the stage `campaign` built: Hannibal's 46,000 men, 92 figures, live in a camp that stands, strike it, march 55 km and build the next. **On a wide battlefield** the trial is `WIDE=1 node scratch/halt/clip.ts`. The men check passes for both.

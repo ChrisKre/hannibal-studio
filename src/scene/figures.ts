@@ -105,8 +105,10 @@ export function figures(list: readonly Block[], t: number, busy?: ReadonlyMap<st
     for (const f of all) {
       const b = busy.get(soldierId(f.q, f.k));
       if (!b) continue;
-      f.step += b.walked / (f.tall * (f.act.kind === "man" ? STRIDE.man : STRIDE.rider));
+      f.step += b.walked / (f.tall * (f.act.kind === "man" ? STRIDE.man : f.act.kind === "elephant" ? STRIDE.elephant : STRIDE.rider));
       if (!b.back) Object.assign(f, { x: b.x, y: b.y, h: b.h, go: b.go, gait: 1, cut: 0, there: f.there * b.there, busy: b });
+      else if (b.shift) (f.x += b.shift[0]), (f.y += b.shift[1]);
+      if (b.tall) f.tall *= b.tall;
     }
   // Who is still in his boat needs no room ashore.
   for (const f of all) if (f.act.seen) f.there *= f.act.seen(f.x, f.y);

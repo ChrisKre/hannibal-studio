@@ -456,6 +456,7 @@ export function clearings(scene: Scene): Pair[] {
   for (const r of scene.file.ramparts ?? []) for (const p of rampartPlaces({ course: courseOf(r.points.map((q) => place(scene.route, q, scene.named))) }, CLOSE.unit * far * sizeAt(far) * (r.size ?? 1))) add(p);
   const man = manOf(PIECES["block.foot"]!.block[0]! * CLOSE.unit * far * sizeAt(far));
   for (const h of scene.file.halts ?? []) {
+    if (!h.on) continue;
     const [x, y] = place(scene.route, h.on, scene.named);
     const tall = man * (scene.file.groups.find((g) => g.id === h.groups[0])?.size ?? 1);
     for (const [a, b] of haltClears(h.reach ?? 24)) add([x + a * tall, y + b * tall]);
@@ -625,12 +626,19 @@ export function soldiersOf(blocks: readonly Block[], on: Footing, t: number): So
     const { kind, id, up = 0, fled = -1 } = act;
     if (kind === "elephant") return [{ id: soldierId(q, id), x: q.x, y: q.y, z: q.z - q.H / 2, tall: q.H, low: 0, flees: false, h: q.h, side: q.side }];
     // A rider holds it a horse's back higher; who sits in a boat keeps his.
-    const arm = kind === "man" ? { arm: 0.6 } : kind === "rider" ? { arm: 1.02 } : {};
+    const arm = kind === "man" ? { arm: 0.6 } : kind === "rider" ? { arm: 1.02, rides: true as const } : {};
     return [{ id: soldierId(q, f.k), x: f.x, y: f.y, z: kind === "crew" ? q.z - q.H / 2 : on.height(f.x, f.y) + up, tall: sizeOfMen(q).tall, low: f.low, flees: fled > 0, h: f.h, side: q.side, ...arm }];
   });
 }
 /** Men worked out for other seconds than the picture's, by scene and ground: a volley asks for the same few again and again. */
 const asked = new WeakMap<Scene, WeakMap<Footing, Map<string, Soldier[]>>>();
+/** The blocks a group's marks stand for at a second, without what effects make of them. */
+const plainly = (scene: Scene, bare: Footing, group: string, t: number, v: View, m: Moment = momentOf(scene, t)): Block[] =>
+  planAt(scene, bare, t, v, { ...m, marks: m.marks.filter((q) => q.group === group), leaders: [], effects: { ...m.effects, volleys: [], halts: [] } }, "marks").blocks;
+const beastsAt = (scene: Scene, bare: Footing, group: string, t: number, v: View): { id: string; x: number; y: number }[] => {
+  const T = Math.min(scene.seconds, Math.max(0, t));
+  return figures(plainly(scene, bare, group, T, v).filter((q) => q.side !== "trodden"), T).flatMap((f) => (f.act.shown > 0.5 && (f.act.kind === "horse" || f.act.kind === "elephant") ? [{ id: soldierId(f.q, f.k), x: f.x, y: f.y }] : []));
+};
 function soldiersAt(scene: Scene, bare: Footing, group: string, t: number, v: View): Soldier[] {
   let by = asked.get(scene);
   if (!by) asked.set(scene, (by = new WeakMap()));
@@ -646,7 +654,7 @@ function soldiersAt(scene: Scene, bare: Footing, group: string, t: number, v: Vi
     const m = momentOf(scene, T);
     const on = raisedOn(bare, m.effects.ramparts as RampartNow[], CLOSE.unit * v.mpu * sizeAt(v.mpu));
     const own = (q: Block) => q.of.startsWith(`${group}/`);
-    const blocks = fights ? fighting(scene, on, T, "men") : planAt(scene, bare, T, v, { ...m, marks: m.marks.filter((q) => q.group === group), leaders: [], effects: { ...m.effects, volleys: [], halts: [] } }, "marks").blocks;
+    const blocks = fights ? fighting(scene, on, T, "men") : plainly(scene, bare, group, T, v, m);
     all.set(key, (men = soldiersOf(blocks.filter(own), on, T)));
   }
   return men;
@@ -1045,7 +1053,7 @@ export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: M
   blocks.push(...counted.map((q): Block => ({ ...q, z: q.z - q.H / 2 + (pale.size[1]! * b) / 2, L: q.L + (pale.size[0]! - 1) * b, W: q.W + (pale.size[0]! - 1) * b, H: pale.size[1]! * b, side: "trodden", mark: "none", part: [0, 0, 1, 1] })));
   if (what !== "marks") blocks.push(...fighting(scene, on, t, m.troops));
   if (country && what === "all") standVillages(camps, land, country, on, H, t, mpu);
-  standKits(camps, m.effects, { H, t, mpu, size: sizeAt(mpu), unit: CLOSE.unit, height: on.height, shore: on.shore, soldiers: (group, T) => soldiersAt(scene, bare, group, T, v), chosen: (group, T) => soldiersAt(scene, bare, group, T, cameraAt(scene, T)) });
+  standKits(camps, m.effects, { H, t, mpu, size: sizeAt(mpu), unit: CLOSE.unit, height: on.height, map: !!on.map, man: (T) => style.campaign.men.tall * 1280 * cameraAt(scene, T).mpu, shore: on.shore, ...(on.river ? { river: (x, y, T) => on.river!(x, y, 1280 * cameraAt(scene, T).mpu) } : {}), ...(on.high ? { high: on.high } : {}), soldiers: (group, T) => soldiersAt(scene, bare, group, T, v), beasts: (group, T) => beastsAt(scene, bare, group, T, cameraAt(scene, T)), chosen: (group, T) => soldiersAt(scene, bare, group, T, cameraAt(scene, T)) });
   for (const q of horses) {
     // A swimming horse is led by a line from the nearest canoe (docs/features/storyboard-and-elements/formats.md, element "horse").
     const b = canoes.sort((i, j) => Math.hypot(i.x - q.x, i.y - q.y) - Math.hypot(j.x - q.x, j.y - q.y))[0];

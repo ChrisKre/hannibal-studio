@@ -17,8 +17,11 @@ copyFileSync(join(REPO, "data", "series.json"), join(ROOT, "data", "series.json"
 for (const k of ["cache", "map"]) if (!existsSync(join(ROOT, "data", k))) symlinkSync(join(REPO, "data", k), join(ROOT, "data", k));
 
 type P = [number, number];
-const C: P = [-5780, -13100];
-const on = ([x, y]: P): P => [C[0] + x, C[1] + y];
+/** WIDE=1: the same halt in a wide view of a battlefield, 9 km across, with men as much bigger as such a picture draws them. */
+const wide = !!process.env.WIDE;
+const Z = wide ? 3 : 1;
+const C: P = wide ? [-3600, -12600] : [-5780, -13100];
+const on = ([x, y]: P): P => [C[0] + Z * x, C[1] + Z * y];
 const line = (p: P) => [on(p), on(p)];
 /** The phases, in seconds. The film begins at second 2, when the columns are on their way. */
 const T = { halt: 19, done: 44, sleep: 49, wake: 55, to: 69.5, end: 112 };
@@ -49,14 +52,14 @@ const file = {
     { at: s(53), seconds: 6, light: "golden", hour: "Morgen", assume: "Polybius 3.45: at first light" },
   ],
   troops: [{ at: "a", look: "men" }],
-  camera: [{ at: "a", look: on([0, 0]), width_km: 1.75 }],
+  camera: [{ at: "a", look: on([0, 0]), width_km: wide ? 9 : 1.75 }],
   groups: [
     foot("fuss-1", [140, 125], T.to), foot("fuss-2", [-130, 125], T.to + 0.6),
     foot("fuss-3", [140, -125], T.to + 8.8), foot("fuss-4", [-130, -125], T.to + 11.4),
     // The horse stays outside, towards the sea.
     { id: "reiter", element: "counter.horse", side: "carthage", count: 1, size: 1.3, basis: "invented", keys: [{ at: "a", line: line([-330, -700]), alpha: 1 }, { at: "a", seconds: 11, line: line([30, -455]), ease: "linear" }] },
   ],
-  halts: [{ groups: ["fuss-1", "fuss-2", "fuss-3", "fuss-4"], patrol: ["reiter"], on: on([0, 0]), from: s(T.halt), done: s(T.done), sleep: s(T.sleep), wake: s(T.wake), to: s(T.to), wood: [on([-640, 40]), on([-660, -70])], gates: [50, 232], palisade: true, assume: "Trial" }],
+  halts: [{ groups: ["fuss-1", "fuss-2", "fuss-3", "fuss-4"], patrol: ["reiter"], on: on([0, 0]), from: s(T.halt), done: s(T.done), sleep: s(T.sleep), wake: s(T.wake), to: s(T.to), ...(wide ? { reach: 13, wood: [on([-420, 260]), on([420, -200])] } : { wood: [on([-640, 40]), on([-660, -70])] }), gates: [50, 232], palisade: true, assume: "Trial" }],
 };
 writeFileSync(join(ROOT, "content", "scenes", "halt.json"), JSON.stringify(file));
 const words = Math.round(T.end * 2);
