@@ -85,7 +85,7 @@ const comes = WALL.map((w, i) => {
   return walk(`${w.id}-kommt`, `${w.id}-zieht-ein`, START, IN, ([[-2100, -16500], [-900, -17900], [700, -16700], [800, -15000]] as P[])[i]!, [...w.way, back, w.stand], { fade: 0, vanish: { at: IN, seconds: 0 } });
 });
 
-const HANNO_ROW: P = [-8700, -11750];
+const HANNO_ROW: P = [-8750, -12250];
 const boat = (id: string) => film.groups.find((g: { id: string }) => g.id === id);
 const oldWay = (id: string) => film.intents.find((i: { id: string }) => i.id === id);
 const fight = film.battles[0];
@@ -98,8 +98,10 @@ const groups = [
   ...[1, 2, 3].map((n) => group({ id: `v-lager-${n}`, el: "counter.foot", side: "gauls", more: { blocks: 1, inside: { camp: "lager-volcae", at: ([[-0.4, 0.34], [-0.27, -0.53], [0.33, -0.5]] as P[])[n - 1] } }, keys: [key(START, [[-4700, -12700]], -51), gone(on("uebergang-boote", "Schon als"))] })),
   ...[1, 2, 3].map((n) => group({ id: `v-lauf-${n}`, el: "counter.foot", side: "gauls", facts: BACK, more: { blocks: 1 } })),
   // Hannibal himself, whose banner the viewer follows: a small guard behind his front.
-  group({ id: "stab", el: "counter.foot", side: "carthage", more: { men: [{ at: START, foot: 1000, assume: "His guard: a sign, not a number." }], leader: { person: "hannibal", number: false, keys: [{ at: START, seconds: 0, show: "hidden" }, { at: on(START, "Hannibal"), seconds: 1.2, show: "large" }] } }, keys: [], banks: [bank("right", START, HAN), bank("left", at("uebergang-lager", 2), OVER)] }),
-  group({ id: "hanno-zug", el: "counter.foot", side: "carthage", facts: HAN, more: { blocks: 6 }, banks: [bank("right", START, HAN), { ...bank("crossing", on("umweg-insel", "während"), ["hanno-crosses-at-an-island"]) }, bank("left", at("umweg-geteilt"), ["hanno-crosses-at-an-island"])] }),
+  group({ id: "stab", el: "counter.foot", side: "carthage", more: { men: [{ at: START, foot: 1000, assume: "His guard: a sign, not a number." }], leader: { person: "hannibal", number: false, keys: [
+    { at: on("falle-volcae", "das sieht Hannibal", -0.4), seconds: 2, show: "large" }, { at: on("falle-hanno", "In der dritten"), seconds: 2, show: "small" },
+    { at: on("umweg-geteilt", "Hannibal", 1), seconds: 2, show: "large" }, { at: ORDER, seconds: 2, show: "small" }] } }, keys: [], banks: [bank("right", START, HAN), bank("left", at("uebergang-lager", 2), OVER)] }),
+  group({ id: "hanno-zug", el: "counter.foot", side: "carthage", facts: HAN, more: { blocks: 6, leader: { person: "hanno", number: false, keys: [{ at: START, seconds: 0, show: "hidden" }, { at: on("falle-hanno", "Hanno"), seconds: 1, show: "small" }] } }, banks: [bank("right", START, HAN), { ...bank("crossing", on("umweg-insel", "während"), ["hanno-crosses-at-an-island"]) }, bank("left", at("umweg-geteilt"), ["hanno-crosses-at-an-island"])] }),
   group({ id: "h-nachzug", el: "counter.column", side: "carthage", more: { men: [{ at: START, foot: 11000, facts: H }], chain: { track: 0, wagon_after: 4 } }, keys: [key(START, [[-14900, -13900]], 60), { at: START, seconds: 40, points: [[-12500, -10900]], ease: "linear" }, gone(at("umweg-insel"), 2)] }),
   group({ id: "lager-hannibal", el: "camp", side: "carthage", keys: [key(START, [old.places["near-camp"].at])] }),
   group({ id: "lager-volcae", el: "camp", side: "gauls", facts: BACK, keys: [key(START, [old.places["volcae-camp"].at])] }),
@@ -115,12 +117,12 @@ const shifted = (id: string, from: string, to?: string) => ({ ...oldWay(id), fro
 const intents = [
   ...comes,
   // Hannibal's guard: behind the middle, then at the water.
-  { id: "stab-steht", do: "hold", group: "stab", from: START, at: [-8150, -11050], fade: 0 },
-  walk("stab", "stab-ans-ufer", on("umweg-geteilt", "Hannibal"), on("umweg-geteilt", "Hannibal", 2.5), [-8150, -11050], [[-7850, -11450]]),
-  walk("stab", "stab-mit-hinunter", ORDER, HAND, [-7850, -11450], [[-7250, -12050]]),
+  { id: "stab-steht", do: "hold", group: "stab", from: START, at: [-9350, -10700], fade: 0 },
+  walk("stab", "stab-ans-ufer", on("umweg-geteilt", "Hannibal"), on("umweg-geteilt", "Hannibal", 2.5), [-9350, -10700], [[-8900, -10900]]),
+  walk("stab", "stab-mit-hinunter", ORDER, HAND, [-8900, -10900], [[-8300, -11300]]),
   // Hanno: out of the rear, up the river, over at the island, a day's rest, back on the far side.
   { id: "hanno-in-der-reihe", do: "hold", group: "hanno-zug", from: START, at: HANNO_ROW, fade: 0 },
-  walk("hanno-zug", "hanno-geht", on("falle-hanno", "schickt er"), end("falle-hanno"), HANNO_ROW, [[-9900, -10300], [-10700, -7600], [-10500, -6300], [-10100, -5200]], { facts: HAN }),
+  walk("hanno-zug", "hanno-geht", on("falle-hanno", "schickt er"), end("falle-hanno"), HANNO_ROW, [[-10500, -11600], [-10900, -8900], [-10500, -6300], [-10100, -5200]], { facts: HAN }),
   walk("hanno-zug", "hanno-hinauf", at("umweg-insel", 2), at("umweg-insel", 9.2), [-10100, -5200], [[-10000, -2200], [-9200, -900]], { facts: ["hanno-crosses-at-an-island"], vanish: { at: at("umweg-insel", 8.2), seconds: 1 } }),
   walk("hanno-zug", "hanno-zur-insel", at("umweg-insel", 9.6), at("umweg-insel", 13.5), [4900, 11200], [[6800, 12700]], { facts: ["hanno-crosses-at-an-island"], fade: 1 }),
   { id: "floesse-da", do: "hold", group: "floesse-insel", from: on("umweg-insel", "Flöße"), at: { points: [[8000, 12400], [8000, 13000]] }, facing: 90, fade: 1, vanish: { at: on("umweg-insel", "einen Tag lang", 1), seconds: 1 }, facts: ["hanno-crosses-at-an-island"] },
@@ -210,9 +212,8 @@ const scene = {
   smoke: [{ at: on("uebergang-rauch", "Rauch auf", -0.8), on: [-2300, -10900], seconds: 6, facts: ["smoke-signal"] }],
   texts: [
     label("Rhône", at(START, 1), end("falle-hanno"), [-4300, -7600], V), label("Volcae", on("falle-volcae", "Volcae"), end("falle-hanno"), [-4300, -15900], V),
-    label("Hanno", on("falle-hanno", "Hanno"), end("falle-hanno"), [-13000, -7600], HAN), label("Hanno", at("umweg-insel", 5), end("umweg-insel", -0.5), [4200, 15600], HAN),
     label("Rhône", on("umweg-geteilt", "Fluss"), ORDER, [-4300, -7600], V),
-    label("37 Elefanten", on("uebergang-lager", "siebenunddreißig"), end("uebergang-lager"), [-10400, -15600], ["elephants-thirty-seven"]),
+    label("37 Elefanten", on("uebergang-lager", "siebenunddreißig"), end("uebergang-lager"), [-9700, -14650], ["elephants-thirty-seven"]),
   ],
   sounds: [
     river(START, on("falle-hanno", "Darum"), -28), river(on("falle-hanno", "Darum"), end("umweg-insel"), -32), river("umweg-geteilt", ORDER, -24), river(ORDER, end("uebergang-lager"), -28),

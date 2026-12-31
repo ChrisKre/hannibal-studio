@@ -1327,14 +1327,24 @@
         "number": false,
         "keys": [
           {
-            "at": "falle-boote",
-            "seconds": 0,
-            "show": "hidden"
+            "at": "falle-volcae +13.57",
+            "seconds": 2,
+            "show": "large"
           },
           {
-            "at": "falle-boote +3.73",
-            "seconds": 1.2,
+            "at": "falle-hanno +4.06",
+            "seconds": 2,
+            "show": "small"
+          },
+          {
+            "at": "umweg-geteilt +3.58",
+            "seconds": 2,
             "show": "large"
+          },
+          {
+            "at": "uebergang-rauch +12.5",
+            "seconds": 2,
+            "show": "small"
           }
         ]
       },
@@ -1380,6 +1390,22 @@
         }
       ],
       "blocks": 6,
+      "leader": {
+        "person": "hanno",
+        "number": false,
+        "keys": [
+          {
+            "at": "falle-boote",
+            "seconds": 0,
+            "show": "hidden"
+          },
+          {
+            "at": "falle-hanno +6.01",
+            "seconds": 1,
+            "show": "small"
+          }
+        ]
+      },
       "keys": []
     },
     {
@@ -2066,8 +2092,8 @@
       "group": "stab",
       "from": "falle-boote",
       "at": [
-        -8150,
-        -11050
+        -9350,
+        -10700
       ],
       "fade": 0
     },
@@ -2078,13 +2104,13 @@
       "from": "umweg-geteilt +2.58",
       "to": "umweg-geteilt +5.08",
       "start": [
-        -8150,
-        -11050
+        -9350,
+        -10700
       ],
       "via": [
         [
-          -7850,
-          -11450
+          -8900,
+          -10900
         ]
       ],
       "assume": "The reference piece (#975): where it stands and which way it takes is the studio's guess."
@@ -2096,13 +2122,13 @@
       "from": "uebergang-rauch +12.5",
       "to": "uebergang-rauch +18.3",
       "start": [
-        -7850,
-        -11450
+        -8900,
+        -10900
       ],
       "via": [
         [
-          -7250,
-          -12050
+          -8300,
+          -11300
         ]
       ],
       "assume": "The reference piece (#975): where it stands and which way it takes is the studio's guess."
@@ -2113,8 +2139,8 @@
       "group": "hanno-zug",
       "from": "falle-boote",
       "at": [
-        -8700,
-        -11750
+        -8750,
+        -12250
       ],
       "fade": 0
     },
@@ -2125,17 +2151,17 @@
       "from": "falle-hanno +5.34",
       "to": "falle-hanno +31.7",
       "start": [
-        -8700,
-        -11750
+        -8750,
+        -12250
       ],
       "via": [
         [
-          -9900,
-          -10300
+          -10500,
+          -11600
         ],
         [
-          -10700,
-          -7600
+          -10900,
+          -8900
         ],
         [
           -10500,
@@ -3759,34 +3785,6 @@
       ]
     },
     {
-      "text": "Hanno",
-      "kind": "label",
-      "from": "falle-hanno +6.01",
-      "to": "falle-hanno +31.7",
-      "on": [
-        -13000,
-        -7600
-      ],
-      "facts": [
-        "hanno-sent-on-the-third-night",
-        "livy-hanno-orders"
-      ]
-    },
-    {
-      "text": "Hanno",
-      "kind": "label",
-      "from": "umweg-insel +5",
-      "to": "umweg-insel +30",
-      "on": [
-        4200,
-        15600
-      ],
-      "facts": [
-        "hanno-sent-on-the-third-night",
-        "livy-hanno-orders"
-      ]
-    },
-    {
       "text": "Rhône",
       "kind": "label",
       "from": "umweg-geteilt +3.93",
@@ -3805,8 +3803,8 @@
       "from": "uebergang-lager +10.71",
       "to": "uebergang-lager +19.5",
       "on": [
-        -10400,
-        -15600
+        -9700,
+        -14650
       ],
       "facts": [
         "elephants-thirty-seven"
