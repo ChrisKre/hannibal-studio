@@ -9,4 +9,6 @@ The owner had the idea on 30 December: armies that have reached a stop "might wa
 | **Each scene sets what its camp means:** built now or standing already, by day or through the night, with or without a palisade, how large | "adjustable depending what the scene means" |
 | **Only where it makes sense.** The [list of stops](../features/scenes/formats.md#stops) says which stop is a camp; a palisade only where a source names one; everything else marked as a guess | The promise of the channel |
 
+The same day he saw the clip: "I have the feeling the camp is too big. It doesn't match the proportions of the whole map." So a camp on the campaign map is drawn at 0.6 of the size of the marching men, about a tenth of the picture's width for Hannibal's army; a large city takes 8 %. A scene can say another size (`scale`).
+
 The close view `rhone-lager` is not in the film. Its fact `rhone-camp-has-a-palisade` stays.

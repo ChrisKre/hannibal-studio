@@ -156,6 +156,9 @@ export interface Busy {
   there: number;
   /** He stands in his ranks again; only his feet go on counting from the way he has gone. */
   back?: true;
+  /** How far beside his place in the ranks he stands, in metres, and how tall he is there, 1 as in the ranks: a camp on the map is drawn smaller than the armies. */
+  shift?: Pair;
+  tall?: number;
 }
 /** What effects, camps and cities put on the ground: pieces, trodden soil, flames, smoke and the glow of fires. */
 export interface Camps {
@@ -216,7 +219,7 @@ export interface Ground {
   /** The men of a group at any second, in the size of this picture; those of a people on the move and its wagons without women and children. */
   soldiers?(group: string, t: number): Soldier[];
   /** Where a group's pack animals and elephants stand at a second. */
-  beasts?(group: string, t: number): Pair[];
+  beasts?(group: string, t: number): { id: string; x: number; y: number }[];
   /** The same men where the scene's own camera sees them at that second: who is chosen among them stays chosen, however the picture zooms. */
   chosen?(group: string, t: number): Soldier[];
   /** All entries of this effect that show now, this one among them. */

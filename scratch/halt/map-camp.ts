@@ -39,6 +39,7 @@ const file = {
     { groups: ["heer"], from: s(27), sleep: s(46), wake: s(75), to: s(90), palisade: true, assume: "Trial" },
   ],
 };
+if (process.env.SCALE) for (const h of file.halts) Object.assign(h, { scale: Number(process.env.SCALE) });
 writeFileSync(join(ROOT, "content", "scenes", "karte.json"), JSON.stringify(file));
 writeFileSync(join(ROOT, "content", "scripts", "karte.json"), JSON.stringify({ title: "Test", language: "de", beats: [{ id: "a", text: `${Array(END * 2).fill("wort").join(" ")}.`, see: "…", without_fact: "label" }] }));
 

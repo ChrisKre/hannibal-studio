@@ -89,5 +89,6 @@ test("Halt: on the campaign map a halt needs only its army, its seconds and what
   halt.check!({ ...x, built: true, to: "12" }, told);
   assert.throws(() => halt.check!({ ...x, sleep: "20" }, told), /both `sleep` and `wake`/);
   assert.throws(() => halt.check!({ ...x, built: true, done: "12" }, told), /has no `done`/);
+  assert.throws(() => halt.check!({ ...x, scale: 2 }, told), /between 0.3 and 1/);
   assert.throws(() => halt.check!({ ...x, to: "9" }, told), /at least/);
 });

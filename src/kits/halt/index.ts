@@ -35,6 +35,8 @@ export interface Halt extends Lockable {
   palisade: boolean;
   /** How far the palisade stands from the middle, in heights of a man. */
   reach?: number;
+  /** On the campaign map: how large the camp and the men in it are against the men on the march; 0.6 unless said. */
+  scale?: number;
   facts?: string[];
   assume?: string;
 }
@@ -49,6 +51,7 @@ export interface HaltNow {
   palisade: boolean;
   /** 0: as many men as there are need it. */
   reach: number;
+  scale: number;
   from: number;
   /** On the campaign map 0 where the scene does not say it: it follows from when the men have come. */
   done: number;
@@ -74,7 +77,7 @@ export const halt: Kit<Halt, HaltNow> = {
   list: "halts",
   name: "Lagerbau",
   names: "Lagerbau",
-  element: { id: "halt", family: "sign", what: "The men of the groups named leave their ranks and make a camp: ditch, palisade, wood, tents, fires, guards; in the morning they strike the tents and stand in their ranks again. Ditch and palisade stay", stands_for: "A camp the sources name. Who does what, the camp's shape and the number of tents and fires are invented", count_means: "nothing", sides: mayOwn("halt"), params: [{ name: "reach", range: [6, 34], what: "How far the palisade stands from the middle, in heights of a man" }], verbs: ["work", "rest", "guard", "muster"], layer: "troops", scale: "goes with the size of the men; never true to scale", status: "draft", version: 1, look: "docs/style.md, the block style" },
+  element: { id: "halt", family: "sign", what: "The men of the groups named leave their ranks and make a camp: ditch, palisade, wood, tents, fires, guards; in the morning they strike the tents and stand in their ranks again. Ditch and palisade stay", stands_for: "A camp the sources name. Who does what, the camp's shape and the number of tents and fires are invented", count_means: "nothing", sides: mayOwn("halt"), params: [{ name: "reach", range: [6, 34], what: "How far the palisade stands from the middle, in heights of a man" }, { name: "scale", range: [0.3, 1], what: "On the campaign map: how large the camp and its men are against the men on the march" }], verbs: ["work", "rest", "guard", "muster"], layer: "troops", scale: "goes with the size of the men; never true to scale", status: "draft", version: 1, look: "docs/style.md, the block style" },
   times: ["from", "to"],
   places: (x) => [...(x.on ? [x.on] : []), ...(x.wood ?? [])],
   held: false,
@@ -85,6 +88,7 @@ export const halt: Kit<Halt, HaltNow> = {
     if (!x.facts?.length && !x.assume?.trim()) throw new Error("name the facts that have a camp there, or say in `assume` why it is shown");
     if (x.on && !x.wood?.length) throw new Error("say in `wood` where wood is fetched");
     if (x.on && !x.gates?.length) throw new Error("say in `gates` the compass direction of at least one gate");
+    if (x.scale !== undefined && !(x.scale >= 0.3 && x.scale <= 1)) throw new Error("`scale` lies between 0.3 and 1");
     if (!x.sleep !== !x.wake) throw new Error("a night has both `sleep` and `wake`; without them the men live in the camp by day");
     if (x.built && x.done) throw new Error("a camp that is `built` has no `done`");
     const q = secondsOf(x, (w) => told.at(w));
@@ -95,7 +99,7 @@ export const halt: Kit<Halt, HaltNow> = {
     const { least: _, ...q } = secondsOf(x, (w) => told.at(w));
     // Ditch and palisade stay when the army has gone.
     if (t < q.from && !x.built) return null;
-    return { groups: x.groups, patrol: x.patrol ?? [], on: x.on ? told.place(x.on) : null, wood: (x.wood ?? []).map(told.place), gates: x.gates ?? [], palisade: x.palisade, reach: x.reach ?? (x.on ? 24 : 0), built: !!x.built, night: !!x.sleep, ...q, ...(x.on || x.done || x.built ? {} : { done: 0 }) };
+    return { groups: x.groups, patrol: x.patrol ?? [], on: x.on ? told.place(x.on) : null, wood: (x.wood ?? []).map(told.place), gates: x.gates ?? [], palisade: x.palisade, reach: x.reach ?? (x.on ? 24 : 0), scale: x.scale ?? 0.6, built: !!x.built, night: !!x.sleep, ...q, ...(x.on || x.done || x.built ? {} : { done: 0 }) };
   },
   without_facts: "assumed",
 };

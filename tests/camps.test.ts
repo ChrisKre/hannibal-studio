@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 import type { Footing } from "../src/scene/block-ground.ts";
 import { planAt } from "../src/scene/blocks.ts";
+import { figures } from "../src/scene/figures.ts";
 import { campsOf } from "../src/scene/camps.ts";
 import { resolve, type SceneFile, type Script } from "../src/scene/model.ts";
 import type { Stop, Stops } from "../src/scene/stops.ts";
@@ -59,4 +60,14 @@ test("Camps: a camp keeps its ground when the picture grows wider later", () => 
   const s = scene([rest(list(stop())).entry], undefined, [{ at: "b +20", seconds: 0, look: [0, 0], width_km: 2000 }]);
   const [near, wide] = [40, 52].map((t) => planAt(s, open, t).camps.soil[0]!);
   assert.deepEqual([wide!.x, wide!.y, wide!.k], [near!.x, near!.y, near!.k]);
+});
+
+test("Camps: on the campaign map the camp and its men are smaller than the army on the march, and the men grow again", () => {
+  const { entry } = rest(list(stop()));
+  const [large, small] = [1, undefined].map((scale) => scene([{ ...entry, ...(scale ? { scale } : {}) }]));
+  const wide = (s: typeof small) => planAt(s!, open, 30).camps.soil[0]!.k;
+  assert.ok(Math.abs(wide(small) / wide(large) - 0.6) < 0.01);
+  const tall = (t: number) => { const p = planAt(small!, open, t); return Math.max(...figures(p.blocks.filter((q) => q.side !== "trodden"), t, p.camps.busy).map((f) => f.tall)); };
+  assert.ok(tall(30) < 0.7 * tall(5), "small in the camp");
+  assert.ok(Math.abs(tall(58) / tall(5) - 1) < 0.02, "as large as before on the march");
 });

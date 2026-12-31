@@ -276,7 +276,7 @@ Scene list `volleys`, on close ground only ([#804](https://github.com/ChrisKre/h
 
 Scene list `halts`, in the look `men` only: on close ground, near or wide, and on the campaign map ([decision](../../decisions/2026-12-31-camp-comes-alive.md)). `npm run scene -- camps SCENE` proposes entries from the script's [list of stops](../scenes/formats.md#stops): for every army that rests long enough at a stop with `doing: "camp"`, ready as a batch for `npm run studio -- op`.
 
-`{ groups, from, to, palisade, built?, done?, sleep?, wake?, on?, wood?, gates?, reach?, patrol?, facts | assume }`
+`{ groups, from, to, palisade, built?, done?, sleep?, wake?, on?, wood?, gates?, reach?, scale?, patrol?, facts | assume }`
 
 On the campaign map the first four, and facts or a guess, are enough: `{ "groups": ["heer"], "from": "marsch +20", "to": "aufbruch -3", "palisade": true, "facts": ["…"] }`.
 
@@ -287,6 +287,7 @@ On the campaign map the first four, and facts or a guess, are enough: `{ "groups
 | `built` | `true`: the camp stands from the scene's first second and the army only lives in it. Then no `done` |
 | `on`, `reach` | The camp's middle, and how far its line lies from it, in heights of a man. Close up `on` is needed and `reach` is 24; up to 14 it is a small camp with small tents and a quicker day, which suits a wide battlefield. On the campaign map both are left out: the camp lies where the army stands, as large as its number of men needs |
 | `from`, `done` | The men leave their ranks; the camp stands. At least 18 seconds, 9 for a small camp or on the campaign map. Without `done`: soon after half of the men have come |
+| `scale` | Campaign map only: how large the camp and the men in it are against the men on the march, 0.3 to 1, 0.6 unless said. The men grow small as they settle in and large again as they march off, or a camp for a large army would be twice as wide as a large city ([sizes compared](evidence/halt-sizes.jpg)) |
 | `sleep`, `wake` | They go to their tents (3 seconds after `done` or later) and get up (3 seconds after that or later). Without both they live by day: sit by the fires, fetch wood, mend tents, visit each other. The light of the hour is the scene's own `time` |
 | `to` | Everybody stands in his ranks again, at least 14 seconds after `wake`, 9 for a small camp or on the campaign map. From then on the groups march as the scene says. On the campaign map units leave for their column some 2.5 seconds before the march begins: `to` lies before that. An army that is still there at the end of the scene gets a `to` after it |
 | `wood` | Places where wood is fetched. On the campaign map chosen beside the camp |

@@ -632,8 +632,10 @@ const asked = new WeakMap<Scene, WeakMap<Footing, Map<string, Soldier[]>>>();
 /** The blocks a group's marks stand for at a second, without what effects make of them. */
 const plainly = (scene: Scene, bare: Footing, group: string, t: number, v: View, m: Moment = momentOf(scene, t)): Block[] =>
   planAt(scene, bare, t, v, { ...m, marks: m.marks.filter((q) => q.group === group), leaders: [], effects: { ...m.effects, volleys: [], halts: [] } }, "marks").blocks;
-const beastsAt = (scene: Scene, bare: Footing, group: string, t: number, v: View): Pair[] =>
-  plainly(scene, bare, group, Math.min(scene.seconds, Math.max(0, t)), v).flatMap((q) => (q.act && q.act.shown > 0.5 && (q.act.kind === "horse" || q.act.kind === "elephant") ? [[q.x, q.y] as Pair] : []));
+const beastsAt = (scene: Scene, bare: Footing, group: string, t: number, v: View): { id: string; x: number; y: number }[] => {
+  const T = Math.min(scene.seconds, Math.max(0, t));
+  return figures(plainly(scene, bare, group, T, v).filter((q) => q.side !== "trodden"), T).flatMap((f) => (f.act.shown > 0.5 && (f.act.kind === "horse" || f.act.kind === "elephant") ? [{ id: soldierId(f.q, f.k), x: f.x, y: f.y }] : []));
+};
 function soldiersAt(scene: Scene, bare: Footing, group: string, t: number, v: View): Soldier[] {
   let by = asked.get(scene);
   if (!by) asked.set(scene, (by = new WeakMap()));
