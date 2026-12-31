@@ -1,0 +1,895 @@
+{
+ "format": 1,
+ "script": "philipp-b",
+ "stage": "adria",
+ "after": "nach-cannae-b",
+ "covers": [
+  "auftakt-zelt",
+  "auftakt-luege",
+  "auftakt-weg",
+  "koenig-warten",
+  "koenig-ziel",
+  "koenig-umkehr",
+  "koenig-hannibal",
+  "eid-schwur",
+  "eid-livius",
+  "eid-polybius",
+  "eid-spur",
+  "meer-abfahrt",
+  "meer-jagd",
+  "meer-luege",
+  "meer-kleider",
+  "meer-rom",
+  "brief-senat",
+  "brief-flotte",
+  "brief-koenig",
+  "hilfe-mago",
+  "hilfe-spanien",
+  "fluss-bilanz",
+  "hieron-enkel"
+ ],
+ "rivers": [
+  {
+   "id": "axios",
+   "name": "Axios",
+   "through": [
+    22.55,
+    40.87
+   ]
+  }
+ ],
+ "stops": [
+  {
+   "id": "auftakt-zelt-valerius-laevinus",
+   "on": {
+    "card": "auftakt-zelt",
+    "cast": "valerius-laevinus"
+   },
+   "event": "xenophanes-passes-the-roman-lines",
+   "facts": [
+    "livy-xenophanes-fools-the-praetor"
+   ],
+   "army": "valerius-laevinus",
+   "place": {
+    "near": "luceria",
+    "east_km": 25,
+    "north_km": -5
+   },
+   "ground": "plain",
+   "doing": "camp",
+   "assume": "Livy says Apulia, round Luceria; the exact place is ours."
+  },
+  {
+   "id": "auftakt-zelt-hannibal",
+   "on": {
+    "card": "auftakt-zelt",
+    "cast": "hannibal"
+   },
+   "event": "xenophanes-passes-the-roman-lines",
+   "facts": [
+    "livy-xenophanes-fools-the-praetor"
+   ],
+   "army": "carthaginian-army",
+   "place": {
+    "near": "capua",
+    "east_km": 10,
+    "north_km": 0
+   },
+   "ground": "hills",
+   "doing": "camp",
+   "assume": "Hannibal's quarters above Capua; the exact place is ours.",
+   "came": {
+    "how": "time",
+    "assume": "Winter lies between; the last film leaves him near Capua, this one meets him in the plain beside the same town."
+   }
+  },
+  {
+   "id": "auftakt-luege-valerius-laevinus",
+   "on": {
+    "card": "auftakt-luege",
+    "cast": "valerius-laevinus"
+   },
+   "event": "xenophanes-passes-the-roman-lines",
+   "facts": [
+    "livy-xenophanes-fools-the-praetor"
+   ],
+   "army": "valerius-laevinus",
+   "place": {
+    "near": "luceria",
+    "east_km": 25,
+    "north_km": -5
+   },
+   "ground": "plain",
+   "doing": "camp",
+   "assume": "Livy says Apulia, round Luceria; the exact place is ours."
+  },
+  {
+   "id": "auftakt-luege-hannibal",
+   "on": {
+    "card": "auftakt-luege",
+    "cast": "hannibal"
+   },
+   "event": "xenophanes-passes-the-roman-lines",
+   "facts": [
+    "livy-xenophanes-fools-the-praetor"
+   ],
+   "army": "carthaginian-army",
+   "place": {
+    "near": "capua",
+    "east_km": 10,
+    "north_km": 0
+   },
+   "ground": "hills",
+   "doing": "camp",
+   "assume": "Hannibal's quarters above Capua; the exact place is ours."
+  },
+  {
+   "id": "auftakt-weg-valerius-laevinus",
+   "on": {
+    "card": "auftakt-weg",
+    "cast": "valerius-laevinus"
+   },
+   "event": "xenophanes-passes-the-roman-lines",
+   "facts": [
+    "livy-xenophanes-fools-the-praetor"
+   ],
+   "army": "valerius-laevinus",
+   "place": {
+    "near": "luceria",
+    "east_km": 25,
+    "north_km": -5
+   },
+   "ground": "plain",
+   "doing": "camp",
+   "assume": "Livy says Apulia, round Luceria; the exact place is ours."
+  },
+  {
+   "id": "auftakt-weg-hannibal",
+   "on": {
+    "card": "auftakt-weg",
+    "cast": "hannibal"
+   },
+   "event": "xenophanes-passes-the-roman-lines",
+   "facts": [
+    "livy-xenophanes-fools-the-praetor"
+   ],
+   "army": "carthaginian-army",
+   "place": {
+    "near": "capua",
+    "east_km": 10,
+    "north_km": 0
+   },
+   "ground": "hills",
+   "doing": "camp",
+   "assume": "Hannibal's quarters above Capua; the exact place is ours."
+  },
+  {
+   "id": "koenig-warten-philip-v",
+   "on": {
+    "card": "koenig-warten",
+    "cast": "philip-v"
+   },
+   "event": "philip-picks-a-side",
+   "facts": [
+    "livy-philip-waited-for-a-winner"
+   ],
+   "army": "philip-v",
+   "place": {
+    "near": "brundisium",
+    "east_km": 385,
+    "north_km": 26
+   },
+   "ground": "hills",
+   "doing": "camp",
+   "assume": "Pella, his capital; the sources do not say where he waited.",
+   "banks": [
+    {
+     "river": "axios",
+     "bank": "right"
+    }
+   ]
+  },
+  {
+   "id": "koenig-warten-hannibal",
+   "on": {
+    "card": "koenig-warten",
+    "cast": "hannibal"
+   },
+   "event": "xenophanes-passes-the-roman-lines",
+   "facts": [
+    "livy-philip-waited-for-a-winner"
+   ],
+   "army": "carthaginian-army",
+   "place": {
+    "near": "capua",
+    "east_km": 10,
+    "north_km": 0
+   },
+   "ground": "hills",
+   "doing": "camp",
+   "assume": "Hannibal's quarters above Capua; the exact place is ours."
+  },
+  {
+   "id": "koenig-ziel-philip-v",
+   "on": {
+    "card": "koenig-ziel",
+    "cast": "philip-v"
+   },
+   "event": "philip-picks-a-side",
+   "facts": [
+    "goldsworthy-philip-limited-war"
+   ],
+   "army": "philip-v",
+   "place": {
+    "near": "brundisium",
+    "east_km": 385,
+    "north_km": 26
+   },
+   "ground": "hills",
+   "doing": "camp",
+   "assume": "Pella, his capital; the sources do not say where he waited.",
+   "banks": [
+    {
+     "river": "axios",
+     "bank": "right"
+    }
+   ]
+  },
+  {
+   "id": "koenig-umkehr-philip-v",
+   "on": {
+    "card": "koenig-umkehr",
+    "cast": "philip-v"
+   },
+   "event": "philip-picks-a-side",
+   "facts": [
+    "lazenby-ten-ships-turned-philip-back"
+   ],
+   "army": "philip-v",
+   "place": {
+    "near": "brundisium",
+    "east_km": 385,
+    "north_km": 26
+   },
+   "ground": "hills",
+   "doing": "camp",
+   "assume": "Pella, his capital; the sources do not say where he waited.",
+   "banks": [
+    {
+     "river": "axios",
+     "bank": "right"
+    }
+   ]
+  },
+  {
+   "id": "koenig-hannibal-philip-v",
+   "on": {
+    "card": "koenig-hannibal",
+    "cast": "philip-v"
+   },
+   "event": "philip-picks-a-side",
+   "facts": [
+    "goldsworthy-philip-limited-war"
+   ],
+   "army": "philip-v",
+   "place": {
+    "near": "brundisium",
+    "east_km": 385,
+    "north_km": 26
+   },
+   "ground": "hills",
+   "doing": "camp",
+   "assume": "Pella, his capital; the sources do not say where he waited.",
+   "banks": [
+    {
+     "river": "axios",
+     "bank": "right"
+    }
+   ]
+  },
+  {
+   "id": "koenig-hannibal-hannibal",
+   "on": {
+    "card": "koenig-hannibal",
+    "cast": "hannibal"
+   },
+   "event": "xenophanes-passes-the-roman-lines",
+   "facts": [
+    "goldsworthy-philip-limited-war"
+   ],
+   "army": "carthaginian-army",
+   "place": {
+    "near": "capua",
+    "east_km": 10,
+    "north_km": 0
+   },
+   "ground": "hills",
+   "doing": "camp",
+   "assume": "Hannibal's quarters above Capua; the exact place is ours."
+  },
+  {
+   "id": "eid-schwur-hannibal",
+   "on": {
+    "card": "eid-schwur",
+    "cast": "hannibal"
+   },
+   "event": "alliance-with-philip",
+   "facts": [
+    "treaty-with-philip"
+   ],
+   "army": "carthaginian-army",
+   "place": {
+    "near": "capua",
+    "east_km": 10,
+    "north_km": 0
+   },
+   "ground": "hills",
+   "doing": "camp",
+   "assume": "Hannibal's quarters above Capua; the exact place is ours."
+  },
+  {
+   "id": "eid-livius-philip-v",
+   "on": {
+    "card": "eid-livius",
+    "cast": "philip-v"
+   },
+   "event": "alliance-with-philip",
+   "facts": [
+    "livy-philip-treaty-terms"
+   ],
+   "army": "philip-v",
+   "place": {
+    "near": "brundisium",
+    "east_km": 385,
+    "north_km": 26
+   },
+   "ground": "hills",
+   "doing": "camp",
+   "assume": "Pella, his capital; the sources do not say where he waited.",
+   "banks": [
+    {
+     "river": "axios",
+     "bank": "right"
+    }
+   ]
+  },
+  {
+   "id": "eid-livius-hannibal",
+   "on": {
+    "card": "eid-livius",
+    "cast": "hannibal"
+   },
+   "event": "alliance-with-philip",
+   "facts": [
+    "livy-philip-treaty-terms"
+   ],
+   "army": "carthaginian-army",
+   "place": {
+    "near": "capua",
+    "east_km": 10,
+    "north_km": 0
+   },
+   "ground": "hills",
+   "doing": "camp",
+   "assume": "Hannibal's quarters above Capua; the exact place is ours."
+  },
+  {
+   "id": "eid-polybius-philip-v",
+   "on": {
+    "card": "eid-polybius",
+    "cast": "philip-v"
+   },
+   "event": "alliance-with-philip",
+   "facts": [
+    "polybius-philip-treaty-after-victory"
+   ],
+   "army": "philip-v",
+   "place": {
+    "near": "brundisium",
+    "east_km": 385,
+    "north_km": 26
+   },
+   "ground": "hills",
+   "doing": "camp",
+   "assume": "Pella, his capital; the sources do not say where he waited.",
+   "banks": [
+    {
+     "river": "axios",
+     "bank": "right"
+    }
+   ]
+  },
+  {
+   "id": "eid-polybius-hannibal",
+   "on": {
+    "card": "eid-polybius",
+    "cast": "hannibal"
+   },
+   "event": "alliance-with-philip",
+   "facts": [
+    "polybius-philip-treaty-after-victory"
+   ],
+   "army": "carthaginian-army",
+   "place": {
+    "near": "capua",
+    "east_km": 10,
+    "north_km": 0
+   },
+   "ground": "hills",
+   "doing": "camp",
+   "assume": "Hannibal's quarters above Capua; the exact place is ours."
+  },
+  {
+   "id": "eid-spur-hannibal",
+   "on": {
+    "card": "eid-spur",
+    "cast": "hannibal"
+   },
+   "event": "alliance-with-philip",
+   "facts": [
+    "hoyos-treaty-shows-rome-surviving"
+   ],
+   "army": "carthaginian-army",
+   "place": {
+    "near": "capua",
+    "east_km": 10,
+    "north_km": 0
+   },
+   "ground": "hills",
+   "doing": "camp",
+   "assume": "Hannibal's quarters above Capua; the exact place is ours."
+  },
+  {
+   "id": "meer-rom-philip-v",
+   "on": {
+    "card": "meer-rom",
+    "cast": "philip-v"
+   },
+   "event": "philips-envoys-caught",
+   "facts": [
+    "livy-philip-loses-a-summer"
+   ],
+   "army": "philip-v",
+   "place": {
+    "near": "brundisium",
+    "east_km": 385,
+    "north_km": 26
+   },
+   "ground": "hills",
+   "doing": "camp",
+   "assume": "Pella, his capital; the sources do not say where he waited.",
+   "banks": [
+    {
+     "river": "axios",
+     "bank": "right"
+    }
+   ]
+  },
+  {
+   "id": "brief-senat-philip-v",
+   "on": {
+    "card": "brief-senat",
+    "cast": "philip-v"
+   },
+   "event": "gracchus-reads-the-letters",
+   "facts": [
+    "livy-gracchus-reads-the-letters"
+   ],
+   "army": "philip-v",
+   "place": {
+    "near": "brundisium",
+    "east_km": 385,
+    "north_km": 26
+   },
+   "ground": "hills",
+   "doing": "camp",
+   "assume": "Pella, his capital; the sources do not say where he waited.",
+   "banks": [
+    {
+     "river": "axios",
+     "bank": "right"
+    }
+   ]
+  },
+  {
+   "id": "brief-flotte-valerius-laevinus",
+   "on": {
+    "card": "brief-flotte",
+    "cast": "valerius-laevinus"
+   },
+   "event": "gracchus-reads-the-letters",
+   "facts": [
+    "livy-rome-sends-a-fleet-against-philip"
+   ],
+   "army": "valerius-laevinus",
+   "place": {
+    "near": "tarentum",
+    "east_km": 10,
+    "north_km": 8
+   },
+   "ground": "hills",
+   "doing": "guard",
+   "assume": "Livy says the coast from Tarentum to Brundisium.",
+   "came": {
+    "how": "time",
+    "assume": "Months lie between; no scene shows the way."
+   }
+  },
+  {
+   "id": "brief-flotte-philip-v",
+   "on": {
+    "card": "brief-flotte",
+    "cast": "philip-v"
+   },
+   "event": "gracchus-reads-the-letters",
+   "facts": [
+    "livy-rome-sends-a-fleet-against-philip"
+   ],
+   "army": "philip-v",
+   "place": {
+    "near": "brundisium",
+    "east_km": 385,
+    "north_km": 26
+   },
+   "ground": "hills",
+   "doing": "camp",
+   "assume": "Pella, his capital; the sources do not say where he waited.",
+   "banks": [
+    {
+     "river": "axios",
+     "bank": "right"
+    }
+   ]
+  },
+  {
+   "id": "brief-koenig-philip-v",
+   "on": {
+    "card": "brief-koenig",
+    "cast": "philip-v"
+   },
+   "event": "gracchus-reads-the-letters",
+   "facts": [
+    "livy-philip-loses-a-summer"
+   ],
+   "army": "philip-v",
+   "place": {
+    "near": "brundisium",
+    "east_km": 385,
+    "north_km": 26
+   },
+   "ground": "hills",
+   "doing": "camp",
+   "assume": "Pella, his capital; the sources do not say where he waited.",
+   "banks": [
+    {
+     "river": "axios",
+     "bank": "right"
+    }
+   ]
+  },
+  {
+   "id": "brief-koenig-valerius-laevinus",
+   "on": {
+    "card": "brief-koenig",
+    "cast": "valerius-laevinus"
+   },
+   "event": "gracchus-reads-the-letters",
+   "facts": [
+    "livy-rome-sends-a-fleet-against-philip"
+   ],
+   "army": "valerius-laevinus",
+   "place": {
+    "near": "tarentum",
+    "east_km": 10,
+    "north_km": 8
+   },
+   "ground": "hills",
+   "doing": "guard",
+   "assume": "Livy says the coast from Tarentum to Brundisium."
+  },
+  {
+   "id": "hilfe-mago-mago",
+   "on": {
+    "card": "hilfe-mago",
+    "cast": "mago"
+   },
+   "event": "mago-sent-to-spain-215",
+   "facts": [
+    "livy-magos-army-sent-to-spain"
+   ],
+   "army": "mago",
+   "place": {
+    "near": "carthage",
+    "east_km": -12,
+    "north_km": -10
+   },
+   "ground": "plain",
+   "doing": "camp",
+   "assume": "He waits at Carthage with his army; the exact place is ours."
+  },
+  {
+   "id": "hilfe-mago-hannibal",
+   "on": {
+    "card": "hilfe-mago",
+    "cast": "hannibal"
+   },
+   "event": "alliance-with-philip",
+   "facts": [
+    "livy-magos-army-sent-to-spain"
+   ],
+   "army": "carthaginian-army",
+   "place": {
+    "near": "capua",
+    "east_km": 10,
+    "north_km": 0
+   },
+   "ground": "hills",
+   "doing": "camp",
+   "assume": "Hannibal's quarters above Capua; the exact place is ours."
+  },
+  {
+   "id": "hilfe-spanien-mago",
+   "on": {
+    "card": "hilfe-spanien",
+    "cast": "mago"
+   },
+   "event": "mago-sent-to-spain-215",
+   "facts": [
+    "livy-magos-army-sent-to-spain"
+   ],
+   "army": "mago",
+   "place": {
+    "near": "carthage",
+    "east_km": -12,
+    "north_km": -10
+   },
+   "ground": "plain",
+   "doing": "camp",
+   "assume": "He waits at Carthage with his army; the exact place is ours."
+  },
+  {
+   "id": "hilfe-spanien-hannibal",
+   "on": {
+    "card": "hilfe-spanien",
+    "cast": "hannibal"
+   },
+   "event": "alliance-with-philip",
+   "facts": [
+    "hoyos-one-reinforcement"
+   ],
+   "army": "carthaginian-army",
+   "place": {
+    "near": "capua",
+    "east_km": 10,
+    "north_km": 0
+   },
+   "ground": "hills",
+   "doing": "camp",
+   "assume": "Hannibal's quarters above Capua; the exact place is ours."
+  },
+  {
+   "id": "fluss-bilanz-philip-v",
+   "on": {
+    "card": "fluss-bilanz",
+    "cast": "philip-v"
+   },
+   "event": "philip-surprised-at-apollonia",
+   "facts": [
+    "hoyos-philip-never-asked"
+   ],
+   "army": "philip-v",
+   "place": {
+    "near": "brundisium",
+    "east_km": 385,
+    "north_km": 26
+   },
+   "ground": "hills",
+   "doing": "camp",
+   "assume": "Pella, his capital; the sources do not say where he waited.",
+   "banks": [
+    {
+     "river": "axios",
+     "bank": "right"
+    }
+   ]
+  },
+  {
+   "id": "fluss-bilanz-hannibal",
+   "on": {
+    "card": "fluss-bilanz",
+    "cast": "hannibal"
+   },
+   "event": "alliance-with-philip",
+   "facts": [
+    "hoyos-philip-not-wanted-in-italy"
+   ],
+   "army": "carthaginian-army",
+   "place": {
+    "near": "capua",
+    "east_km": 10,
+    "north_km": 0
+   },
+   "ground": "hills",
+   "doing": "camp",
+   "assume": "Hannibal's quarters above Capua; the exact place is ours."
+  },
+  {
+   "id": "hieron-enkel-hannibal",
+   "on": {
+    "card": "hieron-enkel",
+    "cast": "hannibal"
+   },
+   "event": "alliance-with-philip",
+   "facts": [
+    "livy-hieronymus-joins-hannibal"
+   ],
+   "army": "carthaginian-army",
+   "place": {
+    "near": "capua",
+    "east_km": 10,
+    "north_km": 0
+   },
+   "ground": "hills",
+   "doing": "camp",
+   "assume": "Hannibal's quarters above Capua; the exact place is ours."
+  }
+ ],
+ "passing": [
+  {
+   "card": "auftakt-zelt",
+   "cast": "gesandte",
+   "why": "Philip's envoys are travellers and no army; scene 1 is their journey."
+  },
+  {
+   "card": "auftakt-luege",
+   "cast": "gesandte",
+   "why": "Philip's envoys are travellers and no army; scene 1 is their journey."
+  },
+  {
+   "card": "auftakt-weg",
+   "cast": "gesandte",
+   "why": "Philip's envoys are travellers and no army; scene 1 is their journey."
+  },
+  {
+   "card": "auftakt-weg",
+   "cast": "begleiter",
+   "why": "Roman guides on the road through the whole beat."
+  },
+  {
+   "card": "koenig-ziel",
+   "cast": "staedte",
+   "why": "The people of Rome's friends on the coast, each in their own town; no field army."
+  },
+  {
+   "card": "koenig-umkehr",
+   "cast": "boote",
+   "why": "Philip's boats are at sea and turn round within the beat."
+  },
+  {
+   "card": "koenig-umkehr",
+   "cast": "schiffe",
+   "why": "Ships at sea through the whole beat."
+  },
+  {
+   "card": "koenig-umkehr",
+   "cast": "staedte",
+   "why": "The people of Rome's friends on the coast, each in their own town; no field army."
+  },
+  {
+   "card": "koenig-hannibal",
+   "cast": "staedte",
+   "why": "The people of Rome's friends on the coast, each in their own town; no field army."
+  },
+  {
+   "card": "eid-schwur",
+   "cast": "gesandte",
+   "why": "Philip's envoys are travellers and no army; scene 1 is their journey."
+  },
+  {
+   "card": "eid-livius",
+   "cast": "boote",
+   "why": "Philip's boats are at sea and turn round within the beat."
+  },
+  {
+   "card": "eid-polybius",
+   "cast": "staedte",
+   "why": "The people of Rome's friends on the coast, each in their own town; no field army."
+  },
+  {
+   "card": "eid-spur",
+   "cast": "ring",
+   "why": "A reading of the treaty: green allies round a small Rome; they never stood there."
+  },
+  {
+   "card": "meer-abfahrt",
+   "cast": "schiff",
+   "why": "The envoys' ship is at sea through the whole beat."
+  },
+  {
+   "card": "meer-abfahrt",
+   "cast": "schiffe",
+   "why": "Ships at sea through the whole beat."
+  },
+  {
+   "card": "meer-jagd",
+   "cast": "schiff",
+   "why": "The envoys' ship is at sea through the whole beat."
+  },
+  {
+   "card": "meer-jagd",
+   "cast": "schiffe",
+   "why": "Ships at sea through the whole beat."
+  },
+  {
+   "card": "meer-luege",
+   "cast": "schiff",
+   "why": "The envoys' ship is at sea through the whole beat."
+  },
+  {
+   "card": "meer-luege",
+   "cast": "schiffe",
+   "why": "Ships at sea through the whole beat."
+  },
+  {
+   "card": "meer-kleider",
+   "cast": "schiff",
+   "why": "The envoys' ship is at sea through the whole beat."
+  },
+  {
+   "card": "meer-kleider",
+   "cast": "schiffe",
+   "why": "Ships at sea through the whole beat."
+  },
+  {
+   "card": "meer-rom",
+   "cast": "schiffe",
+   "why": "Ships at sea through the whole beat."
+  },
+  {
+   "card": "brief-flotte",
+   "cast": "schiffe",
+   "why": "Ships at sea through the whole beat."
+  },
+  {
+   "card": "brief-flotte",
+   "cast": "staedte",
+   "why": "The people of Rome's friends on the coast, each in their own town; no field army."
+  },
+  {
+   "card": "brief-koenig",
+   "cast": "boot",
+   "why": "One ship at sea through the whole beat."
+  },
+  {
+   "card": "brief-koenig",
+   "cast": "schiffe",
+   "why": "Ships at sea through the whole beat."
+  },
+  {
+   "card": "hilfe-mago",
+   "cast": "schiffe",
+   "why": "Ships at sea through the whole beat."
+  },
+  {
+   "card": "hilfe-spanien",
+   "cast": "schiffe",
+   "why": "Ships at sea through the whole beat."
+  },
+  {
+   "card": "fluss-bilanz",
+   "cast": "schiffe",
+   "why": "Ships at sea through the whole beat."
+  },
+  {
+   "card": "fluss-bilanz",
+   "cast": "staedte",
+   "why": "The people of Rome's friends on the coast, each in their own town; no field army."
+  }
+ ],
+ "leaves": [
+  {
+   "army": "fabius",
+   "why": "He camps beside Hannibal in Campania; scene 3 shows him on the ground of Campania, the wide map leaves him out."
+  }
+ ]
+}

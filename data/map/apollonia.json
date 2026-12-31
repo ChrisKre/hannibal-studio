@@ -1,0 +1,60 @@
+{
+ "about": "Apollonia in Illyria, the mouth of the Aous and the bay of Orikon, for episode 12. Made for the storyboard. The coast and the river are drawn as they run today; in antiquity the river ran closer to the town and the sea lay nearer.",
+ "projection": {
+  "kind": "transverse mercator, WGS 84",
+  "lon0": 19.45,
+  "lat0": 40.68,
+  "k0": 1,
+  "why": "Conformal, centred on the stage."
+ },
+ "stage": {
+  "west": -32000,
+  "east": 32000,
+  "south": -18000,
+  "north": 18000,
+  "cell": 20,
+  "why": "64 by 36 km, 16:9"
+ },
+ "water": {
+  "west": -36000,
+  "east": 90000,
+  "south": -60000,
+  "north": 60000,
+  "cell": 150,
+  "riverKm2": 600,
+  "plain": {
+   "radius": 1200,
+   "relief": 60,
+   "km2": 600
+  },
+  "tiles": [
+   "N40_00_E019_00",
+   "N40_00_E020_00",
+   "N41_00_E019_00",
+   "N41_00_E020_00"
+  ],
+  "sea": [
+   "N40_00_E018_00",
+   "N41_00_E018_00"
+  ],
+  "thin": 3,
+  "why": "The Aous and the Apsos"
+ },
+ "tiles": [
+  "N40_00_E019_00"
+ ],
+ "relief": {
+  "azimuth": 315,
+  "altitude": 45,
+  "flat": 160,
+  "top": 1500,
+  "why": "Light from the north-west, as on the other stages."
+ },
+ "shots": {
+  "a": {
+   "x": 0,
+   "y": 0,
+   "width": 30000
+  }
+ }
+}
