@@ -487,6 +487,12 @@ test("Smoke: a signal starts from nothing, rises without a jump and thins away",
   assert.equal(smoke(1.9).length, 0);
   assert.ok(top(2.2) < 0.15 * top(7) && top(4) < top(6), `${top(2.2)} ${top(4)} ${top(7)}`);
   assert.equal(smoke(9.1).length, 0);
+  // A sign meant to be seen: pale, taller, with a fire at its foot; it too starts from the ground.
+  const sign = resolve({ ...f, smoke: [{ at: "eins +2", on: [0, 0], seconds: 20, signal: true, facts: [] }] } as unknown as SceneFile, script, null);
+  const seen = (t: number) => planAt(sign, plain, t).camps;
+  assert.equal(seen(1.9).smoke.length, 0);
+  assert.ok(seen(12).smoke.every((p) => p.pale) && !smoke(5).some((p) => p.pale));
+  assert.ok(Math.max(...seen(12).smoke.map((p) => p.z)) > 1.5 * top(6.9) && seen(12).flames.length > 0 && seen(12).glows.length > 0);
   let before = new Map(smoke(2).map((p) => [p.id, p]));
   for (let t = 2; t < 9; t += 1 / 30) {
     const now = new Map(smoke(t).map((p) => [p.id, p]));

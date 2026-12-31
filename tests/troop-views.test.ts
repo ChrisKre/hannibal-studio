@@ -26,7 +26,7 @@ test("Trial: without its word nothing of it is taken, and the plan is as it was"
   assert.throws(() => scene(file([unit("a", [0, 0])], { views: "four" })), /not known/);
 });
 
-test("Trial: one block for 1,000 men, twice as wide at 24 km as without it, and the same on the screen down to the battle", () => {
+test("Trial: one block for 1,000 men, twice as wide at 24 km as without it, the same on the screen on the way down, and in the battle as large as a fight draws it", () => {
   const count = (foot: number) => planAt(scene(file([unit("a", [0, 0], { men: [{ at: "eins", foot, assume: "invented" }] })], { views: "trial" })), land, 1).blocks.length;
   assert.deepEqual([1000, 2000, 8000, 9000, 12000].map(count), [1, 2, 8, 9, 12]);
   const wide = (more: object) => {
@@ -35,7 +35,8 @@ test("Trial: one block for 1,000 men, twice as wide at 24 km as without it, and 
   };
   const [now, was] = [wide({ ...nine, views: "trial" }), wide({})];
   assert.ok(now / was > 1.8 && now / was < 2.2, `${now / was}`);
-  assert.equal(unitSize(3.5), unitSize(18));
+  assert.equal(unitSize(8), unitSize(18));
+  assert.ok(Math.abs(unitSize(3.9) * 3.9 - unitSize(3.2) * 3.2) < 1e-9, "in the battle it keeps the fight's metres");
   assert.ok(Math.abs(unitSize(39) * 39 - unitSize(30) * 30) < 1e-9, "farther out it keeps its metres");
 });
 
@@ -123,4 +124,64 @@ test("Trial: a chain follows its track, one block for 1,000 men and a wagon afte
   const gone = chainAt(track, [-10000, 8000], 11, 4, 18.75, { x: -10000, y: 8000, r: 700 });
   assert.equal(gone[0]!.shown, 0);
   assert.equal(gone.at(-1)!.shown, 1);
+});
+
+/** A line of two rows that goes into a fight and comes out of it; then the picture opens and its men turn into blocks. */
+const fought = () => {
+  const side = (id: string, at: number[], facing: number, more: object = {}) => ({ ...unit(id, at, { blocks: 9, ...more }), side: id === "g" ? "gauls" : "carthage", keys: [{ at: "eins", points: [at], alpha: 1, facing }] });
+  const line = { groups: [["a", "r"]], front: [[0, 1500], [0, -1500]], middle: [0, 0], faces: [900, 0], assume: "invented" };
+  return scene(file([side("a", [0, 0], 90), side("r", [0, 0], 90, { blocks: 3, ranks: 1 }), side("g", [900, 0], 270)], {
+    views: "trial", lines: [line], camera: [{ at: "eins", look: [0, 0], width_km: 5 }, { at: "eins +12.5", seconds: 5, look: [0, 0], width_km: 24 }],
+    troops: [{ at: 0, look: "men" }, { at: "eins +14", look: "blocks", seconds: 2 }],
+    battles: [{ id: "k", from: "eins +2", until: "eins +12", at: [0, 0], ahead: 90, version: 1, assume: "invented",
+      units: [{ id: "a", group: "a", blocks: 25, files: 5, at: [0, -20], facing: 0 }, { id: "g", group: "g", blocks: 25, files: 5, at: [0, 800], facing: 180 }],
+      steps: [{ at: "eins +3", units: ["g"], do: "march", to: [[0, 500]], pace: "charge", crowd: true, bends: "front" }, { at: "eins +9", units: ["g"], do: "march", to: [[0, 700]], facing: 180, bends: "front" }] }],
+  }));
+};
+
+test("Trial: a fight takes over from a line and gives it back: as many men, as large, and nobody jumps", () => {
+  const s = fought();
+  const men = (t: number, of: string) => planAt(s, land, t).blocks.filter((b) => b.of === `${of}/0` && b.act);
+  for (const who of ["a", "g"]) for (const at of [2, 12]) {
+    const [before, after] = [men(at - 0.02, who).filter((b) => !b.fallen), men(at + 0.02, who)];
+    assert.equal(after.length, 25, `${who} at ${at}`);
+    const far = Math.max(...after.map((b) => Math.min(...before.map((q) => Math.hypot(q.x - b.x, q.y - b.y)))));
+    assert.ok(far < 0.35 * after[0]!.L, `${who} at ${at} s: ${far.toFixed(1)} m, a man's block is ${after[0]!.L.toFixed(1)} m`);
+    assert.ok(Math.abs(before[0]!.L / after[0]!.L - 1) < 0.02, "as large as before");
+  }
+});
+
+test("Trial: rows of one unit stand behind each other, and men turn back into blocks round them", () => {
+  const s = fought();
+  const at = (t: number, of: string) => planAt(s, land, t).blocks.filter((b) => b.of === `${of}/0`);
+  const x = (L: Block[]) => L.map((b) => b.x);
+  assert.ok(Math.max(...x(at(1, "r"))) < Math.min(...x(at(1, "a"))), "the second row stands behind the first");
+  const count = (t: number) => { const l = at(t, "a"); return [l.filter((b) => !b.act).length, l.filter((b) => b.act).length]; };
+  assert.deepEqual([13.9, 15, 16.1].map(count), [[0, 25], [9, 25], [9, 0]]);
+  const z = [14.2, 14.8, 15.4, 15.9].map((t) => at(t, "a").filter((b) => !b.act).reduce((n, b) => n + b.z - 0.05 * b.x - 0.02 * b.y, 0));
+  assert.ok(z.every((v, i) => !i || v > z[i - 1]!), "the blocks rise");
+});
+
+test("Trial: a crowd runs up without order: its files do not stand as files any more", () => {
+  const s = fought();
+  /** How far, on the mean, a man stands beside the file next to him, in lengths of a man's block. */
+  const uneven = (t: number) => {
+    const l = planAt(s, land, t).blocks.filter((b) => b.of === "g/0" && !b.fallen);
+    const y = l.map((b) => b.y).sort((p, q) => p - q);
+    return [0, 1, 2, 3, 4].reduce((n, f) => n + y[5 * f + 4]! - y[5 * f]!, 0) / 5 / l[0]!.L;
+  };
+  assert.ok(uneven(8) > 1.5 * uneven(1.9), `${uneven(1.9)} and ${uneven(8)}`);
+});
+
+test("Trial: who comes into a line or leaves it goes there step by step, and the commander can stay behind", () => {
+  const line = (more: object) => ({ groups: ["a"], front: [[0, 3000], [0, -3000]], middle: [0, 0], faces: [900, 0], assume: "invented", ...more });
+  const group = unit("a", [-1500, 0], { ...nine, leader: { person: "hannibal", stays: "eins +8" }, keys: [{ at: "eins", points: [[-1500, 0]], alpha: 1, facing: 90 }, { at: "eins +8", seconds: 5, points: [[-1500, 2000]] }] });
+  const s = scene(file([group], { views: "trial", lines: [line({ from: "eins +1", until: "eins +7" })] }));
+  const at = (t: number) => { const l = planAt(s, land, t).blocks; return [l.reduce((n, b) => n + b.x / l.length, 0), l.reduce((n, b) => n + b.y / l.length, 0)]; };
+  assert.ok(at(0.5)[0]! < -1400 && at(6)[0]! > -700 && at(14)[0]! < -1400);
+  for (let t = 0.5; t < 14; t += 0.1) assert.ok(Math.hypot(at(t + 0.1)[0]! - at(t)[0]!, at(t + 0.1)[1]! - at(t)[1]!) < 90, `calm at ${t.toFixed(1)}`);
+  const banner = (t: number) => { const l = planAt(s, land, t).leaders[0]!; return [Math.round(l.x), Math.round(l.y)]; };
+  assert.deepEqual(banner(16), banner(8.1));
+  assert.throws(() => scene(file([group], { views: "trial", lines: [line({ from: "eins +7", until: "eins +1" })] })), /leaves its line before/);
+  assert.throws(() => scene(file([unit("a", [0, 0], { swims: true })])), /on trial only/);
 });

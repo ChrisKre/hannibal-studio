@@ -173,12 +173,13 @@ const between2 = ([a, b]: readonly number[], mpu: number): number => mix(a!, b!,
 /**
  * The light of the campaign views: how much brighter the finished picture is, how much of the clouds' shade is gone, and how much of
  * the dark edge is left. From `wide_mpu` on all of it, so that every campaign view is as bright; from there down to the battle evenly less.
+ * The battle by day has part of both too, or its corners sink (`battle`). `night`: the same for a night, which is blue there and not dark: how much brighter, and its tint.
  */
-export function brightAt(mpu: number, map: boolean): { lift: number; shade: number; edge: number } {
+export function brightAt(mpu: number, map: boolean): { lift: number; shade: number; edge: number; night: { lift: number; shade: number; edge: number; tint: [number, number, number] } } {
   const B = LAND.bright;
   const lift = map ? B.lift_map : mix(B.lift[0]!, B.lift[1]!, clamp(Math.log(mpu / LAND.wide_mpu) / Math.log(39 / LAND.wide_mpu)));
   const u = map ? 1 : clamp(Math.log(mpu / LAND.near_mpu) / Math.log(LAND.wide_mpu / LAND.near_mpu));
-  return { lift: mix(1, lift, u), shade: B.shade * u, edge: mix(1, B.edge, u) };
+  return { lift: mix(1, lift, u), shade: mix(B.battle.shade, B.shade, u), edge: mix(B.battle.edge, B.edge, u), night: { lift: mix(1, B.night.lift, u), shade: B.shade * u, edge: mix(1, B.edge, u), tint: B.night.tint.map((v) => mix(1, v, u)) as [number, number, number] } };
 }
 
 /** Trees: how large one stands on a picture so wide, and which share of them, so that a wood covers the same land at every width. */
@@ -260,15 +261,18 @@ export function standCamp(out: Camps, now: CountryNow, c: Country, n: Mark, on: 
       const [u, v] = [((q >> 1) - 1.5) * 0.082 + (square ? 0 : (H(no, 49) - 0.5) * 0.022), (q & 1 ? 1 : -1) * (0.072 + (square ? 0 : 0.018 * H(no, 50)))];
       const [tx, ty] = [x + u * cu - v * su, y + u * su + v * cu];
       const s = 0.9 + 0.24 * H(no, 44);
-      const charred = clamp(3 * burn) * (H(no, 31) < 0.6 ? 1 : 0);
+      // The tents catch one after another, all of them by the time the whole fire is there.
+      const caught = clamp(2.2 * burn - 1.2 * H(no, 32));
+      const charred = clamp(1.5 * caught) * (H(no, 31) < 0.6 ? 1 : 0);
       put("tent", tx, ty, 0.1, [8.4 * s, 5.6 * s, 6.4 * s], C.cloth[no % C.cloth.length]!, (0.86 + 0.26 * H(no, 45)) * (1 - 0.8 * charred), turn + Math.PI / 2 + (square ? 0 : (H(no, 46) - 0.5) * 0.4));
-      if (burn <= 0.02 || H(no, 31) >= 0.17) continue;
+      if (caught <= 0.02 || H(no, 31) >= C.fire.share) continue;
       const [X, Y] = [n.x + tx * r, n.y + ty * r];
       const z = on.height(X, Y) + 3 * k;
-      const size = 5 * s * k * (0.35 + 0.65 * burn);
-      flames(out, H, t, X, Y, z, size, id * 90 + no, burn);
-      out.glows.at(-1)!.alpha *= 0.6;
-      column(out.smoke, H, t, X, Y, z + size, 2 * size, 170 * k, id * 90 + no, burn);
+      const size = C.fire.size * s * k * (0.35 + 0.65 * caught);
+      flames(out, H, t, X, Y, z, size, id * 90 + no, caught);
+      out.glows.at(-1)!.alpha *= C.fire.glow;
+      // Few columns, or the smoke hides the fire and the men who come out of it.
+      if (H(no, 33) < C.fire.smokes) column(out.smoke, H, t, X, Y, z + size, 1.7 * size, 170 * k, id * 90 + no, C.fire.thick * caught);
     }
     if (burn > 0.02) return;
     const [X, Y] = [n.x + x * r, n.y + y * r];

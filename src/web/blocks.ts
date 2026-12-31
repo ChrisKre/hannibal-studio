@@ -289,7 +289,7 @@ export class BlockRenderer {
     const hour = (this.hour = this.light.set(p.light, p.air));
     const { dir } = hour;
     this.land.look(p.t, mpu, p.air.rain, hour.night);
-    this.light.air(cam, rt.width, rt.height, wide, p.t, p.air);
+    this.light.air(cam, rt.width, rt.height, wide, p.t, p.air, hour.night);
 
     // Raised land leans in from below the picture, and shadows fall in from outside it.
     const reach = tall / 2 / Math.sin(TILT);
@@ -349,7 +349,7 @@ export class BlockRenderer {
     const { scene } = this;
     const sky = scene.background;
     scene.background = new T.Color(...SIDE_SKY).multiplyScalar(1 - 0.6 * this.hour!.night);
-    this.light.air(cam, rt.width, rt.height, wide, p.t, p.air);
+    this.light.air(cam, rt.width, rt.height, wide, p.t, p.air, this.hour!.night);
     this.R.setRenderTarget(rt);
     this.R.render(scene, cam);
     scene.background = sky;

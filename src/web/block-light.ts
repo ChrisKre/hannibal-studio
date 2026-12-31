@@ -104,13 +104,13 @@ export class Light {
     // How bright the hour is, for what has no light of its own.
     const e = [...LIGHTS.evening!.sun, ...LIGHTS.evening!.sky].reduce((q, v) => q + v, 0);
     const haze = k.map((v, i) => (0.115 * v + 0.012 * s[i]!) * (1 - 0.45 * light.night)) as Three;
-    // A night stays a night.
-    const lit = 1 - light.night;
-    return { dir, tint: m3("tint"), lift: mix(mix(a.lift, b.lift, light.mix), n.lift, light.night) * mix(1, this.campaign?.lift ?? 1, lit), edge: mix(1, this.campaign?.edge ?? 1, lit), bright: [...s, ...k].reduce((q, v) => q + v, 0) / e, night: light.night, haze };
+    // A night takes nothing from the day's light: it has its own.
+    const [lit, dark] = [1 - light.night, this.campaign?.night];
+    return { dir, tint: m3("tint").map((v, i) => v * mix(1, dark?.tint[i] ?? 1, light.night)) as Three, lift: mix(mix(a.lift, b.lift, light.mix), n.lift, light.night) * mix(1, this.campaign?.lift ?? 1, lit) * mix(1, dark?.lift ?? 1, light.night), edge: mix(this.campaign?.edge ?? 1, dark?.edge ?? 1, light.night), bright: [...s, ...k].reduce((q, v) => q + v, 0) / e, night: light.night, haze };
   }
 
   /** The clouds' shade and lying snow, for a picture of w × h pixels, `wide` metres across, seen by this camera. */
-  air(cam: T.Camera, w: number, h: number, wide: number, t: number, air: Plan["air"]): void {
+  air(cam: T.Camera, w: number, h: number, wide: number, t: number, air: Plan["air"], night: number): void {
     AIR.airN.value = this.nz;
     AIR.airM.value.copy(cam.matrixWorld);
     // Clouds keep a size on the picture without sliding over the land in a zoom: two sizes mixed, like the land's grain.
@@ -119,7 +119,8 @@ export class Light {
     AIR.airP.value.set(one, 2 * one, g % 1, -SHADE.drift * t);
     AIR.airF.value.set(w, h, this.map ? SHADE.map_middle : mix(1, SHADE.map_middle, this.towards), 0);
     // Under a closed sky there is no bright patch and no dark one: the light itself is weak already.
-    const even = Math.max(air.cloud, this.campaign?.shade ?? 0);
+    const c = this.campaign;
+    const even = Math.max(air.cloud, c ? mix(c.shade, c.night.shade, night) : 0);
     const [q, r] = [mix(SHADE.sun, SHADE.map_sun, this.map ? 1 : this.towards), SHADE.sky.map((v, i) => mix(v, SHADE.map_sky[i]!, this.map ? 1 : this.towards))];
     AIR.airS.value.set(mix(q, 1, even), ...(r.map((v) => mix(v, 1, 0.75 * even)) as Three));
     AIR.airW.value = air.lies;

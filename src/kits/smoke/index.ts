@@ -7,6 +7,8 @@ export interface Smoke extends Lockable {
   at: string;
   on: Pos;
   seconds: number;
+  /** A sign meant to be seen from afar (a trial, #976): one tall pale column with a small glow at its foot. */
+  signal?: true;
   facts?: string[];
 }
 export interface SmokeNow {
@@ -14,6 +16,7 @@ export interface SmokeNow {
   /** Seconds since it began. */
   age: number;
   fade: number;
+  signal?: true;
 }
 /** Over how many seconds it thins away after its own. */
 const THINS = 2;
@@ -28,7 +31,7 @@ export const smoke: Kit<Smoke, SmokeNow> = {
   held: false,
   now(x, t, told) {
     const age = t - told.at(x.at);
-    return age >= 0 && age < x.seconds + THINS ? { at: told.place(x.on), age, fade: age <= x.seconds ? 1 : 1 - (age - x.seconds) / THINS } : null;
+    return age >= 0 && age < x.seconds + THINS ? { at: told.place(x.on), age, fade: age <= x.seconds ? 1 : 1 - (age - x.seconds) / THINS, ...(x.signal ? { signal: true as const } : {}) } : null;
   },
   without_facts: "invented",
   // The picture is taken three quarters into each cut; it rises from the start.
