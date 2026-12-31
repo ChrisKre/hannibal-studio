@@ -1,0 +1,61 @@
+{
+ "about": "Campania with Capua, Nola, Naples and Mount Vesuvius, for episode 11. Made for the storyboard; a scene may ask for finer ground. The coast and the rivers are drawn as they run today.",
+ "projection": {
+  "kind": "transverse mercator, WGS 84",
+  "lon0": 14.4,
+  "lat0": 40.97,
+  "k0": 1,
+  "why": "Conformal, centred on the stage."
+ },
+ "stage": {
+  "west": -48000,
+  "east": 48000,
+  "south": -27000,
+  "north": 27000,
+  "cell": 30,
+  "why": "96 by 54 km"
+ },
+ "water": {
+  "west": -60000,
+  "east": 60000,
+  "south": -60000,
+  "north": 60000,
+  "cell": 150,
+  "riverKm2": 200,
+  "plain": {
+   "radius": 1200,
+   "relief": 60,
+   "km2": 300
+  },
+  "tiles": [
+   "N40_00_E013_00",
+   "N40_00_E014_00",
+   "N41_00_E013_00",
+   "N41_00_E014_00",
+   "N41_00_E015_00",
+   "N40_00_E015_00"
+  ],
+  "thin": 3,
+  "why": "Rivers of the plain and the hills, wide enough to be seen"
+ },
+ "tiles": [
+  "N40_00_E013_00",
+  "N40_00_E014_00",
+  "N41_00_E013_00",
+  "N41_00_E014_00"
+ ],
+ "relief": {
+  "azimuth": 315,
+  "altitude": 45,
+  "flat": 160,
+  "top": 1300,
+  "why": "Light from the north-west, as on the other stages."
+ },
+ "shots": {
+  "a": {
+   "x": 0,
+   "y": 0,
+   "width": 30000
+  }
+ }
+}
