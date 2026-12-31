@@ -173,13 +173,13 @@ const between2 = ([a, b]: readonly number[], mpu: number): number => mix(a!, b!,
 /**
  * The light of the campaign views: how much brighter the finished picture is, how much of the clouds' shade is gone, and how much of
  * the dark edge is left. From `wide_mpu` on all of it, so that every campaign view is as bright; from there down to the battle evenly less.
- * `night`: the same for a night, which is blue there and not dark: how much brighter, and its tint.
+ * The battle by day has part of both too, or its corners sink (`battle`). `night`: the same for a night, which is blue there and not dark: how much brighter, and its tint.
  */
-export function brightAt(mpu: number, map: boolean): { lift: number; shade: number; edge: number; night: { lift: number; tint: [number, number, number] } } {
+export function brightAt(mpu: number, map: boolean): { lift: number; shade: number; edge: number; night: { lift: number; shade: number; edge: number; tint: [number, number, number] } } {
   const B = LAND.bright;
   const lift = map ? B.lift_map : mix(B.lift[0]!, B.lift[1]!, clamp(Math.log(mpu / LAND.wide_mpu) / Math.log(39 / LAND.wide_mpu)));
   const u = map ? 1 : clamp(Math.log(mpu / LAND.near_mpu) / Math.log(LAND.wide_mpu / LAND.near_mpu));
-  return { lift: mix(1, lift, u), shade: B.shade * u, edge: mix(1, B.edge, u), night: { lift: mix(1, B.night.lift, u), tint: B.night.tint.map((v) => mix(1, v, u)) as [number, number, number] } };
+  return { lift: mix(1, lift, u), shade: mix(B.battle.shade, B.shade, u), edge: mix(B.battle.edge, B.edge, u), night: { lift: mix(1, B.night.lift, u), shade: B.shade * u, edge: mix(1, B.edge, u), tint: B.night.tint.map((v) => mix(1, v, u)) as [number, number, number] } };
 }
 
 /** Trees: how large one stands on a picture so wide, and which share of them, so that a wood covers the same land at every width. */
