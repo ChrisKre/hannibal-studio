@@ -95,10 +95,13 @@ function bent(c: Country, x: number, y: number): Pair {
   return [x + k * (far * (fbm(x, y, 2300, 361) - 0.5) + near * (fbm(x, y, 420, 363) - 0.5)), y + k * (far * (fbm(x, y, 2300, 362) - 0.5) + near * (fbm(x, y, 420, 364) - 0.5))];
 }
 
-/** The land's own woods, cell by cell as `BlockGround.wood`, and metres to the nearest track, by the ground's cells. */
-export function growCountry(g: BlockGround, c: Country): { wood: Float32Array; track: Uint8Array } {
+/**
+ * The land's own woods, cell by cell as `BlockGround.wood`, how dark the ground is under them, and metres to the nearest track, by the
+ * ground's cells. `passed`: metres to where troops stand or pass. No tree stands there, so the ground is not dark there either.
+ */
+export function growCountry(g: BlockGround, c: Country, passed: (x: number, y: number) => number = () => Infinity): { wood: Float32Array; shade: Float32Array; track: Uint8Array } {
   const [ww, wh] = [Math.ceil(g.w / WOOD_STEP), Math.ceil(g.h / WOOD_STEP)];
-  const wood = Float32Array.from(g.wood);
+  const [wood, shade] = [Float32Array.from(g.wood), new Float32Array(g.wood.length)];
   const { near, far } = LAND.woods.bank;
   for (let j = 0; j < wh; j++) for (let i = 0; i < ww; i++) {
     const [x, y] = [g.west + (i + 0.5) * WOOD_STEP * g.cell, g.north - (j + 0.5) * WOOD_STEP * g.cell];
@@ -116,6 +119,10 @@ export function growCountry(g: BlockGround, c: Country): { wood: Float32Array; t
     const own = X === x && Y === y ? wood[o]! : between(g.wood, ww, wh, g.west, g.north, WOOD_STEP * g.cell, X, Y);
     for (const q of c.woods) v = Math.max(v, clamp((q.wide * mix(0.75, 1.25, fbm(x, y, 800, 371)) + ragged - away(q.line, x, y)) / 90));
     wood[o] = Math.max(wooded(c, x, y) ? own : 0, v);
+  }
+  for (let j = 0; j < wh; j++) for (let i = 0; i < ww; i++) {
+    const d = passed(g.west + (i + 0.5) * WOOD_STEP * g.cell, g.north - (j + 0.5) * WOOD_STEP * g.cell);
+    shade[j * ww + i] = wood[j * ww + i]! * smooth(clamp((d - LAND.woods.troops) / 80));
   }
   const track = new Uint8Array(g.w * g.h).fill(TRACK_FAR);
   const reach = Math.ceil(TRACK_FAR / g.cell);
@@ -143,7 +150,7 @@ export function growCountry(g: BlockGround, c: Country): { wood: Float32Array; t
       track[j * g.w + i] = Math.min(track[j * g.w + i]!, Math.round(TRACK_FAR * clamp((u - 0.35) / 0.65)));
     }
   }
-  return { wood, track };
+  return { wood, shade, track };
 }
 
 function away(line: readonly Pair[], x: number, y: number): number {

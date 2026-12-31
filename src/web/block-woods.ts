@@ -166,7 +166,7 @@ export class Woods {
     return q;
   }
   /** Metres to the nearest place troops pass at any second of the scene. */
-  private passed(x: number, y: number): number {
+  passed(x: number, y: number): number {
     const g = this.g;
     const [w, h] = [Math.ceil((g.w * g.cell) / PASS), Math.ceil((g.h * g.cell) / PASS)];
     if (!this.passes) {
