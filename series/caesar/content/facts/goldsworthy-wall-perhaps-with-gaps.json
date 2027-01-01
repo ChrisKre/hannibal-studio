@@ -8,6 +8,9 @@
   ],
   "status": "compared",
   "hook": "Was the wall one unbroken line? This book leaves it open",
+  "disputed_by": [
+    "landmark-wall-not-continuous"
+  ],
   "compared": {
     "hash": "e544396b1f19ad216b37f660e35385c730f67af03f6946e3c54f023912e26f51"
   }
