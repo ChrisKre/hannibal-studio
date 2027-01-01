@@ -18,7 +18,8 @@
   "status": "compared",
   "hook": "Plutarch has fewer people and twice as many fighters",
   "disputed_by": [
-    "caesar-368000-on-the-lists"
+    "caesar-368000-on-the-lists",
+    "appian-200000-helvetii"
   ],
   "compared": {
     "hash": "27107cb30de59a23d437b40ac0deeb69c0b1774ac964e4dcc314574908bf45f8"

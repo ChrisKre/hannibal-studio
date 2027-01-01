@@ -13,6 +13,9 @@
   ],
   "status": "compared",
   "hook": "What holds the enemy back tells Caesar when to strike",
+  "disputed_by": [
+    "dio-ariovistus-forgets-the-women"
+  ],
   "compared": {
     "hash": "376bc8105944455f182823c19d749b3f39cb86669f40848c31061f0f7493cfc8"
   }
