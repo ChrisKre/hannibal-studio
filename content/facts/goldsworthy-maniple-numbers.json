@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says each of the legion's three heavy lines had ten maniples, the basic tactical unit: about 120 men each in the first two lines, up to 160 in times of crisis, and always sixty in the third",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p46"
+    }
+  ],
+  "when": "third century BC",
+  "hook": "The legion fights in blocks of about 120 men, and of sixty at the back",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "b97ae50510b01301797fd4bd96cc9b5940fe31bdfa2af620b55cfad748bc41f5"
+  }
+}

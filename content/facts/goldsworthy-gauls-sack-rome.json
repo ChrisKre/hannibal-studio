@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says a Roman army was routed at the River Allia in 390 and a band of Gauls sacked the city, but that little permanent damage was done and Rome's growth was checked only for a time",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p36"
+    }
+  ],
+  "when": "390 BC",
+  "hook": "A band of Gauls once sacked Rome, and the city went on growing",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "1e6e72ffaa30ce797dcf8c6df393e60dcf24e3edb8057843439980e7b12b1cd5"
+  }
+}

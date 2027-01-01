@@ -1,0 +1,19 @@
+{
+  "claim": "Goldsworthy says the first two lines of the legion carried the pilum, a heavy javelin whose weight, gathered behind a small point, let it punch through a shield and reach the man behind; even when it wounded nobody it was hard to pull out, which often forced an enemy to drop his shield",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p47"
+    },
+    {
+      "source": "goldsworthy-punic-wars-2000-p48"
+    }
+  ],
+  "when": "by the last quarter of the third century BC",
+  "hook": "Even a javelin that misses the man can cost him his shield",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "42b1c14a2f38a7ea69b8e52dfaf9b960735e25c27b20a45aeb81e72a0677ba2e"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says Rome turned beaten enemies into loyal but clearly subordinate allies, and that its growing body of citizens together with these allies gave it reserves of soldiers far greater than Carthage's",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p39"
+    }
+  ],
+  "when": "third century BC",
+  "hook": "Beaten enemies became allies, and allies added to the men Rome could call up",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "9e4e6ef773785d9e9e2e6fba6cb8b11109d68fe8a6d6e197968185bd5b3f037f"
+  }
+}

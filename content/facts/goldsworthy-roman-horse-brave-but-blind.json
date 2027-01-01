@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says a legion always had 300 horsemen, drawn from Rome's wealthiest citizens; they were normally brave and inclined to single combat, and their chief tactic was the headlong charge, but they showed little skill as scouts",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p48"
+    }
+  ],
+  "when": "third century BC",
+  "hook": "Rome's horsemen liked to charge, but showed little skill at scouting",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "64fc5aebfbc9fe2662d1549fa7354329dc974df0f8c53f878f24fca7c3e69b4a"
+  }
+}

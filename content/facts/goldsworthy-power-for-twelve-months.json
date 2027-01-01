@@ -1,0 +1,19 @@
+{
+  "claim": "Goldsworthy says it was a fundamental principle at Rome that no one man should gain unrivalled power: two consuls with equal authority held office for twelve months, and only at times of great crisis was a single dictator appointed above them, for no more than six months",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p43"
+    },
+    {
+      "source": "goldsworthy-punic-wars-2000-p44"
+    }
+  ],
+  "when": "third century BC",
+  "hook": "Rome shares its highest office between two men and takes it back after a year",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "dfe40e05a4a4e88b628e726f9ab1caec558c541af44aa2a775508b92bfa0433c"
+  }
+}

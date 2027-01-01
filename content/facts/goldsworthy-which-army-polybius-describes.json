@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says our most detailed picture of the Roman army comes from Polybius, but that it is hard to know whether all he describes held throughout the Punic Wars; the description seems to be set in the Second Punic War, though some have argued for the mid second century",
+  "kind": "open question",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p45"
+    }
+  ],
+  "when": "Second Punic War or mid second century BC",
+  "hook": "The best description of the Roman army may not fit every year of these wars",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "c59133f8ec2a2d08a555b7676c6e41356e7746d67b1a46a5997f0367b9cad220"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says the poorer citizens and the youngest served in the legion as light infantry, the velites, normally 1,200 beside 3,000 heavy infantry; they had light javelins and a round shield, and many covered their helmets with animal skin, often wolfskin, so that their officers could pick them out",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p48"
+    }
+  ],
+  "when": "third century BC",
+  "hook": "Rome's light troops: the poor and the young, many with a wolfskin over the helmet",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "0fb6da310e82e9f3032577f7f57f70a4eb67894524caa5830891573388da8c41"
+  }
+}

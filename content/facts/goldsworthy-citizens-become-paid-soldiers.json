@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says Rome paid its citizen soldiers for as long as they served from the beginning of the fourth century on, and that the law required no more than sixteen campaigns of a man; in effect the militia had turned into something like a conscript army",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p45"
+    }
+  ],
+  "when": "from the early fourth century BC",
+  "hook": "Rome's soldiers were citizens called up by the state, with pay and harsh discipline",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "be34027fb4c44c0a5285ad427d4083894befaf5269d39d5eae4b921c3f434ce8"
+  }
+}

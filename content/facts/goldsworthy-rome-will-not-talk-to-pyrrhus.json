@@ -1,0 +1,19 @@
+{
+  "claim": "Goldsworthy says King Pyrrhus of Epirus, who came to Italy on behalf of Tarentum with a pike phalanx and war elephants, inflicted two heavy defeats on Roman armies but was eventually beaten; the Romans refused to negotiate after his victories, which surprised a king who expected wars to end in a negotiated peace",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p38"
+    },
+    {
+      "source": "goldsworthy-punic-wars-2000-p39"
+    }
+  ],
+  "when": "before the First Punic War",
+  "hook": "A king with war elephants beats the Romans twice, and they will not talk to him",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "b704088ad95f7673a6cbdcfb16c3b4dbc97efd221e770d088609a469b3821487"
+  }
+}

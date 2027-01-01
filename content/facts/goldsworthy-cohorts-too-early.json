@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy thinks writers other than Polybius who mention legionary cohorts in the Punic Wars are probably guilty of anachronism: nothing shows that the cohort was a permanent part of the third-century legion, and the word most probably meant any temporary formation larger than a maniple",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p46"
+    }
+  ],
+  "when": "third century BC",
+  "hook": "Cohorts in the stories of this war may come from a later Roman army",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "f0b0ab5fdef60ee9a9524edae90e9ca8c62e32f27cddfef413fec30f91a69698"
+  }
+}

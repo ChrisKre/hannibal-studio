@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says Carthage could raise hired and allied troops fairly quickly, but that turning them into an efficient army took time and care; an experienced army was hard to replace, and this often made Punic generals more tentative and, with a few notable exceptions, far less aggressive than Roman ones",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p36"
+    }
+  ],
+  "when": "third century BC",
+  "hook": "Why a Carthaginian general often thought twice before risking his army",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "75be150da4f899928c58cf5a95fa19f50ac34e43ead11ab0c8501ad0a97340eb"
+  }
+}

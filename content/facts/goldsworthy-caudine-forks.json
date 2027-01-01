@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says a Roman army surrendered to the Samnites at the Caudine Forks in 321, one of the disasters on the way to Rome's defeat of the Samnites, Etruscans and Gauls",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p38"
+    }
+  ],
+  "when": "321 BC",
+  "hook": "A whole Roman army gives itself up, and Rome still beats the Samnites in the end",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "ab5435e79be561fa937cb5c6f48d8e46682d26421a9f01f67f7260c045b24f4d"
+  }
+}

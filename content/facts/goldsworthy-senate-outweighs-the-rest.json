@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy reports that Polybius explained Rome's stability by a mixed constitution, in which consuls, Senate and popular assemblies balanced each other, but that most modern commentators believe the Senate was the dominant force",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p43"
+    }
+  ],
+  "when": "third century BC",
+  "hook": "Polybius saw a balance of powers at Rome; most modern commentators see the Senate on top",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "7e1982042df15b1a1b53a5cffd6178cd6339fc36bdcfabb2836ae572e82920d7"
+  }
+}

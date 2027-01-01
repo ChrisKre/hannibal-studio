@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says the consuls, Rome's senior commanders, were not professional soldiers: a political career mixed military and civil posts, and a man had to have served ten campaigns with the army before he could stand for office",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p40"
+    }
+  ],
+  "when": "third century BC",
+  "hook": "Rome's generals were politicians, but politicians who had served in the army",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "e7bfad061af1145cf7edae2fcdc152ec9bdbd1e8f23ea5bd682711ac5bfaf132"
+  }
+}

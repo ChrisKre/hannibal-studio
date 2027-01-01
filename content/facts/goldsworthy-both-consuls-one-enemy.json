@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says the consuls expected to be given the most important enemies to fight, and that on the rare occasions when both were sent against a single enemy it was a sign of a massive effort against an especially dangerous threat",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p40"
+    }
+  ],
+  "when": "third century BC",
+  "hook": "When Rome sends both consuls against one enemy, it takes him very seriously",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "dffb5f4a93586764b69237d696948d618852c12cb69a5277a6ece4e91c776c9c"
+  }
+}

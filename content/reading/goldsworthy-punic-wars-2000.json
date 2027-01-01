@@ -1887,6 +1887,165 @@
       ],
       "covered": [],
       "note": "No endnote on the page; note 16 (p36) points to the book's chapter 12, on Zama."
+    },
+    "p36": {
+      "date": "2027-01-01",
+      "hash": "bb9a14dcf425cad8cbadc7f329b713db05c3cde65775e22eccf96e815abe7cdc",
+      "facts": [
+        "goldsworthy-punic-armies-hard-to-replace",
+        "goldsworthy-rome-founding-legend",
+        "goldsworthy-gauls-sack-rome",
+        "goldsworthy-latin-settlement"
+      ],
+      "covered": [],
+      "note": "Endnote 16 points to the book's chapter 12 (Zama). p37 is a map page without a passage."
+    },
+    "p38": {
+      "date": "2027-01-01",
+      "hash": "29d234c75b61533b399a70e35965873926cdba1cd4e952a8b7238d7d0302d54c",
+      "facts": [
+        "goldsworthy-latin-settlement",
+        "goldsworthy-rome-shares-its-citizenship",
+        "goldsworthy-caudine-forks",
+        "goldsworthy-rome-will-not-talk-to-pyrrhus"
+      ],
+      "covered": [
+        "goldsworthy-appia-rome-to-capua"
+      ],
+      "note": "Endnote 17: Cornell, The Beginnings of Rome. No ancient passage named."
+    },
+    "p39": {
+      "date": "2027-01-01",
+      "hash": "69676bbe0cd5ce14b85475ea158847b2d32eba1487b9aadcb148019b804f0b29",
+      "facts": [
+        "goldsworthy-rome-will-not-talk-to-pyrrhus",
+        "goldsworthy-rome-has-more-men",
+        "goldsworthy-rich-vote-first",
+        "goldsworthy-senate-steers-policy"
+      ],
+      "covered": [],
+      "note": "Endnote 18: Cornell; Oakley; Plutarch, Pyrrhus 18-20 on the refusal to negotiate (not in the library)."
+    },
+    "p40": {
+      "date": "2027-01-01",
+      "hash": "46a725fda68948da633de682d818fb68cdc4ce2317b8d648bc6626ba88f2db41",
+      "facts": [
+        "goldsworthy-senate-steers-policy",
+        "goldsworthy-both-consuls-one-enemy",
+        "goldsworthy-consuls-not-professionals"
+      ],
+      "covered": [],
+      "note": "No endnote."
+    },
+    "p41": {
+      "date": "2027-01-01",
+      "hash": "2e43ebc9919acb31bd21c6c3623472e85833ad940ab465b2ce5f3151a2354b88",
+      "facts": [
+        "goldsworthy-votes-for-a-family-name"
+      ],
+      "covered": [],
+      "note": "Endnote 19: Polybius 6.53-54 on funerals (not in the library)."
+    },
+    "p42": {
+      "date": "2027-01-01",
+      "hash": "5f1c7ca08e88fdc8ff9f080cf49dc351389a1d42afa7e21e393e11ec43d75284",
+      "facts": [
+        "goldsworthy-no-senator-defects",
+        "goldsworthy-no-family-parties"
+      ],
+      "covered": [],
+      "note": "No endnote. The triumph and the spolia opima are left for a video that needs them."
+    },
+    "p43": {
+      "date": "2027-01-01",
+      "hash": "2ff79b792b13311a8e69f179fce0b321785fd3b573813a43433f91944954642f",
+      "facts": [
+        "goldsworthy-no-family-parties",
+        "goldsworthy-senate-outweighs-the-rest",
+        "goldsworthy-power-for-twelve-months"
+      ],
+      "covered": [],
+      "note": "Endnote 20: Caven, Lazenby and Scullard as holders of the faction view."
+    },
+    "p44": {
+      "date": "2027-01-01",
+      "hash": "f075a5a785a08fdece8130f7605f94aa1186465e4667d6ddf2028b3dc80e7a68",
+      "facts": [
+        "goldsworthy-power-for-twelve-months"
+      ],
+      "covered": [
+        "goldsworthy-dictator-since-249"
+      ],
+      "note": "Endnote 21: Polybius 6.11-19, 6.43-58 (only 6.58 is in the library), Walbank 1, Gelzer, Millar."
+    },
+    "p45": {
+      "date": "2027-01-01",
+      "hash": "7a7c88c0ba6086b5664c90f60dbe6537f37284503d01e7cedc26c8eb953f6ed7",
+      "facts": [
+        "goldsworthy-citizens-become-paid-soldiers",
+        "goldsworthy-which-army-polybius-describes",
+        "goldsworthy-three-lines-by-age"
+      ],
+      "covered": [],
+      "note": "Endnotes 22 and 23: Keppie, Gabba, Rawson; Polybius 6.19-42 (6.19-26 is not in the library), Walbank 1."
+    },
+    "p46": {
+      "date": "2027-01-01",
+      "hash": "973fedf4682acbc6f44863cc486a8442d0eba5d0bfc38bfbb511bd8045eb7978",
+      "facts": [
+        "goldsworthy-three-lines-by-age",
+        "goldsworthy-maniple-numbers",
+        "goldsworthy-cohorts-too-early",
+        "goldsworthy-heavy-roman-shield"
+      ],
+      "covered": [],
+      "note": "Endnote 24: Polybius 11.23.1 and 11.33.1 on the cohort, Walbank 2, Bell."
+    },
+    "p47": {
+      "date": "2027-01-01",
+      "hash": "310e9d8bd66f746b87b3e0f35aaf4d6e4451161a38654527cf15b6409ab1dcea",
+      "facts": [
+        "goldsworthy-heavy-roman-shield",
+        "goldsworthy-pilum-sticks-in-the-shield"
+      ],
+      "covered": [
+        "goldsworthy-spanish-swords"
+      ],
+      "note": "Endnote 25: Kimmig on the shield from Egypt, Connolly, Bishop and Coulston. Helmets, greaves and mail are not written as facts yet."
+    },
+    "p48": {
+      "date": "2027-01-01",
+      "hash": "0400b079f6208369cb8533ab2181c3b63855e1225a3c665daed1c2d48d7ac1cb",
+      "facts": [
+        "goldsworthy-pilum-sticks-in-the-shield",
+        "goldsworthy-velites-in-wolfskin",
+        "goldsworthy-roman-horse-brave-but-blind"
+      ],
+      "covered": [],
+      "note": "Endnotes 26 and 27: Polybius 2.33.4 (not in the library); Samuels, whose reform of 211 he rejects."
+    },
+    "p49": {
+      "date": "2027-01-01",
+      "hash": "42bdd398c83366aa6554579c4e70624098dd17683e181b8525b079e236c4d28f",
+      "facts": [
+        "goldsworthy-nobody-commands-alone"
+      ],
+      "covered": [],
+      "note": "Endnote 28: Plutarch, Cato 1 (Cato's grandfather, p48), Connolly on the saddle."
+    },
+    "p50": {
+      "date": "2027-01-01",
+      "hash": "6bc34bfa51f253ac5302de3fbee1ee1daa669d5ba491227651d2e198e50031d5",
+      "facts": [
+        "decimation-and-barley",
+        "goldsworthy-two-legions-for-each-consul"
+      ],
+      "covered": [
+        "roman-camp-square",
+        "roman-camp-always-the-same",
+        "roman-camp-guards-on-the-palisade"
+      ],
+      "note": "Endnote 29: Polybius 6.35.6-38.4 (in the library), Livy 44.33 (not in the library)."
     }
   }
 }
