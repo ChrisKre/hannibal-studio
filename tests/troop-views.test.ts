@@ -213,3 +213,38 @@ test("Trial: who flees with haste is farther away, and the last of them fade bef
   assert.ok(them(flight(1.6), 10).every((b) => (b.there ?? 1) === 1) && them(flight(1.6), 11.95).every((b) => b.there! < 0.1));
   assert.throws(() => flight(3), /haste/);
 });
+
+test("Trial: a boat and a swimming horse are as large as they say, and every boat leads horses on a rope that can be seen", () => {
+  const water: Footing = { height: () => 40, shore: () => -1000 };
+  const at = (boat: number, horse: number, views?: string) => {
+    const swimmer = (id: string, element: string, x: number, size: number) => ({ ...unit(id, [x, 0]), element, size });
+    return planAt(scene(file([swimmer("b", "boat", 0, boat), swimmer("h", "horse", -30, horse)], { ...(views ? { views } : {}), camera: [{ at: "eins", look: [0, 0], width_km: 2 }] })), water, 1);
+  };
+  const boat = (p: ReturnType<typeof at>) => p.props.find((q) => q.kind === "canoe")!;
+  const horse = (p: ReturnType<typeof at>) => p.blocks.find((b) => b.act?.kind === "horse")!;
+  const ratio = (a: number, b: number) => boat(at(a, 1, "trial")).s / boat(at(b, 1, "trial")).s;
+  assert.ok(Math.abs(ratio(2.4, 1.8) - 2.4 / 1.8) < 1e-6, "sizes in between count");
+  assert.equal(boat(at(2.4, 1)).s, boat(at(1.8, 1)).s, "off trial there are two sizes as before");
+  assert.ok(Math.abs(horse(at(1, 2, "trial")).L / horse(at(1, 1, "trial")).L - 2) < 1e-6);
+  const p = at(2.4, 2, "trial");
+  assert.equal(p.flat.ropes.length, 1);
+  assert.equal(at(2.4, 2).flat.ropes.length, 0);
+  assert.ok(boat(p).x - horse(p).x > 0.5 * boat(p).s + 0.5 * horse(p).L, "the horse is clear of the stern");
+});
+
+test("Trial: a banner stays with its men through a battle and after it, and never jumps", () => {
+  const side = (id: string, at: number[], facing: number, more: object = {}) => ({ ...unit(id, at, { blocks: 9, ...more }), side: id === "g" ? "gauls" : "carthage", keys: [{ at: "eins", points: [at], alpha: 1, facing }] });
+  const s = scene(file([side("a", [0, 0], 90, { leader: { person: "hanno" } }), side("g", [900, 0], 270)], {
+    views: "trial", camera: [{ at: "eins", look: [0, 0], width_km: 3 }], troops: [{ at: 0, look: "men" }],
+    battles: [{ id: "k", from: "eins +1", until: "eins +9", at: [0, 0], ahead: 90, version: 1, assume: "invented",
+      units: [{ id: "a", group: "a", blocks: 25, files: 5, at: [0, 0], facing: 0 }, { id: "g", group: "g", blocks: 25, files: 5, at: [0, 900], facing: 180 }],
+      steps: [{ at: "eins +2", units: ["a"], do: "march", to: [[200, 0]], facing: 180 }] }],
+  }));
+  let was: { x: number; y: number } | null = null;
+  for (let t = 0.5; t < 11; t += 0.25) {
+    const [l, ...more] = planAt(s, land, t).leaders;
+    assert.ok(l && !more.length, `one banner at ${t}`);
+    if (was) assert.ok(Math.hypot(l.x - was.x, l.y - was.y) < 45, `no jump at ${t}: ${Math.hypot(l.x - was.x, l.y - was.y).toFixed(0)} m`);
+    was = l;
+  }
+});

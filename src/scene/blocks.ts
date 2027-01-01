@@ -113,6 +113,8 @@ export interface Act {
   /** Nobody's soldier: a man, a woman or a child of a people on the move, and how many metres he stands above the ground. */
   folk?: "man" | "woman" | "child";
   up?: number;
+  /** On trial: a horse led through the water, without a cloth on its back. */
+  led?: true;
   /** How much of a man is seen at a place: who steps off a boat is seen from the bank on. */
   seen?: (x: number, y: number) => number;
   /** One man of an army on the campaign map (host.ts): how tall he stands, in metres; then the block is he alone. */
@@ -647,6 +649,41 @@ function handBack(scene: Scene, on: Footing, t: number, blocks: Block[]): Block[
   return blocks;
 }
 
+/** Does the group fight at `t`, or do its men still walk to their places after it? Then its banner goes by the men and not by its mark. */
+const fought = (s: Scene, group: string, t: number): boolean =>
+  s.file.battles.some((b) => b.units.some((u) => u.group === group) && t >= timeOf(b.from, s.beats) && (b.until === undefined || t < timeOf(b.until, s.beats) + AFTER.walk));
+/**
+ * On trial: the banners of a group whose men are in a battle, each behind the men of its unit who stand. In a fight they look
+ * every way and turn about in a second; the banner follows what they did over the last seconds, and stands among them while
+ * they look nowhere in particular.
+ */
+function bannersInFight(scene: Scene, g: Group, on: Footing, t: number, wide: number, blocks: readonly Block[]): LeaderStand[] {
+  const standing = (l: readonly Block[], of?: string) => l.filter((b) => (of ? b.of === of : b.of.slice(0, b.of.lastIndexOf("/")) === g.id) && !b.fallen && b.side !== "trodden");
+  const seenAt = (of: string, l: readonly Block[], T: number) => {
+    const sum = (f: (b: Block) => number) => l.reduce((a, b) => a + f(b) / l.length, 0);
+    const [x, y, c, s] = [sum((b) => b.x), sum((b) => b.y), sum((b) => Math.cos(b.h)), sum((b) => Math.sin(b.h))];
+    const h = Math.atan2(s, c);
+    // As deep as a full rectangle of this spread is.
+    const deep = Math.sqrt(12 * sum((b) => ((b.x - x) * Math.cos(h) - (b.y - y) * Math.sin(h)) ** 2)) + l[0]!.L;
+    const n = { group: g.id, index: Number(of.slice(of.lastIndexOf("/") + 1)), x, y, alpha: sum((b) => b.there ?? 1) } as Mark;
+    const leader = bannerClose(scene, g, n, h, deep, wide, T, on);
+    return leader && { leader, x, y, off: [(leader.x - x) * Math.hypot(c, s), (leader.y - y) * Math.hypot(c, s)] as Pair };
+  };
+  return [...new Set(standing(blocks).map((b) => b.of))].flatMap((of) => {
+    const now = seenAt(of, standing(blocks, of), t);
+    if (!now) return [];
+    if (g.leader!.place) return [now.leader];
+    const offs = [now.off];
+    for (let ago = 0.5; ago <= 6; ago += 0.5) {
+      const l = inBattle(scene, g.id, t - ago) ? standing(fighting(scene, on, t - ago, "men"), of) : [];
+      const then = l.length ? seenAt(of, l, t) : null;
+      if (then) offs.push(then.off);
+    }
+    const [x, y] = [0, 1].map((i) => (i ? now.y : now.x) + offs.reduce((a, q) => a + q[i]!, 0) / offs.length) as Pair;
+    return [{ ...now.leader, x, y, z: bannerFoot(on, x, y, now.leader.side) }];
+  });
+}
+
 /** Which man of the picture it is: `k` counts him within his unit (men.ts). */
 export const soldierId = (q: Block, k: number): string => `${q.of} ${q.act!.unit} ${k}`;
 /** Where the men of these blocks stand, in every look of the troops. */
@@ -764,7 +801,7 @@ export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: M
   const land: CountryNow = { camps: [], villages: [] };
   const night = Math.min(1, Math.max(0, ...m.moods.filter((q) => q.mood === "night").map((q) => q.strength)));
   const canoes: { x: number; y: number; z: number; h: number; s: number; alpha: number }[] = [];
-  const horses: { x: number; y: number; z: number; alpha: number }[] = [];
+  const horses: { x: number; y: number; z: number; alpha: number; size: number; drawn: Block; ring: Flat["rings"][number] }[] = [];
   const rafts = m.marks.filter((q) => q.element === "raft" && q.alpha > 0.5);
   const slope = (x: number, y: number, d: number): [number, number, number] => {
     const [a, b] = [on.height(x - d, y) - on.height(x + d, y), on.height(x, y + d) - on.height(x, y - d)];
@@ -963,7 +1000,8 @@ export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: M
     const [cx, cy] = [Math.cos(h), -Math.sin(h)];
     if (n.element === "boat") {
       const big = (n.size ?? 1) > 1.2;
-      const s = (big ? CLOSE.large_boat : CLOSE.boat) * u0;
+      // On trial a boat is as large as its `size` says; elsewhere there are two sizes.
+      const s = (trial ? CLOSE.boat * (n.size ?? 1) : big ? CLOSE.large_boat : CLOSE.boat) * u0;
       const roll = { roll: 0.05 * Math.sin(t * 2.4 + id), pitch: 0.035 * bob, ...there };
       // Boats that men step out of lie at the bank, wherever in the shallows their mark stands.
       const bank = landings(scene, all).get(of)?.reduce<Pair | null>((p, q) => (p && Math.hypot(p[0] - n.x, p[1] - n.y) < Math.hypot(q[0] - n.x, q[1] - n.y) ? p : q), null);
@@ -977,7 +1015,7 @@ export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: M
         block({ x: bx + p * s * cx + q * s * cy, y: by + p * s * cy - q * s * cx, z: z + 0.135 * s + b * 0.45 + 0.012 * s * Math.max(0, Math.sin(t * 3.2 + i * 0.9 + id)), h, ...roll }, [b, b, b * 0.9], n.side, "none");
         acts("crew", i, id);
       });
-      if (!big) canoes.push({ x: bx, y: by, z, h, s, alpha: a });
+      if (!big || trial) canoes.push({ x: bx, y: by, z, h, s, alpha: a });
       if (trial) {
         const back = (T: number): Pair => (T >= t ? [n.x, n.y] : was(track, T, [n.x, n.y], t));
         (flat.foam ??= []).push(...foamOf({ x: bx, y: by, h, s, id, alpha: a * (1 - rest) }, t, back, (T) => gone(track, T, back(T)), (x, y) => smooth(-on.shore(x, y) / (0.12 * s)), z, H));
@@ -1028,11 +1066,12 @@ export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: M
       if (swims) flat.rings.push({ x: px, y: py, z, r: 20 * k, id, alpha: a });
     } else if (n.element === "horse") {
       const e = PIECES["block.horse"]!.block;
-      const k = (u0 * CLOSE.swimming_horse) / e[0]!;
-      block({ x: n.x, y: n.y, z: z + (bob - 3.4) * k, h, pitch: 0.1 * Math.sin(t * 2.8 + id), ...there }, e.map((q) => q * k), n.side, "slash");
-      acts("horse", 0, id, on.shore(n.x, n.y) < 0 ? { go: 0.5, walked: 0.35 * e[0]! * k * t } : { go: Math.min(1, speed / 6) });
+      const large = trial ? (n.size ?? 1) : 1;
+      const k = (u0 * CLOSE.swimming_horse * large) / e[0]!;
+      block({ x: n.x, y: n.y, z: z + (bob - (trial ? 0.5 : 3.4)) * k, h, pitch: 0.1 * Math.sin(t * 2.8 + id), ...there }, e.map((q) => q * k), n.side, "slash");
+      acts("horse", 0, id, on.shore(n.x, n.y) < 0 ? { go: 0.5, walked: 0.35 * e[0]! * k * t, ...(trial ? { led: true as const } : {}) } : { go: Math.min(1, speed / 6), ...(trial ? { led: true as const } : {}) });
       flat.rings.push({ x: n.x, y: n.y, z, r: 15 * k, id, alpha: a });
-      horses.push({ x: n.x, y: n.y, z, alpha: a });
+      horses.push({ x: n.x, y: n.y, z, alpha: a, size: large, drawn: blocks[blocks.length - 1]!, ring: flat.rings[flat.rings.length - 1]! });
     } else if (n.element === "counter.hero") {
       // The portrait faces the camera, whatever its way; the guard stands round it in a ring and goes with it. How many
       // guards says nothing, and that he had them is a guess (docs/features/map-and-terrain/formats.md, "What no fact backs").
@@ -1133,7 +1172,7 @@ export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: M
         lids.push(...men.splice(0));
         men.push(...own);
       }
-      if (trial) {
+      if (trial && !fought(scene, n.group, t)) {
         const leader = bannerClose(scene, g, n, hd, ((p.ranks - 1) * p.gap[0]! + p.block[0]!) * CLOSE.unit * u1, 1280 * mpu, t, on);
         if (leader) leaders.push(leader);
       }
@@ -1156,14 +1195,28 @@ export function planAt(scene: Scene, bare: Footing, t: number, view?: View, m: M
   blocks.push(...counted.map((q): Block => ({ ...q, z: q.z - q.H / 2 + (pale.size[1]! * b) / 2, L: q.L + (pale.size[0]! - 1) * b, W: q.W + (pale.size[0]! - 1) * b, H: pale.size[1]! * b, side: "trodden", mark: "none", part: [0, 0, 1, 1] })));
   if (trial && what !== "marks") blocks.splice(0, blocks.length, ...handBack(scene, on, t, blocks));
   if (what !== "marks") blocks.push(...fighting(scene, on, t, m.troops));
+  if (trial && what !== "marks") for (const g of scene.file.groups.filter((q) => q.leader && fought(scene, q.id, t))) leaders.push(...bannersInFight(scene, g, on, t, 1280 * mpu, blocks));
   if (country && what === "all") standVillages(camps, land, country, on, H, t, mpu);
   standKits(camps, m.effects, { H, t, mpu, size: sizeAt(mpu), unit: CLOSE.unit, height: on.height, map: !!on.map, man: (T) => style.campaign.men.tall * 1280 * cameraAt(scene, T).mpu, shore: on.shore, ...(on.river ? { river: (x, y, T) => on.river!(x, y, 1280 * cameraAt(scene, T).mpu) } : {}), ...(on.high ? { high: on.high } : {}), soldiers: (group, T) => soldiersAt(scene, bare, group, T, v), beasts: (group, T) => beastsAt(scene, bare, group, T, cameraAt(scene, T)), chosen: (group, T) => soldiersAt(scene, bare, group, T, cameraAt(scene, T)) });
   for (const q of horses) {
     // A swimming horse is led by a line from the nearest canoe (docs/features/storyboard-and-elements/formats.md, element "horse").
     const b = canoes.sort((i, j) => Math.hypot(i.x - q.x, i.y - q.y) - Math.hypot(j.x - q.x, j.y - q.y))[0];
-    if (!b || Math.hypot(b.x - q.x, b.y - q.y) > 80 * u0) continue;
+    if (!b || Math.hypot(b.x - q.x, b.y - q.y) > 80 * u0 + (trial ? Math.max(0, 0.5 * (b.s - CLOSE.boat * u0)) : 0)) continue;
     const [cx, cy] = [Math.cos(b.h), -Math.sin(b.h)];
-    flat.ropes.push({ from: [b.x - 0.45 * b.s * cx, b.y - 0.45 * b.s * cy, b.z + 0.12 * b.s], to: [q.x + 6 * u0 * cx, q.y + 6 * u0 * cy, q.z + 3 * u0], alpha: Math.min(q.alpha, b.alpha) });
+    if (trial) {
+      // A larger boat would lie over it: it swims a rope's length behind the stern, as far as the water reaches there, and looks to it.
+      const least = 0.5 * b.s + (0.5 * CLOSE.swimming_horse * q.size + 13) * u0;
+      const more = Math.max(0, least + (q.x - b.x) * cx + (q.y - b.y) * cy);
+      const wet = (d: number) => on.shore(q.x - d * cx, q.y - d * cy) < -0.4 * CLOSE.swimming_horse * q.size * u0;
+      let [back, dry] = [0, more];
+      for (let i = 1; i <= 12 && wet((more * i) / 12); i++) back = (more * i) / 12;
+      if (back < more) for (let i = ((dry = back + more / 12), 0); i < 10; i++) wet((back + dry) / 2) ? (back = (back + dry) / 2) : (dry = (back + dry) / 2);
+      [q.x, q.y] = [q.x - back * cx, q.y - back * cy];
+      const to = Math.atan2(-(b.y - 0.45 * b.s * cy - q.y), b.x - 0.45 * b.s * cx - q.x);
+      Object.assign(q.drawn, { x: q.x, y: q.y, h: to });
+      Object.assign(q.ring, { x: q.x, y: q.y });
+    }
+    flat.ropes.push({ from: [b.x - 0.45 * b.s * cx, b.y - 0.45 * b.s * cy, b.z + 0.12 * b.s], to: [q.x + 6 * u0 * q.size * cx, q.y + 6 * u0 * q.size * cy, q.z + 3 * u0 * q.size], alpha: Math.min(q.alpha, b.alpha) });
   }
   if (on.map) leaders.splice(0, leaders.length, ...gather(leaders, 1280 * mpu, Math.sin(TILT), (x, y, side) => bannerFoot(on, x, y, side)));
   // Dust and trodden ground belong to a scene that shows its troops alive, also in the seconds it draws them as blocks.
