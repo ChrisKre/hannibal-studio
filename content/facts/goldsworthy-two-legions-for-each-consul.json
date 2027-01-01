@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says Rome fielded four legions in most years, two for each consul, with an equal number of allied wings that stood on the flanks in battle; since it appears that the legions were renumbered every year, few of them developed a lasting identity",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p50"
+    }
+  ],
+  "when": "third century BC",
+  "hook": "In most years Rome fields four legions, and next year they seem to get new numbers",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "cb5570467327a60165b13911c1c0aafbee9f3021ed7cb8e1dd9e3d84495766d7"
+  }
+}

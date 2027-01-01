@@ -1,0 +1,8 @@
+{
+  "fact": "goldsworthy-three-lines-by-age",
+  "hash": "35ae8b0eccef4ddb360b020fbc961174269999034e5dff9fd76a51e2b72b2683",
+  "verdict": "supported",
+  "reason": "Page 45 gives the three heavy lines sorted by age and experience in the third century, and page 46 names each line with its age group and position.",
+  "by": "fact-verifier",
+  "date": "2027-01-01"
+}

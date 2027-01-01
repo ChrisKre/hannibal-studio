@@ -1,0 +1,19 @@
+{
+  "claim": "Goldsworthy says that in 338, after a hard struggle, Rome defeated the last great rebellion of the other Latin cities, abolished the Latin League and made a separate alliance with each community, which had to provide soldiers for Rome's armies",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p36"
+    },
+    {
+      "source": "goldsworthy-punic-wars-2000-p38"
+    }
+  ],
+  "when": "338 BC",
+  "hook": "Rome makes peace with each beaten city separately, and each must send soldiers",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "6ec70ba128f538708aa29557dc4628c80cefd468f18bf876df2893bdcdea2975"
+  }
+}

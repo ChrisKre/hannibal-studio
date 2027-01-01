@@ -1,0 +1,19 @@
+{
+  "title": "A Roman army surrenders to the Samnites at the Caudine Forks",
+  "facts": [
+    "goldsworthy-caudine-forks"
+  ],
+  "who": [
+    "romans"
+  ],
+  "when": {
+    "date": {
+      "from": "321",
+      "to": "321",
+      "sure": "stated"
+    },
+    "from": [
+      "goldsworthy-caudine-forks"
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy points out that no unit of the Roman army had a single commander: a legion had six tribunes, of whom pairs held command in turn, and a wing of allies three prefects; he sees in this the Romans' deep dislike of giving one man sole power",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p49"
+    }
+  ],
+  "when": "third century BC",
+  "hook": "Even a legion has no single commander",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "a0b5fd6631d3b10c20d4764ce9750711c8d7f60d31316493a08167907d5d4d58"
+  }
+}

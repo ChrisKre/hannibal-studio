@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says Rome's willingness to extend its citizenship was unique in the ancient world and a major factor in its eventual success: freed slaves received the full franchise, and the settlement of 338 gave full citizenship to communities that were not native Latin-speakers",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p38"
+    }
+  ],
+  "when": "from 338 BC",
+  "hook": "Rome made citizens of former slaves and of people who had not grown up speaking Latin",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "622c23a1882db1a488e88274866816955b7d87696a186e3ca6f81f1e40cffd05"
+  }
+}

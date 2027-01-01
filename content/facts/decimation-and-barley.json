@@ -1,0 +1,40 @@
+{
+  "claim": "Polybius says that when whole maniples had left their posts, a tribune chose by lot about a tenth of the guilty, who were beaten without mercy, while the rest got barley instead of wheat and had to camp outside the rampart; Goldsworthy says the chosen were beaten to death",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-6-38",
+      "words": "δέκατον μάλιστα γίνεσθαι τῶν ἡμαρτηκότων"
+    },
+    {
+      "source": "polybius-greek-6-38",
+      "words": "κληροῦται τῶν ἀποδεδειλιακότων"
+    },
+    {
+      "source": "polybius-greek-6-38",
+      "words": "τοῖς δὲ λοιποῖς τὸ μέτρημα κριθὰς δοὺς ἀντὶ πυρῶν ἔξω κελεύει τοῦ χάρακος"
+    },
+    {
+      "source": "polybius-shuckburgh-6-38",
+      "words": "some entire maniples have quitted their ground in the presence of the enemy"
+    },
+    {
+      "source": "polybius-shuckburgh-6-38",
+      "words": "about a tenth of those who have been guilty"
+    },
+    {
+      "source": "polybius-shuckburgh-6-38",
+      "words": "without mercy; the rest are put on rations of barley instead of wheat, and are ordered to take up their quarters outside the vallum"
+    },
+    {
+      "source": "goldsworthy-punic-wars-2000-p50"
+    }
+  ],
+  "when": "third century BC",
+  "hook": "The lot decides which tenth is punished; the others eat barley outside the rampart",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "34d05f703178e793b624571e8970935a3a36d7c420d3d16add421e0a8d51c3ed"
+  }
+}

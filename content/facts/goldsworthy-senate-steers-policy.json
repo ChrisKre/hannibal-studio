@@ -1,0 +1,19 @@
+{
+  "claim": "Goldsworthy says the Roman Senate had around 300 members, whose decrees did not have the force of law, yet because it was permanent it had the dominant role in foreign policy; each year it decided where the senior magistrates were sent and how large each army was",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p39"
+    },
+    {
+      "source": "goldsworthy-punic-wars-2000-p40"
+    }
+  ],
+  "when": "third century BC",
+  "hook": "The Senate's decrees were no laws, and still it decided how large each army was",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "a5ecfec9f05e63330d7d06c808f56d99b8162be03341bb4a27d7b4850a4a2920"
+  }
+}

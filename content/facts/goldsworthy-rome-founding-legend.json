@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says later tradition dated the founding of Rome to 753 and told of Romulus, who founded the city and killed his brother Remus; whether there is any truth in these stories is, he says, impossible to say",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p36"
+    }
+  ],
+  "when": "753 BC by later tradition",
+  "hook": "Rome's own story begins with a brother's murder, and nobody can say if any of it is true",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "028d27100a3b2adc99097968e43b89537e89ff89861e4a39374a34b06a56ff7d"
+  }
+}

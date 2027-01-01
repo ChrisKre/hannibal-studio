@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says Roman senators competed with each other for glory, but on the Republic's own terms: a senator would never dream of going over to an enemy in the hope of rising to power in a defeated Rome",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p42"
+    }
+  ],
+  "when": "third century BC",
+  "hook": "Roman senators were rivals, but by Goldsworthy's account none would seek power through an enemy of Rome",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "8cf99bcbf8063944dba1764159bc3b2a02b9456097d9d93ec8cf69ca6c61f9ea"
+  }
+}

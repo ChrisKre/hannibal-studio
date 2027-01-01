@@ -1,0 +1,19 @@
+{
+  "claim": "Goldsworthy describes the legionary's shield as oval and curved, about 1.2 metres long and 76 centimetres wide, made of glued layers of wood covered with calf-skin; reconstructions based on a first-century example from Egypt suggest a weight of around ten kilograms",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p46"
+    },
+    {
+      "source": "goldsworthy-punic-wars-2000-p47"
+    }
+  ],
+  "when": "third century BC",
+  "hook": "A Roman shield may have weighed about ten kilograms",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "604bd668d10f11414c9db480214d24a9aa4d08f6f24d5d906559435765961d53"
+  }
+}

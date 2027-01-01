@@ -1,0 +1,19 @@
+{
+  "claim": "Goldsworthy rejects the older view that the Senate was divided into factions around great families with lasting policies, such as the Fabii for southern Italy and the Aemilii for expansion overseas: the ancient sources, he says, never attribute particular political views to specific families",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p42"
+    },
+    {
+      "source": "goldsworthy-punic-wars-2000-p43"
+    }
+  ],
+  "when": "third century BC",
+  "hook": "Modern historians once saw parties in the Roman Senate; Goldsworthy finds none in the ancient sources",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "b521f9faa576f34ceb070ebb11759205e098cb5aa7f2377a416418e56c83251b"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "event": "latin-settlement",
+  "hash": "6f07eb75bfd64677b10dbc100701d85f3780b7047d6ee7e4d90227adbac4f80d",
+  "verdict": "supported",
+  "reason": "Page 36 dates the rebellion to 338, and page 38 dates the settlement to the same year and describes the separate alliances.",
+  "by": "fact-verifier",
+  "date": "2027-01-01"
+}

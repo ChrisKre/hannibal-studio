@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says the Roman assembly that elected the consuls and voted on war and peace let the more prosperous vote first and in smaller groups: the old heavy infantry's senior class and the still richer horsemen held 88 of its 193 voting groups",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p39"
+    }
+  ],
+  "when": "third century BC",
+  "hook": "The Roman people vote on war, but the rich vote first",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "c44d140b154b0a7147aac28fa7d0e6e0e0be517e020ce7c3f2736e84dba9936e"
+  }
+}

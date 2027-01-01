@@ -1,0 +1,19 @@
+{
+  "claim": "Goldsworthy says the heavy infantry of a third-century legion stood in three lines divided by age and experience: the youngest, the hastati, in front, then the principes, men in their late twenties to early thirties, and at the back the triarii, the oldest and most experienced",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p45"
+    },
+    {
+      "source": "goldsworthy-punic-wars-2000-p46"
+    }
+  ],
+  "when": "third century BC",
+  "hook": "The youngest stand in front, the oldest wait at the back",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "0354abe0a9b5b29416deb3a7c10896235278286dfe42fc0e8714df3f549d4a6e"
+  }
+}

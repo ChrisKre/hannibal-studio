@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says Romans elected men for their own deeds or those of their family, believing that ability was passed on from one generation to the next; a man whose ancestors had never held office found a distinguished career very difficult, and if he did become consul he was called a new man",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p41"
+    }
+  ],
+  "when": "third century BC",
+  "hook": "At Rome a famous grandfather helped to win an election",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "ae5af70ba62ed859780ce9923435054d2075cb080c19f24126b305966ab2e13b"
+  }
+}

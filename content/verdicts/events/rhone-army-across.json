@@ -1,8 +1,8 @@
 {
   "event": "rhone-army-across",
-  "hash": "c2a0d3d958ce0ca1a2115333d0ed0543f5c796d7763c9197beb7c8ea5942bab1",
+  "hash": "40f90989ebee808580534ff9884d5ec4c9a6c1d2aab5213f2852c982ea50dc6f",
   "verdict": "supported",
-  "reason": "Polybius 3.44 and Livy 21.28 have Hannibal bring over the remaining troops and camp; the fifth night in Polybius 3.43 puts this on day 5 or 6.",
+  "reason": "Polybius 3.44 [1]-[2] has Hannibal bring the rest over and camp by the river that same night, and 3.42 [1] gives the place. Hanno leaves on the third night (3.42 [6]) and the attack follows the fifth night, towards dawn (3.43 [1]), so the crossing falls on day 5 or 6 depending on how nights are counted; Livy 21.27-28 fits this.",
   "by": "fact-verifier",
-  "date": "2026-12-28"
+  "date": "2027-01-01"
 }
