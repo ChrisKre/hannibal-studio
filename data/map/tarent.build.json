@@ -1,0 +1,66 @@
+{
+  "stage": {
+    "width": 4000,
+    "height": 2250,
+    "cell": 16,
+    "heights": {
+      "min": -8.8,
+      "max": 486.3
+    }
+  },
+  "config": "22a3c71e432f2406489d23f01a71635c67a5aa5916abb1c976dba2df2197fc85",
+  "inputs": {
+    "dem/N40_00_E016_00": "7809bff9731a06392867c6064c1833e0cdf755236d48745a65f849484dba1b1e",
+    "wbm/N40_00_E016_00": "4e0a3a816332ffb29141531f9c937edd109262de1381b482c0674d7e3c825fc5",
+    "dem/N40_00_E017_00": "842394e5d2746c46d857e1a47719adcea7be188d38a27a70e01ba0c36078dde4",
+    "wbm/N40_00_E017_00": "7ff1718a769c4c211e60392ec717c296ff365dd3d654d85e7ac91badc30adbb6"
+  },
+  "code": {
+    "build.ts": "291884fc956fc28783c4f9f4ce3a53941ace745a324d5fa1356d4cbae8adad42",
+    "hydrology.ts": "bc4bbdf39acfad87295be7027876a5d2f63c3a3ff0fff5fc93a0518c52eed2a6",
+    "projection.ts": "56c2b93c2b990a42efe38fe4b7792fac3eba9f96f2fbd7d6bcd444a26e693e89",
+    "tiff.ts": "af21d1d985f0b12da3f536409637622c5e46e5a1d47287b363693658043ab55e"
+  },
+  "outputs": {
+    "relief.bin": "08669756fdb35368dc11dd80cdcad7bc9313b8cf47fb57e969d56aae6523e249",
+    "rivers.json": "c30324ffd1004ba3bac79ca43237904f924fcb34f842b14be0698d9d384c31f6",
+    "stage.json": "c763a39f59e3c1791bf5d94dc2b92e092801d078d3596d7b70e5f7116e337021"
+  },
+  "lakes": {
+    "note": "Water body mask value 2 (lake), connected, at least 0.05 km². The heights hold their surface; no river is drawn across them.",
+    "list": [
+      {
+        "lon": 17.4477,
+        "lat": 40.4618,
+        "km2": 1.39,
+        "surface": 103
+      }
+    ]
+  },
+  "rivers": {
+    "km2Min": 60,
+    "lines": 8,
+    "vertices": 1004,
+    "maskRiverPixelsOnStage": 725,
+    "withinAbout100mOfADrawnRiver": 0
+  },
+  "measured": {
+    "milliseconds": {
+      "read inputs": 124,
+      "decode tiles": 2513,
+      "resample water grid": 146,
+      "flood, directions, upstream area": 80,
+      "local relief": 39,
+      "river lines": 14,
+      "resample stage": 5437,
+      "relief": 1170,
+      "lakes": 54,
+      "saddle": 0,
+      "comparison with the mask": 30,
+      "hashes": 199,
+      "total": 14926
+    },
+    "waterCells": 230400,
+    "stageCells": 9000000
+  }
+}

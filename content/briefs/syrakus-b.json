@@ -11,7 +11,7 @@
       "answers": []
     }
   ],
-  "approved": null,
+  "approved": { "version": 1, "at": "2026-12-31T10:05:49Z" },
   "ideas": [
     {
       "id": "stimmt-das",

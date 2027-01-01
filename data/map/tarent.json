@@ -1,0 +1,55 @@
+{
+ "about": "Tarentum between its two harbours, with the ravines in the north-west, for episode 14. Made for the storyboard. The coast is drawn as it runs today; the canal beside the citadel is modern.",
+ "projection": {
+  "kind": "transverse mercator, WGS 84",
+  "lon0": 17.25,
+  "lat0": 40.49,
+  "k0": 1,
+  "why": "Conformal, centred on the stage."
+ },
+ "stage": {
+  "west": -31984,
+  "east": 32016,
+  "south": -18000,
+  "north": 18000,
+  "cell": 16,
+  "why": "64 by 36 km, 16:9"
+ },
+ "water": {
+  "west": -32000,
+  "east": 32000,
+  "south": -18000,
+  "north": 18000,
+  "cell": 100,
+  "riverKm2": 60,
+  "plain": {
+   "radius": 1200,
+   "relief": 60,
+   "km2": 60
+  },
+  "thin": 3,
+  "why": "The streams of the place",
+  "tiles": [
+   "N40_00_E016_00",
+   "N40_00_E017_00"
+  ]
+ },
+ "tiles": [
+  "N40_00_E016_00",
+  "N40_00_E017_00"
+ ],
+ "relief": {
+  "azimuth": 315,
+  "altitude": 45,
+  "flat": 160,
+  "top": 600,
+  "why": "Light from the north-west, as on the other stages."
+ },
+ "shots": {
+  "a": {
+   "x": 0,
+   "y": 0,
+   "width": 38400.0
+  }
+ }
+}
