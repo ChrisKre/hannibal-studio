@@ -319,11 +319,11 @@
           "at": "wende-jaeger",
           "line": [
             [
-              1500,
+              1680,
               -350
             ],
             [
-              1500,
+              1680,
               -350
             ]
           ],
@@ -335,11 +335,11 @@
           "seconds": 0.8,
           "line": [
             [
-              1500,
+              1680,
               -350
             ],
             [
-              1500,
+              1680,
               -350
             ]
           ],
@@ -350,11 +350,11 @@
           "at": "wagen-wall",
           "line": [
             [
-              1500,
+              1680,
               -350
             ],
             [
-              1500,
+              1680,
               -350
             ]
           ],
@@ -1348,7 +1348,7 @@
       "to": "wende-plan-helvetier +9.79",
       "words": "Wagen",
       "on": [
-        1500,
+        1680,
         -350
       ],
       "beside": "above",
@@ -1363,10 +1363,10 @@
       "to": "wende-pferd.end",
       "words": "Caesar bleibt",
       "on": [
-        -640,
-        0
+        -800,
+        600
       ],
-      "beside": "right",
+      "beside": "above",
       "facts": [
         "caesar-sends-the-horses-away"
       ]
