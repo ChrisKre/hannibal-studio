@@ -1,8 +1,8 @@
 {
   "event": "rome-helps-messana",
-  "hash": "b1352238bc5e314882346ff64ba6fdefefe2635ad6f33bff3084f127f1473701",
+  "hash": "fd67dcc49f34ed1177073129aee835aaf2bfc613e0a5bf148f47b0de4500bf9b",
   "verdict": "supported",
-  "reason": "Polybius 1.11 says the people voted in favour of giving the aid, with the fear of Carthage explained in 1.10; Hoyos c1.2 places the intervention in 264, matching the guessed year.",
+  "reason": "Polybius 1.11 tells of the people's vote to give the aid, and Hoyos c1.2 puts the Roman intervention in 264, which fits the guessed date.",
   "by": "fact-verifier",
-  "date": "2026-12-31"
+  "date": "2027-01-02"
 }

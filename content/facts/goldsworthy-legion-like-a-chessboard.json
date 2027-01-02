@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy describes the standard Roman battle order: three lines of heavy infantry, with gaps between the maniples of a line about as wide as a maniple, and the units of the next line standing behind those gaps, so that the whole looked like a chequerboard",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p53"
+    }
+  ],
+  "when": "third century BC",
+  "hook": "From above, a legion in battle order looks like a chequerboard",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "b0386cf97a7f81bdad0a611364a6c007784ad508bcca2a8cc298ece1dc9b1eea"
+  }
+}

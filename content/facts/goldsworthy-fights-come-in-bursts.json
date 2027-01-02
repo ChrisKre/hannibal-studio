@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy thinks hand-to-hand fighting came in bursts of hardly more than fifteen minutes, most of them far shorter: then the exhausted lines drew a few yards apart, caught their breath, perhaps shouted or threw what they had left, until one side charged again; the meeting of two lines of infantry may well have lasted an hour or more",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p59"
+    }
+  ],
+  "when": "third century BC",
+  "hook": "Fight, step back, catch your breath, charge again: so he imagines the front line",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "a31edf662ebffd48d2a08b685975b2f75af2068dd9428b57f6a026482d56d80c"
+  }
+}

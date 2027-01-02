@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says Roman commanders, until well into the war with Hannibal, tried to reach a pitched battle as fast as possible, and that Hannibal, far better at manoeuvring beforehand, used this urge to have the battle fought where and how he chose; but he also finds it striking how willing and able the Romans were to learn from their enemies",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p62"
+    }
+  ],
+  "when": "Second Punic War",
+  "hook": "Rome wants its battle fast; Hannibal chooses where it happens",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "97437c5b2f8f136cb80e768a9a92d3ffb5762def7ace945a8a80853eb6c29b37"
+  }
+}

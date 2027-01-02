@@ -1,0 +1,30 @@
+{
+  "title": "A small Carthaginian force occupies the citadel of Messana",
+  "facts": [
+    "goldsworthy-carthage-reaches-messana-before-rome"
+  ],
+  "who": [
+    "carthage",
+    "mamertines"
+  ],
+  "where": {
+    "place": "messana",
+    "sure": "stated",
+    "from": [
+      "goldsworthy-carthage-reaches-messana-before-rome"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "265",
+      "to": "264",
+      "sure": "guessed"
+    },
+    "from": [
+      "goldsworthy-carthage-reaches-messana-before-rome"
+    ]
+  },
+  "before": [
+    "rome-helps-messana"
+  ]
+}

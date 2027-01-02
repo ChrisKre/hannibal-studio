@@ -1,0 +1,33 @@
+{
+  "title": "Rome takes Rhegium back from its own garrison after a long siege",
+  "facts": [
+    "goldsworthy-rome-punishes-its-own-garrison"
+  ],
+  "who": [
+    "romans",
+    "campanians"
+  ],
+  "where": {
+    "place": "regium",
+    "sure": "stated",
+    "from": [
+      "goldsworthy-rome-punishes-its-own-garrison"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "271",
+      "to": "270",
+      "sure": "guessed"
+    },
+    "from": [
+      "goldsworthy-rome-punishes-its-own-garrison"
+    ]
+  },
+  "after": [
+    "mamertines-take-messana"
+  ],
+  "before": [
+    "rome-helps-messana"
+  ]
+}

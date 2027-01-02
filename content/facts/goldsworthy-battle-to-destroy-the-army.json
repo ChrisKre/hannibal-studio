@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says the pitched battle was the decisive element of the Punic Wars, but that battles were rarely if ever fought for a larger aim than destroying the enemy's field army, and that heavy losses were hard to replace quickly; so a good commander sought battle when his chances were good and avoided it when they were not",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p55"
+    }
+  ],
+  "when": "Punic Wars",
+  "hook": "A good general does not take every battle he is offered",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "2dddfa1ed7d1126e401d65ccf8c6ff5bf278f99a484e6723296f0f935bdc5572"
+  }
+}

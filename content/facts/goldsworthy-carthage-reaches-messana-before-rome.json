@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says the Carthaginians were the first to answer the Mamertines' call and put a small force into Messana's citadel; in one version, which Polybius does not mention, a Carthaginian officer named Hannibal held Hiero up with congratulations on his victory until the Mamertines had accepted a garrison, and Goldsworthy thinks this may be just another tale of Punic cunning",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p67"
+    }
+  ],
+  "when": "265 BC or soon after",
+  "hook": "In one story, Carthage wins the race for Messana with a congratulation",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "ba5ed2effd48272d081bb335c3a4df5e1a35de822e49366f5c1985ee4aa3266d"
+  }
+}

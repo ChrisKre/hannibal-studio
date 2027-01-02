@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says the battles of this period depended largely on mutual consent: even very skilled commanders found it hard to make an unwilling enemy fight, and sometimes two armies parted after weeks face to face without a battle, although pulling away so close to the enemy was dangerous",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p56"
+    }
+  ],
+  "when": "third century BC",
+  "hook": "Even a very skilled general can hardly force a battle on an enemy who refuses",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "84db94fe77641f2ebb0f5b48055711dc10fab1cbfb4d87b49bec63067083f125"
+  }
+}

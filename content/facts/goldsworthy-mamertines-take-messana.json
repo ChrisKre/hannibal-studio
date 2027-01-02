@@ -1,0 +1,19 @@
+{
+  "claim": "Goldsworthy tells how Campanian mercenaries of the tyrant Agathocles of Syracuse found no new employer after his death in 289, were let into Messana freely and then treacherously massacred the citizens and took their wives and property; they called themselves Mamertines after their war god Mamers and forced their neighbours to pay tribute",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p65"
+    },
+    {
+      "source": "goldsworthy-punic-wars-2000-p66"
+    }
+  ],
+  "when": "a few years after 289 BC",
+  "hook": "Unemployed mercenaries are let into a city and take it for themselves",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "93c987071d11a66d23a96eb643597d1bc1a8b6c01fb77c4fe95c20ba17e860a0"
+  }
+}

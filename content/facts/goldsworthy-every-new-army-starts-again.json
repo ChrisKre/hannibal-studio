@@ -1,0 +1,19 @@
+{
+  "claim": "Goldsworthy sees the weakness of the Roman system in this: each time the legions were sent home and new ones raised, the training had to begin again; armies that stayed together for much of the war against Hannibal, however, ended up no different from professional soldiers",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p51"
+    },
+    {
+      "source": "goldsworthy-punic-wars-2000-p52"
+    }
+  ],
+  "when": "third century BC",
+  "hook": "A Roman army that goes home takes its training with it",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "106d64de88b02655acb4ad59ced21a3611f808845f6f52df782b7bbda77d4b5d"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says Hiero of Syracuse, first put in power by the army, broke the power of the Mamertines in a decisive victory at the River Longanus, probably between 268 and 265, when former citizens of Messana and picked Syracusans lay in ambush behind the enemy's line; he calls the exact dates of these campaigns very uncertain",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p67"
+    }
+  ],
+  "when": "probably 268-265 BC",
+  "hook": "Hiero wins with an ambush in the back of the enemy",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "debddba27886ce13f4ca0aacc2bed0202248bfd0631d893fcb11fd00d615e599"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "title": "Campanian mercenaries take Messana and call themselves Mamertines",
+  "facts": [
+    "goldsworthy-mamertines-take-messana"
+  ],
+  "who": [
+    "mamertines"
+  ],
+  "where": {
+    "place": "messana",
+    "sure": "stated",
+    "from": [
+      "goldsworthy-mamertines-take-messana"
+    ]
+  },
+  "there": [
+    {
+      "who": "mamertines",
+      "from": [
+        "goldsworthy-mamertines-take-messana"
+      ]
+    }
+  ],
+  "when": {
+    "date": {
+      "from": "289",
+      "to": "280",
+      "sure": "guessed"
+    },
+    "from": [
+      "goldsworthy-mamertines-take-messana"
+    ]
+  },
+  "before": [
+    "hiero-breaks-the-mamertines"
+  ]
+}

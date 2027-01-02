@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says the Roman army worked best as the army of one consul, two legions and two allied wings, at least 20,000 men, perhaps a tenth of them horsemen; when more than one consul's forces came together, there was no clear arrangement for the command",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p51"
+    }
+  ],
+  "when": "third century BC",
+  "hook": "One consul with 20,000 men is clear; two consuls together are not",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "e9ab35b3434d486f2670f954b402f4a463733373724eef24a1149b067f0c7d58"
+  }
+}

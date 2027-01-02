@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says Roman generals had no formal training for command and seldom held it for long, yet the average Roman commander seems to have been at least as good as the average Carthaginian one, and was probably far more aggressive; only Hamilcar Barca and Hannibal proved clearly better than their Roman opponents",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p52"
+    }
+  ],
+  "when": "First and Second Punic Wars",
+  "hook": "Rome's untrained generals were no worse than the average Carthaginian, he thinks, but Hannibal was not average",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "eeedd32e78ca0785f2e80b7c28e9a06d9f47b2559f54a10074addb60ef43a666"
+  }
+}

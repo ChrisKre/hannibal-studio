@@ -1,0 +1,19 @@
+{
+  "claim": "Goldsworthy describes how an army usually lined up: it left camp as a column in the order of its battle line, went to about where the left end would be, wheeled right and marched along the front until its head reached the right end; the Romans normally used three such columns, one for each line; this took a long time, and horsemen and light troops were sent out to cover it",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p56"
+    },
+    {
+      "source": "goldsworthy-punic-wars-2000-p57"
+    }
+  ],
+  "when": "third century BC",
+  "hook": "To line up for battle, an army normally marches along its own front",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "0c8dc819ef86964ba59496f7a5364295cbb99f81b931284a90797df9edc4aace"
+  }
+}

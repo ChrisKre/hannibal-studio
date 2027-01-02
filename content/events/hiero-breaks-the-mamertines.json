@@ -1,0 +1,23 @@
+{
+  "title": "Hiero of Syracuse beats the Mamertines at the River Longanus",
+  "facts": [
+    "goldsworthy-hiero-breaks-the-mamertines"
+  ],
+  "who": [
+    "hiero",
+    "mamertines"
+  ],
+  "when": {
+    "date": {
+      "from": "268",
+      "to": "265",
+      "sure": "guessed"
+    },
+    "from": [
+      "goldsworthy-hiero-breaks-the-mamertines"
+    ]
+  },
+  "before": [
+    "carthage-garrisons-messana"
+  ]
+}

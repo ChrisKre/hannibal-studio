@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says rival armies often camped a few miles apart, sometimes perhaps only half a mile, for days or even weeks before a battle; horsemen and light troops filled much of the time with skirmishes and single combats",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p56"
+    }
+  ],
+  "when": "third century BC",
+  "hook": "Before the battle comes the waiting: days, even weeks, with the enemy camped close by",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "949d7a60735fc1b1f02ca7b78ac8b0a82866076fb19dd2f5bc352ef0a973bee9"
+  }
+}

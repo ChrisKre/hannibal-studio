@@ -2046,6 +2046,167 @@
         "roman-camp-guards-on-the-palisade"
       ],
       "note": "Endnote 29: Polybius 6.35.6-38.4 (in the library), Livy 44.33 (not in the library)."
+    },
+    "p51": {
+      "date": "2027-01-02",
+      "hash": "9ae748a802de063a82b4e7cd2a2c61d9f466ebe62b62501880e28236b6615253",
+      "facts": [
+        "goldsworthy-consular-army-works-best",
+        "goldsworthy-every-new-army-starts-again",
+        "goldsworthy-legion-size-can-grow",
+        "goldsworthy-shared-command-had-worked-before"
+      ],
+      "covered": [],
+      "note": "Endnotes 30 and 31: Vegetius 3.1, Polybius 2.24-31 (of these only 2.24 and 2.27 are in the library). Telamon as a lucky meeting of two armies: not written, Polybius tells it. Notes stand on p371"
+    },
+    "p52": {
+      "date": "2027-01-02",
+      "hash": "22bc23196eaa255cc6ef72a86afd8e3619654c1da94775e74ceaeb33d3854f1e",
+      "facts": [
+        "goldsworthy-average-roman-general-as-good",
+        "goldsworthy-every-new-army-starts-again",
+        "goldsworthy-senate-extends-commands"
+      ],
+      "covered": [],
+      "note": "Endnotes 32: Livy 42.34 (Spurius Ligustinus, not in the library). Semi-professional centurions: evidence is from the second century, not written"
+    },
+    "p53": {
+      "date": "2027-01-02",
+      "hash": "fa8c8b022a29220343469af5c12e7c22c08085f7dc4af4be0a4b8dbf96e52d91",
+      "facts": [
+        "goldsworthy-front-of-a-legion",
+        "goldsworthy-gaps-stay-open-in-the-fight",
+        "goldsworthy-legion-like-a-chessboard"
+      ],
+      "covered": [],
+      "note": "Endnotes 33 and 34: Polybius 18.30.5-8 and Vegetius 3.14-15 (not in the library), Goldsworthy 1996"
+    },
+    "p54": {
+      "date": "2027-01-02",
+      "hash": "4ba30ad3671f516e8804fdcc0c9ff881a9d0f50941829c9d39bb56850fbfc9b1",
+      "facts": [
+        "goldsworthy-gaps-stay-open-in-the-fight"
+      ],
+      "covered": [],
+      "note": "No endnotes. The Greek phalanx and Alexander's army: background outside the series, not written"
+    },
+    "p55": {
+      "date": "2027-01-02",
+      "hash": "5492b3d472ca6906c3fc11ffbd2f386471d1311c8bcea040801fbf7a8e03e285",
+      "facts": [
+        "goldsworthy-armies-lose-each-other",
+        "goldsworthy-battle-to-destroy-the-army",
+        "goldsworthy-romans-walk-into-ambushes"
+      ],
+      "covered": [],
+      "note": "Endnote 35: Polybius 2.25, 3.118, 2.27-28, 3.61, 3.65, 18.19, Livy 35.4, 38.40-41, 31.33"
+    },
+    "p56": {
+      "date": "2027-01-02",
+      "hash": "c2a9fd9737a33597608a6e0a10fd25f42b7fcbf67f46d68931cee794af77aada",
+      "facts": [
+        "goldsworthy-armies-wait-face-to-face",
+        "goldsworthy-battle-needs-two",
+        "goldsworthy-how-an-army-lines-up",
+        "goldsworthy-offering-battle-is-a-ritual"
+      ],
+      "covered": [],
+      "note": "Endnote 36: Polybius 3.89-90, 3.110-113, 1.19, 1.57-58 and others, Livy 37.38-39, Appian Iberica 11.65"
+    },
+    "p57": {
+      "date": "2027-01-02",
+      "hash": "59635fd6a40a9ee281edd12333853fc739bdaf10946eb24eb4061bc7e068a2f4",
+      "facts": [
+        "goldsworthy-how-an-army-lines-up"
+      ],
+      "covered": [],
+      "note": "Endnote 37: Polybius 3.72, 3.113, 6.31, 11.22, Livy 34.46. War cries and plumes before contact: not written"
+    },
+    "p58": {
+      "date": "2027-01-02",
+      "hash": "99b75058b01d0fa329a1d6322b5e9d1337fc2c00200de146eecbb3792dcab122",
+      "facts": [
+        "goldsworthy-most-die-when-they-run",
+        "goldsworthy-pilum-range",
+        "goldsworthy-wounds-and-helmets"
+      ],
+      "covered": [],
+      "note": "No endnotes: Goldsworthy's own picture of a fight, drawn from several battles (he says on p57 that no single one is described in detail)"
+    },
+    "p59": {
+      "date": "2027-01-02",
+      "hash": "eb58f3ae9ff5d4d92e50bc930ce1984b70b860d873f5cc814a04f99899914250",
+      "facts": [
+        "goldsworthy-brave-in-front-and-behind",
+        "goldsworthy-fights-come-in-bursts",
+        "goldsworthy-most-die-when-they-run"
+      ],
+      "covered": [],
+      "note": "Endnote 38: Speidel on the optiones"
+    },
+    "p60": {
+      "date": "2027-01-02",
+      "hash": "e958b95fb3817657f7067e41356aba24c715c274c5b353d826d8150f5ac06c6c",
+      "facts": [
+        "goldsworthy-gaps-stay-open-in-the-fight",
+        "goldsworthy-more-than-half-held-back"
+      ],
+      "covered": [],
+      "note": "Endnote 39: Goldsworthy 1996. Light troops passing through the gaps at the Trebia: named as his example, not written"
+    },
+    "p61": {
+      "date": "2027-01-02",
+      "hash": "fe91479e2c8faedf6b5c8ebb10d2778bf5f14766a0c70ea62efda984da06baa7",
+      "facts": [
+        "goldsworthy-down-to-the-triarii",
+        "goldsworthy-general-rides-behind-the-line"
+      ],
+      "covered": [],
+      "note": "Endnote 40: Livy 8.8.9-13 (not in the library), Sabin 1996, Goldsworthy 1996"
+    },
+    "p62": {
+      "date": "2027-01-02",
+      "hash": "a94999c4ebc8056ba98068a0f5f8188297c7f55f9fd7821becb0ef0d51a97b51",
+      "facts": [
+        "goldsworthy-hannibal-uses-roman-haste"
+      ],
+      "covered": [
+        "goldsworthy-dictator-on-horseback"
+      ],
+      "note": "Endnote 41: points to his chapters 7 and 8"
+    },
+    "p65": {
+      "date": "2027-01-02",
+      "hash": "35cf41f4396c1cede57d14d4d39e3f7c26296a34ba1ccd9a16933fe4e35eef47",
+      "facts": [
+        "goldsworthy-mamertines-take-messana",
+        "goldsworthy-nobody-saw-the-first-war-coming"
+      ],
+      "covered": [],
+      "note": "Endnote 1: Thucydides 1"
+    },
+    "p66": {
+      "date": "2027-01-02",
+      "hash": "1032bc1caf1177a2d7b2b80cf7de05ae26af0241f88b9058585f888444e1df01",
+      "facts": [
+        "goldsworthy-mamertines-take-messana",
+        "goldsworthy-rome-punishes-its-own-garrison"
+      ],
+      "covered": [],
+      "note": "Endnotes 2 and 3: Polybius 1.7 (not in the library), Dionysius of Halicarnassus 20.4, who says the garrison was against the Bruttians"
+    },
+    "p67": {
+      "date": "2027-01-02",
+      "hash": "4cf5f113ab9d00ddc6decb7f410ff28c599f3f5f26a9fac426dc8ccc8230935f",
+      "facts": [
+        "goldsworthy-carthage-reaches-messana-before-rome",
+        "goldsworthy-hiero-breaks-the-mamertines",
+        "goldsworthy-rome-punishes-its-own-garrison"
+      ],
+      "covered": [
+        "polybius-mamertines-call-for-two-helpers"
+      ],
+      "note": "Endnotes 4 and 5: Appian, Samnite History 9.3 (Decius blind), Polybius 1.8.3-9.8, Diodorus 22.13 (none in the library). Decius' suicide and the battle at the Cyamosorus: not written"
     }
   }
 }
