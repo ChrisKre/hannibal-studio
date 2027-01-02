@@ -1,7 +1,7 @@
 {
-  "run": "hand-1",
-  "date": "2026-12-30",
-  "note": "A first draft by hand from the approved outline. The big question, the threads and the blocks are proposals. Only episode 1 rests on facts; from episode 2 on every entry names the passage it still needs; those from the Civil War, the African and the Spanish War come from the outline or from memory and are not looked up yet, because these texts are not in the library. Big question, a proposal: Wie wird aus dem Eroberer Galliens der Mann, an dem die Republik zerbricht?",
+  "run": "2027-01-02",
+  "date": "2027-01-02",
+  "note": "Run of 2 January 2027. Episodes 1 and 2 follow their scripts. Episodes 3 to 12 now rest on the facts from the Gallic War; where a gap is left, it names the passage, and nearly all of these lie in the library without a fact. From episode 13 on the entries still come from the outline or from memory: the Civil War, the African and the Spanish War are not in the library. The big question, the threads and the blocks are proposals. Big question, a proposal: Wie wird aus dem Eroberer Galliens der Mann, an dem die Republik zerbricht?",
   "arcs": [
     {
       "id": "wer-erzaehlt-das",
@@ -22,16 +22,31 @@
           ]
         },
         {
+          "episode": "der-freund-des-roemischen-volkes",
+          "what": "Rome's war or Caesar's? He writes of a danger for Rome; in Cassius Dio he wants a pretext, and his own soldiers say so",
+          "facts": [
+            "caesar-fears-the-germans-in-italy",
+            "dio-caesar-wanted-a-pretext",
+            "dio-a-war-for-his-ambition"
+          ]
+        },
+        {
           "episode": "die-bruecke-ueber-den-rhein",
           "what": "Who broke the truce? Caesar blames the Germans, Cato blames Caesar",
-          "facts": [],
-          "gap": "No fact yet: Gallic War 4.11 to 4.13; Plutarch, Caesar 22"
+          "facts": [
+            "800-riders-beat-5000",
+            "german-leaders-held-in-the-camp",
+            "cato-wants-caesar-handed-over"
+          ]
         },
         {
           "episode": "alesia",
-          "what": "Two pictures of one surrender: handed over, or riding out in his best armour",
-          "facts": [],
-          "gap": "No fact yet: Gallic War 7.89; Plutarch, Caesar 27"
+          "what": "Three pictures of one surrender: handed over (Caesar), riding out in his finest arms (Plutarch), or on his knees (Cassius Dio)",
+          "facts": [
+            "vercingetorix-is-handed-over",
+            "plutarch-vercingetorix-rides-out",
+            "dio-vercingetorix-kneels"
+          ]
         },
         {
           "episode": "der-wuerfel",
@@ -75,28 +90,41 @@
           ]
         },
         {
+          "episode": "der-freund-des-roemischen-volkes",
+          "what": "Caesar leaves him the army for the winter, in the land of the Sequani",
+          "facts": [
+            "winter-among-the-sequani"
+          ]
+        },
+        {
           "episode": "der-tag-an-der-sabis",
           "what": "Takes the enemy camp, sees Caesar in danger and sends the Tenth back",
-          "facts": [],
-          "gap": "No fact yet: Gallic War 2.26"
+          "facts": [
+            "labienus-sends-back-the-tenth"
+          ]
         },
         {
           "episode": "gergovia",
           "what": "While Caesar fails at Gergovia, Labienus wins his own battle in the north",
-          "facts": [],
-          "gap": "No fact yet: Gallic War 7.57 to 7.62"
+          "facts": [
+            "attack-on-gergovia-fails",
+            "labienus-wins-at-lutetia"
+          ]
         },
         {
           "episode": "alesia",
           "what": "Holds the weak camp on the last day",
-          "facts": [],
-          "gap": "No fact yet: Gallic War 7.86 to 7.87"
+          "facts": [
+            "last-attack-at-alesia"
+          ]
         },
         {
           "episode": "die-haende-von-uxellodunum",
           "what": "Has Commius lured to a meeting to be killed; then Caesar gives him Cisalpine Gaul to govern",
-          "facts": [],
-          "gap": "No fact yet: Gallic War 8.23 and 8.52"
+          "facts": [
+            "labienus-tries-to-have-commius-killed"
+          ],
+          "gap": "That Caesar gives him Cisalpine Gaul: Gallic War 8.52 (in the library, no fact yet)"
         },
         {
           "episode": "sechzig-tage",
@@ -133,14 +161,18 @@
         {
           "episode": "die-herren-des-meeres",
           "what": "A young man gets the fleet and beats the Veneti",
-          "facts": [],
-          "gap": "No fact yet: Gallic War 3.11 and 3.14"
+          "facts": [
+            "army-sent-four-ways",
+            "hooks-cut-the-ropes",
+            "wind-drops-on-the-veneti",
+            "veneti-council-killed"
+          ]
         },
         {
           "episode": "alesia",
           "what": "The first one Caesar sends to the threatened line on the last day",
           "facts": [],
-          "gap": "No fact yet: Gallic War 7.87"
+          "gap": "Gallic War 7.87 (in the library, no fact yet)"
         },
         {
           "episode": "ilerda",
@@ -166,19 +198,22 @@
           "episode": "am-ende-der-welt",
           "what": "Caesar's king of the Atrebates goes ahead to Britain and is seized there",
           "facts": [],
-          "gap": "No fact yet: Gallic War 4.21 and 4.27"
+          "gap": "Gallic War 4.21 and 4.27 (in the library, no fact yet)"
         },
         {
           "episode": "alesia",
           "what": "One of the leaders of the relief army",
-          "facts": [],
-          "gap": "No fact yet: Gallic War 7.76 and 7.79"
+          "facts": [
+            "army-to-save-alesia"
+          ]
         },
         {
           "episode": "die-haende-von-uxellodunum",
-          "what": "Payoff: he survives the attempt on his life",
-          "facts": [],
-          "gap": "No fact yet: Gallic War 8.23"
+          "what": "Payoff: he survives the attempt on his life, and asks for one thing only: never to have to come before a Roman again",
+          "facts": [
+            "labienus-tries-to-have-commius-killed",
+            "commius-never-sees-a-roman-again"
+          ]
         }
       ]
     },
@@ -191,26 +226,29 @@
         {
           "episode": "die-herren-des-meeres",
           "what": "The deal at Luca: five more years for Caesar",
-          "facts": [],
-          "gap": "No fact yet: Plutarch, Caesar 21; Suetonius 24"
+          "facts": [
+            "luca-five-more-years",
+            "goldsworthy-crassus-perhaps-not-at-luca"
+          ]
         },
         {
           "episode": "am-ende-der-welt",
           "what": "Julia is dead, and her child soon after",
           "facts": [],
-          "gap": "No fact yet: Plutarch, Caesar 23"
+          "gap": "Plutarch, Caesar 23 (in the library, no fact yet)"
         },
         {
           "episode": "die-jagd",
           "what": "Crassus, the third man, falls against the Parthians",
           "facts": [],
-          "gap": "No fact yet: Plutarch, Crassus"
+          "gap": "Plutarch, Caesar 28 (in the library, no fact yet); told at length in Plutarch, Crassus, which is not in the library"
         },
         {
           "episode": "die-haende-von-uxellodunum",
           "what": "Rome takes two legions from Caesar",
-          "facts": [],
-          "gap": "No fact yet: Plutarch, Caesar 29"
+          "facts": [
+            "caesar-loses-two-legions"
+          ]
         },
         {
           "episode": "der-wuerfel",
@@ -290,21 +328,32 @@
       "steps": [
         {
           "episode": "der-freund-des-roemischen-volkes",
-          "what": "He would march with the Tenth alone",
-          "facts": [],
-          "gap": "No fact yet: Gallic War 1.40 to 1.42; Plutarch, Caesar 19"
+          "what": "He would march with the Tenth alone; then he puts its men on horses, as his guard",
+          "facts": [
+            "caesar-will-go-with-the-tenth",
+            "other-legions-ask-pardon",
+            "tenth-legion-on-horseback"
+          ]
         },
         {
           "episode": "der-tag-an-der-sabis",
           "what": "The Tenth comes back at a run and saves the day",
-          "facts": [],
-          "gap": "No fact yet: Gallic War 2.26; Plutarch, Caesar 20"
+          "facts": [
+            "labienus-sends-back-the-tenth"
+          ]
+        },
+        {
+          "episode": "am-ende-der-welt",
+          "what": "The eagle-bearer of the Tenth goes ahead into the water off Britain",
+          "facts": [
+            "eagle-bearer-of-the-tenth"
+          ]
         },
         {
           "episode": "gergovia",
           "what": "The Tenth stands fast and checks the Gauls while the others flee",
           "facts": [],
-          "gap": "No fact yet: Gallic War 7.47 and 7.51"
+          "gap": "Gallic War 7.47 and 7.51 (in the library, no fact yet)"
         },
         {
           "episode": "cato",
@@ -330,13 +379,13 @@
           "episode": "die-bruecke-ueber-den-rhein",
           "what": "The pirates he crucified, as he had promised them",
           "facts": [],
-          "gap": "No fact yet: Plutarch, Caesar 2"
+          "gap": "Plutarch, Caesar 2 (in the library, no fact yet)"
         },
         {
           "episode": "am-ende-der-welt",
           "what": "His tears over Alexander, who at his age ruled so many peoples",
           "facts": [],
-          "gap": "No fact yet: Plutarch, Caesar 11; Suetonius 7"
+          "gap": "Plutarch, Caesar 11; Suetonius 7 (in the library, no fact yet)"
         },
         {
           "episode": "der-wuerfel",
@@ -428,56 +477,84 @@
       "name": "Die Zehnte Legion",
       "episode": "der-freund-des-roemischen-volkes",
       "keep": true,
-      "facts": [],
-      "gap": "No entity and no fact yet: Gallic War 1.40"
+      "facts": [
+        "caesar-will-go-with-the-tenth",
+        "other-legions-ask-pardon"
+      ],
+      "gap": "No entity yet; its facts exist"
+    },
+    {
+      "id": "procillus",
+      "name": "Procillus",
+      "episode": "der-freund-des-roemischen-volkes",
+      "keep": false,
+      "facts": [
+        "envoys-in-chains",
+        "procillus-and-the-three-lots"
+      ],
+      "gap": "No entity yet; his facts exist"
+    },
+    {
+      "id": "publius-crassus",
+      "entity": "publius-crassus",
+      "episode": "der-freund-des-roemischen-volkes",
+      "keep": true,
+      "facts": [
+        "battle-against-ariovistus"
+      ]
     },
     {
       "id": "nervier",
-      "name": "Die Nervier",
+      "entity": "nervii",
       "episode": "der-tag-an-der-sabis",
       "keep": true,
-      "facts": [],
-      "gap": "No entity and no fact yet: Gallic War 2"
+      "facts": [
+        "nervii-break-out-of-the-wood"
+      ]
     },
     {
       "id": "decimus-brutus",
-      "name": "Decimus Brutus",
+      "entity": "decimus-brutus",
       "episode": "die-herren-des-meeres",
       "keep": true,
-      "facts": [],
-      "gap": "No entity and no fact yet: Gallic War 3.11"
+      "facts": [
+        "army-sent-four-ways"
+      ]
     },
     {
       "id": "pompeius",
-      "name": "Pompeius",
+      "entity": "pompey",
       "episode": "die-herren-des-meeres",
       "keep": true,
-      "facts": [],
-      "gap": "No entity and no fact yet: Plutarch, Caesar 21"
+      "facts": [
+        "luca-five-more-years"
+      ]
     },
     {
       "id": "veneter",
-      "name": "Die Veneter",
+      "entity": "veneti",
       "episode": "die-herren-des-meeres",
       "keep": false,
-      "facts": [],
-      "gap": "No entity and no fact yet: Gallic War 3.7 to 3.16"
+      "facts": [
+        "veneti-hold-the-officers"
+      ]
     },
     {
       "id": "cato-der-juengere",
-      "name": "Cato",
+      "entity": "cato",
       "episode": "die-bruecke-ueber-den-rhein",
       "keep": true,
-      "facts": [],
-      "gap": "No entity and no fact yet: Plutarch, Caesar 22"
+      "facts": [
+        "cato-wants-caesar-handed-over"
+      ]
     },
     {
       "id": "commius",
-      "name": "Commius",
+      "entity": "commius",
       "episode": "am-ende-der-welt",
       "keep": true,
       "facts": [],
-      "gap": "No entity and no fact yet: Gallic War 4.21"
+      "gap": "Gallic War 4.21 (in the library, no fact yet)"
     },
     {
       "id": "julia",
@@ -485,47 +562,53 @@
       "episode": "am-ende-der-welt",
       "keep": true,
       "facts": [],
-      "gap": "No entity and no fact yet: Plutarch, Caesar 23"
+      "gap": "No entity and no fact yet: Plutarch, Caesar 23, is in the library"
     },
     {
       "id": "ambiorix",
-      "name": "Ambiorix",
+      "entity": "ambiorix",
       "episode": "fuenfzehn-kohorten",
       "keep": true,
-      "facts": [],
-      "gap": "No entity and no fact yet: Gallic War 5.24 to 5.37"
+      "facts": [
+        "ambiorix-offers-safe-passage"
+      ]
     },
     {
       "id": "cotta",
-      "name": "Cotta",
+      "entity": "cotta",
       "episode": "fuenfzehn-kohorten",
       "keep": false,
-      "facts": [],
-      "gap": "No entity and no fact yet: Gallic War 5.24 to 5.37"
+      "facts": [
+        "sabinus-and-cotta-quarrel"
+      ]
     },
     {
       "id": "quintus-cicero",
-      "name": "Quintus Cicero",
+      "entity": "quintus-cicero",
       "episode": "fuenfzehn-kohorten",
       "keep": false,
-      "facts": [],
-      "gap": "No entity and no fact yet: Gallic War 5.38 to 5.52"
+      "facts": [
+        "cicero-besieged-by-the-nervii"
+      ]
     },
     {
       "id": "acco",
-      "name": "Acco",
+      "entity": "acco",
       "episode": "die-jagd",
       "keep": false,
-      "facts": [],
-      "gap": "No entity and no fact yet: Gallic War 6.4 and 6.44"
+      "facts": [
+        "senones-and-carnutes-give-in",
+        "acco-is-executed"
+      ]
     },
     {
       "id": "vercingetorix",
-      "name": "Vercingetorix",
+      "entity": "vercingetorix",
       "episode": "verbrannte-erde",
       "keep": true,
-      "facts": [],
-      "gap": "No entity and no fact yet: Gallic War 7.4"
+      "facts": [
+        "vercingetorix-is-called-king"
+      ]
     },
     {
       "id": "curio",
@@ -569,7 +652,7 @@
     },
     {
       "id": "cassius",
-      "name": "Cassius",
+      "name": "Gaius Cassius",
       "episode": "die-iden-des-maerz",
       "keep": true,
       "facts": [],
@@ -680,47 +763,113 @@
         {
           "id": "cold-open",
           "kind": "cold-open",
-          "minutes": 1,
-          "what": "Vesontio: Roman soldiers make their wills and hide in their tents, and no enemy is in sight",
-          "facts": [],
-          "gap": "No fact yet: Gallic War 1.39"
+          "minutes": 0.5,
+          "what": "Vesontio: an army that has just won seals its wills, and some say it will not obey",
+          "facts": [
+            "panic-at-vesontio",
+            "helvetii-surrender",
+            "excuses-at-vesontio"
+          ],
+          "part": "das-testament"
         },
         {
           "id": "title",
           "kind": "title",
           "minutes": 0.25,
           "what": "Title card of the series and the episode",
-          "facts": []
+          "facts": [],
+          "part": "vorspann"
         },
         {
           "id": "recap",
           "kind": "recap",
-          "minutes": 0.75,
-          "what": "The Helvetii are beaten; the Gauls ask for help against a king whom Rome calls its friend",
+          "minutes": 0.5,
+          "what": "After the victory over the Helvetii the leaders of Gaul beg in secret for help",
           "facts": [
-            "helvetii-surrender",
-            "gauls-warn-of-ariovistus",
+            "gauls-warn-of-ariovistus"
+          ],
+          "recalls": [
+            "die-auswanderer"
+          ],
+          "part": "der-koenig"
+        },
+        {
+          "id": "callback",
+          "kind": "callback",
+          "what": "The king they fear is a friend of Rome, named so in Caesar's own consulship: the last sentence of episode 1",
+          "facts": [
             "ariovistus-friend-under-caesar"
           ],
           "recalls": [
             "die-auswanderer"
-          ]
+          ],
+          "part": "der-koenig"
         },
         {
           "id": "setup",
           "kind": "setup",
-          "what": "The Tenth: he would go with this legion alone",
-          "facts": [],
-          "arc": "die-zehnte",
-          "gap": "No fact yet: Gallic War 1.40"
+          "what": "The Tenth: he would go with this legion alone, and the others follow",
+          "facts": [
+            "caesar-will-go-with-the-tenth",
+            "other-legions-ask-pardon"
+          ],
+          "part": "die-rede",
+          "arc": "die-zehnte"
+        },
+        {
+          "id": "setup-2",
+          "kind": "setup",
+          "what": "Ariovistus says that leading men in Rome would be glad of Caesar's death",
+          "facts": [
+            "ariovistus-and-caesars-enemies-in-rome"
+          ],
+          "part": "der-huegel",
+          "arc": "wer-erzaehlt-das"
+        },
+        {
+          "id": "introduction",
+          "kind": "introduction",
+          "what": "Procillus, young, who speaks Gallic, goes to Ariovistus and is put in chains. What becomes of him is held back until the Rhine",
+          "facts": [
+            "envoys-in-chains",
+            "procillus-and-the-three-lots"
+          ],
+          "part": "der-huegel"
+        },
+        {
+          "id": "callback-2",
+          "kind": "callback",
+          "what": "The javelins that broke the line of the Helvetii fall to the ground unused",
+          "facts": [
+            "no-time-for-the-javelins",
+            "javelins-pin-the-shields"
+          ],
+          "recalls": [
+            "die-auswanderer"
+          ],
+          "part": "die-schlacht"
+        },
+        {
+          "id": "introduction-2",
+          "kind": "introduction",
+          "what": "Young Publius Crassus, who leads the cavalry, sends in the third line. He returns in episodes 3 and 4. Not to be mixed up with the rich Crassus of episode 1",
+          "facts": [
+            "battle-against-ariovistus"
+          ],
+          "part": "die-schlacht",
+          "entity": "publius-crassus"
         },
         {
           "id": "cliffhanger",
           "kind": "cliffhanger",
           "minutes": 0.5,
-          "what": "The legions do not go home: they spend the winter in Gaul, and the Belgae begin to arm",
-          "facts": [],
-          "gap": "No fact yet: Gallic War 1.54 and 2.1"
+          "what": "The legions do not go home: they winter in Gaul under Labienus, and the Belgae band together",
+          "facts": [
+            "winter-among-the-sequani",
+            "belgae-band-together"
+          ],
+          "part": "das-winterlager",
+          "arc": "labienus"
         }
       ]
     },
@@ -731,8 +880,9 @@
           "kind": "cold-open",
           "minutes": 1,
           "what": "The Nervii break out of the wood while the Romans are still digging",
-          "facts": [],
-          "gap": "No fact yet: Gallic War 2.19 to 2.20"
+          "facts": [
+            "nervii-break-out-of-the-wood"
+          ]
         },
         {
           "id": "title",
@@ -745,39 +895,58 @@
           "id": "recap",
           "kind": "recap",
           "minutes": 0.75,
-          "what": "Ariovistus is gone, the legions stay in Gaul",
-          "facts": [],
+          "what": "Ariovistus is gone, the legions stay in Gaul, and the Belgae have banded together",
+          "facts": [
+            "ariovistus-escapes-in-a-boat",
+            "winter-among-the-sequani",
+            "belgae-band-together"
+          ],
           "recalls": [
             "der-freund-des-roemischen-volkes"
-          ],
-          "gap": "No fact yet: Gallic War 1.53 to 1.54"
+          ]
         },
         {
           "id": "callback",
           "kind": "callback",
           "what": "The Tenth, with which he would have marched alone, comes back at a run",
-          "facts": [],
+          "facts": [
+            "labienus-sends-back-the-tenth",
+            "caesar-will-go-with-the-tenth"
+          ],
           "recalls": [
             "der-freund-des-roemischen-volkes"
           ],
-          "arc": "die-zehnte",
-          "gap": "No fact yet: Gallic War 2.26"
+          "arc": "die-zehnte"
         },
         {
           "id": "setup",
           "kind": "setup",
-          "what": "Labienus sees the danger from the enemy's camp and sends help unasked",
-          "facts": [],
-          "arc": "labienus",
-          "gap": "No fact yet: Gallic War 2.26"
+          "what": "Labienus sees from the enemy's camp how things stand and sends the Tenth back. Whether he was asked to, the fact does not say",
+          "facts": [
+            "labienus-sends-back-the-tenth"
+          ],
+          "arc": "labienus"
+        },
+        {
+          "id": "setup-2",
+          "kind": "setup",
+          "what": "Caesar takes a shield from a soldier and goes into the front line. Episode 21 recalls it at Munda",
+          "facts": [
+            "caesar-takes-a-shield"
+          ],
+          "arc": "wer-erzaehlt-das"
         },
         {
           "id": "cliffhanger",
           "kind": "cliffhanger",
           "minutes": 0.5,
-          "what": "Gaul is called quiet. On the coast of the Ocean a people of seafarers sees it otherwise",
-          "facts": [],
-          "gap": "No fact yet: Gallic War 2.35 and 3.7 to 3.8"
+          "what": "Rome gives thanks for fifteen days, and young Crassus reports the Atlantic coast as subdued. The people with the most ships there will see it otherwise",
+          "facts": [
+            "crassus-takes-the-atlantic-coast",
+            "landmark-coast-claimed-too-early",
+            "fifteen-days-of-thanks",
+            "veneti-hold-the-officers"
+          ]
         }
       ]
     },
@@ -787,9 +956,10 @@
           "id": "cold-open",
           "kind": "cold-open",
           "minutes": 1,
-          "what": "Roman rams strike the oak ships of the Veneti and do nothing",
-          "facts": [],
-          "gap": "No fact yet: Gallic War 3.13"
+          "what": "Some 220 ships of the Veneti come out, and the Roman rams do them no harm. The fact does not say that they are of oak",
+          "facts": [
+            "hooks-cut-the-ropes"
+          ]
         },
         {
           "id": "title",
@@ -803,36 +973,44 @@
           "kind": "recap",
           "minutes": 0.75,
           "what": "Two years of war on land; now the enemy lives on the water",
-          "facts": [],
+          "facts": [
+            "helvetii-surrender",
+            "battle-against-ariovistus",
+            "nervii-surrender",
+            "crassus-takes-the-atlantic-coast"
+          ],
           "recalls": [
             "der-freund-des-roemischen-volkes",
             "der-tag-an-der-sabis"
-          ],
-          "gap": "No fact yet: Gallic War 1 and 2"
+          ]
         },
         {
           "id": "meanwhile",
           "kind": "meanwhile",
-          "what": "Luca: Caesar, Pompey and Crassus share out the power, and Caesar gets five more years",
-          "facts": [],
-          "gap": "No fact yet: Plutarch, Caesar 21; Suetonius 24",
+          "what": "Luca: Pompey and Crassus are to be consuls, and Caesar gets five more years. Whether Crassus was there is not certain",
+          "facts": [
+            "luca-five-more-years",
+            "goldsworthy-crassus-perhaps-not-at-luca"
+          ],
           "arc": "pompeius-und-julia"
         },
         {
           "id": "setup",
           "kind": "setup",
           "what": "Young Decimus Brutus commands the fleet",
-          "facts": [],
-          "arc": "decimus-brutus",
-          "gap": "No fact yet: Gallic War 3.11"
+          "facts": [
+            "army-sent-four-ways"
+          ],
+          "arc": "decimus-brutus"
         },
         {
           "id": "cliffhanger",
           "kind": "cliffhanger",
           "minutes": 0.5,
-          "what": "Two German peoples cross the Rhine, with their families",
-          "facts": [],
-          "gap": "No fact yet: Gallic War 4.1 and 4.4"
+          "what": "Two German peoples cross the Rhine with a great crowd of people",
+          "facts": [
+            "usipetes-and-tencteri-cross-the-rhine"
+          ]
         }
       ]
     },
@@ -843,8 +1021,9 @@
           "kind": "cold-open",
           "minutes": 1,
           "what": "The leaders of the Germans come into Caesar's camp to talk, and are not let go",
-          "facts": [],
-          "gap": "No fact yet: Gallic War 4.13"
+          "facts": [
+            "german-leaders-held-in-the-camp"
+          ]
         },
         {
           "id": "title",
@@ -859,7 +1038,9 @@
           "minutes": 0.75,
           "what": "Why the Rhine matters: Ariovistus came over it, and now others come",
           "facts": [
-            "gauls-warn-of-ariovistus"
+            "gauls-warn-of-ariovistus",
+            "ariovistus-escapes-in-a-boat",
+            "usipetes-and-tencteri-cross-the-rhine"
           ],
           "recalls": [
             "die-auswanderer",
@@ -869,15 +1050,15 @@
         {
           "id": "callback",
           "kind": "callback",
-          "what": "Here, too, families are at the wagons",
+          "what": "Here, too, families are at the wagons. This time Caesar writes it himself: he sent the cavalry after the women and children",
           "facts": [
-            "plutarch-women-and-children-at-the-wagons"
+            "plutarch-women-and-children-at-the-wagons",
+            "caesar-hunts-women-and-children"
           ],
           "recalls": [
             "die-auswanderer"
           ],
-          "arc": "wer-erzaehlt-das",
-          "gap": "No fact yet: Gallic War 4.14"
+          "arc": "wer-erzaehlt-das"
         },
         {
           "id": "flashback",
@@ -885,14 +1066,15 @@
           "what": "The pirates to whom he promised the cross, and kept his word",
           "facts": [],
           "arc": "der-junge-caesar",
-          "gap": "No fact yet: Plutarch, Caesar 2"
+          "gap": "Plutarch, Caesar 2 (in the library, no fact yet)"
         },
         {
           "id": "meanwhile",
           "kind": "meanwhile",
           "what": "In Rome, Cato wants to hand Caesar over to the Germans",
-          "facts": [],
-          "gap": "No fact yet: Plutarch, Caesar 22",
+          "facts": [
+            "cato-wants-caesar-handed-over"
+          ],
           "arc": "wer-erzaehlt-das"
         },
         {
@@ -900,8 +1082,10 @@
           "kind": "cliffhanger",
           "minutes": 0.5,
           "what": "After the Rhine the Ocean: Caesar wants to go to Britain",
-          "facts": [],
-          "gap": "No fact yet: Gallic War 4.20"
+          "facts": [
+            "eighteen-days-beyond-the-rhine",
+            "two-legions-sail-to-britain"
+          ]
         }
       ]
     },
@@ -912,8 +1096,9 @@
           "kind": "cold-open",
           "minutes": 1,
           "what": "The soldiers do not dare to jump into the water. Then the man with the eagle of the Tenth jumps",
-          "facts": [],
-          "gap": "No fact yet: Gallic War 4.25"
+          "facts": [
+            "eagle-bearer-of-the-tenth"
+          ]
         },
         {
           "id": "title",
@@ -927,11 +1112,13 @@
           "kind": "recap",
           "minutes": 0.75,
           "what": "The Rhine bridge is torn down again, and the same summer he goes on",
-          "facts": [],
+          "facts": [
+            "eighteen-days-beyond-the-rhine",
+            "two-legions-sail-to-britain"
+          ],
           "recalls": [
             "die-bruecke-ueber-den-rhein"
-          ],
-          "gap": "No fact yet: Gallic War 4.19 to 4.20"
+          ]
         },
         {
           "id": "setup",
@@ -939,7 +1126,19 @@
           "what": "Commius, whom Caesar made a king, goes ahead as his envoy",
           "facts": [],
           "arc": "commius",
-          "gap": "No fact yet: Gallic War 4.21"
+          "gap": "Gallic War 4.21 (in the library, no fact yet)"
+        },
+        {
+          "id": "callback",
+          "kind": "callback",
+          "what": "Dumnorix, spared in episode 1 for his brother's sake, rides off while the army boards, and dies shouting that he is a free man",
+          "facts": [
+            "caesar-spares-dumnorix",
+            "dumnorix-dies-a-free-man"
+          ],
+          "recalls": [
+            "die-auswanderer"
+          ]
         },
         {
           "id": "flashback",
@@ -947,7 +1146,7 @@
           "what": "In Spain he weeps over Alexander",
           "facts": [],
           "arc": "der-junge-caesar",
-          "gap": "No fact yet: Plutarch, Caesar 11; Suetonius 7"
+          "gap": "Plutarch, Caesar 11; Suetonius 7 (in the library, no fact yet)"
         },
         {
           "id": "cliffhanger",
@@ -955,7 +1154,7 @@
           "minutes": 0.5,
           "what": "A letter: Julia is dead. What still ties Caesar to Pompey?",
           "facts": [],
-          "gap": "No fact yet: Plutarch, Caesar 23"
+          "gap": "Plutarch, Caesar 23 (in the library, no fact yet)"
         }
       ]
     },
@@ -966,8 +1165,10 @@
           "kind": "cold-open",
           "minutes": 1,
           "what": "Midnight in the winter camp: go or stay? The enemy himself has warned them",
-          "facts": [],
-          "gap": "No fact yet: Gallic War 5.27 to 5.31"
+          "facts": [
+            "sabinus-and-cotta-quarrel",
+            "ambiorix-offers-safe-passage"
+          ]
         },
         {
           "id": "title",
@@ -981,19 +1182,25 @@
           "kind": "recap",
           "minutes": 0.75,
           "what": "Caesar comes back from Britain; the harvest is poor, and the legions must winter far apart",
-          "facts": [],
+          "facts": [
+            "britain-promises-tribute",
+            "legions-spread-out-for-the-winter"
+          ],
           "recalls": [
             "am-ende-der-welt"
-          ],
-          "gap": "No fact yet: Gallic War 5.24"
+          ]
         },
         {
           "id": "cliffhanger",
           "kind": "cliffhanger",
           "minutes": 0.5,
           "what": "A legion and a half is lost, and Ambiorix is free",
-          "facts": [],
-          "gap": "No fact yet: Gallic War 5.37 and 5.58"
+          "facts": [
+            "ambush-in-the-valley",
+            "the-last-night-in-the-camp",
+            "caesar-winters-in-gaul"
+          ],
+          "gap": "That it was a legion and five cohorts, and that Ambiorix is still free: Gallic War 5.24 and 5.37 to 5.38 (in the library, no fact says it)"
         }
       ]
     },
@@ -1004,8 +1211,9 @@
           "kind": "cold-open",
           "minutes": 1,
           "what": "Caesar invites all neighbours to plunder the Eburones",
-          "facts": [],
-          "gap": "No fact yet: Gallic War 6.34"
+          "facts": [
+            "everyone-may-plunder-the-eburones"
+          ]
         },
         {
           "id": "title",
@@ -1019,28 +1227,35 @@
           "kind": "recap",
           "minutes": 0.75,
           "what": "Fifteen cohorts were lost on Ambiorix's advice",
-          "facts": [],
+          "facts": [
+            "ambiorix-offers-safe-passage",
+            "ambush-in-the-valley",
+            "three-new-legions"
+          ],
           "recalls": [
             "fuenfzehn-kohorten"
           ],
-          "gap": "No fact yet: Gallic War 5.26 to 5.37"
+          "gap": "The number fifteen: Gallic War 5.24 (in the library, no fact says it)"
         },
         {
           "id": "callback",
           "kind": "callback",
-          "what": "Aduatuca: the baggage lies in the very camp that the fifteen cohorts left",
-          "facts": [],
+          "what": "Atuatuca: the baggage lies in the very camp that the fifteen cohorts left",
+          "facts": [
+            "sugambri-surprise-the-camp",
+            "the-last-night-in-the-camp"
+          ],
           "recalls": [
             "fuenfzehn-kohorten"
           ],
-          "gap": "No fact yet: Gallic War 6.32 and 6.35"
+          "gap": "That it is the same camp: Gallic War 6.32 (in the library, no fact yet)"
         },
         {
           "id": "meanwhile",
           "kind": "meanwhile",
           "what": "Far away, Crassus falls against the Parthians",
           "facts": [],
-          "gap": "No fact yet: Plutarch, Crassus",
+          "gap": "Plutarch, Caesar 28 (in the library, no fact yet); told at length in Plutarch, Crassus, which is not in the library",
           "arc": "pompeius-und-julia"
         },
         {
@@ -1048,8 +1263,10 @@
           "kind": "cliffhanger",
           "minutes": 0.5,
           "what": "Acco is executed, and in the woods the Gauls begin to talk",
-          "facts": [],
-          "gap": "No fact yet: Gallic War 6.44 and 7.1"
+          "facts": [
+            "acco-is-executed",
+            "gauls-meet-in-the-woods"
+          ]
         }
       ]
     },
@@ -1060,8 +1277,9 @@
           "kind": "cold-open",
           "minutes": 1,
           "what": "More than twenty towns burn in a single day, set on fire by their own people",
-          "facts": [],
-          "gap": "No fact yet: Gallic War 7.15"
+          "facts": [
+            "bituriges-burn-their-towns"
+          ]
         },
         {
           "id": "title",
@@ -1075,31 +1293,37 @@
           "kind": "recap",
           "minutes": 0.75,
           "what": "Acco's death, and what Caesar himself says it set off",
-          "facts": [],
+          "facts": [
+            "acco-is-executed",
+            "gauls-meet-in-the-woods",
+            "goldsworthy-acco-shocks-the-chiefs"
+          ],
           "recalls": [
             "die-jagd"
-          ],
-          "gap": "No fact yet: Gallic War 6.44 and 7.1"
+          ]
         },
         {
           "id": "callback",
           "kind": "callback",
           "what": "A people burns its own towns: we have seen that before",
           "facts": [
-            "helvetii-burn-their-homes"
+            "helvetii-burn-their-homes",
+            "bituriges-burn-their-towns"
           ],
           "recalls": [
             "die-auswanderer"
-          ],
-          "gap": "No fact yet: Gallic War 7.15"
+          ]
         },
         {
           "id": "cliffhanger",
           "kind": "cliffhanger",
           "minutes": 0.5,
           "what": "Avaricum has fallen, and Vercingetorix is stronger than before",
-          "facts": [],
-          "gap": "No fact yet: Gallic War 7.29 to 7.30"
+          "facts": [
+            "avaricum-is-stormed",
+            "bituriges-burn-their-towns"
+          ],
+          "gap": "That the loss makes him stronger: Gallic War 7.30 (in the library, no fact yet)"
         }
       ]
     },
@@ -1110,8 +1334,9 @@
           "kind": "cold-open",
           "minutes": 1,
           "what": "The signal to retreat sounds, and the legions climb on",
-          "facts": [],
-          "gap": "No fact yet: Gallic War 7.47"
+          "facts": [
+            "attack-on-gergovia-fails"
+          ]
         },
         {
           "id": "title",
@@ -1125,39 +1350,49 @@
           "kind": "recap",
           "minutes": 0.75,
           "what": "Avaricum: the one town that was not to burn",
-          "facts": [],
+          "facts": [
+            "bituriges-burn-their-towns",
+            "avaricum-is-stormed"
+          ],
           "recalls": [
             "verbrannte-erde"
-          ],
-          "gap": "No fact yet: Gallic War 7.15 to 7.31"
+          ]
         },
         {
           "id": "callback",
           "kind": "callback",
           "what": "The Tenth stands where it was told to stand",
-          "facts": [],
+          "facts": [
+            "caesar-will-go-with-the-tenth",
+            "labienus-sends-back-the-tenth"
+          ],
           "recalls": [
             "der-freund-des-roemischen-volkes",
             "der-tag-an-der-sabis"
           ],
           "arc": "die-zehnte",
-          "gap": "No fact yet: Gallic War 7.47 and 7.51"
+          "gap": "The Tenth at Gergovia: Gallic War 7.47 and 7.51 (in the library, no fact yet)"
         },
         {
           "id": "meanwhile",
           "kind": "meanwhile",
           "what": "In the north Labienus is cut off and wins his own battle",
-          "facts": [],
-          "gap": "No fact yet: Gallic War 7.57 to 7.62",
+          "facts": [
+            "labienus-wins-at-lutetia"
+          ],
+          "gap": "That a river cuts him off from his baggage: Gallic War 7.59 (in the library, no fact yet)",
           "arc": "labienus"
         },
         {
           "id": "cliffhanger",
           "kind": "cliffhanger",
           "minutes": 0.5,
-          "what": "The Aedui, Caesar's oldest allies, change sides",
-          "facts": [],
-          "gap": "No fact yet: Gallic War 7.54 to 7.55 and 7.63"
+          "what": "The Aedui, whom Rome calls brothers, burn Noviodunum and change sides",
+          "facts": [
+            "aedui-called-brothers",
+            "aedui-burn-noviodunum",
+            "all-gaul-votes-at-bibracte"
+          ]
         }
       ]
     },
@@ -1168,8 +1403,9 @@
           "kind": "cold-open",
           "minutes": 1,
           "what": "Two rings of works: one against the town, one against those who come to save it",
-          "facts": [],
-          "gap": "No fact yet: Gallic War 7.72 to 7.74"
+          "facts": [
+            "two-rings-around-alesia"
+          ]
         },
         {
           "id": "title",
@@ -1183,22 +1419,26 @@
           "kind": "recap",
           "minutes": 0.75,
           "what": "Caesar has been beaten, and nearly all Gaul stands against him",
-          "facts": [],
+          "facts": [
+            "attack-on-gergovia-fails",
+            "all-gaul-votes-at-bibracte"
+          ],
           "recalls": [
             "gergovia"
-          ],
-          "gap": "No fact yet: Gallic War 7.63"
+          ]
         },
         {
           "id": "callback",
           "kind": "callback",
           "what": "Commius, once Caesar's man in Britain, leads the relief army with others",
-          "facts": [],
+          "facts": [
+            "army-to-save-alesia"
+          ],
           "recalls": [
             "am-ende-der-welt"
           ],
           "arc": "commius",
-          "gap": "No fact yet: Gallic War 7.76 and 7.79"
+          "gap": "That he served Caesar in Britain: Gallic War 4.21 and 4.27 (in the library, no fact yet)"
         },
         {
           "id": "setup",
@@ -1206,23 +1446,26 @@
           "what": "On the last day Caesar first sends young Decimus Brutus",
           "facts": [],
           "arc": "decimus-brutus",
-          "gap": "No fact yet: Gallic War 7.87"
+          "gap": "Gallic War 7.87 (in the library, no fact yet)"
         },
         {
           "id": "setup-2",
           "kind": "setup",
           "what": "Labienus holds the weak camp",
-          "facts": [],
-          "arc": "labienus",
-          "gap": "No fact yet: Gallic War 7.86 to 7.87"
+          "facts": [
+            "last-attack-at-alesia"
+          ],
+          "arc": "labienus"
         },
         {
           "id": "cliffhanger",
           "kind": "cliffhanger",
           "minutes": 0.5,
-          "what": "Vercingetorix has surrendered. The war has not",
-          "facts": [],
-          "gap": "No fact yet: Gallic War 7.89 to 8.1"
+          "what": "Vercingetorix has surrendered. The war has not: in midwinter Caesar marches again",
+          "facts": [
+            "vercingetorix-is-handed-over",
+            "bituriges-surprised-in-winter"
+          ]
         }
       ]
     },
@@ -1233,8 +1476,9 @@
           "kind": "cold-open",
           "minutes": 1,
           "what": "The spring of Uxellodunum runs dry",
-          "facts": [],
-          "gap": "No fact yet: Gallic War 8.43"
+          "facts": [
+            "spring-of-uxellodunum-runs-dry"
+          ]
         },
         {
           "id": "title",
@@ -1248,30 +1492,36 @@
           "kind": "recap",
           "minutes": 0.75,
           "what": "After Alesia it should be over",
-          "facts": [],
+          "facts": [
+            "vercingetorix-is-handed-over",
+            "goldsworthy-most-peoples-give-in"
+          ],
           "recalls": [
             "alesia"
-          ],
-          "gap": "No fact yet: Gallic War 7.89 to 7.90"
+          ]
         },
         {
           "id": "callback",
           "kind": "callback",
           "what": "Commius is lured to a meeting, and lives",
-          "facts": [],
+          "facts": [
+            "army-to-save-alesia",
+            "labienus-tries-to-have-commius-killed"
+          ],
           "recalls": [
             "am-ende-der-welt",
             "alesia"
           ],
-          "arc": "commius",
-          "gap": "No fact yet: Gallic War 8.23"
+          "arc": "commius"
         },
         {
           "id": "meanwhile",
           "kind": "meanwhile",
           "what": "In Rome they count Caesar's days in office and take two legions from him",
-          "facts": [],
-          "gap": "No fact yet: Plutarch, Caesar 29",
+          "facts": [
+            "caesar-loses-two-legions"
+          ],
+          "gap": "That his enemies count the days of his command: Plutarch, Caesar 29 (in the library, no fact yet)",
           "arc": "pompeius-und-julia"
         },
         {
@@ -1279,8 +1529,12 @@
           "kind": "cliffhanger",
           "minutes": 0.5,
           "what": "End of the first season: Gaul is beaten, and in Rome his enemies are waiting for him",
-          "facts": [],
-          "gap": "No fact yet: Gallic War 8.50 to 8.55"
+          "facts": [
+            "caesar-keeps-gaul-quiet",
+            "italian-towns-cheer-caesar",
+            "caesar-loses-two-legions"
+          ],
+          "gap": "His enemies in Rome: Gallic War 8.50 and 8.52 (in the library, no fact yet)"
         }
       ]
     },
@@ -1332,7 +1586,7 @@
             "die-jagd"
           ],
           "arc": "pompeius-und-julia",
-          "gap": "No fact yet: Plutarch, Caesar 28"
+          "gap": "Plutarch, Caesar 23 and 28 (in the library, no fact yet)"
         },
         {
           "id": "cliffhanger",
@@ -1725,11 +1979,13 @@
           "id": "callback",
           "kind": "callback",
           "what": "The shield and the front line, as at the Sabis",
-          "facts": [],
+          "facts": [
+            "caesar-takes-a-shield"
+          ],
           "recalls": [
             "der-tag-an-der-sabis"
           ],
-          "gap": "No fact yet: Plutarch, Caesar 20 and 56"
+          "gap": "Munda: Plutarch, Caesar 56 (in the library, no fact yet)"
         },
         {
           "id": "callback-2",
@@ -1826,13 +2082,14 @@
     },
     {
       "id": "dumnorix-kehrt-wieder",
-      "what": "Dumnorix, spared in episode 1, is killed on Caesar's order before the second crossing to Britain (Gallic War 5.6 to 5.7). The outline does not have it; it would fit the start of episode 6",
+      "what": "Dumnorix, spared in episode 1, rides off before the second crossing to Britain and is killed by the cavalry Caesar sends after him. Run 2 Jan: the outline has it now, and episode 6 has a callback for it",
       "episodes": [
         "die-auswanderer",
         "am-ende-der-welt"
       ],
       "facts": [
-        "caesar-spares-dumnorix"
+        "caesar-spares-dumnorix",
+        "dumnorix-dies-a-free-man"
       ],
       "state": "open"
     },
@@ -1942,96 +2199,128 @@
       "facts": [],
       "issue": 945,
       "state": "open"
+    },
+    {
+      "id": "die-trompete-von-gergovia",
+      "what": "The call to retreat runs over the hills of Gergovia and dies before it reaches the legions. The Tenth stops, the others run on to the wall. Idea 43 of the lab; Chris on 31 Dec 2026: keep it for episode 10. It waits for the script, and Caesar's second reason is told too: the officers held the men back, and the hope of a quick victory carried them on",
+      "episodes": [
+        "gergovia"
+      ],
+      "facts": [
+        "attack-on-gergovia-fails"
+      ],
+      "state": "open",
+      "issue": 953
+    },
+    {
+      "id": "nachricht-und-feuer",
+      "what": "Two pictures of how news travels: shouted from field to field, it covers about 160 miles in a day (episode 9); Cicero's letter bound to a javelin, and Caesar's answer on a spear that nobody notices until the third day (episode 7)",
+      "episodes": [
+        "fuenfzehn-kohorten",
+        "verbrannte-erde"
+      ],
+      "facts": [
+        "slave-carries-the-letter",
+        "greek-letter-on-a-spear",
+        "news-shouted-across-the-fields"
+      ],
+      "state": "open"
+    },
+    {
+      "id": "der-junge-crassus",
+      "what": "Young Publius Crassus as a small thread: he saves the battle in episode 2, takes the Atlantic coast in 3 and Aquitania in 4. Each time Caesar is somewhere else. A payoff needs a fact on how he ends",
+      "episodes": [
+        "der-freund-des-roemischen-volkes",
+        "der-tag-an-der-sabis",
+        "die-herren-des-meeres"
+      ],
+      "facts": [
+        "battle-against-ariovistus",
+        "crassus-takes-the-atlantic-coast",
+        "crassus-takes-the-town-of-the-sotiates",
+        "most-of-aquitania-submits"
+      ],
+      "state": "open"
     }
   ],
   "research": [
     {
-      "id": "der-freund-des-roemischen-volkes",
-      "ask": "Facts for episode 2, Der Freund des römischen Volkes",
+      "id": "commius-in-britannien",
+      "ask": "Commius, made king by Caesar, is sent ahead to Britain, seized and sent back",
       "for": [
-        "der-freund-des-roemischen-volkes"
+        "am-ende-der-welt",
+        "alesia",
+        "die-haende-von-uxellodunum"
       ],
-      "passage": "Gallic War 1.30 to 1.54; Plutarch, Caesar 19"
+      "passage": "Gallic War 4.21 and 4.27"
     },
     {
-      "id": "der-tag-an-der-sabis",
-      "ask": "Facts for episode 3, Der Tag an der Sabis",
+      "id": "julias-tod",
+      "ask": "Julia dies, and her child soon after: the planned end of episode 6. An entity for her too",
       "for": [
-        "der-tag-an-der-sabis"
+        "am-ende-der-welt",
+        "der-wuerfel"
       ],
-      "passage": "Gallic War 2"
+      "passage": "Plutarch, Caesar 23"
     },
     {
-      "id": "die-herren-des-meeres",
-      "ask": "Facts for episode 4, Die Herren des Meeres",
+      "id": "caesar-als-junger-mann",
+      "ask": "Two flashbacks: the pirates, and the tears over Alexander",
       "for": [
-        "die-herren-des-meeres"
-      ],
-      "passage": "Gallic War 3.7 to 3.16; Plutarch, Caesar 21; Suetonius 24"
-    },
-    {
-      "id": "die-bruecke-ueber-den-rhein",
-      "ask": "Facts for episode 5, Die Brücke über den Rhein",
-      "for": [
-        "die-bruecke-ueber-den-rhein"
-      ],
-      "passage": "Gallic War 4.1 to 4.19; Plutarch, Caesar 2, 22 and 23, Cato 51"
-    },
-    {
-      "id": "am-ende-der-welt",
-      "ask": "Facts for episode 6, Am Ende der Welt",
-      "for": [
+        "die-bruecke-ueber-den-rhein",
         "am-ende-der-welt"
       ],
-      "passage": "Gallic War 4.20 to 4.38, 5.1 to 5.23; Plutarch, Caesar 11 and 23; Suetonius 7"
+      "passage": "Plutarch, Caesar 2 and 11; Suetonius 7"
     },
     {
-      "id": "fuenfzehn-kohorten",
-      "ask": "Facts for episode 7, Fünfzehn Kohorten",
+      "id": "fuenfzehn-kohorten-zahl",
+      "ask": "How many men were lost with Sabinus and Cotta, that Ambiorix stays free, and that Atuatuca in episode 8 is their camp",
       "for": [
-        "fuenfzehn-kohorten"
-      ],
-      "passage": "Gallic War 5.24 to 5.58; Plutarch, Caesar 24"
-    },
-    {
-      "id": "die-jagd",
-      "ask": "Facts for episode 8, Die Jagd",
-      "for": [
+        "fuenfzehn-kohorten",
         "die-jagd"
       ],
-      "passage": "Gallic War 6.1 to 6.10, 6.29 to 6.44; Plutarch, Crassus"
+      "passage": "Gallic War 5.24, 5.37, 5.38 and 6.32"
     },
     {
-      "id": "verbrannte-erde",
-      "ask": "Facts for episode 9, Verbrannte Erde",
+      "id": "crassus-und-die-parther",
+      "ask": "Marcus Crassus falls against the Parthians",
+      "for": [
+        "die-jagd",
+        "der-wuerfel"
+      ],
+      "passage": "Plutarch, Caesar 28; told at length in Plutarch, Crassus, which is not in the library"
+    },
+    {
+      "id": "staerker-nach-avaricum",
+      "ask": "The loss of Avaricum makes Vercingetorix stronger",
       "for": [
         "verbrannte-erde"
       ],
-      "passage": "Gallic War 7.1 to 7.31"
+      "passage": "Gallic War 7.29 and 7.30"
     },
     {
-      "id": "gergovia",
-      "ask": "Facts for episode 10, Gergovia",
+      "id": "die-zehnte-vor-gergovia",
+      "ask": "The Tenth halts at the signal and then checks the Gauls; the river that cuts Labienus off",
       "for": [
         "gergovia"
       ],
-      "passage": "Gallic War 7.32 to 7.62"
+      "passage": "Gallic War 7.47, 7.51 and 7.59"
     },
     {
-      "id": "alesia",
-      "ask": "Facts for episode 11, Alesia",
+      "id": "brutus-vor-alesia",
+      "ask": "On the last day Caesar first sends young Brutus to the threatened line",
       "for": [
         "alesia"
       ],
-      "passage": "Gallic War 7.63 to 7.90; Plutarch, Caesar 27"
+      "passage": "Gallic War 7.87"
     },
     {
-      "id": "die-haende-von-uxellodunum",
-      "ask": "Facts for episode 12, Die Hände von Uxellodunum",
+      "id": "das-ende-in-gallien",
+      "ask": "Labienus gets Cisalpine Gaul; what Caesar's enemies in Rome are planning",
       "for": [
         "die-haende-von-uxellodunum"
       ],
-      "passage": "Gallic War 8 (by Hirtius); Plutarch, Caesar 28 and 29"
+      "passage": "Gallic War 8.50 and 8.52; Plutarch, Caesar 28 and 29"
     },
     {
       "id": "der-wuerfel",
