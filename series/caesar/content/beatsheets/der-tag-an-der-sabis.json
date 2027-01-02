@@ -1,0 +1,568 @@
+{
+  "episode": "der-tag-an-der-sabis",
+  "version": 1,
+  "date": "2027-01-02",
+  "language": "de",
+  "covers": "Die ganze Folge 3 in elf Blöcken, etwa 20 Minuten (Schätzung je Block: 0,75 / 1,75 / 2,5 / 1,5 / 2 / 2,5 / 2,25 / 2,25 / 1,5 / 1,75 / 1,25). Vier Wendepunkte bekommen die meiste Zeit: das Warten an der Aisne, der Angriff aus dem Wald, der Schild und die Zehnte.",
+  "archetype": "fog",
+  "why": "Sechs Legionen bauen an einem Lager, und ehe viele den Helm aufsetzen können, ist der Feind da. Die Karte zeigt dem Zuschauer beide Ufer zugleich. Deshalb wird die Schlacht aus zwei Blickwinkeln erzählt: von unten, wo Caesar bei einer bedrängten Legion steht, und von oben, wo Labienus im Lager der Feinde alles sieht.",
+  "stakes": "Für die Belger ihr Land: Sie fürchten, dass Caesars Heer als Nächstes zu ihnen kommt. Für Caesar das Heer selbst: Sechs Legionen werden beim Bauen getroffen, und er steht bei der Zwölften, die schwer bedrängt ist.",
+  "viewer_knows": [
+    {
+      "what": "Von oben sind beide Ufer zu sehen: diesseits die Legionen beim Bauen, drüben der Wald, aus dem die Nervier kommen werden. Nur zeigen. Nicht sagen, was die Römer wissen oder nicht wissen.",
+      "facts": [
+        "nervii-break-out-of-the-wood"
+      ],
+      "until": "die-sabis"
+    },
+    {
+      "what": "ZURÜCKHALTEN bis zum Ende des Schildes: Labienus ist drüben und hat das Lager der Feinde genommen. Der Auftakt zeigt nur den Hang, auf dem gebaut wird.",
+      "facts": [
+        "labienus-sends-back-the-tenth"
+      ],
+      "until": "die-zehnte"
+    },
+    {
+      "what": "ZURÜCKHALTEN bis nach dem Ausbruch: Ein Drittel der Waffen der Atuatuker ist noch in der Stadt.",
+      "facts": [
+        "atuatuci-sold-into-slavery"
+      ],
+      "until": "die-stadt"
+    },
+    {
+      "what": "NICHT sagen: dass die Nervier später das Lager des Quintus Cicero belagern (Folge 7) und dass Labienus zu Pompeius übergeht. Hier heißt es nur, dass die Zahl der Toten wohl viel zu hoch ist.",
+      "facts": [
+        "cicero-besieged-by-the-nervii",
+        "goldsworthy-nervii-losses-too-high"
+      ]
+    }
+  ],
+  "arcs": [
+    "labienus",
+    "die-zehnte",
+    "wer-erzaehlt-das"
+  ],
+  "blocks": [
+    {
+      "id": "der-wald",
+      "place": "Auf einem Hügel über der Sabis",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Sechs Legionen bauen auf einem Hügel über einem Fluss ihr Lager",
+          "facts": [
+            "nervii-break-out-of-the-wood"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Aus dem Wald am anderen Ufer bricht ein Heer hervor, fegt die Reiter beiseite, rennt durch den Fluss und den Hang hinauf",
+          "facts": [
+            "nervii-break-out-of-the-wood"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Viele Römer haben nicht einmal Zeit, den Helm aufzusetzen",
+        "facts": [
+          "nervii-break-out-of-the-wood"
+        ]
+      }
+    },
+    {
+      "id": "die-belger",
+      "place": "Gallien im Winter, dann im Land der Remer",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Ariovist ist über den Rhein entkommen, doch Caesars Heer ist in Gallien geblieben, den Winter über bei den Sequanern",
+          "facts": [
+            "ariovistus-escapes-in-a-boat",
+            "winter-among-the-sequani"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Im Norden verbünden sich die Belger und stellen einander Geiseln. Einen ihrer Gründe nennt Caesar selbst: Sie fürchten, dass sein Heer als Nächstes zu ihnen kommt",
+          "facts": [
+            "belgae-band-together"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Ein Volk schert aus: Die Remer, die Nachbarn der Gallier, stellen sich unter Roms Schutz und bieten Geiseln, Getreide und Hilfe an",
+          "facts": [
+            "remi-side-with-rome"
+          ]
+        },
+        {
+          "link": "then",
+          "what": "Und sie erzählen, was jedes Volk versprochen hat. Caesar gibt ihre Zahlen weiter: sechzigtausend Mann von den Bellovakern, je fünfzigtausend von den Suessionen und den Nerviern, kleinere Zahlen von den übrigen",
+          "facts": [
+            "remi-count-the-belgae"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Alle anderen Belger stehen in Waffen, sagen die Remer",
+        "facts": [
+          "remi-side-with-rome"
+        ]
+      }
+    },
+    {
+      "id": "die-aisne",
+      "place": "An der Aisne, das Lager wohl bei Berry-au-Bac; Bibrax acht Meilen entfernt",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Die Belger greifen zuerst Bibrax an, eine Stadt der Remer, acht Meilen von Caesars Lager",
+          "facts": [
+            "bibrax-holds-out"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Um Mitternacht schickt Caesar Hilfe: Bogenschützen aus Numidien und Kreta, Schleuderer von den Balearen",
+          "facts": [
+            "bibrax-holds-out"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Die Belger lassen von der Stadt ab. Dafür verbrennen sie die Dörfer ringsum",
+          "facts": [
+            "bibrax-holds-out"
+          ]
+        },
+        {
+          "link": "then",
+          "what": "Dann stehen sich die Heere gegenüber, zwischen ihnen ein Sumpf",
+          "facts": [
+            "belgae-fail-at-the-aisne"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Keiner will als Erster hindurch",
+          "facts": [
+            "belgae-fail-at-the-aisne"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Die Belger versuchen es anders: durch eine Furt der Aisne, hinter Caesars Lager",
+          "facts": [
+            "belgae-fail-at-the-aisne"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Caesars Reiter, Bogenschützen und Schleuderer werfen sie zurück, mit schweren Verlusten",
+          "facts": [
+            "belgae-fail-at-the-aisne"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Das große Heer steht noch. Aber ihm geht das Getreide aus",
+        "facts": [
+          "belgic-army-goes-home"
+        ]
+      }
+    },
+    {
+      "id": "der-aufbruch",
+      "place": "Vom Lager an der Aisne nach allen Seiten",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Den Belgern fehlt Getreide, und sie hören, dass die Häduer nahe am Land der Bellovaker sind",
+          "facts": [
+            "belgic-army-goes-home"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Sie beschließen, nach Hause zu gehen, jedes Volk in sein eigenes Land",
+          "facts": [
+            "belgic-army-goes-home"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Sie brechen in der Nacht auf, so ungeordnet, dass es wie eine Flucht aussieht",
+          "facts": [
+            "belgic-army-goes-home"
+          ]
+        },
+        {
+          "link": "meanwhile",
+          "what": "Labienus und die Reiter setzen nach und töten viele von ihnen auf dem Weg",
+          "facts": [
+            "belgic-army-goes-home"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Das große Heer ist zerfallen. Jetzt ist jedes Volk in seinem eigenen Land",
+        "facts": [
+          "belgic-army-goes-home"
+        ]
+      }
+    },
+    {
+      "id": "die-tore",
+      "place": "Noviodunum, wohl bei Soissons; Bratuspantium; das Land der Ambianer",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Caesar will Noviodunum, eine Stadt der Suessionen, im ersten Anlauf nehmen",
+          "facts": [
+            "suessiones-surrender-noviodunum"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Der Graben ist zu breit, die Mauer zu hoch",
+          "facts": [
+            "suessiones-surrender-noviodunum"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Er lässt sein Belagerungsgerät heranrücken. Da geben sie auf, mit allen Waffen und mit zwei Söhnen ihres Königs als Geiseln",
+          "facts": [
+            "suessiones-surrender-noviodunum"
+          ]
+        },
+        {
+          "link": "then",
+          "what": "Die Bellovaker, die die meisten Männer versprochen hatten: Alte kommen mit ausgestreckten Händen heraus, Frauen und Kinder flehen von der Mauer",
+          "facts": [
+            "bellovaci-surrender",
+            "remi-count-the-belgae"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Diviciacus, der Häduer, spricht für sie. Caesar schont sie, verlangt aber sechshundert Geiseln und alle Waffen",
+          "facts": [
+            "bellovaci-surrender"
+          ]
+        },
+        {
+          "link": "then",
+          "what": "Die Ambianer ergeben sich sofort, mit allem, was sie haben",
+          "facts": [
+            "ambiani-surrender"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Drei Völker haben aufgegeben. Doch fünfzigtausend Mann hatten auch die Nervier versprochen",
+        "facts": [
+          "remi-count-the-belgae"
+        ]
+      }
+    },
+    {
+      "id": "die-sabis",
+      "place": "Die Sabis, nach der üblichen Ansicht die Sambre; das Schlachtfeld wohl bei Maubeuge",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Wieder der Hügel aus dem Auftakt, jetzt von oben und mit Namen: diesseits sechs Legionen beim Bauen, unten die Sabis, drüben der Wald",
+          "facts": [
+            "nervii-break-out-of-the-wood"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Im Wald stehen die Nervier und ihre Verbündeten",
+          "facts": [
+            "nervii-break-out-of-the-wood"
+          ]
+        },
+        {
+          "link": "then",
+          "what": "Sie brechen hervor. Caesars Reiter werden beiseitegefegt, der Fluss hält die Angreifer nicht auf, und sie laufen den Hang hinauf, auf dem gebaut wird",
+          "facts": [
+            "nervii-break-out-of-the-wood"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Vielen Römern fehlt sogar die Zeit, den Helm aufzusetzen",
+          "facts": [
+            "nervii-break-out-of-the-wood"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Was tut ein Feldherr, wenn für Befehle keine Zeit bleibt?",
+        "without_fact": "question"
+      }
+    },
+    {
+      "id": "der-schild",
+      "place": "Auf dem rechten Flügel, bei der Zwölften Legion",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Caesar kommt zur Zwölften Legion auf dem rechten Flügel. Sie ist schwer bedrängt",
+          "facts": [
+            "caesar-takes-a-shield"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Die Männer stehen so dicht, dass sie ihre Schwerter kaum gebrauchen können",
+          "facts": [
+            "caesar-takes-a-shield"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "DER WENDEPUNKT: Er nimmt einem Soldaten aus den hinteren Reihen den Schild ab und geht nach vorn in die erste Linie",
+          "facts": [
+            "caesar-takes-a-shield"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Er ruft die Zenturionen beim Namen und lässt die Reihen öffnen. Jetzt ist Platz für die Schwerter",
+          "facts": [
+            "caesar-takes-a-shield"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "So steht es in Caesars eigenem Buch. Der Mann mit dem Schild und der Mann mit der Feder sind derselbe",
+          "facts": [
+            "caesar-takes-a-shield"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Doch auch er hält nur ein Stück des Hangs. Über den Fluss schaut von oben ein anderer herüber: Labienus",
+        "facts": [
+          "labienus-sends-back-the-tenth"
+        ]
+      }
+    },
+    {
+      "id": "die-zehnte",
+      "place": "Im eroberten Lager der Nervier auf dem anderen Ufer, dann über den Fluss zurück",
+      "chain": [
+        {
+          "link": "meanwhile",
+          "what": "Auf der anderen Seite des Flusses ist es umgekehrt: Labienus hat das Lager der Feinde genommen",
+          "facts": [
+            "labienus-sends-back-the-tenth"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Von dort oben sieht er, wie es in Caesars Lager steht",
+          "facts": [
+            "labienus-sends-back-the-tenth"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "DER WENDEPUNKT: Er schickt die Zehnte Legion zurück, Caesar zu Hilfe",
+          "facts": [
+            "labienus-sends-back-the-tenth"
+          ]
+        },
+        {
+          "link": "then",
+          "what": "Es ist die Legion, mit der Caesar im Jahr davor notfalls allein gegen Ariovist gezogen wäre",
+          "facts": [
+            "caesar-will-go-with-the-tenth"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Mit ihrer Ankunft ändert sich alles, schreibt Caesar",
+          "facts": [
+            "labienus-sends-back-the-tenth"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Sein Buch zeigt also zwei Retter: den Feldherrn mit dem Schild und den Offizier, der von oben sah, was fehlte",
+          "facts": [
+            "caesar-takes-a-shield",
+            "labienus-sends-back-the-tenth"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Nach der Schlacht kommen alte Männer der Nervier zu Caesar",
+        "facts": [
+          "nervii-surrender"
+        ]
+      }
+    },
+    {
+      "id": "die-alten",
+      "place": "Im Land der Nervier, nach der Schlacht",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Die Alten der Nervier ergeben sich, im Namen aller, die noch leben",
+          "facts": [
+            "nervii-surrender"
+          ]
+        },
+        {
+          "link": "then",
+          "what": "Ihre Rechnung, wie Caesar sie wiedergibt: von sechshundert Ratsherren noch drei, von sechzigtausend Männern kaum fünfhundert, die Waffen tragen können",
+          "facts": [
+            "nervii-say-500-are-left"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Die Verluste sind wohl viel zu hoch angegeben, und Caesars eigenes Buch spricht später selbst dagegen",
+          "facts": [
+            "goldsworthy-nervii-losses-too-high"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Und der Sieger schützt jetzt, wen er fast vernichtet haben will: Sie behalten Land und Städte, und ihre Nachbarn dürfen ihnen nichts tun",
+          "facts": [
+            "nervii-surrender",
+            "nervii-say-500-are-left"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "nervii-say-500-are-left",
+          "goldsworthy-nervii-losses-too-high"
+        ],
+        "how": "Als Wende: erst die Rechnung der Alten mit Caesars Namen, als Bild (sechshundert Plätze, drei besetzt), dann ein Satz, dass sie wohl viel zu hoch ist und sein eigenes Buch sie später widerlegt. Wie es sie widerlegt, bleibt für Folge 7. Die fünfzigtausend der Remer sind das Versprechen vor dem Krieg, die sechzigtausend die Zahl der Alten: nicht gegeneinander rechnen."
+      },
+      "hook": {
+        "what": "Ein Volk sitzt noch hinter seiner Mauer: die Atuatuker",
+        "facts": [
+          "atuatuci-sold-into-slavery"
+        ]
+      }
+    },
+    {
+      "id": "die-stadt",
+      "place": "In der Stadt der Atuatuker, an oder nahe der Sambre oder der Maas; der genaue Ort ist unbekannt",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Vor der Stadt der Atuatuker wachsen hohe römische Belagerungswerke",
+          "facts": [
+            "atuatuci-sold-into-slavery"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Dann bewegen sie sich und rücken auf die Mauer zu",
+          "facts": [
+            "atuatuci-sold-into-slavery"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Die Stadt ergibt sich",
+          "facts": [
+            "atuatuci-sold-into-slavery"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "In der Nacht brechen Bewaffnete aus den Toren. Ein Drittel der Waffen war nie abgegeben worden",
+          "facts": [
+            "atuatuci-sold-into-slavery"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Caesar schlägt sie zurück. Die Nervier durften ihr Land behalten. Hier verkauft er alle, die in der Stadt sind: dreiundfünfzigtausend Menschen, nach der Zählung der Käufer",
+          "facts": [
+            "atuatuci-sold-into-slavery",
+            "nervii-surrender"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Wo diese Stadt lag, weiß heute niemand sicher",
+          "facts": [
+            "landmark-atuatuci-town-unknown"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "crassus-takes-the-atlantic-coast",
+          "landmark-coast-claimed-too-early"
+        ],
+        "how": "Hier nur, dass Crassus mit einer Legion dort steht. Seine Meldung und der Zweifel daran kommen im nächsten Block."
+      },
+      "hook": {
+        "what": "Währenddessen steht der junge Publius Crassus mit einer einzigen Legion am Ozean, bei sieben Völkern",
+        "facts": [
+          "crassus-takes-the-atlantic-coast"
+        ]
+      }
+    },
+    {
+      "id": "die-fuenfzehn-tage",
+      "place": "An der Atlantikküste, in Rom und in den Alpen",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Crassus meldet: Alle sieben Völker sind unter Roms Gewalt",
+          "facts": [
+            "crassus-takes-the-atlantic-coast"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Auf Caesars Briefe hin beschließt Rom fünfzehn Tage Dank für die Taten dieses Jahres. Das gab es noch nie, schreibt er",
+          "facts": [
+            "fifteen-days-of-thanks"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "In den Alpen wird die Zwölfte, die Legion vom rechten Flügel an der Sabis, in ihrem Winterlager überfallen. Sie siegt, verbrennt das Dorf und zieht doch ab",
+          "facts": [
+            "galba-burns-octodurus",
+            "caesar-takes-a-shield"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Und auch die Meldung von der Küste kam wohl zu früh",
+          "facts": [
+            "landmark-coast-claimed-too-early"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "crassus-takes-the-atlantic-coast",
+          "landmark-coast-claimed-too-early"
+        ],
+        "how": "Als Meldung und ihr Haken: Crassus meldet, Rom feiert, und erst danach kommt der Zweifel, mit „wohl“. Die nächste Folge löst ihn ein."
+      },
+      "hook": {
+        "what": "Denn das führende Volk dort hat die meisten Schiffe, und es hält zwei römische Offiziere fest: die Veneter",
+        "facts": [
+          "veneti-hold-the-officers"
+        ]
+      }
+    }
+  ]
+}
