@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says the armies of the Punic Wars were small for the vast areas they fought over and seldom knew where the enemy was until they came near each other; they marched fast and carelessly until he was a few days away, and sometimes lost him altogether or ran into him by accident",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p55"
+    }
+  ],
+  "when": "Punic Wars",
+  "hook": "Two armies can miss each other, or meet by accident",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "9fee98186eff22fb7c2d219a1fae6cfdc3330b2bc47d3de8d70f8062bfe4a887"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "fact": "goldsworthy-legion-like-a-chessboard",
+  "hash": "ee08f4cc6cb3631eb8712c60cf6963ba55dd42bfb7b43cbd060286022cf46e49",
+  "verdict": "supported",
+  "reason": "Page 53 describes the three lines, the unit-wide intervals, the covering of gaps by the line behind, and the resulting chequered pattern.",
+  "by": "fact-verifier",
+  "date": "2027-01-02"
+}

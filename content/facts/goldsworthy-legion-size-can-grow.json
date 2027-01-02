@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says a legion was usually formed with 4,200 foot and 300 horse, but that this was no rigid number: if the Senate judged the enemy strong, it could be raised to 5,000, 5,200 or even 6,000 men, with larger maniples in the first two lines and more light infantry",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p51"
+    }
+  ],
+  "when": "third century BC",
+  "hook": "When Rome takes an enemy seriously, its legions get bigger",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "849f9bdf463838071b9173a2a3cd43ac06b88a191b3d47379d570434508086f0"
+  }
+}

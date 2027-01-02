@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says there was much ritual in the days before a battle: how far an army advanced towards the enemy's camp showed how sure it was of winning, and if the other side stayed near its camp or behind its rampart, the general could tell his men that the enemy was afraid of them",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p56"
+    }
+  ],
+  "when": "third century BC",
+  "hook": "Lining up in front of the enemy's camp is a message: we are not afraid of you",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "b57f06cc55251c0614a7590ea88ce77d51e2e44ed74f61a474ed277d48f5e20b"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says that in the Second Punic War experienced men were re-elected more often and the Senate made wide use of its power to extend a command by a year or more, so that some generals led the same army for years; but sometimes influence counted for more than ability",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p52"
+    }
+  ],
+  "when": "Second Punic War",
+  "hook": "In the war with Hannibal, some Roman generals keep their army for years",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "2c041e7ce365c86113611d0805bf4f338e16cf2712fd434065b91689374d03a9"
+  }
+}

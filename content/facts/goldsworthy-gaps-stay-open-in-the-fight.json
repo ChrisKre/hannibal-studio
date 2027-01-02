@@ -1,0 +1,22 @@
+{
+  "claim": "Goldsworthy argues, against the great majority of scholars, that the Roman line kept its gaps while it fought: every army needed gaps to move at all, charges were slower and less united than we imagine, and the maniples of the next line covered the openings",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p53"
+    },
+    {
+      "source": "goldsworthy-punic-wars-2000-p54"
+    },
+    {
+      "source": "goldsworthy-punic-wars-2000-p60"
+    }
+  ],
+  "when": "third century BC",
+  "hook": "The gaps in the Roman line look like an invitation, but the next line is waiting behind them",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "53df6254cf918a717f58f86bb19f7b17ce23fe5a1a2a3ffb5dbce240a086fe7d"
+  }
+}

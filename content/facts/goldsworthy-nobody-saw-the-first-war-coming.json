@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says relations between Rome and Carthage had generally been good before 264, and thinks it extremely unlikely that either side believed it was even beginning a full-scale war with the other; nobody could have imagined a struggle of twenty-four years",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p65"
+    }
+  ],
+  "when": "264 BC",
+  "hook": "Neither side knows that it is starting a war of twenty-four years",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "c17b245fb28b8db85310cba5f5ed3e98fb51dbfd08d8b81c323fdff616659894"
+  }
+}

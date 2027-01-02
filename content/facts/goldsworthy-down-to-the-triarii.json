@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says the triarii, the third line, traditionally squatted or knelt with their spear-butts on the ground, perhaps also to keep them from going forward too soon; the lines in front could take refuge behind them, and a saying that it had come down to the triarii was used of any desperate situation",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p61"
+    }
+  ],
+  "when": "third century BC",
+  "hook": "When it comes down to the triarii, things are desperate",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "d283332278cf6a2f81ee90b18fc0dd278e66bf41d9e62d6b14005da7b0fb47d4"
+  }
+}

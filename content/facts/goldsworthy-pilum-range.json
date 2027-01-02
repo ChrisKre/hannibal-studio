@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says each Roman legionary carried two pila, which flew at most about 30 metres and were effective at half that distance; running at an advancing enemy he had no time to throw both, so Goldsworthy thinks the advance probably halted while the missiles flew",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p58"
+    }
+  ],
+  "when": "third century BC",
+  "hook": "A legionary has two javelins, and they work at about fifteen metres",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "d46e1a0c96e26d97bef5387b4a80394306fdf6873b91d234de4104721c8181ee"
+  }
+}

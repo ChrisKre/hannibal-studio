@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says the Romans in particular took scouting lightly, partly because their noble horsemen did not care for the hardships of patrol duty, and that in the third and second centuries Roman columns were ambushed again and again",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p55"
+    }
+  ],
+  "when": "third and second centuries BC",
+  "hook": "Rome's noble horsemen dislike patrols, and Roman columns keep walking into ambushes",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "bd9d0ee9df243637ecae86d3fc3f6e3f595f5fc026e0282c5dd2786bfd3aff04"
+  }
+}

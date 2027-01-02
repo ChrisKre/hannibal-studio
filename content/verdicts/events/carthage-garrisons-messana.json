@@ -1,0 +1,8 @@
+{
+  "event": "carthage-garrisons-messana",
+  "hash": "f212acced8b744ae0660bc778528f91c47ac92e596aca4abd6c3ac28e1e6fb51",
+  "verdict": "supported",
+  "reason": "Page 67 puts the small force in Messana's citadel after the appeals of 265 and calls the chronology unclear, so the guessed span 265 to 264 is not contradicted.",
+  "by": "fact-verifier",
+  "date": "2027-01-02"
+}

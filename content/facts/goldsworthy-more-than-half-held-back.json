@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says most armies put nearly all their infantry into one line, while the Romans began every battle with more than half of theirs held back in the second and third lines, so that fresh men could renew the attack; sent in too early they would tire with the others, too late and the first line might already collapse",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p60"
+    }
+  ],
+  "when": "third century BC",
+  "hook": "More than half of Rome's infantry starts the battle by waiting",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "9ad4949e1750aa2761f31c0ebfe566302399fee18e50a9cac49d57fb075feafe"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says later writers used the daily change of command between two consuls to explain some of the early defeats against Hannibal, but that earlier in the third century consuls had sometimes joined forces without major problems; he thinks it may have taken a commander as able as Hannibal to exploit the weakness",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p51"
+    }
+  ],
+  "when": "third century BC",
+  "hook": "Two consuls taking turns had worked before; it may have taken a Hannibal to exploit it",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "c969ea88ade6c4a07ccca20fda2913fc2a31160d79bd1e3e7293e0a7c112652d"
+  }
+}

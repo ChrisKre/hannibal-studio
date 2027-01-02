@@ -1,0 +1,19 @@
+{
+  "claim": "Goldsworthy tells how 4,000 Campanian soldiers under a certain Decius, sent by Rome to protect Rhegium from Pyrrhus, followed the example of Messana and took the city for themselves; Rome sent an army only in 271, captured Rhegium after a long siege, and had the 300 Campanians taken alive flogged and beheaded in the Forum",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p66"
+    },
+    {
+      "source": "goldsworthy-punic-wars-2000-p67"
+    }
+  ],
+  "when": "from the war with Pyrrhus to after 271 BC",
+  "hook": "Rome's own garrison steals the city it was sent to protect, and pays for it in the Forum",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "37e80a9e30705df5baf3a21be1c027b247acde3c069c3180430c2b42e0eb477d"
+  }
+}

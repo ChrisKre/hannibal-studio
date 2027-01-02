@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says few wounds in hand-to-hand fighting killed at once, and that cuts to the right arm and the lower legs, above all the left one, were the most common; the head was not covered by the shield, so after the shield a helmet was the piece of armour a man wanted most",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p58"
+    }
+  ],
+  "when": "third century BC",
+  "hook": "After his shield, what a soldier wanted most was a helmet",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "7dbf92eb482f167f6c1f756c72ee1885e1a25a9167d99148b1615a3d3c103848"
+  }
+}

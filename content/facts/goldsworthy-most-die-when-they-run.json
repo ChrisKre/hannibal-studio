@@ -1,0 +1,19 @@
+{
+  "claim": "Goldsworthy says losses stayed comparatively low while both lines held, probably under five per cent to judge by Greek battles; the greatest losses always came when one side turned and ran and the winners struck at the backs of the fleeing",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p58"
+    },
+    {
+      "source": "goldsworthy-punic-wars-2000-p59"
+    }
+  ],
+  "when": "third century BC",
+  "hook": "The deadliest moment of a battle is when one side turns to run",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "de4b5aeee81c6a75ff2b7ee157b30371922de4145e58f24c6db3293549381e88"
+  }
+}

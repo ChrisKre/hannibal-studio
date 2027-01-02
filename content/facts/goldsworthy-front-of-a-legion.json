@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy reckons that a legion drawn up for battle was about 365 metres wide and a maniple of the first two lines about 18 metres wide and 11 deep, with six ranks and 90 centimetres of front for each man; he follows a later source there, because Polybius gives each man six feet; the infantry of a consul's army would have filled about a mile, and he calls all this largely conjecture",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p53"
+    }
+  ],
+  "when": "third century BC",
+  "hook": "A rough estimate: one legion, about 365 metres of front",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "ed0a3a8d2f480566d8800b4aec254dd8917ab43af0059e8cf2512c9c4412e6e3"
+  }
+}

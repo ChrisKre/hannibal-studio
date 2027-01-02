@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says a Roman general did not usually fight at the head of his horsemen like Alexander, but rode about close behind the fighting line, encouraged his men, judged by sight and sound how things stood and sent in the reserves; that put him at risk from missiles and from single attackers",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p61"
+    }
+  ],
+  "when": "third century BC",
+  "hook": "A Roman general stays close enough to hear how the battle is going",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "8add58b297ae225165af9557f499e0bbdab1da0086ce17c322397a555ebfb364"
+  }
+}

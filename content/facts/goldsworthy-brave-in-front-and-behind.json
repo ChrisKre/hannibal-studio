@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says Greek military theory put the bravest men in the front and the rear ranks, the ones to fight and the others to stop everyone else from running away; the Romans posted junior officers, the optiones, behind the line to push back men who tried to flee",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p59"
+    }
+  ],
+  "when": "third century BC",
+  "hook": "Behind the Roman line stand men whose job is to push the others back in",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "a4ae43ea106a15f6db2d72f5aa3b44ee8f54d9e4f94f7e6132e9b7789a6758e6"
+  }
+}
