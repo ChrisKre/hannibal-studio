@@ -1,7 +1,7 @@
 {
-  "run": "2026-12-30",
-  "date": "2026-12-30",
-  "note": "Brought in line with the scripts as retold on 30 Dec 2026: every block, minute and introduction follows the current scripts, and its facts are the ones the script's own beats rest on. Episode 4 has two scripts, the Rhône and the Alps. Minutes are counted from the words, 130 a minute. Two setups without a later echo stand under ideas. Writes no beats.",
+  "run": "2027-01-02",
+  "date": "2027-01-02",
+  "note": "Run of 2 January 2027: one week of facts and the three scripts changed since 30 December. New: Paullus's grave in episode 11, the unpaid army in 29, four ideas from the new facts. Before that, on 30 December, every block, minute and introduction was brought in line with the scripts as retold, 130 words a minute. Episode 4 has two scripts, the Rhône and the Alps. Writes no beats.",
   "arcs": [
     {
       "id": "die-zahl-schrumpft",
@@ -843,11 +843,13 @@
         },
         {
           "episode": "der-frieden",
-          "what": "payoff: the ruins of Saguntum have fallen on their heads, as Hanno said",
+          "what": "payoff: once more there is no money, as after the first war, when Carthage saved on its soldiers' pay; and the ruins of Saguntum have fallen on their heads, as Hanno said",
           "facts": [
             "livy-by-the-same-gods",
             "livy-hanno-warns-carthage",
-            "livy-carthages-fleet-burns"
+            "livy-carthages-fleet-burns",
+            "polybius-hanno-asks-for-a-discount",
+            "polybius-gesco-ships-them-in-parts"
           ]
         },
         {
@@ -931,6 +933,15 @@
           "facts": [
             "italian-captives-freed",
             "allies-freed-in-winter-quarters"
+          ]
+        },
+        {
+          "episode": "nach-cannae",
+          "what": "he is said to have had Paullus searched for and buried with honour, while the other Romans stay where they fell",
+          "facts": [
+            "goldsworthy-paullus-buried",
+            "livy-hannibal-buries-his-dead",
+            "hoyos-buried-enemies-and-a-thrown-head"
           ]
         },
         {
@@ -2903,6 +2914,20 @@
           ]
         },
         {
+          "id": "setup-2",
+          "kind": "setup",
+          "arc": "wie-man-feinde-begraebt",
+          "recalls": [
+            "trasimenischer-see"
+          ],
+          "what": "After the lake he looked for Flaminius in vain; now he is said to have had Paullus found and buried. Episode 22 sets his brother's head beside it",
+          "facts": [
+            "goldsworthy-paullus-buried",
+            "livy-hannibal-buries-his-dead",
+            "hoyos-buried-enemies-and-a-thrown-head"
+          ]
+        },
+        {
           "id": "callback",
           "kind": "callback",
           "what": "The son who saved his father draws his sword over nobles who want to leave Italy",
@@ -4145,14 +4170,14 @@
         {
           "id": "callback-4",
           "kind": "callback",
-          "what": "The head before the outposts, beside Paullus and Marcellus, whom Hannibal had buried with honour. That Paullus was buried is told here for the first time",
+          "what": "The head before the outposts, beside Paullus and Marcellus, whom Hannibal had buried with honour",
           "facts": [
             "hasdrubal-head-thrown",
             "livy-hannibal-sees-carthages-fortune",
             "hoyos-buried-enemies-and-a-thrown-head"
           ],
           "recalls": [
-            "cannae",
+            "nach-cannae",
             "fabius-und-marcellus"
           ],
           "arc": "wie-man-feinde-begraebt"
@@ -5057,6 +5082,20 @@
           "arc": "karthago-zu-hause"
         },
         {
+          "id": "callback-7",
+          "kind": "callback",
+          "arc": "karthago-zu-hause",
+          "recalls": [
+            "der-schwur"
+          ],
+          "what": "The first payment is due and the chests are empty. After the first war Carthage wanted to save on its soldiers' pay, and more than twenty thousand marched on the city",
+          "facts": [
+            "livy-hannibal-laughs",
+            "polybius-hanno-asks-for-a-discount",
+            "polybius-gesco-ships-them-in-parts"
+          ]
+        },
+        {
           "id": "callback-5",
           "kind": "callback",
           "what": "The men of Cannae may come home",
@@ -5281,7 +5320,7 @@
     },
     {
       "id": "sempronius-first-seen-in-sicily",
-      "what": "Show the other consul once in Sicily in episode 3, unnamed, so that the second Roman army at the end of episode 5 does not come from nowhere; name him in episode 6 Run 30 Dec: Sempronius is named in 4 and called back from Sicily in 5. Hiero comes in 9.",
+      "what": "Show the other consul once in Sicily in episode 3, unnamed, so that the second Roman army at the end of episode 5 does not come from nowhere; name him in episode 6 Run 30 Dec: Sempronius is named in 4 and called back from Sicily in 5. Hiero comes in 9. Run 2 Jan: the outline of 3 now tells that the other consul was sent against Carthage; the script says it without his name.",
       "episodes": [
         "krieg-in-der-toga",
         "ticinus",
@@ -5290,7 +5329,8 @@
       "facts": [
         "hiero-pledges-help-218",
         "melita-handed-over",
-        "scipio-consul"
+        "scipio-consul",
+        "sempronius-sent-against-carthage"
       ],
       "state": "partly told"
     },
@@ -5536,7 +5576,8 @@
         "trebia"
       ],
       "facts": [
-        "trebia-mid-winter"
+        "trebia-mid-winter",
+        "rain-swells-the-trebia-in-the-night"
       ],
       "state": "open",
       "issue": 842
@@ -5650,6 +5691,61 @@
       ],
       "state": "open",
       "issue": 944
+    },
+    {
+      "id": "rom-redet-nicht",
+      "what": "One sentence of depth when Carthalo is turned back: earlier Rome would not negotiate with King Pyrrhus either, though he had beaten it twice. That is why Hannibal's reckoning fails after Cannae. The link between the two is ours, so the script says it as a guess",
+      "episodes": [
+        "nach-cannae"
+      ],
+      "facts": [
+        "goldsworthy-rome-will-not-talk-to-pyrrhus",
+        "goldsworthy-carthalo-hints-at-peace"
+      ],
+      "state": "open"
+    },
+    {
+      "id": "warum-die-verbuendeten-bleiben",
+      "what": "Hannibal sends the allies home, and still no city comes over. What holds them: Rome made a separate peace with each beaten city, asked it for soldiers and gave some of them its citizenship. On the map, one line from Rome to each city and none between the cities",
+      "episodes": [
+        "fabius",
+        "nach-cannae"
+      ],
+      "facts": [
+        "goldsworthy-latin-settlement",
+        "goldsworthy-rome-has-more-men",
+        "goldsworthy-rome-shares-its-citizenship",
+        "no-city-revolted"
+      ],
+      "state": "open"
+    },
+    {
+      "id": "wer-kannte-den-schwur",
+      "what": "The riddle of the oath gets two voices. In one reading nobody knew the story before Hannibal told it to the king; Lazenby thinks it probably true because Hannibal himself told it. Episode 1 leaves it open, episode 30 comes back to it",
+      "episodes": [
+        "der-schwur",
+        "das-gift"
+      ],
+      "facts": [
+        "walbank-oath-known-only-late",
+        "lazenby-oath-probably-true",
+        "livy-hannibal-tells-the-king-of-his-oath"
+      ],
+      "state": "open"
+    },
+    {
+      "id": "vertrag-eines-mannes",
+      "what": "The treaty of the Ebro as one man's promise: in one reading Rome made it with Hasdrubal personally. It takes Carthage's answer in the scene with the toga seriously: a treaty the city never confirmed",
+      "episodes": [
+        "der-schwur",
+        "krieg-in-der-toga"
+      ],
+      "facts": [
+        "walbank-ebro-treaty-with-hasdrubal-alone",
+        "polybius-carthage-pleads-the-treaty",
+        "ebro-treaty-polybius"
+      ],
+      "state": "open"
     }
   ],
   "research": [
